@@ -361,3 +361,55 @@ Permenaker 38/2016 tidak menetapkan durasi pembinaan Operator Penggerak Mula Kel
 - Jadwal, biaya, metode, lokasi, instruktur, dan persyaratan administrasi Adyuta tetap perlu konfirmasi internal.
 
 **Status:** riset regulasi dan audit sumber topik selesai untuk penyusunan master ringkas.
+
+
+## Audit regulasi dan padanan ketujuh: Operator PTP I
+
+**Tanggal riset:** 11 Desember 2026  
+**Program whitelist Adyuta:** Operator PTP I  
+**Slug Adyuta:** `operator-ptp-i`  
+**Padanan regulasi paling kuat:** Operator Mesin Perkakas dan Produksi Kelas I dalam Permenaker 38/2016.  
+**Padanan Pusattraining:** belum ditemukan kandidat berkas langsung pada audit awal.
+
+### Keputusan padanan
+
+Dalam Permenaker 38/2016, istilah Pesawat Tenaga dan Produksi (PTP) merupakan kategori luas yang meliputi penggerak mula, mesin perkakas dan produksi, transmisi tenaga mekanik, serta tanur. Operator mesin perkakas dan produksi merupakan salah satu kelompok operator tersendiri pada Pasal 116–117. Karena Adyuta telah memiliki program Operator Penggerak Mula I/II secara terpisah, padanan yang paling konsisten untuk “Operator PTP I” adalah **Operator Mesin Perkakas dan Produksi Kelas I**, bukan seluruh kelompok operator PTP secara umum. Ini merupakan pemetaan katalog yang perlu dipertahankan konsisten untuk program PTP I/II.
+
+### Regulasi dan ketentuan utama
+
+Rujukan utama adalah Permenaker Nomor 38 Tahun 2016 tentang K3 Pesawat Tenaga dan Produksi. JDIH BPK mencatat peraturan ini masih berlaku dengan pencabutan sebagian oleh Permenaker 11/2026 pada Pasal 1 angka 2, 137, 138, dan 143; Pasal 116–127 tentang operator mesin perkakas dan produksi tidak termasuk daftar pasal yang dicabut sebagian.
+
+- **Pasal 116:** mesin perkakas dan produksi meliputi antara lain mesin asah, poles/pelicin, tuang/cetak, tempa/pres, pon, penghancur, penggiling/penumbuk, bor, frais, bubut, potong/tekuk plat, mesin kayu, ayak/pemisah, penyaring pasir, pintal/tenun, jahit, pengisi, dan mesin sejenis. Operator diklasifikasikan kelas II dan kelas I.
+- **Pasal 117 ayat (2):** operator kelas I harus berpendidikan minimal SLTA/sederajat dan/atau memiliki pengalaman paling sedikit lima tahun membantu pengoperasian di bidangnya, sehat menurut keterangan dokter, berusia minimal 23 tahun, dan memiliki Lisensi K3.
+- **Pasal 117 ayat (3):** operator kelas II dapat ditingkatkan menjadi kelas I jika memiliki pengalaman sebagai operator sesuai kelasnya minimal dua tahun terus-menerus dan lulus uji sesuai kualifikasi.
+- **Pasal 125 ayat (1):** operator mesin perkakas dan produksi kelas I berwenang mengoperasikan mesin perkakas dan produksi berbasis komputer kontrol numerik (CNC). Kelas II berwenang mengoperasikan mesin konvensional.
+- **Pasal 127:** operator memeriksa kondisi dan alat pengaman sebelum operasi, bertanggung jawab atas pengoperasian aman, tidak meninggalkan tempat pengoperasian selama mesin hidup, menghentikan dan melaporkan bila alat pengaman/perlengkapan rusak, serta mematuhi tindakan pengamanan.
+
+### Materi dan risiko yang relevan
+
+Permenaker 38/2016 menetapkan persyaratan keselamatan mesin dan kewajiban operator, tetapi tidak menetapkan durasi JP/hari pembinaan Operator Mesin Perkakas dan Produksi Kelas I. Area pembelajaran ringkas dapat meliputi:
+- dasar K3 dan peraturan pesawat tenaga dan produksi;
+- pengenalan jenis mesin perkakas/produksi serta prinsip kerja CNC;
+- sistem kendali, alat pengaman, pelindung titik operasi, dan penghenti darurat;
+- pemeriksaan pra-operasi, pengoperasian, pemantauan, dan penghentian aman;
+- identifikasi bahaya mekanis, listrik, serpihan/debu, dan bahan yang digunakan;
+- troubleshooting dasar, pemeliharaan, pengamanan sebelum perbaikan, serta JSA.
+
+### Pembanding sumber eksternal
+
+- Indo Safe Academy, Operator Mesin Perkakas dan Produksi Kelas I: https://indosafeacademy.co.id/pelatihan/operator-mesin-perkakas-dan-produksi-kelas-i
+- Gaharu Safety Solution, Operator Mesin Perkakas & Produksi Kelas I (CNC): https://www.safetygroup.id/2023/03/operator-mesin-perkakas-produksi-kelas_30.html
+
+Outline eksternal membantu memetakan topik seperti dasar K3, regulasi, mesin, kelistrikan, B3, alat pengaman, troubleshooting, pemeliharaan, alat kontrol otomatis, JSA, praktik CNC, dan evaluasi. Durasi 5 hari/50 JP yang tercantum salah satu penyedia bukan durasi resmi yang ditetapkan Permenaker 38/2016 dan tidak boleh dipindahkan sebagai durasi Adyuta. Harga, jadwal, metode, lokasi, instruktur, fasilitas, dan persyaratan administrasi penyedia tidak diadopsi.
+
+### Keputusan konten master Adyuta
+
+- Gunakan nama whitelist “Operator PTP I” dan jelaskan padanan bidangnya sebagai Operator Mesin Perkakas dan Produksi Kelas I.
+- Fokuskan kewenangan pada pengoperasian mesin CNC sesuai Pasal 125; jangan menyebut kelas I berwenang mengoperasikan seluruh mesin produksi tanpa batas.
+- Pisahkan persyaratan formal operator dari administrasi pendaftaran kelas.
+- Jelaskan bahwa peningkatan dari kelas II ke kelas I mensyaratkan pengalaman dua tahun terus-menerus dan lulus uji.
+- Jangan mencantumkan durasi resmi karena tidak ditetapkan dalam Permenaker 38/2016.
+- Ringkas materi menjadi 5–7 kelompok dan jangan menyalin daftar mesin yang panjang secara verbatim.
+- Jadwal, biaya, metode, lokasi, instruktur, dan dokumen pendaftaran Adyuta tetap perlu konfirmasi internal.
+
+**Status:** padanan regulasi paling kuat telah teridentifikasi dan riset selesai untuk penyusunan master ringkas. Nama katalog “PTP I” tetap dipertahankan, dengan penjelasan eksplisit mengenai padanan operator mesin perkakas dan produksi kelas I.
