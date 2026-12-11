@@ -832,3 +832,16 @@ Catatan progres: keputusan ini telah dimasukkan ke model konten dan dokumen arah
 - Fixture rendered HTML ditambahkan untuk route /pelatihan/tkpk-ii/; total cakupan menjadi 22 master dan 263 ID section (251 sebelumnya + 12 TKPK II). Test memeriksa setiap ID muncul tepat sekali, satu H2 non-kosong, tanpa nested section, serta class variant sesuai fixture.
 
 **Status konten dan fixture:** selesai dan terverifikasi. Workflow run `48771369193` pada commit master `dc71655` dan run `48771445975` pada commit fixture `9e4f471` berakhir dengan conclusion `success`. Unit tests, Astro/TypeScript check + production build, rendered HTML tests untuk 22 master/263 ID section, dan smoke test development server seluruhnya lulus. Tahap 22/22 menutup penambahan master training, tetapi tidak menutup pekerjaan QA visual global, penggantian featured image fallback, maupun tahapan tracker redesign lain yang masih terbuka.
+
+
+## Tahap backlog 23/28 — Juru Ikat (Rigger)
+
+- [x] Riset regulasi dan materi pembinaan resmi selesai.
+- [x] Master `src/content/trainings/juru-ikat-rigger.md` dibuat dengan ID 23 dan ULID baru.
+- [x] Dua belas block memiliki component dan ID section eksplisit.
+- [x] Fixture rendered HTML ditambahkan untuk ID, H2, nested section, dan class variant.
+- [ ] CI pada commit fixture diverifikasi.
+- [ ] Aset visual rigger spesifik menggantikan fallback dan QA visual dilakukan.
+- [ ] Program belum masuk whitelist katalog 22 program; perlu keputusan terpisah untuk ekspansi katalog.
+
+**Catatan:** 30 JP adalah durasi pembinaan menurut Lampiran Permenaker 8/2020 (dapat disesuaikan), bukan durasi kalender kelas Adyuta. Persyaratan Pasal 157 adalah persyaratan penunjukan Juru Ikat, bukan otomatis administrasi pendaftaran pelatihan.
