@@ -622,3 +622,16 @@ Catatan progres: keputusan ini telah dimasukkan ke model konten dan dokumen arah
 
 
 **Verifikasi akhir CI — Petugas Damkar Kelas B:** workflow run `48759398232` pada commit `6a93f28` selesai dengan conclusion `success`. Unit tests, Astro/TypeScript check + production build, rendered HTML tests, dan smoke test development server semuanya sukses. Rendered HTML test kini mencakup sepuluh master: Calon Ahli K3 Listrik (11 section) dan sembilan master lain (masing-masing 12 section), total **119 ID section**. Setiap section diperiksa agar muncul tepat sekali, memiliki satu H2 non-kosong, tidak memiliki section bersarang, dan class render sesuai fixture.
+
+
+### Prioritas C — master kesebelas: Petugas Damkar Kelas C (2026-12-11)
+
+- Kandidat `betracom/pusattraining/src/content/trainings/damkar-kelas-c.md` diperiksa penuh; klaim dan daftar materi dibandingkan dengan naskah resmi Kepmenaker KEP.186/MEN/1999.
+- Padanan formal tingkat C adalah anggota Regu Penanggulangan Kebakaran; Paket C adalah Tingkat Dasar II.
+- Pasal 8 mensyaratkan sehat jasmani/rohani, usia 25–45 tahun, pendidikan minimal SLTA, serta kursus Dasar I (Paket D) dan Dasar II (Paket C) untuk penunjukan sebagai anggota Regu.
+- Lampiran II menetapkan Paket C sebanyak 60 JP @45 menit, termasuk praktik APAR, hidran, penyelamatan (16 JP) dan evaluasi (4 JP). Ini acuan kurikulum regulasi, bukan durasi kelas Adyuta.
+- Pasal 13–14 mengatur sertifikat kursus dan penyelenggaraan oleh PJK3 yang ditunjuk; master tidak menjanjikan sertifikat otomatis.
+- Master `src/content/trainings/petugas-damkar-kelas-c.md` disiapkan dengan 12 section, ID dan component eksplisit, definisi sesuai kontrak baru, tujuan program/pembelajaran terpisah, materi berbasis Lampiran II, dan lima FAQ.
+- Batch, biaya, metode, lokasi, instruktur, dan fakta operasional Pusattraining tidak dimigrasikan ke Adyuta.
+
+**Status:** riset selesai; menunggu CI dan rendered HTML test.
