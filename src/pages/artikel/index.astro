@@ -1,0 +1,16 @@
+---
+import SiteLayout from '@/layouts/SiteLayout.astro';
+---
+<SiteLayout title="Artikel dan Wawasan | Adyuta Academy" description="Artikel dan wawasan seputar pelatihan dan pengembangan kompetensi.">
+  <section class="page-hero"><div class="container"><span class="eyebrow">Knowledge & insight</span><h1 class="section-title">Artikel & wawasan</h1><p class="lead">Pengetahuan untuk membantu memahami bidang, standar, dan pengembangan kompetensi profesional.</p></div></section>
+  <section class="container page-content"><div class="empty-state"><span class="eyebrow">Editorial library</span><h2>Artikel sedang disiapkan</h2><p>Konten editorial akan ditampilkan setelah proses audit dan pemisahan materi artikel dari brosur selesai.</p></div></section>
+</SiteLayout>
+<style>
+.page-hero { padding: 76px 0 60px; background: #eeece5; }
+.page-hero .section-title { margin-bottom: 12px; }
+.page-content { padding-block: 60px 110px; }
+.empty-state { max-width: 680px; margin: auto; padding: 52px 30px; text-align: center; background: white; border: 1px dashed #c7d0cc; }
+.empty-state .eyebrow { justify-content: center; }
+.empty-state h2 { margin: 14px 0 8px; font-size: 1.7rem; letter-spacing: -.04em; }
+.empty-state p { max-width: 470px; margin: 0 auto; color: var(--color-muted); }
+</style>
