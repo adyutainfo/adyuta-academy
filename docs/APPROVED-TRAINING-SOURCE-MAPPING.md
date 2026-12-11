@@ -79,3 +79,10 @@ Sumber resmi:
 - https://peraturan.bpk.go.id/Details/146032/permenaker-no-33-tahun-2015
 
 Status: materi awal Adyuta sudah dibuat, tetapi silabus, persyaratan peserta, durasi, metode, evaluasi, sertifikasi, dan kelayakan penyelenggaraan masih memerlukan konfirmasi internal sebelum dinyatakan sebagai penawaran final.
+
+
+## Audit inventaris komponen referensi dan implikasi renderer
+
+Dokumen `docs/COMPONENT-BLOCK-INVENTORY.md` pada Pusattraining juga mencatat komponen reusable yang lebih luas, antara lain syllabus, requirement list, training facts, materi list, tabs, checklist, document list, glossary, source links, timeline, gallery, comparison table, dan FAQ. Daftar tersebut adalah inventaris komponen/pola antarmuka, bukan bukti bahwa semuanya merupakan tipe block frontmatter pada setiap master training.
+
+Untuk detail training Adyuta, kontrak frontmatter yang ditemukan pada master sumber tetap menggunakan enam tipe block inti yang telah didukung. Konten section dapat memuat daftar materi/kompetensi melalui `items`; komponen khusus seperti tab, unduhan dokumen, galeri, atau tabel perbandingan hanya perlu ditambahkan bila audit isi program yang relevan menemukan kebutuhan nyata. Jangan menambahkan block kosong atau komponen dekoratif semata-mata untuk menyamai jumlah komponen referensi.
