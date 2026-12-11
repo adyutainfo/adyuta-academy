@@ -539,3 +539,16 @@ Catatan progres: keputusan ini telah dimasukkan ke model konten dan dokumen arah
 - Rendered HTML test diperluas agar memeriksa halaman kelas II beserta 12 ID, satu H2 per section, tidak ada section bersarang, dan class variant.
 
 **Status:** master dibuat pada commit `45f22a5`; CI run `48732523832` sukses untuk unit tests, check/build, rendered HTML test, dan smoke test. Setelah test diperluas ke master keempat, run `48732538117` juga sukses. Halaman Operator Boiler Kelas II lolos pemeriksaan rendered HTML 12 ID, satu H2 per section, tanpa nested section, dan variant sesuai frontmatter.
+
+
+### Prioritas B — master kelima: Operator Penggerak Mula I (2026-12-11)
+
+- Tidak ditemukan kandidat Pusattraining langsung pada audit awal. Riset dibangun dari Permenaker Nomor 38 Tahun 2016, status parsialnya pada JDIH BPK, serta outline topik penyedia eksternal sebagai pembanding saja.
+- Cakupan hukum mencakup motor bakar dan turbin (uap, air, gas); kincir angin mempunyai ketentuan tersendiri dan tidak masuk klasifikasi kelas I/II.
+- Kewenangan operator kelas I adalah penggerak mula di atas 214,47 HP serta mengawasi/membimbing operator kelas II. Tabel E mencantumkan kombinasi satu operator kelas II dan satu kelas I untuk kapasitas di atas ambang tersebut.
+- Persyaratan formal kelas I: SLTA/sederajat dan/atau pengalaman minimal lima tahun membantu pengoperasian, sehat, usia minimal 23 tahun, dan Lisensi K3.
+- Master dibuat di `src/content/trainings/operator-penggerak-mula-i.md` dengan ID internal 5, slug whitelist, 12 block ber-ID eksplisit, dan tujuan program/pembelajaran terpisah.
+- Tidak dicantumkan durasi pembinaan karena tidak ditemukan durasi resmi dalam Permenaker 38/2016. Jadwal, metode, lokasi, biaya, dan persyaratan pendaftaran Adyuta perlu konfirmasi internal.
+- Rendered HTML test diperluas untuk menguji 12 section halaman ini.
+
+**Status:** master dibuat pada commit `6cb0256`; rendered HTML test diperluas pada commit `7142336`. CI untuk kedua commit masih menunggu hasil.
