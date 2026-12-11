@@ -146,10 +146,8 @@ blocks:
     items:
       - question: "Apa padanan Operator PTP I dalam regulasi?"
         answer: "Program ini dipetakan pada Operator Mesin Perkakas dan Produksi Kelas I dalam Permenaker 38/2016. Kelompok tersebut berbeda dari operator penggerak mula dan operator tanur."
-      - question: "Mesin apa yang menjadi kewenangan operator kelas I?"
-        answer: "Pasal 125 menetapkan operator mesin perkakas dan produksi kelas I berwenang mengoperasikan mesin perkakas dan produksi berbasis komputer kontrol numerik (CNC)."
-      - question: "Apa perbedaan operator kelas I dan kelas II?"
-        answer: "Kelas I berwenang mengoperasikan mesin berbasis CNC, sedangkan kelas II berwenang mengoperasikan mesin perkakas dan produksi konvensional."
+      - question: "Apa kewenangan operator kelas I dan perbedaannya dengan kelas II?"
+        answer: "Pasal 125 menetapkan kelas I berwenang mengoperasikan mesin berbasis komputer kontrol numerik (CNC), sedangkan kelas II berwenang mengoperasikan mesin perkakas dan produksi konvensional."
       - question: "Apa persyaratan formal operator kelas I?"
         answer: "Pasal 117 mengatur pendidikan minimal SLTA/sederajat dan/atau pengalaman lima tahun membantu pengoperasian, sehat menurut keterangan dokter, usia minimal 23 tahun, dan memiliki Lisensi K3."
       - question: "Apakah operator kelas II dapat menjadi kelas I?"
