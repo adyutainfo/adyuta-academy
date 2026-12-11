@@ -1049,3 +1049,31 @@ Tidak diadopsi sebagai fakta Adyuta: klaim durasi lima hari, metode blended, jad
 - Featured image masih memakai fallback generik; perlu aset visual TKBT II yang kontekstual dan visual QA.
 
 **Status riset dan verifikasi:** selesai. Workflow run `48769802085` (run #318) pada commit fixture `62d08ede` berakhir dengan conclusion `success`; unit tests, Astro/TypeScript check + production build, rendered HTML tests, dan smoke test development server seluruhnya lulus. Cakupan fixture menjadi 20 master dengan **239 ID section**.
+
+
+---
+
+## Audit regulasi dan penyusunan master: TKPK I (2026-12-11)
+
+**Kandidat Pusattraining:** `betracom/pusattraining/src/content/trainings/training-tkpk-1.md` diperiksa penuh. Kandidat ini berguna sebagai referensi hierarki topik, tetapi beberapa materi yang ditampilkan—karakteristik lantai kerja tetap/sementara, pergerakan struktur horizontal/vertikal, posisi miring, dan katrol—lebih dekat dengan lingkup TKBT II dan tidak menjadi kurikulum resmi TKPK I pada Lampiran F. Materi tersebut tidak disalin sebagai kompetensi inti TKPK I. Durasi lima hari, blended, lokasi BATC Bogor, usia minimum 18 tahun, dokumen administrasi, dan klaim program penyedia juga tidak dipindahkan menjadi fakta Adyuta.
+
+### Temuan regulasi dan batas kualifikasi
+
+- **Permenaker Nomor 9 Tahun 2016** tentang K3 dalam Pekerjaan pada Ketinggian berstatus berlaku pada JDIH Kemnaker. Lampiran bagian B membedakan TKBT (metode pencegahan jatuh/fall protection) dan TKPK (metode pencegahan jatuh serta akses tali/rope access).
+- Pasal 38 menetapkan tugas dan kewenangan TKPK tingkat I: **membuat angkur di bawah pengawasan TKPK tingkat II dan/atau tingkat III; serta melakukan upaya pertolongan diri sendiri.** TKPK I tidak diberi kewenangan membuat angkur secara mandiri, mengawasi TKPK tingkat I lain, atau melakukan pertolongan darurat untuk tim kerja; kewenangan lebih luas tersebut terdapat pada jenjang di atasnya.
+- Lampiran bagian B menetapkan persyaratan kualifikasi TKPK I: pendidikan minimum SD/sederajat; sehat jasmani dan rohani tanpa kekurangan fungsi tubuh yang dapat menyebabkan bahaya saat bekerja pada ketinggian; serta lulus evaluasi pembinaan K3 TKPK I. Ketentuan tersebut tidak menyebut usia minimum 18 tahun sebagai persyaratan kualifikasi TKPK I, sehingga usia tidak ditambahkan sebagai persyaratan regulatif. Administrasi pendaftaran kelas akan mengikuti konfirmasi Adyuta.
+- Lampiran bagian F menetapkan kurikulum TKPK I **30 JP**: peraturan K3 ketinggian (2 JP); identifikasi bahaya akses tali (1 JP); suspension intolerance dan penanganannya (1 JP); faktor jatuh dalam akses tali (1 JP); pemilihan/pemeriksaan/pemakaian peralatan akses tali (1 JP); simpul dan angkur dasar (2 JP); manuver pergerakan pada tali (10 JP); pemanjatan struktur (3 JP); teknik penyelamatan diri sendiri dan korban menuju arah turun dengan alat turun (2 JP); evaluasi teori (2 JP); dan evaluasi praktik (5 JP). Satu JP setara 45 menit. Total ini merupakan beban kurikulum rujukan, bukan durasi kalender kelas Adyuta.
+- Terdapat perbedaan yang harus dijelaskan secara hati-hati antara kurikulum penunjang (yang menyebut teknik pertolongan diri sendiri dan korban menuju arah turun) dan tugas/kewenangan TKPK I pada Pasal 38 (pertolongan diri sendiri). Materi kurikulum tidak boleh dipakai untuk mengklaim kewenangan operasional penyelamatan tim pada TKPK I.
+- **Kepmenaker Nomor 393 Tahun 2020** tentang SKKNI K3 dalam Pekerjaan Ketinggian berstatus berlaku dan mencabut Kepmenakertrans KEP.325/MEN/XII/2011. Digunakan sebagai acuan kompetensi pendukung; ruang lingkup kewenangan dan kurikulum TKPK I tetap merujuk Permenaker 9/2016.
+
+### Keputusan konten Adyuta
+
+- Nama whitelist **TKPK I**, slug `tkpk-i`, ID internal 21.
+- Master dibuat dengan 12 block, 12 component eksplisit, dan 12 ID section unik; tujuan program dan tujuan pembelajaran dipisahkan.
+- Materi mengikuti seluruh 11 alokasi kurikulum resmi dengan jumlah 30 JP. Praktik manuver pada tali (10 JP) diberi penekanan sebagai porsi praktik terbesar.
+- Batas kewenangan tingkat I dijelaskan pada pengantar, materi, persyaratan, dan FAQ: pembuatan angkur harus di bawah pengawasan TKPK II/III dan pertolongan operasional dibatasi pada diri sendiri.
+- Perbedaan TKPK dan TKBT dijelaskan tanpa mencampur kurikulum TKBT II ke dalam TKPK I.
+- Jadwal, durasi kalender, metode, biaya, lokasi, instruktur, administrasi angkatan, usia minimum, dan jaminan penerbitan Lisensi K3 Adyuta tidak dikarang. Jadwal menggunakan empty state.
+- Featured image masih memakai fallback generik; perlu aset visual TKPK I yang kontekstual dan visual QA.
+
+**Status riset:** selesai. Verifikasi render dan CI dicatat setelah fixture TKPK I dijalankan.
