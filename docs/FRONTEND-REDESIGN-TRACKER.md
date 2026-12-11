@@ -712,3 +712,21 @@ Catatan progres: keputusan ini telah dimasukkan ke model konten dan dokumen arah
 - Jadwal, biaya, durasi, metode, lokasi, instruktur, administrasi, dan batch Adyuta tidak diisi tanpa konfirmasi. Featured image masih fallback generik dan memerlukan aset kontekstual.
 
 **Status:** selesai. CI awal run #276 gagal karena kontrak description dan diperbaiki pada commit `642a1619bfc48118b640f99005b21940515aa5ef`. Workflow run `48764303200` (run #281) pada commit tersebut berstatus `success`; unit tests, Astro/TypeScript check + production build, rendered HTML tests, dan smoke test development server seluruhnya sukses. Fixture mencakup 16 master dengan 191 ID section (11 + 15 × 12).
+
+
+---
+
+### Prioritas C — master ketujuh belas: Teknisi K3 Ruang Terbatas (CSE) (2026-12-11)
+
+- Kandidat `betracom/pusattraining/src/content/trainings/training-k3-bahaya-confined-space.md` telah diperiksa penuh. Kandidat sesuai dengan nama program whitelist; hanya topik teknis yang relevan dipakai sebagai peta bahasan. Data jadwal, batch, durasi, metode blended, biaya, lokasi, instruktur, kontak, dan administrasi penyedia tidak dipindahkan.
+- Permenaker 11/2023 Pasal 1 angka 5 mendefinisikan Teknisi K3 Ruang Terbatas sebagai pekerja/buruh yang ditunjuk Pengurus untuk melaksanakan pekerjaan di ruang terbatas. JDIH Kemnaker mencatat peraturan berstatus berlaku; JDIH BPK mencatat pencabutan sebagian oleh Permenaker 11/2026 pada ketentuan tertentu terkait pengawasan, bukan pencabutan keseluruhan aturan K3 ruang terbatas.
+- Pasal 19–20 mengatur personel K3 dan pembuktian kompetensi melalui sertifikat kompetensi sesuai ketentuan/SKKNI. Pasal 22 mengatur Lisensi K3, termasuk usia minimal 18 tahun, surat keterangan sehat untuk bekerja di ruang terbatas, sertifikat kompetensi sesuai jenis/kualifikasi, dan pas foto 2x3 berlatar merah. Syarat lisensi bukan otomatis syarat administrasi kelas.
+- Pasal 26 menetapkan tugas dan kewenangan teknisi, termasuk identifikasi bahaya, pelaksanaan pekerjaan pemasangan/perakitan/pemeliharaan/perawatan/perbaikan/pemeriksaan komponen di ruang terbatas, serta tindakan korektif atau rekomendasi penghentian pekerjaan saat ditemukan potensi bahaya keadaan darurat.
+- Batas peran: pengukuran atmosfer berbahaya dan rekomendasi hasilnya adalah kewenangan Teknisi Deteksi Gas (Pasal 27); penyelamatan adalah kewenangan Petugas K3 Penyelamat (Pasal 28); Izin Masuk diberikan Penanggung Jawab Area setelah pemeriksaan kesesuaian syarat K3 oleh Ahli K3 (Pasal 7–8). Master tidak menyamakan keempat peran tersebut.
+- KEP.326/MEN/XII/2011 (SKKNI Bekerja di Ruang Terbatas) berstatus berlaku pada JDIH Kemnaker. Paket Teknisi Ruang Terbatas (TRT) mencakup regulasi, kontribusi JSA, APD, LOTO, ventilasi, penilaian perubahan kondisi, komunikasi, kontribusi izin kerja, pelaksanaan prosedur kerja aman, APAR, P3K, dan tanggap darurat.
+- SKKNI 326/2011 mencantumkan pengalaman operator teknik minimal tiga tahun dan persyaratan kesehatan sebagai syarat keahlian TRT. Persyaratan tersebut tidak diperlakukan sebagai syarat pendaftaran universal; penerapan untuk skema sertifikasi/kelas harus dikonfirmasi kepada LSP dan instansi terkait.
+- Master `src/content/trainings/teknisi-k3-ruang-terbatas-cse.md` dibuat dengan ID internal 17, slug whitelist `teknisi-k3-ruang-terbatas-cse`, 12 block, 12 component eksplisit, 12 ID section unik, tujuan program/pembelajaran terpisah, 12 kelompok materi, dan delapan FAQ.
+- Rendered HTML fixture ditambahkan untuk route program ini. Cakupan fixture yang diharapkan menjadi 17 master dengan **203 ID section** (11 + 16 × 12); angka ini menunggu verifikasi workflow.
+- Featured image masih menggunakan fallback generik dan memerlukan aset visual CSE yang kontekstual serta visual QA.
+
+**Status:** master, audit sumber, dan fixture test telah dibuat. Menunggu hasil CI untuk unit tests, Astro/TypeScript check + production build, rendered HTML tests, dan smoke test development server.
