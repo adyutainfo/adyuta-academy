@@ -60,6 +60,6 @@ test('rendered section classes reflect their explicit frontmatter variants', () 
     ['konsultasi-program', 'cta-block--banner'],
   ];
   for (const [id, className] of variants) {
-    assert.match(sectionById(id), new RegExp('class="[^"]*' + className + '[^"]*"'));
+    assert.match(sectionTagById(id), new RegExp('class="[^"]*' + className + '[^"]*"'));
   }
 });
