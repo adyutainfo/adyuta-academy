@@ -13,7 +13,7 @@ Dokumen ini memisahkan tiga hal: program yang disetujui Adyuta, berkas yang tamp
 | Operator Boiler Kelas II | `operator-boiler-tingkat-2.md` | Audit isi selesai; istilah dinormalisasi ke “Kelas II” dan regulasi diperbarui ke Permenaker 4/2025 |
 | Operator Penggerak Mula I | Tidak ada kandidat Pusattraining langsung; regulasi + outline eksternal | Audit regulasi selesai; cakupan mencakup motor bakar dan turbin, bukan hanya genset |
 | Operator Penggerak Mula II | Tidak ada kandidat Pusattraining langsung; regulasi + outline eksternal | Audit regulasi selesai; cakupan mencakup motor bakar dan turbin, bukan hanya genset |
-| Operator PTP I | `operator-mesin-produksi-perkakas-kelas-1.md` | Kandidat belum terverifikasi; pastikan PTP dan ruang lingkup program identik |
+| Operator PTP I | `operator-mesin-produksi-perkakas-kelas-1.md` | Kandidat diaudit; nomenklatur sumber “Kelas 1 (Otomatis)” dipadankan secara hati-hati dengan kelas I CNC pada Pasal 125 |
 | Operator PTP II | `operator-mesin-produksi-perkakas-kelas-2.md` | Kandidat belum terverifikasi; pastikan PTP dan ruang lingkup program identik |
 | Petugas Damkar Kelas A | `damkar-kelas-a.md` | Kandidat kuat; audit isi |
 | Petugas Damkar Kelas B | `damkar-kelas-b.md` | Kandidat kuat; audit isi |
@@ -34,7 +34,7 @@ Dokumen ini memisahkan tiga hal: program yang disetujui Adyuta, berkas yang tamp
 
 - 22 program resmi telah memiliki satu identitas katalog Adyuta masing-masing.
 - 18 program memiliki kandidat berkas sumber untuk diperiksa lebih lanjut; sebagian masih memerlukan verifikasi kesetaraan nama/ruang lingkup.
-- 4 program belum memiliki kandidat berkas sumber langsung pada audit awal: Operator Penggerak Mula I/II, Teknisi K3 Deteksi Gas Ruang Terbatas, dan TKBT I. Kandidat Operator PTP I/II serta Teknisi K3 Ruang Terbatas (CSE) masih perlu verifikasi kesetaraan. Catatan ini sengaja konservatif; bukan pernyataan bahwa materi tersebut tidak ada di luar berkas yang diperiksa.
+- 4 program belum memiliki kandidat berkas sumber langsung pada audit awal: Operator Penggerak Mula I/II, Teknisi K3 Deteksi Gas Ruang Terbatas, dan TKBT I. Kandidat Operator PTP II serta Teknisi K3 Ruang Terbatas (CSE) masih perlu verifikasi kesetaraan; kandidat PTP I sudah diaudit dengan catatan nomenklatur otomatis bukan istilah kelas formal. Catatan ini sengaja konservatif; bukan pernyataan bahwa materi tersebut tidak ada di luar berkas yang diperiksa.
 - Berkas sumber memuat blok `training-detail-intro`, `training-summary`, `training-cta`, `training-schedule-list`, `training-content-section`, dan `training-faq`. Renderer Adyuta harus diuji terhadap seluruh struktur tersebut.
 - Schedule/batch sumber tidak menjadi data jadwal Adyuta. Blok jadwal dalam master sumber harus ditinjau dan ditulis ulang agar tidak menampilkan batch atau CTA penyelenggara lama.
 
@@ -248,7 +248,7 @@ Tidak diadopsi:
 **Tanggal riset:** 11 Desember 2026  
 **Program whitelist Adyuta:** Operator Penggerak Mula I  
 **Slug Adyuta:** `operator-penggerak-mula-i`  
-**Padanan Pusattraining:** belum ditemukan kandidat berkas langsung pada audit awal.  
+**Kandidat sumber Pusattraining:** `betracom/pusattraining/src/content/trainings/operator-mesin-produksi-perkakas-kelas-1.md`.  
 **Sumber pengayaan topik:** regulasi resmi dan outline pembinaan dari penyedia pelatihan eksternal; outline eksternal hanya dipakai sebagai pembanding topik, bukan bukti kurikulum resmi atau fakta Adyuta.
 
 ### Regulasi utama dan status
@@ -373,7 +373,7 @@ Permenaker 38/2016 tidak menetapkan durasi pembinaan Operator Penggerak Mula Kel
 
 ### Keputusan padanan
 
-Dalam Permenaker 38/2016, istilah Pesawat Tenaga dan Produksi (PTP) merupakan kategori luas yang meliputi penggerak mula, mesin perkakas dan produksi, transmisi tenaga mekanik, serta tanur. Operator mesin perkakas dan produksi merupakan salah satu kelompok operator tersendiri pada Pasal 116–117. Karena Adyuta telah memiliki program Operator Penggerak Mula I/II secara terpisah, padanan yang paling konsisten untuk “Operator PTP I” adalah **Operator Mesin Perkakas dan Produksi Kelas I**, bukan seluruh kelompok operator PTP secara umum. Ini merupakan pemetaan katalog yang perlu dipertahankan konsisten untuk program PTP I/II.
+Dalam Permenaker 38/2016, istilah Pesawat Tenaga dan Produksi (PTP) merupakan kategori luas yang meliputi penggerak mula, mesin perkakas dan produksi, transmisi tenaga mekanik, serta tanur. Operator mesin perkakas dan produksi merupakan salah satu kelompok operator tersendiri pada Pasal 116–117. Kandidat Pusattraining memakai nama “Operator Mesin Produksi dan Perkakas Kelas 1 (Otomatis)” dan secara eksplisit mengingatkan bahwa istilah “otomatis” adalah nomenklatur penyelenggara. Padanan regulasi paling kuat untuk program Adyuta “Operator PTP I” adalah **Operator Mesin Perkakas dan Produksi Kelas I**; Pasal 125 menyatakan kewenangannya mengoperasikan mesin berbasis CNC. Jangan menyamakan setiap mesin otomatis dengan CNC atau menganggap label sumber sebagai klasifikasi hukum.
 
 ### Regulasi dan ketentuan utama
 
@@ -404,7 +404,7 @@ Outline eksternal membantu memetakan topik seperti dasar K3, regulasi, mesin, ke
 
 ### Keputusan konten master Adyuta
 
-- Gunakan nama whitelist “Operator PTP I” dan jelaskan padanan bidangnya sebagai Operator Mesin Perkakas dan Produksi Kelas I.
+- Gunakan nama whitelist “Operator PTP I” dan jelaskan padanan bidangnya sebagai Operator Mesin Perkakas dan Produksi Kelas I. Kandidat sumber memakai istilah “Kelas 1 (Otomatis)”, tetapi istilah otomatis bukan nomenklatur kelas hukum; Pasal 125 mengatur kewenangan kelas I pada mesin CNC.
 - Fokuskan kewenangan pada pengoperasian mesin CNC sesuai Pasal 125; jangan menyebut kelas I berwenang mengoperasikan seluruh mesin produksi tanpa batas.
 - Pisahkan persyaratan formal operator dari administrasi pendaftaran kelas.
 - Jelaskan bahwa peningkatan dari kelas II ke kelas I mensyaratkan pengalaman dua tahun terus-menerus dan lulus uji.
