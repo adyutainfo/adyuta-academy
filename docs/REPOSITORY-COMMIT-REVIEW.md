@@ -573,3 +573,16 @@ Batas kewenangan tingkat I dinyatakan eksplisit: pembuatan angkur harus di bawah
 Jadwal, durasi kalender, metode, biaya, lokasi, instruktur, administrasi kelas, dan jaminan penerbitan Lisensi K3 tidak diklaim. Featured image masih menggunakan fallback generik dan memerlukan aset visual TKPK I serta QA visual.
 
 **Status verifikasi:** selesai. Workflow run `48770504713` (run #326) pada commit fixture `b92f4aa` berakhir dengan conclusion `success`. Unit tests, Astro/TypeScript check + production build, rendered HTML tests, dan smoke test development server seluruhnya lulus. Cakupan fixture menjadi 21 master dengan **251 ID section**; setiap ID muncul tepat sekali, memiliki satu H2 non-kosong, tanpa nested section, dan class sesuai fixture. Tidak ditemukan blocker pada konten atau hasil render.
+
+
+---
+
+## Pemeriksaan master kedua puluh dua — TKPK II (2026-12-11)
+
+**Commit master:** dc716558f47695e58cc7eb7aa2865a6a91c9b70f
+
+Master src/content/trainings/tkpk-ii.md dibuat setelah pemeriksaan commit terbaru, audit dokumen proyek, riset Permenaker 9/2016, dan pembacaan penuh kandidat Pusattraining training-tkpk-2.md. Materi resmi Lampiran F 35 JP digunakan sebagai struktur kurikulum; daftar materi sumber yang bercampur dengan topik TKBT II tidak disalin. Persyaratan Lampiran B mencakup pendidikan SLTP/sederajat, kesehatan sesuai ketentuan, sertifikat dan lisensi TKPK I yang masih berlaku, 500 jam kerja tingkat I yang tercatat dalam buku kerja, dan kelulusan evaluasi TKPK II.
+
+Konten menegaskan empat kewenangan TKPK II pada Pasal 38 huruf b dan membedakannya dari kewenangan TKPK III untuk menyusun perencanaan sistem keselamatan serta memeriksa angkur untuk keperluan internal. Master berisi 12 block/section dengan ID unik, Tujuan Program dan Tujuan Pembelajaran terpisah, jadwal empty state, serta tanpa klaim operasional Adyuta yang belum dikonfirmasi.
+
+Fixture rendered HTML diperluas ke 22 master dan 263 ID section. **CI fixture dan master menunggu hasil workflow** saat catatan ini ditambahkan. Featured image masih fallback generik; QA visual global dan penggantian aset belum ditutup.
