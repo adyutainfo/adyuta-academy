@@ -36,6 +36,21 @@ Dokumen ini adalah catatan kendali tahapan pembangunan ulang frontend pada repos
 21. TKPK I
 22. TKPK II
 
+### Backlog kandidat tambahan dari `../adyutainfo`
+
+Keenam program berikut tersedia sebagai master di repository `../adyutainfo`, tetapi belum termasuk whitelist 22 program resmi Adyuta Academy. Entri ini dicatat sebagai backlog pembuatan konten; jangan menambahkan ke katalog atau `approved-training-programs.ts` sebelum identitas bisnis, sumber materi, regulasi, dan struktur kontennya diaudit serta disetujui.
+
+| Status | Program | Target master Academy |
+|---|---|---|
+| [ ] | Juru Ikat (Rigger) | `juru-ikat-rigger.md` |
+| [ ] | Operator Alat Berat | `operator-alat-berat.md` |
+| [ ] | Operator Crane Kelas I | `operator-crane-kelas-i.md` |
+| [ ] | Operator Crane Kelas II | `operator-crane-kelas-ii.md` |
+| [ ] | Operator Crane Kelas III | `operator-crane-kelas-iii.md` |
+| [ ] | Operator Forklift Kelas II | `operator-forklift-kelas-ii.md` |
+
+**Aturan backlog:** setiap master baru harus mengikuti schema training, memiliki `id` dan `ulid` baru, description yang diawali `<title> adalah ...`, `featuredImage` WebP dengan alt spesifik, block/component eksplisit, serta rendered HTML test sebelum masuk whitelist katalog.
+
 **Aturan penyajian:** setiap master pelatihan harus memiliki kelengkapan dan hierarki informasi setara halaman pelatihan Pusattraining. Acuan hanya untuk struktur, kedalaman, dan pola penyajian konten. Identitas visual, desain halaman, tipografi, warna, komposisi, serta komponen frontend dibangun berbeda dan khas Adyuta Academy. Jadwal/batch historis sumber tidak digunakan.
 
 ## Arti status
