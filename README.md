@@ -42,8 +42,8 @@ Halaman awal dan route utama sudah disiapkan. Katalog, jadwal, artikel, layanan,
 ## Dokumentasi
 
 - [Tracker redesign](docs/FRONTEND-REDESIGN-TRACKER.md)
-- [Keputusan kebutuhan dan desain](docs/REQUIREMENTS-AND-DESIGN-DECISIONS.md)
+- [Keputusan kebutuhan dan desain](docs/REQUIREMENTS-AND-DESIGN-DECISIONS.md)\n- [Inventaris materi sumber](docs/SOURCE-CONTENT-INVENTORY.md)\n- [Model konten](docs/CONTENT-MODEL.md)
 
-## Konfigurasi produksi
+GitHub Actions menjalankan pemeriksaan dan production build pada push ke `main` serta pull request. Build belum dinyatakan lulus sampai ada hasil workflow yang berhasil.\n\n## Konfigurasi produksi
 
 Domain produksi, aset identitas resmi, kanal kontak, dan adapter hosting belum ditetapkan. Canonical URL dan sitemap produksi akan dikonfigurasi setelah domain final dikonfirmasi.
