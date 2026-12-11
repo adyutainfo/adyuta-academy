@@ -86,3 +86,27 @@ Status: materi awal Adyuta sudah dibuat, tetapi silabus, persyaratan peserta, du
 Dokumen `docs/COMPONENT-BLOCK-INVENTORY.md` pada Pusattraining juga mencatat komponen reusable yang lebih luas, antara lain syllabus, requirement list, training facts, materi list, tabs, checklist, document list, glossary, source links, timeline, gallery, comparison table, dan FAQ. Daftar tersebut adalah inventaris komponen/pola antarmuka, bukan bukti bahwa semuanya merupakan tipe block frontmatter pada setiap master training.
 
 Untuk detail training Adyuta, kontrak frontmatter yang ditemukan pada master sumber tetap menggunakan enam tipe block inti yang telah didukung. Konten section dapat memuat daftar materi/kompetensi melalui `items`; komponen khusus seperti tab, unduhan dokumen, galeri, atau tabel perbandingan hanya perlu ditambahkan bila audit isi program yang relevan menemukan kebutuhan nyata. Jangan menambahkan block kosong atau komponen dekoratif semata-mata untuk menyamai jumlah komponen referensi.
+
+
+## Audit isi kandidat kedua: Ahli K3 Umum
+
+Berkas contoh `docs/SAMPLE-CONTENT-TRAINING-AHLI-K3-UMUM.md` telah tersedia pada branch `main` dan diperiksa penuh pada 11 Desember 2026. Struktur sumber memuat keenam jenis block inti: intro, summary, content section, FAQ, schedule, dan CTA. Konten target disusun ulang pada `src/content/trainings/calon-ahli-k3-umum.md` dengan identitas dan slug whitelist Adyuta, bukan menyalin ID sumber.
+
+### Penyaringan dan koreksi materi
+
+- Informasi harga, kontak Tiara, metode blended, jumlah hari, batch, klaim PJK3, instruktur, dan janji layanan sumber tidak dipindahkan karena bukan fakta operasional Adyuta yang telah diverifikasi.
+- Durasi 120 jam pelajaran tidak ditulis sebagai durasi penawaran angkatan Adyuta. JDIH Kemnaker mencatat KEP.239/MEN/2003 berstatus berlaku dan merangkum acuan materi dasar minimal 120 jam pelajaran; hal ini dijelaskan sebagai acuan regulasi, bukan konfirmasi jadwal atau durasi kelas Adyuta.
+- Contoh sumber menyebut PER.02/MEN/1992 sebagai acuan penunjukan; rujukan ini dipertahankan dengan penjelasan bahwa persyaratan penunjukan tidak boleh otomatis dianggap sebagai persyaratan pendaftaran kelas.
+- Contoh menyebut Permenaker 5 Tahun 2023; klaim tersebut tidak diadopsi. Rujukan P2K3 diperbarui ke Permenaker 13 Tahun 2025 yang berstatus berlaku dan mencabut PER.04/MEN/1987.
+- Deskripsi, tujuan, sasaran, ruang lingkup materi, persyaratan, dasar hukum, FAQ, jadwal kosong, dan CTA disusun ulang untuk konteks Adyuta.
+- Seluruh 12 block yang dirender menjadi section memiliki ID eksplisit kebab-case, variant sesuai schema, dan satu heading H2 per section.
+
+### Sumber resmi yang diperiksa
+
+- UU Nomor 1 Tahun 1970 tentang Keselamatan Kerja — JDIH Kemnaker mencatat berlaku.
+- Permenaker PER.02/MEN/1992 tentang Tata Cara Penunjukan, Kewajiban dan Wewenang Ahli K3 — JDIH Kemnaker mencatat berlaku.
+- KEP.239/MEN/2003 tentang Pedoman Pelaksanaan Sertifikasi Kompetensi Calon Ahli K3 Umum — JDIH Kemnaker mencatat berlaku.
+- PP Nomor 50 Tahun 2012 tentang Penerapan SMK3 — JDIH Kemnaker mencatat berlaku.
+- Permenaker Nomor 13 Tahun 2025 tentang P2K3 — JDIH Kemnaker mencatat berlaku dan menyatakan pencabutan PER.04/MEN/1987.
+
+Status: master konten Adyuta telah dibuat. Klaim operasional Adyuta (durasi angkatan, biaya, jadwal, metode, persyaratan administratif final, penyelenggaraan/sertifikasi) tetap harus dikonfirmasi sebelum halaman diperlakukan sebagai penawaran final.
