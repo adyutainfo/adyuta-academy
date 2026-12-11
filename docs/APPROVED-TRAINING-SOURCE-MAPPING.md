@@ -800,3 +800,72 @@ Keputusan lama KEP.113/DJPPK/IX/2006 ditemukan sebagai pedoman teknis historis. 
 - Jangan cantumkan durasi, metode, pendidikan/pengalaman minimal, biaya, jadwal, lokasi, atau klaim sertifikasi Adyuta sebelum ada verifikasi internal.
 
 **Status:** riset regulasi dan audit kandidat selesai untuk penyusunan master konten.
+
+
+---
+
+## Supervisi Perancah — sumber dan pemetaan (2026-12-11)
+
+### Sumber hukum dan standar
+
+- Keputusan Direktur Jenderal Pembinaan Pengawasan Ketenagakerjaan Nomor KEP.74/PPK/XII/2013 tentang Lisensi K3 Bidang Supervisi Perancah. TemanK3 Kemnaker mencatat status **Berlaku**: https://temank3.kemnaker.go.id/page/perundangan_detail/45/0da51aa96944437f6907cf91a653e32e
+- Salinan naskah KEP.74/PPK/XII/2013 yang memuat diktum dan lampiran: https://katigaku.top/wp-content/uploads/2018/12/5.-KEP-DIRJEN-PPK-No.-74-2013-SPV-PERANCAH.pdf
+- Kepmenaker Nomor 46 Tahun 2022 tentang SKKNI Kategori Konstruksi Golongan Pokok Konstruksi Khusus Bidang Operasi Scaffolding. JDIH Kemnaker mencatat status **Berlaku** dan menyebut Kepmenaker 214/2017 dicabut: https://jdih.kemnaker.go.id/peraturan/detail/2235/keputusan-menaker-nomor-46-tahun-2022
+- Naskah resmi SKKNI 46/2022: https://jdih.kemnaker.go.id/asset/data_puu/SKKNI%202022-046.pdf.pdf
+- Permenaker Nomor 9 Tahun 2016 tentang K3 dalam Pekerjaan pada Ketinggian. JDIH Kemnaker mencatat status **Berlaku**: https://jdih.kemnaker.go.id/peraturan/detail/1210/peraturan-menteri-ketenagakerjaan-nomor-9-tahun-2016
+- PER.01/MEN/1980 tentang K3 pada Konstruksi Bangunan. JDIH Kemnaker mencatat status **Berlaku**: https://jdih.kemnaker.go.id/peraturan/detail/3121/peraturan-menteri-ketenagakerjaan-nomor-1-tahun-1980
+- Undang-Undang Nomor 1 Tahun 1970 tentang Keselamatan Kerja. JDIH Kemnaker mencatat status **Berlaku**: https://jdih.kemnaker.go.id/peraturan/detail/49/undang-undang-nomor-1-tahun-1970
+
+### Ruang lingkup Supervisi Perancah — KEP.74/PPK/XII/2013
+
+Diktum keputusan mengidentifikasi personel pengawas pekerjaan konstruksi perancah sebagai personel yang diserahi tugas/kewenangan pada pekerjaan supervisi. Lingkup Lisensi K3 Bidang Supervisi Perancah mencakup perencanaan, desain, pengawasan pekerjaan, dan inspeksi perancah sesuai ketentuan K3. Keputusan menyatakan lisensi berlaku **tiga tahun** dan dapat diperpanjang; pembinaan dapat dilaksanakan oleh PJK3 sebagaimana diatur dalam diktum keputusan.
+
+Lampiran mencantumkan persyaratan peserta pembinaan:
+- berbadan sehat;
+- pendidikan minimal SLTA dengan pengalaman sekurang-kurangnya dua tahun di bidang perancah; dan
+- telah mengikuti pembinaan Teknisi Perancah.
+
+Lampiran menetapkan pembinaan sekurang-kurangnya **50 jam**, dengan rincian:
+- Kelompok dasar: kebijakan/pengetahuan dasar K3 (2 jam) dan pembinaan/pengawasan norma K3 perancah (2 jam).
+- Kelompok inti: jenis/perlengkapan perancah (6), rancang bangun (4), pemasangan/pembongkaran (4), inspeksi (3), dan sistem proteksi bahaya (3).
+- Kelompok penunjang: identifikasi bahaya/penilaian/pengendalian risiko (2), bekerja di ketinggian (2), P3K dan rencana tanggap darurat (2).
+- Evaluasi: ujian teori (2), laporan pekerjaan supervisi (3), dan praktik lapangan (15).
+
+Angka 50 jam adalah acuan pembinaan pada lampiran KEP.74/2013, **bukan konfirmasi durasi atau jadwal kelas Adyuta**. Persyaratan peserta di atas adalah persyaratan pembinaan menurut keputusan, bukan daftar dokumen administrasi kelas yang telah dikonfirmasi Adyuta.
+
+### Pemetaan ke SKKNI Operasi Scaffolding 2022
+
+Kepmenaker 46/2022 menetapkan SKKNI bidang Operasi Scaffolding dan mencabut Kepmenaker 214/2017. Diktum KEDUA menyatakan SKKNI menjadi acuan penyusunan jenjang kualifikasi nasional, penyelenggaraan pendidikan/pelatihan, dan sertifikasi kompetensi; Diktum KETIGA mengatur pemberlakuan serta penyusunan jenjang oleh Menteri ESDM dan/atau kementerian/lembaga teknis terkait sesuai tugasnya.
+
+Unit yang paling relevan untuk konten Supervisi Perancah:
+- **F.43SCF00.016.3 — Mengawasi Proses Operasi Scaffolding:** memastikan pemasangan/pembongkaran dilakukan personel dengan izin kerja dan kompetensi sesuai, mengikuti prosedur, serta hasil pemasangan diperiksa sebelum pemeriksaan Inspektor.
+- **F.43SCF00.017.2 — Memeriksa Hasil Pemasangan Scaffolding di Tempat Kerja:** menyiapkan format pemeriksaan; memeriksa posisi/stabilitas, rangka, ikatan/sambungan, lantai kerja, tangga, dan perlengkapan pengaman; memverifikasi hasil melalui scafftag; melakukan pemeriksaan periodik; dan mendokumentasikan laporan.
+- Unit pendukung mencakup membaca gambar kerja, K3 scaffolding, komunikasi kerja, serta K3 bekerja di ketinggian pada scaffolding.
+
+Pemetaan SKKNI ini dipakai sebagai acuan topik dan kompetensi. Jangan menyatakan seluruh unit tersebut otomatis merupakan paket sertifikasi kelas Adyuta atau mengklaim jenjang jabatan yang tidak terkonfirmasi untuk program ini.
+
+### Kewajiban K3 pekerjaan pada ketinggian dan konstruksi
+
+- Permenaker 9/2016 Pasal 15 mewajibkan pengusaha/pengurus memastikan pekerjaan pada ketinggian yang menggunakan perancah dan/atau tangga memenuhi persyaratan K3.
+- PER.01/MEN/1980 memuat ketentuan perancah, antara lain penyediaan perancah yang sesuai dan aman, lantai papan yang kuat/rapat, pagar pengaman pada kondisi yang diatur, dan persyaratan khusus beberapa jenis perancah.
+- UU 1/1970 menjadi landasan umum keselamatan kerja.
+
+### Audit kandidat Pusattraining
+
+Kandidat yang diperiksa penuh: `betracom/pusattraining/src/content/trainings/supervisi-k3-perancah.md`.
+
+Dipakai sebagai peta topik: pengawasan perencanaan dan rancangan, komponen perancah, penilaian beban, pemasangan/pembongkaran, inspeksi, sistem proteksi bahaya, kerja di ketinggian, P3K/tanggap darurat, dan pelaporan. Topik dipetakan ulang ke KEP.74/2013 dan SKKNI 46/2022.
+
+Tidak diadopsi sebagai fakta Adyuta: klaim durasi lima hari, metode blended, jadwal/batch, biaya, lokasi, platform, instruktur, fasilitas, serta detail administrasi penyelenggara. Informasi tersebut merupakan informasi penyedia sumber dan bukan bukti pelaksanaan angkatan Adyuta.
+
+### Keputusan konten master Adyuta
+
+- Pertahankan nama whitelist **Supervisi Perancah** dan slug `supervisi-perancah`.
+- Bedakan fungsi supervisi dari Teknisi Perancah; peserta pembinaan supervisi menurut KEP.74/2013 telah mengikuti pembinaan teknisi perancah.
+- Cantumkan persyaratan pembinaan yang tercantum dalam lampiran KEP.74/2013 secara jelas, tanpa mengarang daftar dokumen administrasi.
+- Sajikan 50 jam sebagai acuan minimal pembinaan pada KEP.74/2013, bukan durasi kelas Adyuta.
+- Materi menggabungkan kurikulum KEP.74/2013 dengan unit pengawasan/pemeriksaan SKKNI 46/2022.
+- Jelaskan masa berlaku Lisensi K3 tiga tahun sesuai KEP.74/2013, tanpa menjanjikan penerbitan lisensi otomatis.
+- Jadwal, biaya, metode, lokasi, instruktur, dan angkatan Adyuta tetap empty state sampai dikonfirmasi.
+
+**Status:** riset regulasi dan audit kandidat selesai untuk penyusunan master.
