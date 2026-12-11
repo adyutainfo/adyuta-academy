@@ -638,3 +638,16 @@ Catatan progres: keputusan ini telah dimasukkan ke model konten dan dokumen arah
 
 
 **Verifikasi akhir CI — Petugas Damkar Kelas C:** workflow run `48760104238` pada commit `cb7c6ac` selesai dengan conclusion `success`. Unit tests, Astro/TypeScript check + production build, rendered HTML tests, dan smoke test development server semuanya sukses. Rendered HTML test kini mencakup sebelas master: Calon Ahli K3 Listrik (11 section) dan sepuluh master lain (masing-masing 12 section), total **131 ID section**. Setiap section diperiksa agar muncul tepat sekali, memiliki satu H2 non-kosong, tidak memiliki section bersarang, dan class render sesuai fixture.
+
+
+### Prioritas C — master kedua belas: Petugas Damkar Kelas D (2026-12-11)
+
+- Kandidat `betracom/pusattraining/src/content/trainings/damkar-kelas-d.md` diperiksa penuh dan dipakai hanya sebagai peta topik; klaimnya diverifikasi terhadap Kepmenaker KEP.186/MEN/1999.
+- Pemetaan formal: Kelas D berkaitan dengan **Petugas Peran Kebakaran** (Pasal 5 huruf a dan Pasal 7); Paket D pada Lampiran II adalah Tingkat Dasar I. Lampiran III menyebut tingkat D sebagai Pemimpin Petugas Peran Kebakaran.
+- Syarat formal Pasal 7 ayat (2): sehat jasmani/rohani, pendidikan minimal SLTP, dan telah mengikuti kursus teknis Dasar I. Tidak ada syarat usia pada pasal ini; jangan menyalin syarat SLTA atau rentang usia dari Kelas C.
+- Lampiran II menetapkan Paket D sebanyak **25 JP @45 menit**: norma K3 (4), manajemen penanggulangan (2), teori api/pencegahan/pemadaman (4), pengenalan proteksi pasif dan aktif (4), prosedur darurat (2), praktik APAR/hidran (6), dan evaluasi (3). Ini acuan kurikulum regulasi, bukan durasi angkatan Adyuta.
+- Pasal 13–14 mengatur hak sertifikat setelah mengikuti kursus serta penyelenggara PJK3 yang ditunjuk; status penunjukan dan proses sertifikasi angkatan harus diverifikasi, tidak dijanjikan otomatis.
+- Master `src/content/trainings/petugas-damkar-kelas-d.md` disiapkan dengan 12 section, ID dan component eksplisit, definisi sesuai kontrak, tujuan program/pembelajaran terpisah, tujuh kelompok materi, dan lima FAQ.
+- Batch, biaya, metode, lokasi, instruktur, dokumen administrasi, dan fakta operasional Pusattraining tidak dimigrasikan ke Adyuta.
+
+**Status:** master dan rendered HTML fixture telah dikomit; menunggu hasil CI.
