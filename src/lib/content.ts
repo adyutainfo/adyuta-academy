@@ -1,5 +1,6 @@
 import { getCollection } from 'astro:content';
 import { assertContentRelations } from '@/lib/content-relations';
+import { assertApprovedTrainingScope } from '@/lib/approved-training-programs';
 
 export async function getValidatedContent() {
   const [pages, trainings, schedules, articles, services] = await Promise.all([
@@ -9,6 +10,8 @@ export async function getValidatedContent() {
     getCollection('articles'),
     getCollection('services'),
   ]);
+
+  assertApprovedTrainingScope(trainings.map(({ data }) => data.trainingSlug));
 
   assertContentRelations({
     pages: pages.map(({ data }) => data),
