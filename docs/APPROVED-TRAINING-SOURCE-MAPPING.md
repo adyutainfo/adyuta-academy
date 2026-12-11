@@ -904,3 +904,30 @@ Tidak diadopsi sebagai fakta Adyuta: klaim durasi lima hari, metode blended, jad
 - Featured image masih memakai fallback generik; perlu aset visual deteksi gas ruang terbatas dan QA visual tersendiri.
 
 **Status riset:** selesai untuk penyusunan master; status verifikasi build dan rendered HTML masih menunggu CI.
+
+
+## Audit isi kandidat: Teknisi K3 Listrik (2026-12-11)
+
+**Kandidat Pusattraining:** `betracom/pusattraining/src/content/trainings/teknisi-k3-listrik.md`, diperiksa penuh. Kandidat memuat 18 topik promosi/kurikulum dan data angkatan dari penyedia; hanya topik teknis yang relevan yang dipakai sebagai peta bahasan. Harga, tanggal, metode, lokasi, persyaratan administrasi, instruktur, dan CTA sumber tidak dipindahkan.
+
+### Temuan regulasi dan kompetensi
+
+- **Permenaker 12/2015 tentang K3 Listrik di Tempat Kerja** berstatus berlaku pada JDIH Kemnaker. Pasal 1 angka 17 mendefinisikan Teknisi K3 Listrik sebagai tenaga teknis yang memiliki keterampilan K3 listrik dan lisensi Menteri/pejabat yang ditunjuk. Pasal 6 ayat (3) secara khusus menyebut Teknisi K3 Listrik pada perusahaan atau PJK3 untuk pekerjaan pemasangan dan pemeliharaan.
+- **Permenaker 33/2015** mengubah Pasal 10 Permenaker 12/2015 mengenai pemeriksaan dan pengujian. Jangan memperluas kewenangan teknisi pada Pasal 6 ayat (3) menjadi kewenangan pemeriksaan/pengujian formal.
+- **Kepmenaker 131/2018** menetapkan SKKNI K3 Ketenagalistrikan dan berstatus berlaku di JDIH Kemnaker. Bagian pengertian membedakan: Ahli K3 Listrik mencakup perencanaan, pemasangan, pemeliharaan, pemeriksaan, dan pengujian; Teknisi K3 Listrik mencakup pemasangan dan pemeliharaan; Operator K3 Listrik mencakup pemasangan dan pemeliharaan instalasi pemanfaatan tenaga listrik. Dokumen ini memiliki 24 unit kompetensi lintas fungsi; jangan menganggap seluruh unit otomatis merupakan kewenangan atau paket wajib seorang teknisi.
+- SKKNI 131/2018 memetakan kompetensi terkait pengelolaan risiko listrik, APD, pemasangan/pemeliharaan di pembangkitan, transmisi, distribusi dan IPTL, P3K pekerjaan listrik, penyalur petir, pembumian, ruang khusus, serta laporan K3/insiden.
+- **KEP.48/PPK&K3/VIII/2015** adalah pedoman pembinaan Teknisi K3 Listrik yang dirujuk dalam SKKNI 131/2018. Salinan dokumen yang ditemukan di luar JDIH menunjukkan tujuan peningkatan pengetahuan dan keterampilan pemasangan/pemeliharaan, identifikasi bahaya, penyalur petir, ruang khusus, dan P3K. Karena salinan yang dibaca bukan host resmi JDIH, detail status administratif dan persyaratan penerapannya perlu dikonfirmasi kepada Kemnaker; jangan mengklaim persyaratan dua tahun pengalaman sebagai ketentuan hukum universal.
+- **Permen ESDM 10/2021 tentang Keselamatan Ketenagalistrikan** mengatur keselamatan instalasi dan pemanfaat tenaga listrik. Pasal 5–6 mencakup kegiatan perencanaan, pembangunan/pemasangan, pemeriksaan/pengujian, pengoperasian, dan pemeliharaan; standar sektor ketenagalistrikan melengkapi aturan K3 di tempat kerja.
+- **Permenaker 11/2026 tentang Tata Cara Pengawasan Ketenagakerjaan** pada Pasal 53 mencabut ketentuan tertentu tentang Pengawas Ketenagakerjaan spesialis bidang K3, termasuk rujukan Pasal 1 angka 13 dan Pasal 10 ayat (1) Permenaker 12/2015 serta Pasal 10 ayat (1) Permenaker 33/2015. Ini bukan pencabutan keseluruhan Permenaker 12/2015; JDIH masih mencantumkan Permenaker 12/2015 berstatus berlaku. Konten menghindari penyebutan kewenangan pengawas spesialis yang telah dicabut.
+- P3K kecelakaan listrik harus mengutamakan keselamatan penolong: jangan menyentuh korban sebelum sumber listrik diputus/dipastikan aman, lakukan aktivasi bantuan darurat, dan lakukan pertolongan sesuai kompetensi/pelatihan.
+
+### Keputusan konten Adyuta
+
+- Pertahankan nama whitelist **Teknisi K3 Listrik** dan slug `teknisi-k3-listrik`.
+- Master memiliki 12 block dengan 12 component eksplisit dan 12 ID section unik; tujuan program dan tujuan pembelajaran dipisah; 14 pokok materi disusun dengan batas lingkup teknisi.
+- Materi memuat prosedur isolasi energi/LOTO dan verifikasi bebas tegangan sebagai elemen praktik keselamatan, bukan petunjuk teknis untuk bekerja pada instalasi bertegangan.
+- Tidak menetapkan pengalaman dua tahun sebagai syarat universal, tidak menjanjikan Lisensi K3 otomatis, dan tidak mengatribusikan seluruh unit SKKNI kepada kewenangan teknisi.
+- Jadwal, biaya, durasi, metode, lokasi, instruktur, dokumen administrasi, dan batch Adyuta tetap menunggu konfirmasi internal.
+- Featured image masih fallback generik; perlu aset visual pekerjaan teknisi listrik yang relevan dan QA visual.
+
+**Status riset:** selesai untuk penyusunan master; status CI dan rendered HTML masih menunggu.
