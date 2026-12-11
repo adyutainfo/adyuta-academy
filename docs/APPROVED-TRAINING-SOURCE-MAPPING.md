@@ -9,12 +9,12 @@ Dokumen ini memisahkan tiga hal: program yang disetujui Adyuta, berkas yang tamp
 |---|---|---|
 | Calon Ahli K3 Listrik | `ahli-k3-listrik.md` | Kandidat kuat; perlu audit isi dan penyesuaian nomenklatur |
 | Calon Ahli K3 Umum | `ahli-k3-umum.md` | Kandidat kuat; perlu audit isi dan penyesuaian nomenklatur |
-| Operator Boiler Kelas I | `operator-boiler-tingkat-1.md` | Kandidat kuat; verifikasi istilah kelas/tingkat |
-| Operator Boiler Kelas II | `operator-boiler-tingkat-2.md` | Kandidat kuat; verifikasi istilah kelas/tingkat |
-| Operator Penggerak Mula I | Belum ditemukan padanan yang dapat dipastikan | Jangan samakan otomatis dengan operator genset |
-| Operator Penggerak Mula II | Belum ditemukan padanan yang dapat dipastikan | Jangan samakan otomatis dengan operator genset |
-| Operator PTP I | `operator-mesin-produksi-perkakas-kelas-1.md` | Kandidat belum terverifikasi; pastikan PTP dan ruang lingkup program identik |
-| Operator PTP II | `operator-mesin-produksi-perkakas-kelas-2.md` | Kandidat belum terverifikasi; pastikan PTP dan ruang lingkup program identik |
+| Operator Boiler Kelas I | `operator-boiler-tingkat-1.md` | Audit isi selesai; istilah dinormalisasi ke “Kelas I” dan regulasi diperbarui ke Permenaker 4/2025 |
+| Operator Boiler Kelas II | `operator-boiler-tingkat-2.md` | Audit isi selesai; istilah dinormalisasi ke “Kelas II” dan regulasi diperbarui ke Permenaker 4/2025 |
+| Operator Penggerak Mula I | Tidak ada kandidat Pusattraining langsung; regulasi + outline eksternal | Audit regulasi selesai; cakupan mencakup motor bakar dan turbin, bukan hanya genset |
+| Operator Penggerak Mula II | Tidak ada kandidat Pusattraining langsung; regulasi + outline eksternal | Audit regulasi selesai; cakupan mencakup motor bakar dan turbin, bukan hanya genset |
+| Operator PTP I | `operator-mesin-produksi-perkakas-kelas-1.md` | Kandidat diaudit; nomenklatur sumber “Kelas 1 (Otomatis)” dipadankan secara hati-hati dengan kelas I CNC pada Pasal 125 |
+| Operator PTP II | `operator-mesin-produksi-perkakas-kelas-2.md` | Audit selesai; istilah “Kelas 2 (Manual)” dipadankan hati-hati dengan kelas II konvensional pada Pasal 125 |
 | Petugas Damkar Kelas A | `damkar-kelas-a.md` | Kandidat kuat; audit isi |
 | Petugas Damkar Kelas B | `damkar-kelas-b.md` | Kandidat kuat; audit isi |
 | Petugas Damkar Kelas C | `damkar-kelas-c.md` | Kandidat kuat; audit isi |
@@ -34,7 +34,7 @@ Dokumen ini memisahkan tiga hal: program yang disetujui Adyuta, berkas yang tamp
 
 - 22 program resmi telah memiliki satu identitas katalog Adyuta masing-masing.
 - 18 program memiliki kandidat berkas sumber untuk diperiksa lebih lanjut; sebagian masih memerlukan verifikasi kesetaraan nama/ruang lingkup.
-- 4 program belum memiliki kandidat berkas sumber langsung pada audit awal: Operator Penggerak Mula I/II, Teknisi K3 Deteksi Gas Ruang Terbatas, dan TKBT I. Kandidat Operator PTP I/II serta Teknisi K3 Ruang Terbatas (CSE) masih perlu verifikasi kesetaraan. Catatan ini sengaja konservatif; bukan pernyataan bahwa materi tersebut tidak ada di luar berkas yang diperiksa.
+- 4 program belum memiliki kandidat berkas sumber langsung pada audit awal: Operator Penggerak Mula I/II, Teknisi K3 Deteksi Gas Ruang Terbatas, dan TKBT I. Teknisi K3 Ruang Terbatas (CSE) masih perlu verifikasi kesetaraan; kandidat PTP I dan II sudah diaudit dengan catatan istilah “otomatis”/“manual” pada sumber bukan nomenklatur kelas formal. Catatan ini sengaja konservatif; bukan pernyataan bahwa materi tersebut tidak ada di luar berkas yang diperiksa.
 - Berkas sumber memuat blok `training-detail-intro`, `training-summary`, `training-cta`, `training-schedule-list`, `training-content-section`, dan `training-faq`. Renderer Adyuta harus diuji terhadap seluruh struktur tersebut.
 - Schedule/batch sumber tidak menjadi data jadwal Adyuta. Blok jadwal dalam master sumber harus ditinjau dan ditulis ulang agar tidak menampilkan batch atau CTA penyelenggara lama.
 
@@ -98,8 +98,8 @@ Berkas contoh `docs/SAMPLE-CONTENT-TRAINING-AHLI-K3-UMUM.md` telah tersedia pada
 - Durasi 120 jam pelajaran tidak ditulis sebagai durasi penawaran angkatan Adyuta. JDIH Kemnaker mencatat KEP.239/MEN/2003 berstatus berlaku dan merangkum acuan materi dasar minimal 120 jam pelajaran; hal ini dijelaskan sebagai acuan regulasi, bukan konfirmasi jadwal atau durasi kelas Adyuta.
 - Contoh sumber menyebut PER.02/MEN/1992 sebagai acuan penunjukan; rujukan ini dipertahankan dengan penjelasan bahwa persyaratan penunjukan tidak boleh otomatis dianggap sebagai persyaratan pendaftaran kelas.
 - Contoh menyebut Permenaker 5 Tahun 2023; klaim tersebut tidak diadopsi. Rujukan P2K3 diperbarui ke Permenaker 13 Tahun 2025 yang berstatus berlaku dan mencabut PER.04/MEN/1987.
-- Deskripsi, tujuan, sasaran, ruang lingkup materi, persyaratan, dasar hukum, FAQ, jadwal kosong, dan CTA disusun ulang untuk konteks Adyuta.
-- Seluruh 12 block yang dirender menjadi section memiliki ID eksplisit kebab-case, variant sesuai schema, dan satu heading H2 per section.
+- Deskripsi, tujuan program, tujuan pembelajaran, sasaran, ruang lingkup materi, persyaratan, dasar hukum, FAQ, jadwal kosong, dan CTA disusun ulang untuk konteks Adyuta.
+- Revisi 11 Desember 2026 merampingkan copy dan memisahkan tujuan program dari tujuan pembelajaran. Master kini memiliki 12 block section, masing-masing dengan ID eksplisit kebab-case, variant sesuai schema, dan satu heading H2 sesuai kontrak renderer.
 
 ### Sumber resmi yang diperiksa
 
@@ -110,3 +110,351 @@ Berkas contoh `docs/SAMPLE-CONTENT-TRAINING-AHLI-K3-UMUM.md` telah tersedia pada
 - Permenaker Nomor 13 Tahun 2025 tentang P2K3 — JDIH Kemnaker mencatat berlaku dan menyatakan pencabutan PER.04/MEN/1987.
 
 Status: master konten Adyuta telah dibuat. Klaim operasional Adyuta (durasi angkatan, biaya, jadwal, metode, persyaratan administratif final, penyelenggaraan/sertifikasi) tetap harus dikonfirmasi sebelum halaman diperlakukan sebagai penawaran final.
+
+
+## Audit isi kandidat ketiga: Operator Boiler Kelas I
+
+**Tanggal riset:** 11 Desember 2026  
+**Program whitelist Adyuta:** Operator Boiler Kelas I  
+**Slug Adyuta:** `operator-boiler-kelas-i`  
+**Kandidat sumber:** `betracom/pusattraining/src/content/trainings/operator-boiler-tingkat-1.md`  
+**Status padanan:** kandidat kuat untuk topik Operator Pesawat Uap kelas I; istilah “Tingkat 1” pada sumber dinormalisasi menjadi nama program resmi Adyuta “Kelas I”.
+
+### Sumber utama dan hasil verifikasi regulasi
+
+1. **Permenaker Nomor 4 Tahun 2025 tentang Operator Pesawat Uap** — berlaku sejak 21 Mei 2025 dan secara eksplisit mencabut PER.01/MEN/1988. Ini menjadi rujukan utama; materi tidak boleh lagi mengutip PER.01/MEN/1988 sebagai ketentuan yang masih berlaku.
+2. **UU Nomor 1 Tahun 1970 tentang Keselamatan Kerja** — dasar umum kewajiban keselamatan kerja.
+3. **Undang-Undang Uap Tahun 1930 (Stoom Ordonnantie 1930)** dan **Peraturan Uap Tahun 1930 (Stoom Verordening 1930)** — disebut sebagai dasar hukum dalam Permenaker 4/2025.
+4. **PP Nomor 50 Tahun 2012 tentang Penerapan SMK3** — rujukan sistem manajemen K3 yang disebut dalam konsiderans Permenaker 4/2025.
+
+Tautan resmi:
+- JDIH Kemnaker — Permenaker 4/2025: https://jdih.kemnaker.go.id/peraturan/detail/2684
+- Naskah resmi PDF Permenaker 4/2025: https://jdih.kemnaker.go.id/asset/data_puu/2025pmnaker004.pdf
+- JDIH BPK — metadata dan status Permenaker 4/2025: https://peraturan.bpk.go.id/Details/319729/permenaker-no-4-tahun-2025
+- JDIH BPK — UU Nomor 1 Tahun 1970: https://peraturan.bpk.go.id/Details/47618/uu-no-1-tahun-1970
+- JDIH BPK — PP Nomor 50 Tahun 2012: https://peraturan.bpk.go.id/Details/5263/pp-no-50-tahun-2012
+
+### Pokok ketentuan Permenaker 4/2025 yang relevan
+
+- **Pasal 5:** pemakai pesawat uap wajib mempekerjakan operator yang memiliki kompetensi dan kewenangan. Kompetensi dibuktikan dengan Sertifikat Kompetensi Kerja; kewenangan dibuktikan dengan Lisensi K3.
+- **Pasal 5 ayat (3) dan Pasal 11:** SKKNI operator ditetapkan paling lama dua tahun sejak peraturan diundangkan. Jika SKKNI belum ditetapkan, Sertifikat Kompetensi Kerja dapat menggunakan Surat Keterangan Pembinaan K3 yang diterbitkan Direktur Jenderal setelah peserta mengikuti pembinaan sesuai Lampiran II. Jangan menyatakan jalur transisi ini masih tersedia tanpa memeriksa status SKKNI terbaru ketika halaman dipublikasikan.
+- **Pasal 8:** syarat operator kelas I adalah usia minimal 20 tahun, sehat untuk bekerja menurut keterangan dokter, pengalaman minimal dua tahun membantu pelayanan/pengoperasian pesawat uap **atau** pendidikan minimal SLTA/sederajat, memiliki Sertifikat Kompetensi Kerja sesuai bidang, dan memiliki Lisensi K3 Operator Pesawat Uap kelas I. Ini adalah kualifikasi formal operator/lisensi, bukan otomatis syarat administrasi untuk sekadar mengikuti kelas pelatihan.
+- **Pasal 9–10:** permohonan lisensi memerlukan dokumen sesuai ketentuan; lisensi berlaku lima tahun dan dapat diperpanjang.
+- **Pasal 12:** Lisensi K3 berlaku selama operator bekerja pada perusahaan yang mengajukan permohonan (dengan pengecualian khusus untuk pemakai perorangan rumah tangga). Jangan menyederhanakan lisensi sebagai sertifikat pelatihan yang bebas dipakai tanpa memperhatikan status hubungan kerja.
+- **Pasal 14:** tugas operator meliputi pemeriksaan kondisi dan perlengkapan keselamatan sebelum operasi, pemantauan selama operasi, identifikasi potensi bahaya, penerapan teknik/persyaratan operasi, dan pelayanan/pengoperasian yang aman.
+- **Pasal 15:** operator kelas I berwenang melayani/mengoperasikan ketel uap dengan kapasitas uap lebih dari 10 ton/jam; juga sterilizer, oil heater, atau peralatan sejenis untuk semua ukuran; menghentikan operasi bila perlengkapan keselamatan tidak berfungsi baik/rusak; serta mengawasi operator kelas II bila diperlukan beberapa operator.
+- **Pasal 16:** operator wajib mengikuti prosedur kerja aman, tidak meninggalkan tempat pelayanan/pengoperasian, mengisi laporan harian (antara lain tekanan kerja, produksi uap, debit air pengisi, pH air, bahan bakar, parameter lain dan tindakan), serta melaporkan kerusakan/gangguan. Operator kelas I juga membimbing dan berkoordinasi dengan operator kelas II.
+
+### Kualifikasi kelas dan kapasitas — jangan sederhanakan secara keliru
+
+Lampiran I membedakan konfigurasi instalasi:
+- Untuk satu ketel uap pada ruangan terpisah: kelas I mulai kapasitas >10 sampai <20 T/jam; pada kapasitas yang lebih tinggi dapat dibutuhkan kombinasi/jumlah operator kelas I dan II sesuai tabel.
+- Untuk beberapa ketel uap paralel dalam satu ruangan yang tidak terpisah, kebutuhan kelas dan jumlah operator dihitung berdasarkan kapasitas masing-masing dan total kapasitas (EQ), bukan hanya ambang satu ketel.
+- Untuk beberapa ketel uap dengan kontrol otomatis yang saling terhubung, tabel khusus berlaku.
+- Jangan tampilkan klaim “semua boiler di atas 10 ton/jam cukup satu operator kelas I”; itu tidak benar untuk seluruh rentang kapasitas/konfigurasi.
+
+### Materi pembinaan resmi — Lampiran II
+
+Lampiran II Permenaker 4/2025 menetapkan materi pembinaan K3 Operator Pesawat Uap. Total untuk kelas I adalah **60 Jam Pelajaran (JP)** (kelas II 40 JP), dengan rincian kelompok:
+- Dasar: kebijakan dan dasar K3; peraturan perundang-undangan pesawat uap (6 JP).
+- Inti: jenis pesawat uap dan cara kerja; fungsi appendages/perlengkapan; air pengisi dan pengolahan; sebab peledakan; cara pengoperasian; persiapan pemeriksaan/pengujian; troubleshooting; bahan bakar dan pembakaran; analisis kecelakaan/peledakan.
+- Penunjang kelas I: pengetahuan instalasi listrik ketel uap, bahan, konstruksi, pemeriksaan tidak merusak, inspeksi dan reparasi.
+- Evaluasi: teori dan praktik, masing-masing 5 JP.
+
+60 JP adalah durasi materi pembinaan yang ditetapkan dalam lampiran regulasi, bukan klaim jadwal atau durasi angkatan Adyuta. Pelaksanaan kelas, metode, fasilitas, instruktur, dan pembagian teori/praktik Adyuta tetap harus dikonfirmasi.
+
+### Audit kandidat Pusattraining
+
+Berkas `operator-boiler-tingkat-1.md` diperiksa penuh. Ia memuat enam block inti dan topik tentang prinsip kerja boiler, perlengkapan keselamatan, air umpan, pengoperasian, troubleshooting, bahan bakar/pembakaran, inspeksi, pengujian, serta praktik. Kandidat berguna sebagai peta topik, tetapi:
+- Penamaan “Tingkat 1” dinormalisasi ke “Kelas I” sesuai whitelist dan nomenklatur regulasi.
+- Penjelasan sumber mengenai kelas I hanya berdasarkan kapasitas >10 T/jam tidak cukup untuk mewakili seluruh Lampiran I; gunakan keterangan ringkas dan beri konteks konfigurasi instalasi.
+- Materi lama yang menyebut PER.01/MEN/1988 harus diperbarui ke Permenaker 4/2025.
+- Harga Rp7.000.000, kontak Tiara, metode blended, jadwal 2026, lokasi, persyaratan dokumen komersial, dan klaim penyelenggara tidak boleh dipindahkan ke Adyuta.
+- Jangan menganggap peserta otomatis memperoleh Sertifikat Kompetensi Kerja atau Lisensi K3 hanya karena mengikuti pelatihan.
+- Jangan mempublikasikan syarat pendaftaran kelas sebagai persyaratan legal operator tanpa menjelaskan perbedaan antara administrasi pelatihan dan kualifikasi formal.
+
+### Keputusan konten master Adyuta
+
+- Pertahankan 6 jenis block yang didukung renderer, dengan ID frontmatter unik.
+- Pisahkan tujuan program dari tujuan pembelajaran; masing-masing 3–5 butir singkat.
+- Materi diringkas menjadi 5–8 kelompok berdasarkan Lampiran II, bukan menyalin daftar panjang sumber.
+- Jelaskan perbedaan kompetensi (sertifikat) dan kewenangan (Lisensi K3).
+- Persyaratan harus menyatakan kualifikasi formal kelas I sesuai Pasal 8, tetapi jangan menyatakan seluruhnya sebagai prasyarat ikut kelas Adyuta.
+- Cantumkan 60 JP hanya sebagai acuan pembinaan resmi Lampiran II, bukan jadwal Adyuta.
+- Jadwal, biaya, metode, lokasi, instruktur, dan persyaratan administrasi kelas Adyuta tetap kosong/perlu konfirmasi sampai ada data internal yang sah.
+
+**Status:** riset regulasi dan audit kandidat selesai untuk penyusunan master ringkas. Verifikasi status SKKNI dan rincian operasional kelas Adyuta tetap perlu dilakukan sebelum klaim terkait dipublikasikan.
+
+
+## Audit isi kandidat keempat: Operator Boiler Kelas II
+
+**Tanggal riset:** 11 Desember 2026  
+**Program whitelist Adyuta:** Operator Boiler Kelas II  
+**Slug Adyuta:** `operator-boiler-kelas-ii`  
+**Kandidat sumber:** `betracom/pusattraining/src/content/trainings/operator-boiler-tingkat-2.md`  
+**Status padanan:** kandidat kuat untuk topik Operator Pesawat Uap kelas II; istilah “Tingkat 2” dinormalisasi menjadi “Kelas II” mengikuti whitelist Adyuta.
+
+### Regulasi dan ketentuan kelas II
+
+Rujukan hukum utama sama dengan program kelas I, yaitu **Permenaker Nomor 4 Tahun 2025 tentang Operator Pesawat Uap** (berlaku sejak 21 Mei 2025 dan mencabut PER.01/MEN/1988), UU Nomor 1 Tahun 1970, Undang-Undang Uap Tahun 1930, Peraturan Uap Tahun 1930, dan PP Nomor 50 Tahun 2012.
+
+Ketentuan kelas II yang perlu dijaga akurasinya:
+- **Pasal 8 ayat (2):** usia minimal 19 tahun; sehat untuk bekerja menurut keterangan dokter; pengalaman minimal satu tahun membantu pelayanan/pengoperasian pesawat uap **atau** pendidikan minimal SLTP/sederajat; memiliki Sertifikat Kompetensi Kerja sesuai bidang; dan memiliki Lisensi K3 Operator Pesawat Uap kelas II.
+- **Pasal 11:** apabila SKKNI operator belum ditetapkan, Sertifikat Kompetensi Kerja dapat menggunakan Surat Keterangan Pembinaan K3 yang diterbitkan Direktur Jenderal setelah pembinaan sesuai Lampiran II. Status SKKNI harus diverifikasi kembali saat materi dipublikasikan/peserta mengurus lisensi.
+- **Pasal 15 ayat (2):** operator kelas II berwenang melayani dan mengoperasikan ketel uap dengan kapasitas uap paling tinggi 10 ton/jam; juga sterilizer, oil heater, atau peralatan sejenis untuk semua ukuran; serta menghentikan operasi jika perlengkapan keselamatan tidak berfungsi baik atau rusak.
+- **Pasal 16:** operator wajib mematuhi K3 dan prosedur kerja aman, tidak meninggalkan tempat pelayanan/pengoperasian, mengisi laporan harian parameter operasi, dan melaporkan gangguan/kerusakan.
+- **Pasal 10:** Lisensi K3 berlaku lima tahun dan dapat diperpanjang.
+
+### Kapasitas dan jumlah operator — batas interpretasi
+
+Lampiran I untuk satu ketel uap pada ruangan terpisah mencantumkan satu operator kelas II pada kapasitas sampai dengan 10 T/jam. Namun instalasi beberapa ketel uap yang dipasang paralel pada satu ruangan tidak terpisah mempunyai tabel jumlah operator tersendiri, termasuk konfigurasi kontrol otomatis. Karena itu, jangan menulis klaim umum bahwa “setiap boiler sampai 10 ton/jam hanya membutuhkan satu operator kelas II” tanpa menyebut konfigurasi satu ketel/ruangan terpisah dan pengecualian perhitungan instalasi jamak.
+
+### Materi pembinaan resmi — Lampiran II
+
+Lampiran II Permenaker 4/2025 menetapkan **40 Jam Pelajaran (JP)** untuk pembinaan kelas II. Kelompok materi:
+- Dasar: kebijakan dan dasar K3; peraturan perundang-undangan pesawat uap.
+- Inti: jenis pesawat uap dan cara kerja; fungsi appendages/perlengkapan; air pengisi dan pengolahan; sebab peledakan; cara pengoperasian; persiapan pemeriksaan/pengujian; troubleshooting.
+- Penunjang: materi instalasi listrik ketel, bahan, konstruksi, pemeriksaan tidak merusak, dan inspeksi/reparasi pada tabel Lampiran II tidak diberi alokasi JP untuk kelas II.
+- Evaluasi: teori 5 JP dan praktik 5 JP.
+
+40 JP merupakan acuan materi pembinaan resmi kelas II, bukan durasi atau jadwal angkatan Adyuta. Metode, fasilitas, instruktur, lokasi, dan porsi praktik aktual harus dikonfirmasi internal.
+
+### Audit kandidat Pusattraining
+
+Berkas `operator-boiler-tingkat-2.md` diperiksa penuh. Topiknya meliputi dasar K3, regulasi, jenis dan prinsip kerja, pengoperasian, appendages, air pengisi, sebab peledakan, pemeriksaan/pengujian, instalasi listrik, bahan bakar/pembakaran, dan praktik. Kandidat dipakai sebagai peta topik, bukan template panjang atau sumber fakta operasional Adyuta.
+
+Tidak diadopsi:
+- harga sumber Rp5.500.000;
+- kontak Tiara dan CTA penyelenggara;
+- metode blended/teori online dan praktik offline;
+- jadwal, lokasi, dan fasilitas;
+- persyaratan administrasi komersial sumber seperti ukuran/jumlah pasfoto, surat pernyataan, perangkat, dan APD yang diklaim khusus oleh penyelenggara.
+
+### Keputusan konten master Adyuta
+
+- Gunakan nama program resmi “Operator Boiler Kelas II” dan slug whitelist `operator-boiler-kelas-ii`.
+- Ringkas materi Lampiran II menjadi 5–7 kelompok.
+- Pisahkan tujuan program dan tujuan pembelajaran.
+- Jelaskan persyaratan formal operator kelas II menurut Pasal 8 sebagai kualifikasi operator/lisensi, bukan otomatis sebagai seluruh syarat pendaftaran kelas.
+- Cantumkan 40 JP sebagai acuan regulasi Lampiran II, bukan durasi kelas Adyuta.
+- Bedakan sertifikat kompetensi dan Lisensi K3; jangan menjanjikan keduanya otomatis diperoleh setelah pelatihan.
+- Jadwal, biaya, metode, lokasi, instruktur, dan administrasi Adyuta tetap perlu konfirmasi internal.
+
+**Status:** riset regulasi dan audit kandidat selesai untuk penyusunan master ringkas. Status SKKNI dan informasi operasional kelas Adyuta tetap harus diperiksa sebelum dipublikasikan sebagai fakta.
+
+
+## Audit regulasi dan sumber topik kelima: Operator Penggerak Mula I
+
+**Tanggal riset:** 11 Desember 2026  
+**Program whitelist Adyuta:** Operator Penggerak Mula I  
+**Slug Adyuta:** `operator-penggerak-mula-i`  
+**Kandidat sumber Pusattraining:** `betracom/pusattraining/src/content/trainings/operator-mesin-produksi-perkakas-kelas-1.md`.  
+**Sumber pengayaan topik:** regulasi resmi dan outline pembinaan dari penyedia pelatihan eksternal; outline eksternal hanya dipakai sebagai pembanding topik, bukan bukti kurikulum resmi atau fakta Adyuta.
+
+### Regulasi utama dan status
+
+**Permenaker Nomor 38 Tahun 2016 tentang K3 Pesawat Tenaga dan Produksi** menjadi rujukan utama. JDIH BPK mencatat peraturan ini masih berstatus berlaku, tetapi **dicabut sebagian** oleh Permenaker Nomor 11 Tahun 2026 hanya pada Pasal 1 angka 2, Pasal 137, Pasal 138, dan Pasal 143. Ketentuan operator penggerak mula pada Pasal 113–127 tidak termasuk pasal yang disebut dicabut sebagian pada halaman status tersebut. Tetap periksa naskah konsolidasi saat publikasi.
+
+Rujukan:
+- JDIH Kemnaker — naskah resmi Permenaker 38/2016: https://jdih.kemnaker.go.id/asset/data_puu/permen_38_2016.pdf
+- JDIH BPK — metadata dan status Permenaker 38/2016: https://peraturan.bpk.go.id/Details/146207/permenaker-no-38-tahun-2016
+- UU Nomor 1 Tahun 1970 tentang Keselamatan Kerja: https://peraturan.bpk.go.id/Details/47618/uu-no-1-tahun-1970
+- PP Nomor 50 Tahun 2012 tentang Penerapan SMK3: https://peraturan.bpk.go.id/Details/5263/pp-no-50-tahun-2012
+
+### Definisi, jenis, dan batas kelas
+
+- **Pasal 29:** penggerak mula adalah pesawat yang mengubah suatu bentuk energi menjadi tenaga mekanik untuk menggerakkan pesawat atau mesin.
+- **Pasal 29 dan Pasal 113:** cakupan penggerak mula meliputi motor bakar, turbin uap, turbin air, turbin gas, dan kincir angin (serta motor penggerak lain menurut rumusan Pasal 29).
+- Operator motor bakar/turbin diklasifikasikan kelas II dan kelas I. Klasifikasi kelas I/II tersebut **tidak berlaku bagi operator kincir angin**, yang mempunyai ketentuan tersendiri.
+- **Pasal 124:** operator kelas I berwenang mengoperasikan penggerak mula sesuai jenisnya dengan kapasitas **lebih dari 214,47 HP** dan mengawasi/membimbing operator kelas II. Operator kelas II berwenang pada kapasitas sama dengan atau lebih kecil dari 214,47 HP.
+- **Lampiran Tabel E:** untuk kapasitas sampai dengan 214,47 HP diperlukan satu operator kelas II; untuk kapasitas lebih dari 214,47 HP diperlukan satu operator kelas II dan satu operator kelas I. Jangan menulis seolah operator kelas I bekerja sendirian pada kapasitas di atas ambang tersebut.
+
+### Persyaratan formal Operator Penggerak Mula Kelas I
+
+**Pasal 114 ayat (2)** menetapkan:
+- pendidikan minimal SLTA/sederajat dan/atau pengalaman paling sedikit lima tahun membantu pengoperasian di bidangnya;
+- sehat menurut keterangan dokter;
+- usia paling rendah 23 tahun; dan
+- memiliki Lisensi K3.
+
+**Pasal 120–123** mengatur pengajuan lisensi, masa berlaku lima tahun, keterkaitan lisensi dengan perusahaan pemohon, dan kemungkinan penggunaan surat keterangan telah mengikuti pembinaan K3 dari Direktur Jenderal apabila sertifikat kompetensi belum dapat dilaksanakan. Jangan menyamakan sertifikat/hasil pembinaan dengan Lisensi K3, atau menganggap lisensi otomatis diperoleh hanya dengan ikut pelatihan.
+
+### Tugas dan prinsip keselamatan yang relevan
+
+- **Pasal 21–22:** operator memeriksa mesin sebelum dioperasikan, mengawasi mesin saat beroperasi, dan tidak meninggalkan tempat kerja ketika pesawat tenaga/produksi sedang beroperasi.
+- **Pasal 27:** saat perbaikan, tenaga penggerak dimatikan, alat kontrol dikunci dan diberi tanda larangan pengoperasian sampai pekerjaan selesai dan aman.
+- **Pasal 33–37:** penggerak mula harus memperhatikan pelindung bagian bergerak, regulator dan penghenti otomatis, pembatas kecepatan, penghenti darurat, pembuangan gas buang yang aman, dan sistem kendali yang memberi informasi operasi secara akurat.
+- **Pasal 127:** operator memeriksa kondisi dan alat pengaman sebelum operasi, bertanggung jawab atas operasi aman, tidak meninggalkan mesin saat hidup, menghentikan mesin dan melapor jika alat pengaman/perlengkapan rusak, serta operator kelas I mengawasi dan berkoordinasi dengan kelas II.
+
+### Ruang lingkup pembelajaran yang disusun
+
+Permenaker 38/2016 menetapkan kewajiban, kualifikasi, kewenangan, dan persyaratan keselamatan; halaman regulasi tersebut tidak menetapkan durasi pembinaan Operator Penggerak Mula Kelas I. Karena itu jangan mengarang jumlah JP atau hari pelatihan. Area pembelajaran ringkas dapat disusun dari kewajiban dan risiko yang diatur, dengan pembanding outline penyedia eksternal:
+- dasar K3 dan peraturan pesawat tenaga dan produksi;
+- prinsip penggerak mula, jenis mesin, dan konversi energi menjadi tenaga mekanik;
+- sistem kendali, regulator, alat pengaman, perlindungan bagian bergerak, dan penghenti darurat;
+- pemeriksaan pra-operasi, pengoperasian, pemantauan, dan penghentian aman;
+- identifikasi bahaya, troubleshooting, penanganan kondisi tidak aman, dan pencegahan kecelakaan;
+- pemeliharaan, pemeriksaan/pengujian sesuai kewenangan, dasar kelistrikan, dan pengendalian lingkungan kerja.
+
+Penyedia eksternal yang ditinjau sebagai pembanding topik:
+- Indo Safe Academy: https://indosafeacademy.co.id/pelatihan/operator-penggerak-mula-kelas-i
+- Grow Safety Institute: https://growsafetyinstitute.co.id/jenis-pelatihan/sertifikasi-kemnaker-ri/operator-penggerak-mula/
+- Training Center: https://www.trainingcenter.co.id/operator-penggerak-mula-kelas-1
+
+Harga, jadwal, durasi komersial, fasilitas, lokasi, instruktur, persyaratan administrasi, dan klaim keluaran dari penyedia tersebut tidak diadopsi.
+
+### Keputusan konten master Adyuta
+
+- Gunakan istilah formal “Operator Penggerak Mula Kelas I” dan slug whitelist `operator-penggerak-mula-i`.
+- Jelaskan ruang lingkupnya tidak terbatas pada genset/motor bakar; regulasi juga mencakup turbin uap, air, dan gas. Kincir angin mempunyai ketentuan non-kelas.
+- Tegaskan ambang kewenangan kelas I >214,47 HP dan kebutuhan operator kelas II yang tercantum pada Tabel E.
+- Pisahkan persyaratan formal operator dari administrasi pendaftaran kelas Adyuta.
+- Jangan mencantumkan durasi JP/hari karena tidak ditemukan ketentuan durasi resmi dalam Permenaker 38/2016.
+- Ringkas materi menjadi 5–7 kelompok yang terkait dengan regulasi dan tugas operator.
+- Jadwal, biaya, metode, lokasi, instruktur, dan dokumen pendaftaran Adyuta tetap perlu konfirmasi internal.
+
+**Status:** riset regulasi dan audit sumber topik selesai untuk penyusunan master ringkas. Tidak ada kandidat Pusattraining langsung; materi harus dibangun dari sumber hukum utama dan diverifikasi agar tidak mengasumsikan seluruh penggerak mula hanya genset.
+
+
+## Audit regulasi dan sumber topik keenam: Operator Penggerak Mula II
+
+**Tanggal riset:** 11 Desember 2026  
+**Program whitelist Adyuta:** Operator Penggerak Mula II  
+**Slug Adyuta:** `operator-penggerak-mula-ii`  
+**Padanan Pusattraining:** belum ditemukan kandidat berkas langsung pada audit awal.  
+**Sumber pengayaan topik:** Permenaker 38/2016 dan outline eksternal yang sama-sama membahas penggerak mula. Outline eksternal hanya pembanding topik, bukan bukti kurikulum resmi atau informasi operasional Adyuta.
+
+### Ketentuan formal kelas II
+
+Permenaker Nomor 38 Tahun 2016 tentang K3 Pesawat Tenaga dan Produksi tetap tercatat berlaku dengan pencabutan sebagian oleh Permenaker 11/2026 pada Pasal 1 angka 2, 137, 138, dan 143. Ketentuan operator penggerak mula pada Pasal 113–127 tidak termasuk daftar pasal yang dicabut sebagian pada status JDIH BPK yang ditinjau.
+
+- **Pasal 114 ayat (1):** pendidikan minimal SLTP/sederajat dan/atau pengalaman paling sedikit tiga tahun membantu pengoperasian di bidangnya; sehat menurut keterangan dokter; usia minimal 21 tahun; dan memiliki Lisensi K3.
+- **Pasal 124 ayat (2):** operator kelas II berwenang mengoperasikan penggerak mula sesuai jenisnya dengan kapasitas sama dengan atau lebih kecil dari 214,47 HP.
+- **Pasal 114 ayat (3):** operator kelas II dapat ditunjuk menjadi operator kelas I setelah memiliki pengalaman sebagai operator sesuai kelasnya minimal dua tahun terus-menerus dan lulus uji operator sesuai kualifikasinya. Ini bukan kenaikan otomatis hanya karena masa kerja.
+- **Pasal 120–123:** mengatur dokumen permohonan lisensi, masa berlaku lima tahun, keterkaitan lisensi dengan perusahaan pemohon, dan penggunaan surat keterangan pembinaan K3 dari Direktur Jenderal apabila sertifikat kompetensi belum dapat dilaksanakan.
+- **Pasal 127:** operator wajib memeriksa kondisi dan alat pengaman sebelum operasi, bertanggung jawab atas operasi aman, tidak meninggalkan tempat pengoperasian selama mesin hidup, menghentikan dan melapor jika alat pengaman/perlengkapan rusak, serta mengikuti tindakan pengamanan yang ditetapkan.
+
+### Kewenangan dan kebutuhan jumlah operator
+
+- Penggerak mula mencakup motor bakar dan turbin (uap, air, gas); kincir angin memiliki ketentuan operator tersendiri dan tidak termasuk klasifikasi kelas I/II.
+- Operator kelas II menangani kapasitas sampai dengan 214,47 HP.
+- Lampiran Tabel E menetapkan satu operator kelas II untuk kapasitas sampai dengan 214,47 HP.
+- Untuk kapasitas di atas 214,47 HP, Tabel E mencantumkan satu operator kelas II dan satu operator kelas I; operator kelas I mengawasi/membimbing operator kelas II.
+
+### Ruang lingkup pembelajaran
+
+Permenaker 38/2016 tidak menetapkan durasi pembinaan Operator Penggerak Mula Kelas II. Karena itu, tidak boleh menyebut jumlah JP atau hari pelatihan sebagai ketentuan resmi. Area pembelajaran ringkas:
+- dasar K3 dan ketentuan pesawat tenaga dan produksi;
+- pengenalan jenis penggerak mula dan prinsip konversi energi;
+- alat pengaman, pelindung bagian bergerak, regulator, dan penghenti darurat;
+- pemeriksaan pra-operasi, pengoperasian, pemantauan, dan penghentian aman;
+- identifikasi bahaya, penanganan gangguan, dan pelaporan;
+- prinsip pemeliharaan, pengamanan sebelum perbaikan, dan koordinasi dengan pengawas/teknisi.
+
+### Keputusan konten master Adyuta
+
+- Gunakan nama “Operator Penggerak Mula II” dan slug whitelist `operator-penggerak-mula-ii`.
+- Tegaskan kewenangan kelas II sampai dengan 214,47 HP; untuk kapasitas lebih besar, Tabel E mensyaratkan kombinasi operator kelas II dan kelas I.
+- Persyaratan formal kelas II (SLTP dan/atau pengalaman 3 tahun, sehat, usia minimal 21 tahun, Lisensi K3) harus dibedakan dari administrasi pendaftaran pelatihan.
+- Jelaskan bahwa perpindahan dari kelas II ke kelas I mensyaratkan pengalaman 2 tahun terus-menerus dan lulus uji; bukan otomatis.
+- Jangan mencantumkan durasi pembinaan resmi karena tidak ditetapkan pada Permenaker 38/2016.
+- Jadwal, biaya, metode, lokasi, instruktur, dan persyaratan administrasi Adyuta tetap perlu konfirmasi internal.
+
+**Status:** riset regulasi dan audit sumber topik selesai untuk penyusunan master ringkas.
+
+
+## Audit regulasi dan padanan ketujuh: Operator PTP I
+
+**Tanggal riset:** 11 Desember 2026  
+**Program whitelist Adyuta:** Operator PTP I  
+**Slug Adyuta:** `operator-ptp-i`  
+**Padanan regulasi paling kuat:** Operator Mesin Perkakas dan Produksi Kelas I dalam Permenaker 38/2016.  
+**Padanan Pusattraining:** belum ditemukan kandidat berkas langsung pada audit awal.
+
+### Keputusan padanan
+
+Dalam Permenaker 38/2016, istilah Pesawat Tenaga dan Produksi (PTP) merupakan kategori luas yang meliputi penggerak mula, mesin perkakas dan produksi, transmisi tenaga mekanik, serta tanur. Operator mesin perkakas dan produksi merupakan salah satu kelompok operator tersendiri pada Pasal 116–117. Kandidat Pusattraining memakai nama “Operator Mesin Produksi dan Perkakas Kelas 1 (Otomatis)” dan secara eksplisit mengingatkan bahwa istilah “otomatis” adalah nomenklatur penyelenggara. Padanan regulasi paling kuat untuk program Adyuta “Operator PTP I” adalah **Operator Mesin Perkakas dan Produksi Kelas I**; Pasal 125 menyatakan kewenangannya mengoperasikan mesin berbasis CNC. Jangan menyamakan setiap mesin otomatis dengan CNC atau menganggap label sumber sebagai klasifikasi hukum.
+
+### Regulasi dan ketentuan utama
+
+Rujukan utama adalah Permenaker Nomor 38 Tahun 2016 tentang K3 Pesawat Tenaga dan Produksi. JDIH BPK mencatat peraturan ini masih berlaku dengan pencabutan sebagian oleh Permenaker 11/2026 pada Pasal 1 angka 2, 137, 138, dan 143; Pasal 116–127 tentang operator mesin perkakas dan produksi tidak termasuk daftar pasal yang dicabut sebagian.
+
+- **Pasal 116:** mesin perkakas dan produksi meliputi antara lain mesin asah, poles/pelicin, tuang/cetak, tempa/pres, pon, penghancur, penggiling/penumbuk, bor, frais, bubut, potong/tekuk plat, mesin kayu, ayak/pemisah, penyaring pasir, pintal/tenun, jahit, pengisi, dan mesin sejenis. Operator diklasifikasikan kelas II dan kelas I.
+- **Pasal 117 ayat (2):** operator kelas I harus berpendidikan minimal SLTA/sederajat dan/atau memiliki pengalaman paling sedikit lima tahun membantu pengoperasian di bidangnya, sehat menurut keterangan dokter, berusia minimal 23 tahun, dan memiliki Lisensi K3.
+- **Pasal 117 ayat (3):** operator kelas II dapat ditingkatkan menjadi kelas I jika memiliki pengalaman sebagai operator sesuai kelasnya minimal dua tahun terus-menerus dan lulus uji sesuai kualifikasi.
+- **Pasal 125 ayat (1):** operator mesin perkakas dan produksi kelas I berwenang mengoperasikan mesin perkakas dan produksi berbasis komputer kontrol numerik (CNC). Kelas II berwenang mengoperasikan mesin konvensional.
+- **Pasal 127:** operator memeriksa kondisi dan alat pengaman sebelum operasi, bertanggung jawab atas pengoperasian aman, tidak meninggalkan tempat pengoperasian selama mesin hidup, menghentikan dan melaporkan bila alat pengaman/perlengkapan rusak, serta mematuhi tindakan pengamanan.
+
+### Materi dan risiko yang relevan
+
+Permenaker 38/2016 menetapkan persyaratan keselamatan mesin dan kewajiban operator, tetapi tidak menetapkan durasi JP/hari pembinaan Operator Mesin Perkakas dan Produksi Kelas I. Area pembelajaran ringkas dapat meliputi:
+- dasar K3 dan peraturan pesawat tenaga dan produksi;
+- pengenalan jenis mesin perkakas/produksi serta prinsip kerja CNC;
+- sistem kendali, alat pengaman, pelindung titik operasi, dan penghenti darurat;
+- pemeriksaan pra-operasi, pengoperasian, pemantauan, dan penghentian aman;
+- identifikasi bahaya mekanis, listrik, serpihan/debu, dan bahan yang digunakan;
+- troubleshooting dasar, pemeliharaan, pengamanan sebelum perbaikan, serta JSA.
+
+### Pembanding sumber eksternal
+
+- Indo Safe Academy, Operator Mesin Perkakas dan Produksi Kelas I: https://indosafeacademy.co.id/pelatihan/operator-mesin-perkakas-dan-produksi-kelas-i
+- Gaharu Safety Solution, Operator Mesin Perkakas & Produksi Kelas I (CNC): https://www.safetygroup.id/2023/03/operator-mesin-perkakas-produksi-kelas_30.html
+
+Outline eksternal membantu memetakan topik seperti dasar K3, regulasi, mesin, kelistrikan, B3, alat pengaman, troubleshooting, pemeliharaan, alat kontrol otomatis, JSA, praktik CNC, dan evaluasi. Durasi 5 hari/50 JP yang tercantum salah satu penyedia bukan durasi resmi yang ditetapkan Permenaker 38/2016 dan tidak boleh dipindahkan sebagai durasi Adyuta. Harga, jadwal, metode, lokasi, instruktur, fasilitas, dan persyaratan administrasi penyedia tidak diadopsi.
+
+### Keputusan konten master Adyuta
+
+- Gunakan nama whitelist “Operator PTP I” dan jelaskan padanan bidangnya sebagai Operator Mesin Perkakas dan Produksi Kelas I. Kandidat sumber memakai istilah “Kelas 1 (Otomatis)”, tetapi istilah otomatis bukan nomenklatur kelas hukum; Pasal 125 mengatur kewenangan kelas I pada mesin CNC.
+- Fokuskan kewenangan pada pengoperasian mesin CNC sesuai Pasal 125; jangan menyebut kelas I berwenang mengoperasikan seluruh mesin produksi tanpa batas.
+- Pisahkan persyaratan formal operator dari administrasi pendaftaran kelas.
+- Jelaskan bahwa peningkatan dari kelas II ke kelas I mensyaratkan pengalaman dua tahun terus-menerus dan lulus uji.
+- Jangan mencantumkan durasi resmi karena tidak ditetapkan dalam Permenaker 38/2016.
+- Ringkas materi menjadi 5–7 kelompok dan jangan menyalin daftar mesin yang panjang secara verbatim.
+- Jadwal, biaya, metode, lokasi, instruktur, dan dokumen pendaftaran Adyuta tetap perlu konfirmasi internal.
+
+**Status:** padanan regulasi paling kuat telah teridentifikasi dan riset selesai untuk penyusunan master ringkas. Nama katalog “PTP I” tetap dipertahankan, dengan penjelasan eksplisit mengenai padanan operator mesin perkakas dan produksi kelas I.
+
+
+## Audit regulasi dan padanan kedelapan: Operator PTP II
+
+**Tanggal riset:** 11 Desember 2026  
+**Program whitelist Adyuta:** Operator PTP II  
+**Slug Adyuta:** `operator-ptp-ii`  
+**Kandidat sumber Pusattraining:** `betracom/pusattraining/src/content/trainings/operator-mesin-produksi-perkakas-kelas-2.md`  
+**Padanan regulasi:** Operator Mesin Perkakas dan Produksi Kelas II dalam Permenaker 38/2016.
+
+### Keputusan padanan dan batas istilah
+
+Kandidat Pusattraining memakai nomenklatur “Kelas 2 (Manual)”. Istilah “manual” merupakan label program penyelenggara, bukan nama klasifikasi hukum. Permenaker 38/2016 membagi operator mesin perkakas dan produksi menjadi kelas II dan kelas I; Pasal 125 ayat (2) menetapkan kewenangan kelas II untuk mengoperasikan mesin perkakas dan produksi konvensional. Karena itu, padanan katalog yang paling konsisten untuk Operator PTP II adalah **Operator Mesin Perkakas dan Produksi Kelas II**. Jangan menganggap setiap mesin manual otomatis masuk kelas II tanpa memeriksa jenis mesin dan tugasnya.
+
+### Regulasi dan kualifikasi formal
+
+Rujukan utama adalah Permenaker Nomor 38 Tahun 2016 tentang K3 Pesawat Tenaga dan Produksi. Status JDIH BPK mencatat peraturan masih berlaku dengan pencabutan sebagian oleh Permenaker 11/2026 pada pasal-pasal tertentu; ketentuan operator mesin perkakas dan produksi Pasal 116–127 tidak termasuk daftar pasal yang dicabut sebagian.
+
+- **Pasal 117 ayat (1):** operator kelas II harus berpendidikan minimal SLTP/sederajat dan/atau memiliki pengalaman paling sedikit tiga tahun membantu pengoperasian di bidangnya; sehat menurut keterangan dokter; berusia minimal 21 tahun; dan memiliki Lisensi K3.
+- **Pasal 125 ayat (2):** operator mesin perkakas dan produksi kelas II berwenang mengoperasikan mesin perkakas dan produksi konvensional.
+- **Pasal 117 ayat (3):** operator kelas II dapat ditingkatkan menjadi kelas I setelah memiliki pengalaman sebagai operator sesuai kelasnya minimal dua tahun terus-menerus dan lulus uji sesuai kualifikasi. Peningkatan bukan otomatis.
+- **Pasal 127:** operator wajib memeriksa kondisi dan alat pengaman sebelum operasi, bertanggung jawab atas pengoperasian aman, tidak meninggalkan tempat pengoperasian selama mesin hidup, menghentikan dan melaporkan bila alat pengaman/perlengkapan rusak, serta mematuhi tindakan pengamanan.
+
+### Ruang lingkup materi dan durasi
+
+Permenaker 38/2016 tidak menetapkan durasi JP/hari pembinaan Operator Mesin Perkakas dan Produksi Kelas II. Area pembelajaran ringkas:
+- dasar K3 dan peraturan pesawat tenaga dan produksi;
+- jenis, fungsi, dan prinsip kerja mesin perkakas/produksi konvensional;
+- sistem kendali, alat pengaman, pelindung titik operasi, dan penghenti darurat;
+- pemeriksaan pra-operasi, prosedur pengoperasian, pemantauan, dan penghentian aman;
+- identifikasi bahaya mekanis, listrik, material, dan lingkungan kerja;
+- troubleshooting dasar, pelaporan, pemeliharaan, dan pengamanan sebelum perbaikan.
+
+Kandidat sumber mencantumkan durasi empat hari serta metode blended, tetapi ini informasi penyelenggara, bukan durasi yang ditetapkan Permenaker dan bukan informasi kelas Adyuta. Harga, jadwal, metode, lokasi, fasilitas, instruktur, dan dokumen pendaftaran sumber tidak diadopsi.
+
+### Keputusan konten master Adyuta
+
+- Gunakan nama whitelist “Operator PTP II” dan jelaskan padanannya sebagai Operator Mesin Perkakas dan Produksi Kelas II.
+- Terangkan bahwa istilah “Manual” pada sumber merupakan label penyelenggara; kewenangan hukum kelas II adalah mesin perkakas/produksi konvensional.
+- Bedakan persyaratan formal operator (SLTP dan/atau pengalaman 3 tahun, sehat, usia minimal 21 tahun, Lisensi K3) dari administrasi pendaftaran kelas.
+- Jelaskan jalur peningkatan ke kelas I memerlukan pengalaman dua tahun terus-menerus dan lulus uji.
+- Jangan mencantumkan durasi resmi karena tidak ditetapkan Permenaker 38/2016.
+- Jadwal, biaya, metode, lokasi, instruktur, dan persyaratan administrasi Adyuta tetap perlu konfirmasi internal.
+
+**Status:** kandidat sumber dan padanan regulasi telah diaudit; riset selesai untuk penyusunan master ringkas.

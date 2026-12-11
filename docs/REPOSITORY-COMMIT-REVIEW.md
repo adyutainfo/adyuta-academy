@@ -1,0 +1,275 @@
+# Repository Commit Review — Adyuta Academy
+
+Dokumen ini menyimpan hasil review commit repository `adyutainfo/adyuta-academy` secara terpisah dari tracker pembangunan utama. Setiap review baru ditambahkan sebagai entri bertanggal; temuan tidak otomatis dianggap selesai hanya karena CI lulus.
+
+## Review 2026-12-11
+
+**Branch:** `main`  
+**HEAD saat review:** `581fccc2fb2b669368ee50e07463c49feb868710`  
+**Status review:** ada temuan yang perlu ditindaklanjuti. Tidak ada perubahan kode aplikasi yang dilakukan dalam review ini.
+
+### Cakupan commit yang diperiksa
+
+| Commit | Perubahan | Hasil pemeriksaan |
+|---|---|---|
+| `73a97fa` | Menambah fondasi token dan interaksi CSS | Perubahan dasar masuk akal; belum membuktikan visual QA. |
+| `6f6e74e` | Memperbaiki selector disabled | Koreksi selector tepat: pseudo-class `:disabled` kini diterapkan pada elemen kontrol, bukan turunannya. |
+| `8b0f14e` | Menghapus token font lama | Konsisten dengan token font yang baru. |
+| `000139d` | Mencatat audit design system | Dokumentasi sesuai status parsial; visual QA masih terbuka. |
+| `348b453` | Menambahkan sample konten Ahli K3 Umum | Sample tersedia sebagai bahan pembanding; klaim operasional sumber tidak boleh diwariskan. |
+| `bb437b7` | Menambahkan master Calon Ahli K3 Umum | Struktur block dan identitas dasar sesuai schema, tetapi konten masih terlalu panjang dibanding benchmark ringkas. |
+| `9bc99ac` | Mencatat riset dan audit regulasi Ahli K3 Umum | Pemisahan fakta referensi dan fakta operasional Adyuta sudah dicatat; verifikasi internal operasional tetap terbuka. |
+| `fec816a` | Memperbarui tracker migrasi master kedua | Ada ketidaksesuaian jumlah block dengan file aktual; lihat temuan R-05. |
+| `a52df3e`, `afe0baf`, `5457dfc` | Menetapkan konten ringkas dan visualisasi modern | Arah produk terdokumentasi pada tiga dokumen. Ini keputusan desain, belum implementasi visual baru. |
+| `f523193` | Mem-pin dependency Astro/Vite/Rolldown/native binding | CI lulus, tetapi terdapat mismatch versi compiler binding; lihat R-01. |
+| `581fccc` | Menambahkan `AGENTS.md` dan `CLAUDE.md` | Aturan kerja bermanfaat, tetapi ada konflik timestamp dengan schema/data saat ini; lihat R-02 dan R-06. |
+
+### Temuan review
+
+#### R-01 — Mismatch versi native compiler binding
+**Prioritas: tinggi**
+
+Pada `package.json`, override memaksa `@astrojs/compiler-binding` ke `0.5.2`. Namun `package-lock.json` menunjukkan `@astrojs/compiler-rs@0.5.3` mendeklarasikan dependency `@astrojs/compiler-binding: 0.5.3`, sementara hasil resolusi yang terkunci menjadi `0.5.2`.
+
+CI Ubuntu pada commit `f523193` berhasil, tetapi keberhasilan satu platform belum membuktikan pasangan versi ini kompatibel untuk seluruh platform/native binary.
+
+**Tindak lanjut:** selaraskan versi `compiler-rs` dan `compiler-binding` agar dependency yang dipasang memenuhi versi yang dideklarasikan. Jika override memang diperlukan, dokumentasikan alasan teknis dan uji instalasi/build pada platform pengembangan yang didukung.
+
+#### R-02 — Aturan timestamp AGENTS tidak sesuai schema dan data aktual
+**Prioritas: tinggi**
+
+`AGENTS.md` mewajibkan `pubDate` dan `updatedDate` berupa UTC dengan akhiran `Z` dan presisi detik. Akan tetapi:
+- Schema pada `src/content.config.ts` menggunakan `z.string().datetime({ offset: true })`, sehingga menerima offset lokal seperti `+07:00`.
+- Master Calon Ahli K3 Listrik dan Calon Ahli K3 Umum memakai `2026-12-11T00:00:00+07:00`.
+- Sample memakai `+00:00`, bukan format literal `Z`.
+
+CI saat ini tidak mendeteksi pelanggaran aturan AGENTS karena schema membolehkan offset.
+
+**Tindak lanjut:** tetapkan satu kontrak. Rekomendasi: normalisasi timestamp editorial ke UTC `Z`, lalu perketat schema/validator dan rapikan data yang ada. Alternatifnya, ubah AGENTS agar konsisten menerima ISO datetime dengan offset. Jangan biarkan aturan dokumen dan validator berbeda.
+
+#### R-03 — Master Ahli K3 Umum belum mengikuti standar ringkas
+**Prioritas: tinggi — harus diperbaiki sebelum master 2/22 dinyatakan final**
+
+Perbandingan berkas aktual:
+- Sample: sekitar **1.125 kata**.
+- Master Adyuta: sekitar **1.718 kata** (sekitar 53% lebih panjang).
+- Deskripsi program: **64 kata**, sudah sesuai target 50–80 kata.
+- Jumlah block master: **11**, bukan 12.
+- Tujuan pembelajaran: **6 item**, sedangkan standar maksimal 5.
+- Materi: **10 kelompok**, sedangkan standar maksimal 8.
+- FAQ: **6 pertanyaan**, sedangkan standar maksimal 5.
+- Deskripsi program juga memiliki tiga sub-item yang mengulang isi tujuan/materi.
+- Persyaratan dan dasar hukum masih mempunyai uraian lebih panjang daripada prinsip ringkas satu atau dua baris.
+
+**Tindak lanjut:** pertahankan informasi inti dan caveat hukum, tetapi ringkas tujuan menjadi 3–5 item, materi menjadi 5–8 kelompok, FAQ menjadi 3–5 pertanyaan, hilangkan pengulangan sub-item deskripsi, dan sederhanakan uraian persyaratan serta dasar hukum. Jangan menghapus informasi penting mengenai perbedaan pelatihan, sertifikat, dan penunjukan formal.
+
+#### R-04 — Render test belum menguji master Ahli K3 Umum
+**Prioritas: tinggi**
+
+`tests/training-rendered-html.test.mjs` membaca hanya:
+`dist/pelatihan/calon-ahli-k3-listrik/index.html`
+
+Karena itu, CI pada commit `bb437b7` membuktikan master Ahli K3 Umum lolos schema/check/build, tetapi tidak memeriksa hasil HTML khusus halaman tersebut untuk:
+- seluruh ID block yang diharapkan;
+- tepat satu H2 per section;
+- tidak ada section bersarang;
+- class variant yang sesuai frontmatter.
+
+**Tindak lanjut:** perluas rendered HTML test agar memeriksa kedua halaman training yang sudah tersedia, dengan daftar ID dan variant masing-masing.
+
+#### R-05 — Tracker menyebut 12 block, file aktual berisi 11
+**Prioritas: sedang**
+
+Entri Prioritas B pada `docs/FRONTEND-REDESIGN-TRACKER.md` menyebut master Ahli K3 Umum memiliki 12 block section. Pemeriksaan langsung `src/content/trainings/calon-ahli-k3-umum.md` menemukan 11 block:
+1. pengantar;
+2. ringkasan;
+3. deskripsi;
+4. tujuan;
+5. sasaran;
+6. materi;
+7. persyaratan;
+8. dasar hukum;
+9. FAQ;
+10. jadwal;
+11. CTA.
+
+**Tindak lanjut:** koreksi angka pada tracker menjadi 11. Jangan menambah block hanya untuk memenuhi angka; satu block deskripsi saat ini sudah menjadi satu section tersendiri.
+
+#### R-06 — Aturan block pertama belum dipenuhi master saat ini
+**Prioritas: sedang**
+
+`AGENTS.md` menyatakan block pertama training harus menjelaskan apa programnya dan dimulai dengan judul record. Pada master Ahli K3 Umum, block pertama adalah notice peringatan dengan `noticeTitle` “Pelatihan, sertifikat, dan penunjukan merupakan proses yang berbeda”, bukan judul/nama program atau definisi singkat program.
+
+**Tindak lanjut:** sesuaikan instruksi atau urutan/isi block pertama agar tidak bertentangan dengan kontrak intro yang sudah digunakan renderer. Jangan mengorbankan fungsi notice hukum; definisi singkat program dapat ditempatkan di pengantar yang benar dan notice tetap dipertahankan secara tepat.
+
+#### R-07 — Standar ringkas dan sample perlu diselaraskan secara eksplisit
+**Prioritas: sedang**
+
+Bagian 16 `docs/CONTENT-MODEL.md` menetapkan ringkasan 4–5 poin, sementara sample yang dinyatakan sebagai benchmark memiliki 3 poin ringkasan. Ini tidak harus menjadi blocker konten, tetapi standar perlu menjelaskan bahwa sample adalah benchmark kepadatan/ukuran, sedangkan rentang item adalah pedoman fleksibel—atau sesuaikan rentangnya agar tidak memberi instruksi yang saling bertentangan.
+
+#### R-08 — CI masih memakai npm install, bukan npm ci
+**Prioritas: rendah**
+
+Workflow `.github/workflows/ci.yml` menjalankan `npm install`, meskipun `package-lock.json` sudah tersedia. CI commit terbaru lulus, tetapi `npm ci` lebih tepat untuk memastikan instalasi bersih dan reproducible berdasarkan lockfile.
+
+**Tindak lanjut:** pertimbangkan mengganti langkah CI menjadi `npm ci` setelah memastikan lockfile dan dependency overrides konsisten.
+
+#### R-09 — Visualisasi modern baru menjadi keputusan dokumentasi
+**Prioritas: catatan status, bukan bug**
+
+Dokumen arah desain kini mengutamakan visual hierarchy, cards, grid, ilustrasi/diagram, visual data yang faktual, dan interaksi yang membantu. Implementasi yang diperiksa masih terutama berupa token CSS dasar dan renderer section sederhana. Belum ada bukti visual QA nyata pada viewport mobile/tablet/desktop atau implementasi visualisasi yang lebih kaya.
+
+**Tindak lanjut:** pertahankan Prioritas C terbuka. Setelah fondasi konten ringkas selesai, lakukan desain dan implementasi visual per halaman/komponen, lalu verifikasi di browser pada viewport nyata. Jangan menyatakan arah visual baru sudah terealisasi hanya karena dokumentasinya sudah diperbarui.
+
+### Status CI yang diperiksa
+
+| Commit | Workflow run | Status |
+|---|---:|---|
+| `bb437b7` | `48727476794` | success |
+| `5457dfc` | `48728097730` | success |
+| `f523193` | `48729674280` | success |
+| `581fccc` | `48730493473` | success |
+
+Semua run di atas menyelesaikan job `build` dengan conclusion `success`. Workflow menjalankan unit tests, Astro/TypeScript check, production build, rendered HTML test, dan smoke test dev server. Namun rendered HTML test saat ini hanya menguji halaman Calon Ahli K3 Listrik; karena itu keberhasilan CI belum menutup temuan R-04.
+
+### Kesimpulan review
+
+- Tidak ditemukan kegagalan CI pada commit yang diperiksa.
+- Fondasi kontrak renderer dan perubahan design token sebelumnya tetap konsisten dengan arah proyek.
+- Penambahan `AGENTS.md` membantu menjaga proses, tetapi harus diselaraskan dengan schema aktual.
+- Master Calon Ahli K3 Umum belum boleh ditandai final karena masih terlalu panjang dan belum tercakup oleh rendered HTML test.
+- Prioritas tindak lanjut: **R-01, R-02, R-03, R-04**, kemudian koreksi dokumentasi R-05 sampai R-07.
+- Review ini tidak mengubah kode aplikasi atau menutup checklist tahap pada tracker utama.
+
+
+## Tindak lanjut review — revisi master Calon Ahli K3 Umum (2026-12-11)
+
+**Commit konten:** `902a5c29cc5a367b730aa07a57d740c796ca6b5e`
+
+Temuan R-03 ditindaklanjuti dengan penyuntingan `src/content/trainings/calon-ahli-k3-umum.md`:
+- Copy dipadatkan dan pengulangan pada deskripsi dihapus.
+- Tujuan Program dan Tujuan Pembelajaran kini menjadi dua section berbeda; masing-masing berisi empat butir.
+- Materi diringkas menjadi tujuh kelompok.
+- FAQ diringkas menjadi empat pertanyaan.
+- Persyaratan dibuat ringkas dan tetap membedakan kelayakan pembinaan dari persyaratan penunjukan formal.
+- Intro kini dimulai dengan nama program, sambil mempertahankan catatan bahwa pelatihan tidak otomatis memberikan penunjukan.
+- Jumlah block menjadi 12 karena ada pemisahan tujuan program dan hasil pembelajaran; seluruh block memiliki ID, variant, dan heading sesuai kontrak.
+
+Pedoman Bagian 16 `docs/CONTENT-MODEL.md` juga diperjelas: ringkasan 3–5 fakta, tujuan program 3–5 butir, dan tujuan pembelajaran 3–5 hasil belajar. Tracker serta audit sumber diperbarui agar tidak lagi menyamakan kedua jenis tujuan.
+
+**Verifikasi CI:** workflow run `48731594776` pada commit konten `902a5c2` selesai dengan conclusion `success`. Langkah unit tests, Astro/TypeScript check + build, rendered HTML tests, dan smoke test development server semuanya sukses. Catatan penting: rendered HTML test yang saat ini berjalan hanya membaca halaman Calon Ahli K3 Listrik; kelulusan langkah tersebut belum membuktikan struktur HTML Calon Ahli K3 Umum.
+
+**Status temuan:** R-03 dan R-06 telah ditangani pada level konten dan build. R-05 dikoreksi: jumlah 12 kini benar setelah tujuan program dan tujuan pembelajaran dipisahkan. R-04 tetap terbuka sampai `tests/training-rendered-html.test.mjs` memeriksa halaman Calon Ahli K3 Umum beserta 12 ID, satu H2 per section, tidak ada section bersarang, dan variant yang benar.
+
+
+## Tindak lanjut R-04 — rendered HTML dua master (2026-12-11)
+
+**Commit test:** `4a9213ff0f1bbae334bac1d1132a8060635e63eb`
+
+File `tests/training-rendered-html.test.mjs` kini memeriksa dua halaman hasil build:
+- Calon Ahli K3 Listrik: 11 ID section.
+- Calon Ahli K3 Umum: 12 ID section, termasuk section terpisah `tujuan-program` dan `tujuan-pembelajaran`.
+
+Untuk setiap ID yang diharapkan, test memeriksa section muncul tepat satu kali, memiliki tepat satu H2 yang tidak kosong, tidak mengandung section bersarang, dan class hasil render sesuai variant frontmatter. Test tetap dijalankan melalui script `npm run test:render` setelah production build.
+
+**Riwayat CI dan koreksi:** commit awal perluasan test `98bb532` gagal pada langkah rendered HTML test karena escaping regex heading di source test tidak valid. Log run `48731916303` menunjukkan unit tests dan build lulus; kegagalan hanya pada parsing file test sebelum assertion dijalankan. Regex diperbaiki pada commit `4a9213f`. Workflow run `48731928144` untuk commit perbaikan tersebut berakhir `success`; unit tests, check/build, rendered HTML tests untuk kedua halaman, dan smoke test semuanya lulus.
+
+**Status R-04:** ditangani dan terverifikasi. Cakupan rendered HTML test kini mencakup 23 ID section dari dua master (11 Listrik dan 12 Umum), dengan pemeriksaan tepat satu H2 non-kosong, tidak ada section bersarang, serta class variant sesuai data frontmatter.
+
+
+## Pemeriksaan master ketiga — Operator Boiler Kelas I (2026-12-11)
+
+**Commit konten:** `66f18326803dd11f89a68273bc7afa416160fb94`  
+**Commit rendered HTML test:** `de4a3c94b5ca5e13def962bb7bcea9d49200450e`
+
+Riset sumber dan regulasi dicatat pada `docs/APPROVED-TRAINING-SOURCE-MAPPING.md`. Master `src/content/trainings/operator-boiler-kelas-i.md` disusun dengan mengacu pada Permenaker 4/2025 dan Lampiran II (60 JP untuk pembinaan kelas I). Konten memisahkan tujuan program dan tujuan pembelajaran, membatasi materi menjadi tujuh kelompok, membedakan persyaratan formal operator dari administrasi kelas, serta tidak mengadopsi harga/jadwal/metode/lokasi penyelenggara sumber.
+
+**Verifikasi CI:**
+- Run `48732279785` pada commit `66f1832`: success untuk unit tests, check/build, rendered HTML tests, dan smoke test.
+- Run `48732354763` pada commit `de4a3c9`: success setelah rendered HTML test diperluas agar mencakup halaman Operator Boiler Kelas I.
+
+Rendered HTML test kini memeriksa tiga master (Listrik 11 section, Umum 12 section, Boiler Kelas I 12 section), total 35 ID section. Setiap ID diuji muncul tepat sekali, satu H2 non-kosong, tidak ada section bersarang, dan class variant sesuai frontmatter.
+
+**Catatan batas verifikasi:** kelulusan build/test tidak mengonfirmasi jadwal, biaya, metode, lokasi, instruktur, persyaratan administrasi kelas, status SKKNI terbaru, atau kesiapan operasional Adyuta. Semua itu tetap memerlukan verifikasi internal sebelum dipublikasikan sebagai fakta.
+
+
+## Pemeriksaan master keempat — Operator Boiler Kelas II (2026-12-11)
+
+**Commit konten:** `45f22a531f2431dcc6e586a78f4e493f8a9bb721`  
+**Commit rendered HTML test:** `c5c21458a4cb3bb075f80555fa4e533b6e69cfa7`
+
+Riset kandidat dan regulasi dicatat pada `docs/APPROVED-TRAINING-SOURCE-MAPPING.md`. Master `src/content/trainings/operator-boiler-kelas-ii.md` disusun dengan Permenaker 4/2025 sebagai rujukan utama. Lampiran II menetapkan materi pembinaan kelas II sebesar 40 JP. Konten memisahkan tujuan program dan tujuan pembelajaran, meringkas materi menjadi tujuh kelompok, membedakan kualifikasi formal operator dari administrasi kelas, dan tidak mengadopsi harga/jadwal/metode/lokasi penyelenggara sumber.
+
+**Verifikasi CI:**
+- Run `48732523832` pada commit `45f22a5`: success untuk unit tests, check/build, rendered HTML tests, dan smoke test.
+- Run `48732538117` pada commit `c5c2145`: success setelah rendered HTML test diperluas untuk halaman Operator Boiler Kelas II.
+
+Rendered HTML test kini memeriksa empat master: Listrik (11 section), Umum (12), Boiler Kelas I (12), dan Boiler Kelas II (12), total **47 ID section**. Setiap ID diuji muncul tepat sekali, satu H2 non-kosong, tanpa section bersarang, dan class variant sesuai frontmatter.
+
+**Batas verifikasi:** CI tidak mengonfirmasi jadwal, biaya, metode, lokasi, instruktur, persyaratan administrasi kelas, status SKKNI terbaru, atau kesiapan operasional Adyuta. Seluruhnya tetap perlu verifikasi internal sebelum dipublikasikan.
+
+
+## Pemeriksaan master kelima — Operator Penggerak Mula I (2026-12-11)
+
+**Commit konten:** `6cb02565be6d5a7bb620ab67eb25ccc91118019a`  
+**Commit rendered HTML test:** `7142336cf0edadc5012a8c26d31c09974c44f863`
+
+Riset regulasi dicatat di `docs/APPROVED-TRAINING-SOURCE-MAPPING.md`. Tidak ditemukan kandidat Pusattraining langsung; konten dibangun dari Permenaker 38/2016 dan pembanding outline penyedia eksternal. Master tidak membatasi cakupan pada genset, menyebut motor bakar dan turbin, membedakan kincir angin yang memiliki ketentuan tersendiri, dan menjelaskan ambang kewenangan kelas I >214,47 HP beserta kebutuhan operator kelas II menurut Tabel E. Tidak dicantumkan durasi pelatihan yang tidak ditetapkan regulasi.
+
+**Verifikasi CI:**
+- Run `48732760801` pada commit `6cb0256`: success untuk unit tests, check/build, rendered HTML tests, dan smoke test.
+- Run `48732777767` pada commit `7142336`: success setelah rendered HTML test diperluas untuk halaman Operator Penggerak Mula I.
+
+Rendered HTML test kini memeriksa lima master: Listrik (11 section), Umum (12), Boiler Kelas I (12), Boiler Kelas II (12), dan Penggerak Mula I (12), total **59 ID section**. Setiap ID diuji muncul tepat sekali, satu H2 non-kosong, tanpa section bersarang, dan class variant sesuai frontmatter.
+
+**Batas verifikasi:** CI tidak mengonfirmasi jadwal, biaya, metode, durasi angkatan, lokasi, instruktur, persyaratan administrasi kelas, atau kesiapan operasional Adyuta. Status regulasi perlu diperiksa kembali saat konten dipublikasikan.
+
+
+## Pemeriksaan master keenam — Operator Penggerak Mula II (2026-12-11)
+
+**Commit konten:** `a65448950c3cb9c14cc0cd4ce26465cc464ccad0`  
+**Commit rendered HTML test:** `137ecada3e34ad46a62b8bb5e47b8fb1b4c4c3c0`
+
+Riset regulasi dicatat di `docs/APPROVED-TRAINING-SOURCE-MAPPING.md`. Master dibangun dengan Permenaker 38/2016 sebagai rujukan utama. Konten menjelaskan kewenangan kelas II sampai dengan 214,47 HP, persyaratan formal kelas II, kewajiban keselamatan, dan ketentuan peningkatan kelas II ke kelas I (pengalaman dua tahun terus-menerus serta lulus uji). Tidak dicantumkan durasi resmi yang tidak ditetapkan regulasi.
+
+**Verifikasi CI:**
+- Run `48732960965` pada commit `a654489`: success untuk unit tests, check/build, rendered HTML tests, dan smoke test.
+- Run `48732975916` pada commit `137ecad`: success setelah rendered HTML test diperluas untuk halaman Operator Penggerak Mula II.
+
+Rendered HTML test kini memeriksa enam master: Listrik (11 section), Umum (12), Boiler Kelas I (12), Boiler Kelas II (12), Penggerak Mula I (12), dan Penggerak Mula II (12), total **71 ID section**. Setiap ID diuji muncul tepat sekali, satu H2 non-kosong, tanpa section bersarang, dan class variant sesuai frontmatter.
+
+**Batas verifikasi:** CI tidak mengonfirmasi jadwal, biaya, metode, durasi angkatan, lokasi, instruktur, persyaratan administrasi kelas, atau kesiapan operasional Adyuta. Status regulasi perlu diperiksa kembali saat konten dipublikasikan.
+
+
+## Pemeriksaan master ketujuh — Operator PTP I (2026-12-11)
+
+**Commit konten awal:** `829485a290be8cdc83295a66441ece6368c62497`  
+**Commit koreksi copy:** `c70557ca0529f65760b8921bf0af4ab963a03a94`  
+**Commit rendered HTML test:** `89f800975c903194d31e51a0d912e270a463b3f3`
+
+Kandidat Pusattraining `operator-mesin-produksi-perkakas-kelas-1.md` diperiksa. Nomenklatur “Kelas 1 (Otomatis)” pada sumber tidak dianggap sebagai istilah hukum. Master Adyuta memetakan program Operator PTP I pada Operator Mesin Perkakas dan Produksi Kelas I; Pasal 125 Permenaker 38/2016 menetapkan kewenangan kelas I untuk mesin CNC. FAQ diperjelas agar tidak menyamakan semua mesin otomatis dengan CNC. Persyaratan formal dan administrasi kelas dibedakan; harga, metode, durasi, jadwal, dan lokasi sumber tidak diadopsi.
+
+**Verifikasi CI:**
+- Run `48733324572` pada commit test `89f8009`: success.
+- Run `48733384976` pada commit konten akhir `c70557c`: success untuk unit tests, check/build, rendered HTML tests, dan smoke test.
+
+Rendered HTML test kini memeriksa tujuh master: Listrik (11 section), Umum (12), Boiler Kelas I (12), Boiler Kelas II (12), Penggerak Mula I (12), Penggerak Mula II (12), dan PTP I (12), total **83 ID section**. Setiap ID diuji muncul tepat sekali, satu H2 non-kosong, tanpa section bersarang, dan class variant sesuai frontmatter.
+
+**Batas verifikasi:** CI tidak mengonfirmasi jadwal, biaya, metode, durasi angkatan, lokasi, instruktur, persyaratan administrasi kelas, atau kesiapan operasional Adyuta. Status regulasi perlu diperiksa kembali saat konten dipublikasikan.
+
+
+## Pemeriksaan master kedelapan — Operator PTP II (2026-12-11)
+
+**Commit konten awal:** `c08a852afc51c46be1077992963eeff8595ba443`  
+**Commit koreksi FAQ:** `cfae145dfa53d2313f7a9e3faba45eb049be730a`  
+**Commit rendered HTML test:** `52af09d5e212de8599c2f2c30d23cc3ff868a8a9`
+
+Kandidat Pusattraining `operator-mesin-produksi-perkakas-kelas-2.md` diperiksa. Label “Kelas 2 (Manual)” tidak dianggap sebagai istilah hukum. Master Adyuta memetakan Operator PTP II pada Operator Mesin Perkakas dan Produksi Kelas II; Pasal 125 Permenaker 38/2016 menetapkan kewenangan kelas II pada mesin konvensional. Persyaratan formal dibedakan dari administrasi kelas, dan ketentuan peningkatan ke kelas I (pengalaman dua tahun terus-menerus serta lulus uji) dicantumkan. Durasi empat hari dan detail penyelenggara tidak diadopsi.
+
+**Verifikasi CI:**
+- Run `48733572212` pada commit konten `cfae145`: success.
+- Run `48733587613` pada commit rendered HTML test `52af09d`: success untuk unit tests, check/build, rendered HTML tests, dan smoke test.
+
+Rendered HTML test kini memeriksa delapan master: Listrik (11 section), Umum (12), Boiler Kelas I (12), Boiler Kelas II (12), Penggerak Mula I (12), Penggerak Mula II (12), PTP I (12), dan PTP II (12), total **95 ID section**. Setiap ID diuji muncul tepat sekali, satu H2 non-kosong, tanpa section bersarang, dan class variant sesuai frontmatter.
+
+**Batas verifikasi:** CI tidak mengonfirmasi jadwal, biaya, metode, durasi angkatan, lokasi, instruktur, persyaratan administrasi kelas, atau kesiapan operasional Adyuta. Status regulasi perlu diperiksa kembali saat konten dipublikasikan.

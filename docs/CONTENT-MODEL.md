@@ -228,9 +228,10 @@ File `docs/SAMPLE-CONTENT-TRAINING-AHLI-K3-UMUM.md` menjadi acuan utama untuk pa
 
 Standar ringkas:
 - Pengantar: satu paragraf pendek dan satu catatan penting bila diperlukan.
-- Ringkasan: 4–5 poin inti.
+- Ringkasan: 3–5 fakta inti; jumlah menyesuaikan informasi yang benar-benar tersedia.
 - Deskripsi: satu paragraf sekitar 50–80 kata.
-- Tujuan: 3–5 butir.
+- Tujuan program: 3–5 butir yang menjelaskan manfaat/arah program bagi organisasi atau lingkungan kerja.
+- Tujuan pembelajaran: 3–5 hasil belajar yang diharapkan dapat dijelaskan atau dilakukan peserta; pisahkan dari tujuan program.
 - Sasaran peserta: 3–4 butir.
 - Materi: 5–8 kelompok topik.
 - Persyaratan: singkat dan hanya memuat hal yang terverifikasi.

@@ -484,12 +484,12 @@ Audit implementasi awal dilakukan pada `global.css`, `SiteLayout.astro`, `SiteHe
 - Audit sumber dan regulasi dicatat di `docs/APPROVED-TRAINING-SOURCE-MAPPING.md`.
 - Master Adyuta dibuat: `src/content/trainings/calon-ahli-k3-umum.md`.
 - Identitas target memakai ID internal `2`, ULID baru, dan slug whitelist `calon-ahli-k3-umum`; ID/ULID dan slug dari contoh sumber tidak diwarisi.
-- Master berisi 12 block section: pengantar, ringkasan, deskripsi, tujuan pembelajaran, sasaran peserta, materi, persyaratan, dasar hukum, FAQ, jadwal, dan CTA. Setiap block memiliki ID string eksplisit, variant yang sesuai schema, serta tepat satu H2.
+- Master awal berisi 11 block; revisi ringkas menambahkan pemisahan Tujuan Program dan Tujuan Pembelajaran sehingga kini berisi 12 block: pengantar, ringkasan, deskripsi, tujuan program, tujuan pembelajaran, sasaran peserta, materi, persyaratan, dasar hukum, FAQ, jadwal, dan CTA. Setiap block memiliki ID string eksplisit, variant sesuai schema, serta tepat satu H2.
 - Klaim harga, kontak sumber, PJK3, instruktur, metode blended, batch, dan durasi komersial tidak disalin.
 - Acuan 120 JP dari KEP.239/MEN/2003 hanya disebut sebagai acuan regulasi, bukan durasi angkatan Adyuta. Status penunjukan Ahli K3 dibedakan dari keikutsertaan pelatihan.
 - Rujukan P2K3 diperbarui ke Permenaker 13 Tahun 2025, yang mencabut PER.04/MEN/1987.
 
-**Status:** konten awal dibuat dan menunggu CI/schema/build serta pemeriksaan hasil HTML. Informasi operasional Adyuta yang belum terkonfirmasi tetap dinyatakan perlu dikonfirmasi. Jumlah master tersedia menjadi 2 dari 22; 20 tersisa.
+**Status:** revisi konten ringkas selesai pada commit `902a5c2`; CI run `48731594776` lulus untuk unit tests, Astro/TypeScript check, build, rendered HTML test, dan smoke test. Namun rendered HTML test yang ada masih hanya memeriksa halaman Calon Ahli K3 Listrik, sehingga verifikasi struktur HTML master ini tetap terbuka (R-04). Informasi operasional Adyuta yang belum terkonfirmasi tetap dinyatakan perlu dikonfirmasi. Jumlah master tersedia 2 dari 22; 20 tersisa.
 
 
 ### Keputusan tambahan — konten ringkas, visualisasi modern (2026-12-11)
@@ -503,4 +503,91 @@ Penegasan arah produk: **Adyuta Academy mengutamakan visualisasi informasi moder
 - Setiap visual harus memperjelas informasi atau membantu navigasi/keputusan; hindari dekorasi kosong, data rekaan, dan aset yang menyesatkan.
 - Visual QA nyata pada mobile, tablet, dan desktop, termasuk aksesibilitas, reduced-motion, dan performa, menjadi bagian wajib Prioritas C dan QA rilis.
 
-Catatan progres: keputusan ini telah dimasukkan ke model konten dan dokumen arah desain. Master Calon Ahli K3 Umum yang saat ini dibuat perlu disunting agar panjang dan kepadatannya mengikuti sample ringkas sebelum dinyatakan selesai. Master berikutnya mengikuti standar yang sama sejak awal.
+Catatan progres: keputusan ini telah dimasukkan ke model konten dan dokumen arah desain. Master Calon Ahli K3 Umum telah disunting agar mengikuti sample ringkas, termasuk pemisahan Tujuan Program dan Tujuan Pembelajaran. Status final tetap menunggu pemeriksaan CI dan rendered HTML. Master berikutnya mengikuti standar yang sama sejak awal.
+
+
+### QA rendered HTML master kedua — cakupan test diperluas (2026-12-11)
+
+- [x] Perluas `tests/training-rendered-html.test.mjs` agar memeriksa halaman Calon Ahli K3 Listrik (11 section) dan Calon Ahli K3 Umum (12 section).
+- [x] Untuk setiap ID yang ditentukan, periksa kemunculan tepat satu kali, tepat satu H2 tidak kosong, tidak ada section bersarang, serta class variant sesuai frontmatter.
+- [x] Workflow CI commit perbaikan test `4a9213f`, run `48731928144`, sukses: unit tests, Astro/TypeScript check + production build, rendered HTML tests kedua halaman, dan smoke test.
+
+**Catatan:** R-04 telah ditangani dan CI terverifikasi pada run `48731928144`. Master Calon Ahli K3 Umum kini lolos validasi struktur rendered HTML (12 ID, satu H2 per section, tanpa nested section, variant sesuai frontmatter). Status final konten masih bergantung pada kelengkapan riset dan QA konten/visual berikutnya.
+
+
+### Prioritas B — master ketiga: Operator Boiler Kelas I (2026-12-11)
+
+- Audit kandidat `betracom/pusattraining/src/content/trainings/operator-boiler-tingkat-1.md` selesai; kandidat digunakan untuk peta topik, bukan untuk mewariskan harga, jadwal, metode, lokasi, kontak, atau klaim penyelenggara.
+- Riset regulasi resmi dicatat di `docs/APPROVED-TRAINING-SOURCE-MAPPING.md`. Rujukan utama adalah Permenaker Nomor 4 Tahun 2025 tentang Operator Pesawat Uap, yang berlaku dan mencabut PER.01/MEN/1988.
+- Lampiran II Permenaker 4/2025 menetapkan materi pembinaan kelas I sebanyak 60 JP. Angka ini adalah acuan regulasi, bukan janji durasi angkatan Adyuta.
+- Materi ringkas mengikuti Lampiran II dan dipadatkan menjadi tujuh kelompok topik.
+- Persyaratan formal operator kelas I dibedakan dari administrasi untuk mengikuti kelas pelatihan. Sertifikat kompetensi dan Lisensi K3 dijelaskan sebagai bukti yang berbeda.
+- Master dibuat pada `src/content/trainings/operator-boiler-kelas-i.md` dengan ID internal 3, slug whitelist, 12 block ber-ID eksplisit, variant tervalidasi, serta section tujuan program dan tujuan pembelajaran terpisah.
+- Jadwal, metode, lokasi, biaya, dan dokumen pendaftaran kelas Adyuta tidak diisi tanpa konfirmasi internal.
+
+**Status:** master dibuat pada commit `66f1832`; CI run `48732279785` sukses (unit tests, check/build, rendered HTML test, dan smoke test). Setelah itu rendered HTML test diperluas untuk master ketiga pada commit `de4a3c9`; run `48732354763` juga sukses. Master ini telah lolos validasi schema/build dan pemeriksaan HTML hasil build.
+
+
+### Prioritas B — master keempat: Operator Boiler Kelas II (2026-12-11)
+
+- Audit kandidat `betracom/pusattraining/src/content/trainings/operator-boiler-tingkat-2.md` selesai; kandidat dipakai untuk peta topik, bukan sumber harga, jadwal, metode, lokasi, kontak, atau klaim penyelenggara Adyuta.
+- Riset regulasi dicatat di `docs/APPROVED-TRAINING-SOURCE-MAPPING.md`; rujukan utama Permenaker Nomor 4 Tahun 2025 tentang Operator Pesawat Uap.
+- Lampiran II menetapkan materi pembinaan kelas II sebanyak 40 JP. Angka ini dicatat sebagai acuan regulasi, bukan durasi angkatan Adyuta.
+- Persyaratan formal operator kelas II dibedakan dari administrasi kelas pelatihan.
+- Master dibuat di `src/content/trainings/operator-boiler-kelas-ii.md` dengan ID internal 4, slug whitelist, 12 block ber-ID eksplisit, variant tervalidasi, serta section tujuan program dan tujuan pembelajaran terpisah.
+- Jadwal, metode, lokasi, biaya, dan dokumen pendaftaran kelas Adyuta tidak diisi tanpa konfirmasi internal.
+- Rendered HTML test diperluas agar memeriksa halaman kelas II beserta 12 ID, satu H2 per section, tidak ada section bersarang, dan class variant.
+
+**Status:** master dibuat pada commit `45f22a5`; CI run `48732523832` sukses untuk unit tests, check/build, rendered HTML test, dan smoke test. Setelah test diperluas ke master keempat, run `48732538117` juga sukses. Halaman Operator Boiler Kelas II lolos pemeriksaan rendered HTML 12 ID, satu H2 per section, tanpa nested section, dan variant sesuai frontmatter.
+
+
+### Prioritas B — master kelima: Operator Penggerak Mula I (2026-12-11)
+
+- Tidak ditemukan kandidat Pusattraining langsung pada audit awal. Riset dibangun dari Permenaker Nomor 38 Tahun 2016, status parsialnya pada JDIH BPK, serta outline topik penyedia eksternal sebagai pembanding saja.
+- Cakupan hukum mencakup motor bakar dan turbin (uap, air, gas); kincir angin mempunyai ketentuan tersendiri dan tidak masuk klasifikasi kelas I/II.
+- Kewenangan operator kelas I adalah penggerak mula di atas 214,47 HP serta mengawasi/membimbing operator kelas II. Tabel E mencantumkan kombinasi satu operator kelas II dan satu kelas I untuk kapasitas di atas ambang tersebut.
+- Persyaratan formal kelas I: SLTA/sederajat dan/atau pengalaman minimal lima tahun membantu pengoperasian, sehat, usia minimal 23 tahun, dan Lisensi K3.
+- Master dibuat di `src/content/trainings/operator-penggerak-mula-i.md` dengan ID internal 5, slug whitelist, 12 block ber-ID eksplisit, dan tujuan program/pembelajaran terpisah.
+- Tidak dicantumkan durasi pembinaan karena tidak ditemukan durasi resmi dalam Permenaker 38/2016. Jadwal, metode, lokasi, biaya, dan persyaratan pendaftaran Adyuta perlu konfirmasi internal.
+- Rendered HTML test diperluas untuk menguji 12 section halaman ini.
+
+**Status:** master dibuat pada commit `6cb0256`; CI run `48732760801` sukses untuk unit tests, check/build, rendered HTML test, dan smoke test. Rendered HTML test diperluas pada commit `7142336`; run `48732777767` juga sukses. Halaman Operator Penggerak Mula I lolos pemeriksaan HTML untuk 12 ID, satu H2 per section, tanpa nested section, dan variant sesuai frontmatter.
+
+
+### Prioritas B — master keenam: Operator Penggerak Mula II (2026-12-11)
+
+- Audit regulasi mengacu pada Permenaker 38/2016; status JDIH BPK mencatat pencabutan sebagian oleh Permenaker 11/2026 pada pasal-pasal tertentu, sedangkan ketentuan operator Pasal 113–127 tidak termasuk daftar pasal yang dicabut sebagian.
+- Kewenangan kelas II adalah mengoperasikan penggerak mula sampai dengan 214,47 HP. Tabel E menetapkan satu operator kelas II untuk kapasitas sampai ambang tersebut; di atas ambang diperlukan kombinasi kelas II dan kelas I.
+- Persyaratan formal kelas II: SLTP/sederajat dan/atau pengalaman minimal tiga tahun membantu pengoperasian, sehat, usia minimal 21 tahun, dan Lisensi K3.
+- Master dibuat di `src/content/trainings/operator-penggerak-mula-ii.md` dengan ID internal 6, slug whitelist, 12 block ber-ID eksplisit, dan tujuan program/pembelajaran terpisah.
+- Kenaikan kelas II menjadi kelas I tidak otomatis; ketentuan mengharuskan pengalaman dua tahun terus-menerus dan lulus uji.
+- Tidak dicantumkan durasi resmi karena tidak ditemukan penetapan JP dalam Permenaker 38/2016. Jadwal, metode, lokasi, biaya, dan administrasi kelas Adyuta tetap perlu konfirmasi.
+- Rendered HTML test diperluas untuk memeriksa 12 section master kelas II.
+
+**Status:** master dibuat pada commit `a654489`; CI run `48732960965` sukses untuk unit tests, check/build, rendered HTML test, dan smoke test. Rendered HTML test diperluas pada commit `137ecad`; run `48732975916` juga sukses. Halaman Operator Penggerak Mula II lolos pemeriksaan HTML 12 ID, satu H2 per section, tanpa nested section, dan variant sesuai frontmatter.
+
+
+### Prioritas B — master ketujuh: Operator PTP I (2026-12-11)
+
+- Kandidat sumber Pusattraining `operator-mesin-produksi-perkakas-kelas-1.md` telah diperiksa. Kandidat menggunakan istilah “Kelas 1 (Otomatis)”; istilah itu nomenklatur penyelenggara, bukan kategori hukum tersendiri.
+- Pemetaan regulasi paling kuat adalah Operator Mesin Perkakas dan Produksi Kelas I dalam Permenaker 38/2016. Pasal 125 menetapkan kewenangan kelas I pada mesin berbasis CNC; jangan menganggap semua mesin otomatis otomatis memenuhi definisi CNC.
+- Materi diringkas menjadi enam kelompok berdasarkan K3 mesin, sistem kendali, perlengkapan pengaman, pemeriksaan, troubleshooting, dan pengamanan pemeliharaan.
+- Persyaratan formal kelas I: SLTA/sederajat dan/atau pengalaman minimal lima tahun membantu pengoperasian, sehat, usia minimal 23 tahun, dan Lisensi K3.
+- Master dibuat di `src/content/trainings/operator-ptp-i.md` dengan ID internal 7, slug whitelist, 12 block ber-ID eksplisit, tujuan program/pembelajaran terpisah, serta lima FAQ ringkas.
+- Tidak dicantumkan durasi resmi karena Permenaker 38/2016 tidak menetapkan JP pembinaan program ini. Jadwal, metode, lokasi, biaya, instruktur, dan administrasi Adyuta perlu konfirmasi.
+- Rendered HTML test diperluas untuk memeriksa 12 section halaman ini.
+
+**Status:** master dibuat pada commit `829485a`, copy FAQ diperjelas pada `c70557c`, dan rendered HTML test diperluas pada `89f8009`. CI run `48733324572` pada commit test dan run `48733384976` pada commit konten akhir sama-sama sukses. Halaman Operator PTP I lolos pemeriksaan HTML 12 ID, satu H2 per section, tanpa nested section, dan variant sesuai frontmatter.
+
+
+### Prioritas B — master kedelapan: Operator PTP II (2026-12-11)
+
+- Kandidat Pusattraining `operator-mesin-produksi-perkakas-kelas-2.md` telah diperiksa. Label “Kelas 2 (Manual)” merupakan nomenklatur penyelenggara; padanan hukum yang paling konsisten adalah Operator Mesin Perkakas dan Produksi Kelas II.
+- Pasal 125 Permenaker 38/2016 menetapkan kewenangan kelas II untuk mesin perkakas dan produksi konvensional. Jangan menganggap setiap mesin manual otomatis memenuhi klasifikasi ini tanpa memeriksa jenis mesin/tugas.
+- Persyaratan formal kelas II: SLTP/sederajat dan/atau pengalaman minimal tiga tahun membantu pengoperasian, sehat, usia minimal 21 tahun, dan Lisensi K3.
+- Master dibuat di `src/content/trainings/operator-ptp-ii.md` dengan ID internal 8, slug whitelist, 12 block ber-ID eksplisit, tujuan program/pembelajaran terpisah, dan lima FAQ ringkas.
+- Kenaikan kelas II ke kelas I memerlukan pengalaman dua tahun terus-menerus dan lulus uji. Tidak dicantumkan durasi resmi karena Permenaker 38/2016 tidak menetapkan JP pembinaan.
+- Jadwal, metode, lokasi, biaya, instruktur, dan persyaratan administrasi Adyuta perlu konfirmasi internal.
+- Rendered HTML test diperluas untuk memeriksa 12 section halaman ini.
+
+**Status:** master dibuat pada commit `c08a852`, FAQ diringkas pada `cfae145`, dan rendered HTML test diperluas pada `52af09d`. CI run `48733572212` pada commit konten dan run `48733587613` pada commit test sama-sama sukses. Halaman Operator PTP II lolos pemeriksaan HTML 12 ID, satu H2 per section, tanpa nested section, dan variant sesuai frontmatter.
