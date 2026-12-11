@@ -589,3 +589,82 @@ Tidak diadopsi: metode offline, batch 8–14 Desember 2026, Hotel Ibis Jakarta C
 - Jadwal, metode, lokasi, biaya, instruktur, dan batch Adyuta tetap tidak diisi tanpa konfirmasi internal.
 
 **Status:** riset regulasi dan audit kandidat selesai untuk penyusunan master ringkas.
+
+
+## Audit regulasi dan kandidat kesebelas: Petugas Damkar Kelas C
+
+**Tanggal riset:** 11 Desember 2026  
+**Program whitelist Adyuta:** Petugas Damkar Kelas C  
+**Slug:** `petugas-damkar-kelas-c`  
+**Kandidat Pusattraining:** `betracom/pusattraining/src/content/trainings/damkar-kelas-c.md`
+
+### Nomenklatur dan peran formal
+
+Kepmenaker KEP.186/MEN/1999 Pasal 5 membedakan Petugas Peran Kebakaran, Regu Penanggulangan Kebakaran, Koordinator Unit, dan Ahli K3 Spesialis Penanggulangan Kebakaran. Pasal 8 mengatur tugas serta persyaratan anggota Regu Penanggulangan Kebakaran. Pemetaan tingkat pada seri pembinaan menempatkan Kelas C sebagai Regu Penanggulangan Kebakaran dan Paket C sebagai kursus teknis Tingkat Dasar II. Istilah “Petugas Madya” yang dipakai kandidat adalah label penyedia; untuk akurasi regulasi, master menjelaskan padanan formal sebagai anggota Regu Penanggulangan Kebakaran.
+
+### Regulasi utama dan status
+
+JDIH Kemnaker mencatat Kepmenaker KEP.186/MEN/1999 tentang Unit Penanggulangan Kebakaran di Tempat Kerja berstatus **berlaku**:
+- JDIH Kemnaker — metadata dan status: https://jdih.kemnaker.go.id/peraturan/detail/3122/keputusan-menteri-tenaga-kerja-nomor-186-tahun-1999
+- Naskah resmi PDF: https://jdih.kemnaker.go.id/asset/data_puu/1999kmnaker186.pdf
+- UU Nomor 1 Tahun 1970 tentang Keselamatan Kerja: https://peraturan.bpk.go.id/Details/47618/uu-no-1-tahun-1970
+
+### Tugas Regu Penanggulangan Kebakaran (Pasal 8 ayat 1)
+
+Tugas yang disebut regulasi:
+- mengidentifikasi dan melaporkan faktor yang dapat menimbulkan bahaya kebakaran;
+- memelihara sarana proteksi kebakaran;
+- memberikan penyuluhan penanggulangan kebakaran tahap awal;
+- membantu menyusun rencana tanggap darurat;
+- memadamkan kebakaran;
+- mengarahkan evakuasi orang dan barang;
+- berkoordinasi dengan instansi terkait;
+- memberikan pertolongan pertama pada kecelakaan;
+- mengamankan seluruh lokasi tempat kerja; dan
+- mengoordinasikan seluruh Petugas Peran Kebakaran.
+
+### Persyaratan formal anggota Regu (Pasal 8 ayat 2)
+
+- sehat jasmani dan rohani;
+- usia minimal 25 tahun dan maksimal 45 tahun;
+- pendidikan minimal SLTA; dan
+- telah mengikuti kursus teknis penanggulangan kebakaran tingkat Dasar I (Paket D) dan tingkat Dasar II (Paket C).
+
+Ini adalah persyaratan formal untuk dapat ditunjuk sebagai anggota Regu Penanggulangan Kebakaran. Jangan mengubahnya menjadi syarat administratif pendaftaran kelas Adyuta tanpa konfirmasi internal.
+
+### Kurikulum Paket C (Lampiran II)
+
+Paket C adalah Tingkat Dasar II dengan jumlah **60 jam pelajaran @45 menit**:
+1. Peraturan perundang-undangan K3: kebijakan K3, UU 1/1970, sistem manajemen K3, dan norma K3 penanggulangan kebakaran.
+2. Teknik pencegahan kebakaran: teori api/anatomi kebakaran, penyimpanan dan penanganan bahan mudah terbakar/meledak, serta pengendalian proses kerja, peralatan, instalasi, energi/panas.
+3. Sistem instalasi deteksi, alarm, dan pemadam: deteksi/alarm, APAR, hidran, sprinkler, sistem pemadam kimia, dan fire safety equipment.
+4. Sarana evakuasi: jalan lintas, koridor, tangga, helipad, dan tempat berkumpul.
+5. Pemeliharaan, pemeriksaan, dan pengujian instalasi alarm, APAR, hidran, sprinkler, serta peralatan proteksi lain.
+6. Fire Emergency Response Plan: organisasi sistem tanggap darurat, prosedur darurat kebakaran, dan pertolongan penderita gawat darurat.
+7. Praktik pemadaman menggunakan APAR, hidran, dan penyelamatan.
+8. Evaluasi.
+
+Lampiran II menetapkan praktik pemadaman 16 JP dan evaluasi 4 JP; total seluruh Paket C 60 JP. Angka ini adalah acuan kurikulum regulasi, bukan janji durasi angkatan Adyuta.
+
+### Sertifikat dan penyelenggara
+
+Pasal 13 menyebut tenaga kerja yang telah mengikuti kursus teknis sesuai Pasal 12 berhak mendapat sertifikat yang ditandatangani Menteri atau pejabat yang ditunjuk. Pasal 14 menyebut kursus diselenggarakan oleh Perusahaan Jasa Pembinaan K3 yang telah ditunjuk. Master tidak menjanjikan sertifikat otomatis dari keikutsertaan pada program Adyuta; penyelenggaraan dan penerbitan sertifikat perlu mengikuti penunjukan serta ketentuan yang berlaku.
+
+### Audit kandidat Pusattraining
+
+Berkas `damkar-kelas-c.md` diperiksa penuh. Materi kandidat seperti regulasi K3, pencegahan kebakaran, deteksi/alarm, APAR/hidran/sprinkler, evakuasi, inspeksi/pengujian, Fire Emergency Response Plan, praktik, dan evaluasi dipakai sebagai petunjuk topik, lalu diverifikasi dan dipetakan ke Lampiran II Paket C. Label “Petugas Madya” tidak dijadikan nomenklatur formal utama.
+
+Tidak diadopsi: metode offline, batch 2–8 Desember 2026, Hotel Ibis Jakarta Cawang, biaya, kontak Tiara, kuota, fasilitas, dan fakta operasional penyedia. Klaim pendidikan SMA/SLTA dan persyaratan lain hanya dipakai sejauh cocok dengan Pasal 8; usia 25–45 dan kursus Dasar I serta Dasar II ditambahkan sesuai teks regulasi.
+
+### Keputusan konten master Adyuta
+
+- Pertahankan nama whitelist “Petugas Damkar Kelas C”; jelaskan padanan formalnya sebagai anggota Regu Penanggulangan Kebakaran dan Paket C/Tingkat Dasar II.
+- Buat 12 section dengan ID eksplisit dan component visual eksplisit.
+- Pisahkan Tujuan Program dan Tujuan Pembelajaran.
+- Ringkas kurikulum Lampiran II menjadi 7–8 kelompok materi.
+- Cantumkan 60 JP sebagai acuan kurikulum regulasi, bukan durasi kelas Adyuta.
+- Tampilkan persyaratan formal Pasal 8 lengkap, termasuk usia 25–45 tahun dan kursus Paket D serta C.
+- Bedakan hak sertifikat menurut regulasi dengan janji sertifikasi penyelenggara; perhatikan Pasal 14 tentang PJK3 yang ditunjuk.
+- Jadwal, metode, lokasi, biaya, instruktur, dan batch Adyuta tetap tidak diisi tanpa konfirmasi internal.
+
+**Status:** riset regulasi dan audit kandidat selesai untuk penyusunan master ringkas.
