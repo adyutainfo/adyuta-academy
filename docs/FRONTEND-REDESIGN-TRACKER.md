@@ -490,3 +490,17 @@ Audit implementasi awal dilakukan pada `global.css`, `SiteLayout.astro`, `SiteHe
 - Rujukan P2K3 diperbarui ke Permenaker 13 Tahun 2025, yang mencabut PER.04/MEN/1987.
 
 **Status:** konten awal dibuat dan menunggu CI/schema/build serta pemeriksaan hasil HTML. Informasi operasional Adyuta yang belum terkonfirmasi tetap dinyatakan perlu dikonfirmasi. Jumlah master tersedia menjadi 2 dari 22; 20 tersisa.
+
+
+### Keputusan tambahan — konten ringkas, visualisasi modern (2026-12-11)
+
+Penegasan arah produk: **Adyuta Academy mengutamakan visualisasi informasi modern dan fungsional, bukan halaman training yang panjang dan sarat teks.**
+
+- `docs/SAMPLE-CONTENT-TRAINING-AHLI-K3-UMUM.md` adalah benchmark panjang, kepadatan, dan gaya ringkas konten training.
+- Konten panjang dari repository referensi dipakai untuk riset fakta/topik saja, bukan ditiru panjang atau kedalaman narasinya.
+- Pertahankan isi training yang ringkas, tidak repetitif, dan faktual. Gunakan pedoman jumlah paragraf/butir pada Bagian 16 `docs/CONTENT-MODEL.md`.
+- Investasikan kualitas pengalaman pada visual hierarchy, cards, grid, tipografi, whitespace, ikon/ilustrasi/foto/diagram yang relevan, visualisasi data bila datanya nyata, serta interaksi yang membantu.
+- Setiap visual harus memperjelas informasi atau membantu navigasi/keputusan; hindari dekorasi kosong, data rekaan, dan aset yang menyesatkan.
+- Visual QA nyata pada mobile, tablet, dan desktop, termasuk aksesibilitas, reduced-motion, dan performa, menjadi bagian wajib Prioritas C dan QA rilis.
+
+Catatan progres: keputusan ini telah dimasukkan ke model konten dan dokumen arah desain. Master Calon Ahli K3 Umum yang saat ini dibuat perlu disunting agar panjang dan kepadatannya mengikuti sample ringkas sebelum dinyatakan selesai. Master berikutnya mengikuti standar yang sama sejak awal.
