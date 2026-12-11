@@ -370,3 +370,18 @@ Master memiliki `12` block, `12` pilihan component eksplisit, dan `12` ID unik; 
 **Verifikasi CI:** run `48759398232` sukses untuk unit tests, Astro/TypeScript check + production build, rendered HTML tests, dan smoke test development server. Rendered HTML test mencakup sepuluh master dengan total **119 ID section**. Untuk halaman Damkar Kelas B, seluruh 12 ID diuji muncul tepat sekali, memiliki satu H2 non-kosong, tanpa nested section, dan class section sesuai fixture.
 
 **Batas verifikasi:** CI tidak mengonfirmasi kesiapan angkatan, biaya, metode, lokasi, instruktur, dokumen administrasi kelas, maupun keputusan penunjukan Koordinator Unit. Featured image masih menggunakan aset fallback generik dan memerlukan visual QA/penggantian gambar relevan.
+
+
+## Pemeriksaan master kesebelas — Petugas Damkar Kelas C (2026-12-11)
+
+**Commit master:** `08c7cb85ae498fc2f012f2665dc0ac0fe72de99e`  
+**Commit rendered HTML test:** `cb7c6ac8f6b841c2d2e184fd81e74d164621af19`  
+**CI:** run `48760104238`, conclusion `success`.
+
+Kandidat Pusattraining `damkar-kelas-c.md` diperiksa penuh. Materi kandidat dibandingkan dengan Kepmenaker KEP.186/MEN/1999. Master menjelaskan padanan formal Kelas C sebagai anggota Regu Penanggulangan Kebakaran dan Paket C sebagai kursus Tingkat Dasar II. Pasal 8 ayat (1) memuat tugas regu; Pasal 8 ayat (2) mensyaratkan sehat jasmani/rohani, usia 25–45 tahun, pendidikan minimal SLTA, serta kursus Dasar I dan Dasar II. Lampiran II menetapkan Paket C sebanyak 60 JP @45 menit, termasuk praktik pemadaman APAR/hidran/penyelamatan 16 JP dan evaluasi 4 JP. Pasal 13–14 tentang sertifikat dan penyelenggara PJK3 yang ditunjuk dijelaskan tanpa menjanjikan sertifikasi otomatis.
+
+Master memiliki `12` block, `12` pilihan component eksplisit, dan `12` ID unik; terdiri atas 12 section dengan Tujuan Program dan Tujuan Pembelajaran terpisah, delapan kelompok materi, serta lima FAQ. Deskripsi frontmatter berjumlah `48` kata dan diawali dengan judul persis diikuti “adalah”, sesuai kontrak validasi terbaru. Jadwal, metode, lokasi, biaya, instruktur, batch, dan fakta operasional Pusattraining tidak dimigrasikan ke Adyuta.
+
+**Verifikasi CI:** run `48760104238` sukses untuk unit tests, Astro/TypeScript check + production build, rendered HTML tests, dan smoke test development server. Rendered HTML test mencakup sebelas master dengan total **131 ID section**. Untuk halaman Damkar Kelas C, seluruh 12 ID diuji muncul tepat sekali, memiliki satu H2 non-kosong, tanpa nested section, dan class section sesuai fixture.
+
+**Batas verifikasi:** CI tidak mengonfirmasi kesiapan angkatan, biaya, metode, lokasi, instruktur, dokumen administrasi kelas, penunjukan anggota Regu, atau status penunjukan PJK3. Featured image masih menggunakan aset fallback generik dan memerlukan visual QA/penggantian gambar relevan.
