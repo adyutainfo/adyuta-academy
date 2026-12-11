@@ -1,0 +1,142 @@
+# Repository Commit Review — Adyuta Academy
+
+Dokumen ini menyimpan hasil review commit repository `adyutainfo/adyuta-academy` secara terpisah dari tracker pembangunan utama. Setiap review baru ditambahkan sebagai entri bertanggal; temuan tidak otomatis dianggap selesai hanya karena CI lulus.
+
+## Review 2026-12-11
+
+**Branch:** `main`  
+**HEAD saat review:** `581fccc2fb2b669368ee50e07463c49feb868710`  
+**Status review:** ada temuan yang perlu ditindaklanjuti. Tidak ada perubahan kode aplikasi yang dilakukan dalam review ini.
+
+### Cakupan commit yang diperiksa
+
+| Commit | Perubahan | Hasil pemeriksaan |
+|---|---|---|
+| `73a97fa` | Menambah fondasi token dan interaksi CSS | Perubahan dasar masuk akal; belum membuktikan visual QA. |
+| `6f6e74e` | Memperbaiki selector disabled | Koreksi selector tepat: pseudo-class `:disabled` kini diterapkan pada elemen kontrol, bukan turunannya. |
+| `8b0f14e` | Menghapus token font lama | Konsisten dengan token font yang baru. |
+| `000139d` | Mencatat audit design system | Dokumentasi sesuai status parsial; visual QA masih terbuka. |
+| `348b453` | Menambahkan sample konten Ahli K3 Umum | Sample tersedia sebagai bahan pembanding; klaim operasional sumber tidak boleh diwariskan. |
+| `bb437b7` | Menambahkan master Calon Ahli K3 Umum | Struktur block dan identitas dasar sesuai schema, tetapi konten masih terlalu panjang dibanding benchmark ringkas. |
+| `9bc99ac` | Mencatat riset dan audit regulasi Ahli K3 Umum | Pemisahan fakta referensi dan fakta operasional Adyuta sudah dicatat; verifikasi internal operasional tetap terbuka. |
+| `fec816a` | Memperbarui tracker migrasi master kedua | Ada ketidaksesuaian jumlah block dengan file aktual; lihat temuan R-05. |
+| `a52df3e`, `afe0baf`, `5457dfc` | Menetapkan konten ringkas dan visualisasi modern | Arah produk terdokumentasi pada tiga dokumen. Ini keputusan desain, belum implementasi visual baru. |
+| `f523193` | Mem-pin dependency Astro/Vite/Rolldown/native binding | CI lulus, tetapi terdapat mismatch versi compiler binding; lihat R-01. |
+| `581fccc` | Menambahkan `AGENTS.md` dan `CLAUDE.md` | Aturan kerja bermanfaat, tetapi ada konflik timestamp dengan schema/data saat ini; lihat R-02 dan R-06. |
+
+### Temuan review
+
+#### R-01 — Mismatch versi native compiler binding
+**Prioritas: tinggi**
+
+Pada `package.json`, override memaksa `@astrojs/compiler-binding` ke `0.5.2`. Namun `package-lock.json` menunjukkan `@astrojs/compiler-rs@0.5.3` mendeklarasikan dependency `@astrojs/compiler-binding: 0.5.3`, sementara hasil resolusi yang terkunci menjadi `0.5.2`.
+
+CI Ubuntu pada commit `f523193` berhasil, tetapi keberhasilan satu platform belum membuktikan pasangan versi ini kompatibel untuk seluruh platform/native binary.
+
+**Tindak lanjut:** selaraskan versi `compiler-rs` dan `compiler-binding` agar dependency yang dipasang memenuhi versi yang dideklarasikan. Jika override memang diperlukan, dokumentasikan alasan teknis dan uji instalasi/build pada platform pengembangan yang didukung.
+
+#### R-02 — Aturan timestamp AGENTS tidak sesuai schema dan data aktual
+**Prioritas: tinggi**
+
+`AGENTS.md` mewajibkan `pubDate` dan `updatedDate` berupa UTC dengan akhiran `Z` dan presisi detik. Akan tetapi:
+- Schema pada `src/content.config.ts` menggunakan `z.string().datetime({ offset: true })`, sehingga menerima offset lokal seperti `+07:00`.
+- Master Calon Ahli K3 Listrik dan Calon Ahli K3 Umum memakai `2026-12-11T00:00:00+07:00`.
+- Sample memakai `+00:00`, bukan format literal `Z`.
+
+CI saat ini tidak mendeteksi pelanggaran aturan AGENTS karena schema membolehkan offset.
+
+**Tindak lanjut:** tetapkan satu kontrak. Rekomendasi: normalisasi timestamp editorial ke UTC `Z`, lalu perketat schema/validator dan rapikan data yang ada. Alternatifnya, ubah AGENTS agar konsisten menerima ISO datetime dengan offset. Jangan biarkan aturan dokumen dan validator berbeda.
+
+#### R-03 — Master Ahli K3 Umum belum mengikuti standar ringkas
+**Prioritas: tinggi — harus diperbaiki sebelum master 2/22 dinyatakan final**
+
+Perbandingan berkas aktual:
+- Sample: sekitar **1.125 kata**.
+- Master Adyuta: sekitar **1.718 kata** (sekitar 53% lebih panjang).
+- Deskripsi program: **64 kata**, sudah sesuai target 50–80 kata.
+- Jumlah block master: **11**, bukan 12.
+- Tujuan pembelajaran: **6 item**, sedangkan standar maksimal 5.
+- Materi: **10 kelompok**, sedangkan standar maksimal 8.
+- FAQ: **6 pertanyaan**, sedangkan standar maksimal 5.
+- Deskripsi program juga memiliki tiga sub-item yang mengulang isi tujuan/materi.
+- Persyaratan dan dasar hukum masih mempunyai uraian lebih panjang daripada prinsip ringkas satu atau dua baris.
+
+**Tindak lanjut:** pertahankan informasi inti dan caveat hukum, tetapi ringkas tujuan menjadi 3–5 item, materi menjadi 5–8 kelompok, FAQ menjadi 3–5 pertanyaan, hilangkan pengulangan sub-item deskripsi, dan sederhanakan uraian persyaratan serta dasar hukum. Jangan menghapus informasi penting mengenai perbedaan pelatihan, sertifikat, dan penunjukan formal.
+
+#### R-04 — Render test belum menguji master Ahli K3 Umum
+**Prioritas: tinggi**
+
+`tests/training-rendered-html.test.mjs` membaca hanya:
+`dist/pelatihan/calon-ahli-k3-listrik/index.html`
+
+Karena itu, CI pada commit `bb437b7` membuktikan master Ahli K3 Umum lolos schema/check/build, tetapi tidak memeriksa hasil HTML khusus halaman tersebut untuk:
+- seluruh ID block yang diharapkan;
+- tepat satu H2 per section;
+- tidak ada section bersarang;
+- class variant yang sesuai frontmatter.
+
+**Tindak lanjut:** perluas rendered HTML test agar memeriksa kedua halaman training yang sudah tersedia, dengan daftar ID dan variant masing-masing.
+
+#### R-05 — Tracker menyebut 12 block, file aktual berisi 11
+**Prioritas: sedang**
+
+Entri Prioritas B pada `docs/FRONTEND-REDESIGN-TRACKER.md` menyebut master Ahli K3 Umum memiliki 12 block section. Pemeriksaan langsung `src/content/trainings/calon-ahli-k3-umum.md` menemukan 11 block:
+1. pengantar;
+2. ringkasan;
+3. deskripsi;
+4. tujuan;
+5. sasaran;
+6. materi;
+7. persyaratan;
+8. dasar hukum;
+9. FAQ;
+10. jadwal;
+11. CTA.
+
+**Tindak lanjut:** koreksi angka pada tracker menjadi 11. Jangan menambah block hanya untuk memenuhi angka; satu block deskripsi saat ini sudah menjadi satu section tersendiri.
+
+#### R-06 — Aturan block pertama belum dipenuhi master saat ini
+**Prioritas: sedang**
+
+`AGENTS.md` menyatakan block pertama training harus menjelaskan apa programnya dan dimulai dengan judul record. Pada master Ahli K3 Umum, block pertama adalah notice peringatan dengan `noticeTitle` “Pelatihan, sertifikat, dan penunjukan merupakan proses yang berbeda”, bukan judul/nama program atau definisi singkat program.
+
+**Tindak lanjut:** sesuaikan instruksi atau urutan/isi block pertama agar tidak bertentangan dengan kontrak intro yang sudah digunakan renderer. Jangan mengorbankan fungsi notice hukum; definisi singkat program dapat ditempatkan di pengantar yang benar dan notice tetap dipertahankan secara tepat.
+
+#### R-07 — Standar ringkas dan sample perlu diselaraskan secara eksplisit
+**Prioritas: sedang**
+
+Bagian 16 `docs/CONTENT-MODEL.md` menetapkan ringkasan 4–5 poin, sementara sample yang dinyatakan sebagai benchmark memiliki 3 poin ringkasan. Ini tidak harus menjadi blocker konten, tetapi standar perlu menjelaskan bahwa sample adalah benchmark kepadatan/ukuran, sedangkan rentang item adalah pedoman fleksibel—atau sesuaikan rentangnya agar tidak memberi instruksi yang saling bertentangan.
+
+#### R-08 — CI masih memakai npm install, bukan npm ci
+**Prioritas: rendah**
+
+Workflow `.github/workflows/ci.yml` menjalankan `npm install`, meskipun `package-lock.json` sudah tersedia. CI commit terbaru lulus, tetapi `npm ci` lebih tepat untuk memastikan instalasi bersih dan reproducible berdasarkan lockfile.
+
+**Tindak lanjut:** pertimbangkan mengganti langkah CI menjadi `npm ci` setelah memastikan lockfile dan dependency overrides konsisten.
+
+#### R-09 — Visualisasi modern baru menjadi keputusan dokumentasi
+**Prioritas: catatan status, bukan bug**
+
+Dokumen arah desain kini mengutamakan visual hierarchy, cards, grid, ilustrasi/diagram, visual data yang faktual, dan interaksi yang membantu. Implementasi yang diperiksa masih terutama berupa token CSS dasar dan renderer section sederhana. Belum ada bukti visual QA nyata pada viewport mobile/tablet/desktop atau implementasi visualisasi yang lebih kaya.
+
+**Tindak lanjut:** pertahankan Prioritas C terbuka. Setelah fondasi konten ringkas selesai, lakukan desain dan implementasi visual per halaman/komponen, lalu verifikasi di browser pada viewport nyata. Jangan menyatakan arah visual baru sudah terealisasi hanya karena dokumentasinya sudah diperbarui.
+
+### Status CI yang diperiksa
+
+| Commit | Workflow run | Status |
+|---|---:|---|
+| `bb437b7` | `48727476794` | success |
+| `5457dfc` | `48728097730` | success |
+| `f523193` | `48729674280` | success |
+| `581fccc` | `48730493473` | success |
+
+Semua run di atas menyelesaikan job `build` dengan conclusion `success`. Workflow menjalankan unit tests, Astro/TypeScript check, production build, rendered HTML test, dan smoke test dev server. Namun rendered HTML test saat ini hanya menguji halaman Calon Ahli K3 Listrik; karena itu keberhasilan CI belum menutup temuan R-04.
+
+### Kesimpulan review
+
+- Tidak ditemukan kegagalan CI pada commit yang diperiksa.
+- Fondasi kontrak renderer dan perubahan design token sebelumnya tetap konsisten dengan arah proyek.
+- Penambahan `AGENTS.md` membantu menjaga proses, tetapi harus diselaraskan dengan schema aktual.
+- Master Calon Ahli K3 Umum belum boleh ditandai final karena masih terlalu panjang dan belum tercakup oleh rendered HTML test.
+- Prioritas tindak lanjut: **R-01, R-02, R-03, R-04**, kemudian koreksi dokumentasi R-05 sampai R-07.
+- Review ini tidak mengubah kode aplikasi atau menutup checklist tahap pada tracker utama.
