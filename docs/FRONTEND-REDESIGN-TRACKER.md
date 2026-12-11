@@ -21,7 +21,7 @@ Dokumen ini adalah catatan kendali tahapan pembangunan ulang frontend pada repos
 |---|---|---|
 | 0. Pemeriksaan repository dan akses | [x] | Repository target ditemukan, branch utama dan akses diperiksa. |
 | 1. Audit sumber dan kontrak materi | [ ] | Audit struktur dan schema utama selesai; audit materi per file dan pemetaan dependensi masih berjalan. |
-| 2. Inventaris kebutuhan dan keputusan desain | [x] | Kebutuhan UX, route baseline, arah visual, dan batas implementasi dicatat. |
+| 2. Inventaris kebutuhan dan keputusan desain | [x] | Identitas PT. Adyuta Buana Mandiri dan aturan wajib penyajian training sesuai Pusattraining ditetapkan. |
 | 3. Fondasi aplikasi Astro | [ ] | Install, check, build, dan smoke test dev sudah lulus di CI; lockfile masih perlu disimpan. |
 | 4. Migrasi model data dan materi | [ ] | Schema awal lima collection dibuat; validasi runtime, relasi, dan migrasi record belum selesai. |
 | 5. Design system dan komponen dasar | [ ] | Token awal, layout, navigasi, header/footer, PageHero, Breadcrumb, EmptyState, dan SectionHeading tersedia; QA masih berjalan. |
@@ -68,7 +68,7 @@ Dokumen ini adalah catatan kendali tahapan pembangunan ulang frontend pada repos
 - Arah desain sumber: corporate training directory, profesional, mudah dipindai, deep slate dan warm amber.
 - Inventaris komponen sumber masih menyatakan beberapa bagian scaffold, integrasi route, dan QA perlu diselesaikan. Karena itu, audit lanjutan tetap diperlukan sebelum memutuskan apa yang dipakai atau dibangun ulang.
 
-### 2. Inventaris kebutuhan dan keputusan desain — [x] SELESAI
+### 2. Inventaris kebutuhan dan keputusan desain — [x] SELESAI (DIPERBARUI)
 
 - [ ] Inventarisasi halaman dan route yang wajib tersedia pada rilis pertama.
 - [ ] Tentukan prioritas pengalaman pengguna: menemukan program, memahami detail, melihat jadwal, dan menghubungi/daftar.
@@ -78,7 +78,7 @@ Dokumen ini adalah catatan kendali tahapan pembangunan ulang frontend pada repos
 - [ ] Tetapkan aturan responsive untuk mobile, tablet, dan desktop.
 - [ ] Catat keputusan desain dan alasan perubahan dari referensi.
 
-**Kriteria selesai:** ruang lingkup halaman dan keputusan desain cukup jelas untuk diterapkan secara konsisten.\n\n**Dokumen keputusan:** [REQUIREMENTS-AND-DESIGN-DECISIONS.md](./REQUIREMENTS-AND-DESIGN-DECISIONS.md).
+**Kriteria selesai:** ruang lingkup halaman dan keputusan desain cukup jelas untuk diterapkan secara konsisten.\n\n**Dokumen keputusan:** [REQUIREMENTS-AND-DESIGN-DECISIONS.md](./REQUIREMENTS-AND-DESIGN-DECISIONS.md).\n\n**Aturan baru yang mengikat:** identitas perusahaan, kontak, dan jam operasional berasal dari PT. Adyuta Buana Mandiri. Jadwal/batch historis lintas tahun Pusattraining tidak digunakan. Master pelatihan harus mempertahankan kedalaman dan hierarki penyajian Pusattraining; detail penerimaan ada di [ORGANIZATION-AND-CONTENT-POLICY.md](./ORGANIZATION-AND-CONTENT-POLICY.md).
 
 ### 3. Fondasi aplikasi Astro — [ ] DALAM PROSES
 
@@ -133,7 +133,7 @@ Dokumen ini adalah catatan kendali tahapan pembangunan ulang frontend pada repos
 ### 7. Detail pelatihan dan jadwal — [ ] DALAM PROSES
 
 - [ ] Bangun halaman detail training berbasis data.
-- [ ] Tampilkan ringkasan, sasaran, persyaratan, materi/silabus, metode, dan informasi relevan yang tersedia.
+- [ ] Lengkapi seluruh jenis block dan hierarki informasi training sesuai benchmark Pusattraining; renderer awal saat ini belum setara dan tidak boleh dianggap final.
 - [ ] Tampilkan jadwal terkait berdasarkan relasi yang benar.
 - [ ] Bangun indeks jadwal dan filter jadwal.
 - [ ] Bangun arsip jadwal bulanan bila diperlukan oleh kontrak URL/data.
@@ -200,7 +200,7 @@ Dokumen ini adalah catatan kendali tahapan pembangunan ulang frontend pada repos
 |---|---|---|---|
 | 2026-12-11 | 0 | Pemeriksaan akses dan kondisi awal repository target selesai. | `de1686b` |
 | 2026-12-11 | 1 | Audit awal dan audit struktur/schema utama selesai; audit isi setiap materi dan pemetaan file masih terbuka. | — |\n| 2026-12-11 | 2 | Kebutuhan UX, route baseline, arah visual baru, aksesibilitas, dan batas lingkup ditetapkan. | `d562794` |\n| 2026-12-11 | 3 | Scaffold Astro/Tailwind, layout, homepage, katalog awal, route informasi, dan workflow CI dibuat. `npm install`, check, build, serta smoke test dev lulus pada run commit `0371303`; lockfile belum di-commit. | `d843c7e`, `1d4c1b0`, `183512f`, `5c06d7d`, `ea65ac4`, `0371303` |\n| 2026-12-11 | 1 | Inventaris jumlah konten sumber, sampel frontmatter, dan risiko migrasi dicatat; audit isi per record masih terbuka. | `e3522e7`, `d0fa0ec` |\n| 2026-12-11 | 5 | Komponen PageHero, Breadcrumb, EmptyState, dan SectionHeading dibuat serta mulai dipakai lintas route. | `74ff303`, `70609ca`, `e70ffd8`, `ccea453`, `89ff8e1` |\n| 2026-12-11 | 4 | Schema awal lima collection, validasi tanggal/timezone, dan helper pemeriksaan identitas/relasi dibuat. Runtime check dan migrasi data masih menunggu. | `486554d`, `536b672`, `bfa56bc`, `83391a8`, `512b1cf`, `313b23a` |\n| 2026-12-11 | 7 | Route dinamis untuk landing kategori dan detail program dibuat; jadwal terkait difilter dari relasi master training. Belum diuji dengan data nyata. | `749ee05` |\n| 2026-12-11 | 7 | Renderer block detail training dibuat dan dihubungkan ke route dinamis. Menunggu hasil CI dan QA dengan data migrasi. | `252f27d`, `ed4cf91` |\n| 2026-12-11 | Dokumentasi | README dilengkapi tautan inventaris sumber dan model konten. | `fcf889e` |
-| 2026-12-11 | Tracker | Dokumen tracking tahapan dibuat. | Diisi setelah commit tersedia. |
+| 2026-12-11 | Identitas & konten | Identitas PT. Adyuta Buana Mandiri, kontak resmi, aturan abaikan jadwal historis, dan standar penyajian master training sesuai Pusattraining ditetapkan. | `759e29a`, `9e58a05`, `40dbaaa`, `f9da70d`, `b4fc505`, `f0d8d1e`, `730d845`, `460598a`, `e85670a` |\n| 2026-12-11 | Tracker | Dokumen tracking tahapan dibuat. | Diisi setelah commit tersedia. |
 
 ## Aturan pemeliharaan dokumen
 
