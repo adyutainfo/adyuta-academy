@@ -476,3 +476,17 @@ Audit implementasi awal dilakukan pada `global.css`, `SiteLayout.astro`, `SiteHe
 **Commit:** `73a97fa9f17117869f86dd3613158420e2eb37ce` dan koreksi selector `6f6e74eb4664d2898d83b98b79a74e1a95076af6`.
 
 **Status:** pekerjaan ini merupakan fondasi awal, bukan penutupan Prioritas C. Masih perlu CI setelah perubahan, pemeriksaan visual/responsif, dan audit konsistensi pemakaian token pada seluruh komponen/halaman.
+
+
+### Prioritas B — master kedua dibuat: Calon Ahli K3 Umum (2026-12-11)
+
+- Prasyarat contoh `docs/SAMPLE-CONTENT-TRAINING-AHLI-K3-UMUM.md` kini tersedia pada `main`; file telah dibaca penuh sebelum penulisan.
+- Audit sumber dan regulasi dicatat di `docs/APPROVED-TRAINING-SOURCE-MAPPING.md`.
+- Master Adyuta dibuat: `src/content/trainings/calon-ahli-k3-umum.md`.
+- Identitas target memakai ID internal `2`, ULID baru, dan slug whitelist `calon-ahli-k3-umum`; ID/ULID dan slug dari contoh sumber tidak diwarisi.
+- Master berisi 12 block section: pengantar, ringkasan, deskripsi, tujuan pembelajaran, sasaran peserta, materi, persyaratan, dasar hukum, FAQ, jadwal, dan CTA. Setiap block memiliki ID string eksplisit, variant yang sesuai schema, serta tepat satu H2.
+- Klaim harga, kontak sumber, PJK3, instruktur, metode blended, batch, dan durasi komersial tidak disalin.
+- Acuan 120 JP dari KEP.239/MEN/2003 hanya disebut sebagai acuan regulasi, bukan durasi angkatan Adyuta. Status penunjukan Ahli K3 dibedakan dari keikutsertaan pelatihan.
+- Rujukan P2K3 diperbarui ke Permenaker 13 Tahun 2025, yang mencabut PER.04/MEN/1987.
+
+**Status:** konten awal dibuat dan menunggu CI/schema/build serta pemeriksaan hasil HTML. Informasi operasional Adyuta yang belum terkonfirmasi tetap dinyatakan perlu dikonfirmasi. Jumlah master tersedia menjadi 2 dari 22; 20 tersisa.
