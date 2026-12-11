@@ -484,12 +484,12 @@ Audit implementasi awal dilakukan pada `global.css`, `SiteLayout.astro`, `SiteHe
 - Audit sumber dan regulasi dicatat di `docs/APPROVED-TRAINING-SOURCE-MAPPING.md`.
 - Master Adyuta dibuat: `src/content/trainings/calon-ahli-k3-umum.md`.
 - Identitas target memakai ID internal `2`, ULID baru, dan slug whitelist `calon-ahli-k3-umum`; ID/ULID dan slug dari contoh sumber tidak diwarisi.
-- Master berisi 12 block section: pengantar, ringkasan, deskripsi, tujuan pembelajaran, sasaran peserta, materi, persyaratan, dasar hukum, FAQ, jadwal, dan CTA. Setiap block memiliki ID string eksplisit, variant yang sesuai schema, serta tepat satu H2.
+- Master awal berisi 11 block; revisi ringkas menambahkan pemisahan Tujuan Program dan Tujuan Pembelajaran sehingga kini berisi 12 block: pengantar, ringkasan, deskripsi, tujuan program, tujuan pembelajaran, sasaran peserta, materi, persyaratan, dasar hukum, FAQ, jadwal, dan CTA. Setiap block memiliki ID string eksplisit, variant sesuai schema, serta tepat satu H2.
 - Klaim harga, kontak sumber, PJK3, instruktur, metode blended, batch, dan durasi komersial tidak disalin.
 - Acuan 120 JP dari KEP.239/MEN/2003 hanya disebut sebagai acuan regulasi, bukan durasi angkatan Adyuta. Status penunjukan Ahli K3 dibedakan dari keikutsertaan pelatihan.
 - Rujukan P2K3 diperbarui ke Permenaker 13 Tahun 2025, yang mencabut PER.04/MEN/1987.
 
-**Status:** konten awal dibuat dan menunggu CI/schema/build serta pemeriksaan hasil HTML. Informasi operasional Adyuta yang belum terkonfirmasi tetap dinyatakan perlu dikonfirmasi. Jumlah master tersedia menjadi 2 dari 22; 20 tersisa.
+**Status:** revisi konten ringkas selesai pada commit `902a5c2`; masih menunggu CI/schema/build dan pemeriksaan HTML khusus master ini. Informasi operasional Adyuta yang belum terkonfirmasi tetap dinyatakan perlu dikonfirmasi. Jumlah master tersedia 2 dari 22; 20 tersisa.
 
 
 ### Keputusan tambahan — konten ringkas, visualisasi modern (2026-12-11)
@@ -503,4 +503,4 @@ Penegasan arah produk: **Adyuta Academy mengutamakan visualisasi informasi moder
 - Setiap visual harus memperjelas informasi atau membantu navigasi/keputusan; hindari dekorasi kosong, data rekaan, dan aset yang menyesatkan.
 - Visual QA nyata pada mobile, tablet, dan desktop, termasuk aksesibilitas, reduced-motion, dan performa, menjadi bagian wajib Prioritas C dan QA rilis.
 
-Catatan progres: keputusan ini telah dimasukkan ke model konten dan dokumen arah desain. Master Calon Ahli K3 Umum yang saat ini dibuat perlu disunting agar panjang dan kepadatannya mengikuti sample ringkas sebelum dinyatakan selesai. Master berikutnya mengikuti standar yang sama sejak awal.
+Catatan progres: keputusan ini telah dimasukkan ke model konten dan dokumen arah desain. Master Calon Ahli K3 Umum telah disunting agar mengikuti sample ringkas, termasuk pemisahan Tujuan Program dan Tujuan Pembelajaran. Status final tetap menunggu pemeriksaan CI dan rendered HTML. Master berikutnya mengikuti standar yang sama sejak awal.
