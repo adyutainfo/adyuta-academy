@@ -222,7 +222,7 @@ const pages = [
   },
   {
     name: 'Petugas K3 Penyelamat Ruang Terbatas (Rescuer)',
-    path: '../dist/pelatihan/petugas-k3-penyelamat-ruang-terbatas-rescuer/index.html',
+    path: '../dist/pelatihan/petugas-k3-penyelamat-ruang-terbatas/index.html',
     sections: [
       ['pengantar-program', 'notice-section--notice'],
       ['ringkasan-program', 'summary-section--cards'],
