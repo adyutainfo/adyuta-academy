@@ -241,3 +241,76 @@ Tidak diadopsi:
 - Jadwal, biaya, metode, lokasi, instruktur, dan administrasi Adyuta tetap perlu konfirmasi internal.
 
 **Status:** riset regulasi dan audit kandidat selesai untuk penyusunan master ringkas. Status SKKNI dan informasi operasional kelas Adyuta tetap harus diperiksa sebelum dipublikasikan sebagai fakta.
+
+
+## Audit regulasi dan sumber topik kelima: Operator Penggerak Mula I
+
+**Tanggal riset:** 11 Desember 2026  
+**Program whitelist Adyuta:** Operator Penggerak Mula I  
+**Slug Adyuta:** `operator-penggerak-mula-i`  
+**Padanan Pusattraining:** belum ditemukan kandidat berkas langsung pada audit awal.  
+**Sumber pengayaan topik:** regulasi resmi dan outline pembinaan dari penyedia pelatihan eksternal; outline eksternal hanya dipakai sebagai pembanding topik, bukan bukti kurikulum resmi atau fakta Adyuta.
+
+### Regulasi utama dan status
+
+**Permenaker Nomor 38 Tahun 2016 tentang K3 Pesawat Tenaga dan Produksi** menjadi rujukan utama. JDIH BPK mencatat peraturan ini masih berstatus berlaku, tetapi **dicabut sebagian** oleh Permenaker Nomor 11 Tahun 2026 hanya pada Pasal 1 angka 2, Pasal 137, Pasal 138, dan Pasal 143. Ketentuan operator penggerak mula pada Pasal 113–127 tidak termasuk pasal yang disebut dicabut sebagian pada halaman status tersebut. Tetap periksa naskah konsolidasi saat publikasi.
+
+Rujukan:
+- JDIH Kemnaker — naskah resmi Permenaker 38/2016: https://jdih.kemnaker.go.id/asset/data_puu/permen_38_2016.pdf
+- JDIH BPK — metadata dan status Permenaker 38/2016: https://peraturan.bpk.go.id/Details/146207/permenaker-no-38-tahun-2016
+- UU Nomor 1 Tahun 1970 tentang Keselamatan Kerja: https://peraturan.bpk.go.id/Details/47618/uu-no-1-tahun-1970
+- PP Nomor 50 Tahun 2012 tentang Penerapan SMK3: https://peraturan.bpk.go.id/Details/5263/pp-no-50-tahun-2012
+
+### Definisi, jenis, dan batas kelas
+
+- **Pasal 29:** penggerak mula adalah pesawat yang mengubah suatu bentuk energi menjadi tenaga mekanik untuk menggerakkan pesawat atau mesin.
+- **Pasal 29 dan Pasal 113:** cakupan penggerak mula meliputi motor bakar, turbin uap, turbin air, turbin gas, dan kincir angin (serta motor penggerak lain menurut rumusan Pasal 29).
+- Operator motor bakar/turbin diklasifikasikan kelas II dan kelas I. Klasifikasi kelas I/II tersebut **tidak berlaku bagi operator kincir angin**, yang mempunyai ketentuan tersendiri.
+- **Pasal 124:** operator kelas I berwenang mengoperasikan penggerak mula sesuai jenisnya dengan kapasitas **lebih dari 214,47 HP** dan mengawasi/membimbing operator kelas II. Operator kelas II berwenang pada kapasitas sama dengan atau lebih kecil dari 214,47 HP.
+- **Lampiran Tabel E:** untuk kapasitas sampai dengan 214,47 HP diperlukan satu operator kelas II; untuk kapasitas lebih dari 214,47 HP diperlukan satu operator kelas II dan satu operator kelas I. Jangan menulis seolah operator kelas I bekerja sendirian pada kapasitas di atas ambang tersebut.
+
+### Persyaratan formal Operator Penggerak Mula Kelas I
+
+**Pasal 114 ayat (2)** menetapkan:
+- pendidikan minimal SLTA/sederajat dan/atau pengalaman paling sedikit lima tahun membantu pengoperasian di bidangnya;
+- sehat menurut keterangan dokter;
+- usia paling rendah 23 tahun; dan
+- memiliki Lisensi K3.
+
+**Pasal 120–123** mengatur pengajuan lisensi, masa berlaku lima tahun, keterkaitan lisensi dengan perusahaan pemohon, dan kemungkinan penggunaan surat keterangan telah mengikuti pembinaan K3 dari Direktur Jenderal apabila sertifikat kompetensi belum dapat dilaksanakan. Jangan menyamakan sertifikat/hasil pembinaan dengan Lisensi K3, atau menganggap lisensi otomatis diperoleh hanya dengan ikut pelatihan.
+
+### Tugas dan prinsip keselamatan yang relevan
+
+- **Pasal 21–22:** operator memeriksa mesin sebelum dioperasikan, mengawasi mesin saat beroperasi, dan tidak meninggalkan tempat kerja ketika pesawat tenaga/produksi sedang beroperasi.
+- **Pasal 27:** saat perbaikan, tenaga penggerak dimatikan, alat kontrol dikunci dan diberi tanda larangan pengoperasian sampai pekerjaan selesai dan aman.
+- **Pasal 33–37:** penggerak mula harus memperhatikan pelindung bagian bergerak, regulator dan penghenti otomatis, pembatas kecepatan, penghenti darurat, pembuangan gas buang yang aman, dan sistem kendali yang memberi informasi operasi secara akurat.
+- **Pasal 127:** operator memeriksa kondisi dan alat pengaman sebelum operasi, bertanggung jawab atas operasi aman, tidak meninggalkan mesin saat hidup, menghentikan mesin dan melapor jika alat pengaman/perlengkapan rusak, serta operator kelas I mengawasi dan berkoordinasi dengan kelas II.
+
+### Ruang lingkup pembelajaran yang disusun
+
+Permenaker 38/2016 menetapkan kewajiban, kualifikasi, kewenangan, dan persyaratan keselamatan; halaman regulasi tersebut tidak menetapkan durasi pembinaan Operator Penggerak Mula Kelas I. Karena itu jangan mengarang jumlah JP atau hari pelatihan. Area pembelajaran ringkas dapat disusun dari kewajiban dan risiko yang diatur, dengan pembanding outline penyedia eksternal:
+- dasar K3 dan peraturan pesawat tenaga dan produksi;
+- prinsip penggerak mula, jenis mesin, dan konversi energi menjadi tenaga mekanik;
+- sistem kendali, regulator, alat pengaman, perlindungan bagian bergerak, dan penghenti darurat;
+- pemeriksaan pra-operasi, pengoperasian, pemantauan, dan penghentian aman;
+- identifikasi bahaya, troubleshooting, penanganan kondisi tidak aman, dan pencegahan kecelakaan;
+- pemeliharaan, pemeriksaan/pengujian sesuai kewenangan, dasar kelistrikan, dan pengendalian lingkungan kerja.
+
+Penyedia eksternal yang ditinjau sebagai pembanding topik:
+- Indo Safe Academy: https://indosafeacademy.co.id/pelatihan/operator-penggerak-mula-kelas-i
+- Grow Safety Institute: https://growsafetyinstitute.co.id/jenis-pelatihan/sertifikasi-kemnaker-ri/operator-penggerak-mula/
+- Training Center: https://www.trainingcenter.co.id/operator-penggerak-mula-kelas-1
+
+Harga, jadwal, durasi komersial, fasilitas, lokasi, instruktur, persyaratan administrasi, dan klaim keluaran dari penyedia tersebut tidak diadopsi.
+
+### Keputusan konten master Adyuta
+
+- Gunakan istilah formal “Operator Penggerak Mula Kelas I” dan slug whitelist `operator-penggerak-mula-i`.
+- Jelaskan ruang lingkupnya tidak terbatas pada genset/motor bakar; regulasi juga mencakup turbin uap, air, dan gas. Kincir angin mempunyai ketentuan non-kelas.
+- Tegaskan ambang kewenangan kelas I >214,47 HP dan kebutuhan operator kelas II yang tercantum pada Tabel E.
+- Pisahkan persyaratan formal operator dari administrasi pendaftaran kelas Adyuta.
+- Jangan mencantumkan durasi JP/hari karena tidak ditemukan ketentuan durasi resmi dalam Permenaker 38/2016.
+- Ringkas materi menjadi 5–7 kelompok yang terkait dengan regulasi dan tugas operator.
+- Jadwal, biaya, metode, lokasi, instruktur, dan dokumen pendaftaran Adyuta tetap perlu konfirmasi internal.
+
+**Status:** riset regulasi dan audit sumber topik selesai untuk penyusunan master ringkas. Tidak ada kandidat Pusattraining langsung; materi harus dibangun dari sumber hukum utama dan diverifikasi agar tidak mengasumsikan seluruh penggerak mula hanya genset.
