@@ -441,3 +441,24 @@ Master terdiri dari 12 block dengan 12 component eksplisit dan 12 ID section uni
 **Verifikasi CI:** workflow run `48761991893` (run #265) pada commit test `9546d6f` selesai dengan conclusion `success`. Unit tests, Astro/TypeScript check + production build, rendered HTML tests, dan smoke test development server seluruhnya sukses. Cakupan fixture menjadi empat belas master dengan **167 ID section** (11 + 13 × 12). Setiap ID diuji muncul tepat sekali, memiliki satu H2 non-kosong, tanpa nested section, dan class sesuai fixture.
 
 **Batas verifikasi:** CI tidak mengonfirmasi status penunjukan PJK3, penerbitan Lisensi K3 untuk peserta, durasi aktual angkatan Adyuta, biaya, jadwal, metode, lokasi, instruktur, atau kesiapan operasional. Featured image masih menggunakan fallback generik dan memerlukan visual QA/penggantian aset relevan.
+
+
+---
+
+## Tahap 15/22 — Teknisi K3 Deteksi Gas Ruang Terbatas
+
+**Commit master:** `774c2f6c756c33c5e115ed5cdeaf0bd5513e342b`
+
+Kandidat Pusattraining langsung tidak ditemukan pada audit source mapping. Materi tidak dipadankan secara otomatis dengan Teknisi K3 Ruang Terbatas (CSE) atau Authorized Gas Tester; standar sektoral dipetakan secara eksplisit dan dibatasi konteks penerapannya.
+
+Acuan utama adalah Permenaker 11/2023. Pasal 1 angka 6 mendefinisikan penugasan Teknisi Deteksi Gas; Pasal 12 mewajibkan pengujian sebelum dan selama pekerjaan dengan alat terkalibrasi serta metode sesuai standar teknis; Pasal 19–21 mengatur personel dan pembuktian kompetensi; Pasal 27 menetapkan tugas dan kewenangan pengukuran serta rekomendasi. Lampiran menetapkan Formulir Bebas Gas Berbahaya dengan masa berlaku tidak lebih dari delapan jam sejak penerbitan.
+
+Acuan kompetensi pendukung:
+- Kepmenaker 130/2018 — SKKNI Authorized Gas Tester untuk sektor jasa penunjang migas.
+- Kepmenaker 118/2024 — unit B.06KKK00.009.3 Mengoperasikan Alat Uji Gas di Industri Migas.
+- KEP.326/MEN/XII/2011 — SKKNI Bekerja di Ruang Terbatas, termasuk unit pengawasan pengetesan gas atmosfer.
+- OSHA 1910.146 hanya dipakai sebagai referensi praktik urutan pengujian, bukan pengganti ketentuan Indonesia.
+
+Master dibuat dengan 12 block, 12 component eksplisit, 12 ID section unik, tujuan program/pembelajaran terpisah, sembilan kelompok materi, dan enam FAQ. Konten menekankan pemilihan alat, pemeriksaan/kalibrasi, pengambilan sampel, pengujian berulang, interpretasi hasil, alarm, dokumentasi, dan batas kewenangan. Tidak menetapkan angka aman universal atau menjanjikan sertifikat/Lisensi K3 otomatis. Data jadwal, durasi, metode, biaya, lokasi, instruktur, dan administrasi Adyuta tidak dikarang.
+
+**Status:** master dan fixture rendered HTML telah disiapkan; CI, check/build, dan hasil render masih harus diverifikasi.
