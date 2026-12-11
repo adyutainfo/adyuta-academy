@@ -564,4 +564,4 @@ Catatan progres: keputusan ini telah dimasukkan ke model konten dan dokumen arah
 - Tidak dicantumkan durasi resmi karena tidak ditemukan penetapan JP dalam Permenaker 38/2016. Jadwal, metode, lokasi, biaya, dan administrasi kelas Adyuta tetap perlu konfirmasi.
 - Rendered HTML test diperluas untuk memeriksa 12 section master kelas II.
 
-**Status:** master dibuat pada commit `a654489`; rendered HTML test diperluas pada commit `137ecad`. CI untuk kedua commit menunggu hasil.
+**Status:** master dibuat pada commit `a654489`; CI run `48732960965` sukses untuk unit tests, check/build, rendered HTML test, dan smoke test. Rendered HTML test diperluas pada commit `137ecad`; run `48732975916` juga sukses. Halaman Operator Penggerak Mula II lolos pemeriksaan HTML 12 ID, satu H2 per section, tanpa nested section, dan variant sesuai frontmatter.
