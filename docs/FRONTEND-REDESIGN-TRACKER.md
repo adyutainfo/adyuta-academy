@@ -578,3 +578,16 @@ Catatan progres: keputusan ini telah dimasukkan ke model konten dan dokumen arah
 - Rendered HTML test diperluas untuk memeriksa 12 section halaman ini.
 
 **Status:** master dibuat pada commit `829485a`, copy FAQ diperjelas pada `c70557c`, dan rendered HTML test diperluas pada `89f8009`. CI run `48733324572` pada commit test dan run `48733384976` pada commit konten akhir sama-sama sukses. Halaman Operator PTP I lolos pemeriksaan HTML 12 ID, satu H2 per section, tanpa nested section, dan variant sesuai frontmatter.
+
+
+### Prioritas B — master kedelapan: Operator PTP II (2026-12-11)
+
+- Kandidat Pusattraining `operator-mesin-produksi-perkakas-kelas-2.md` telah diperiksa. Label “Kelas 2 (Manual)” merupakan nomenklatur penyelenggara; padanan hukum yang paling konsisten adalah Operator Mesin Perkakas dan Produksi Kelas II.
+- Pasal 125 Permenaker 38/2016 menetapkan kewenangan kelas II untuk mesin perkakas dan produksi konvensional. Jangan menganggap setiap mesin manual otomatis memenuhi klasifikasi ini tanpa memeriksa jenis mesin/tugas.
+- Persyaratan formal kelas II: SLTP/sederajat dan/atau pengalaman minimal tiga tahun membantu pengoperasian, sehat, usia minimal 21 tahun, dan Lisensi K3.
+- Master dibuat di `src/content/trainings/operator-ptp-ii.md` dengan ID internal 8, slug whitelist, 12 block ber-ID eksplisit, tujuan program/pembelajaran terpisah, dan lima FAQ ringkas.
+- Kenaikan kelas II ke kelas I memerlukan pengalaman dua tahun terus-menerus dan lulus uji. Tidak dicantumkan durasi resmi karena Permenaker 38/2016 tidak menetapkan JP pembinaan.
+- Jadwal, metode, lokasi, biaya, instruktur, dan persyaratan administrasi Adyuta perlu konfirmasi internal.
+- Rendered HTML test diperluas untuk memeriksa 12 section halaman ini.
+
+**Status:** master dibuat pada commit `c08a852`, FAQ diringkas pada `cfae145`, dan rendered HTML test diperluas pada `52af09d`. CI menunggu hasil akhir.
