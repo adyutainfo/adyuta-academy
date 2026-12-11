@@ -517,3 +517,75 @@ Tidak diadopsi: biaya Rp9.500.000, metode offline, tanggal/batch, lokasi, kontak
 - Jadwal, metode, lokasi, biaya, dan administrasi Adyuta tetap perlu konfirmasi internal.
 
 **Status:** riset regulasi dan audit kandidat selesai untuk penyusunan master ringkas.
+
+
+## Audit regulasi dan kandidat kesepuluh: Petugas Damkar Kelas B
+
+**Tanggal riset:** 11 Desember 2026  
+**Program whitelist Adyuta:** Petugas Damkar Kelas B  
+**Slug:** `petugas-damkar-kelas-b`  
+**Kandidat Pusattraining:** `betracom/pusattraining/src/content/trainings/damkar-kelas-b.md`  
+**Status padanan:** topik kandidat berguna, tetapi istilah peran “Ketua Regu” tidak sesuai pemetaan resmi tingkat B. Gunakan Koordinator Unit Penanggulangan Kebakaran dan Paket B/Tingkat Ahli Pratama.
+
+### Nomenklatur dan peran formal
+
+Kepmenaker KEP.186/MEN/1999 Pasal 5 membedakan Petugas Peran Kebakaran, Regu Penanggulangan Kebakaran, Koordinator Unit Penanggulangan Kebakaran, dan Ahli K3 Spesialis Penanggulangan Kebakaran sebagai penanggung jawab teknis. Lampiran III memetakan tingkat D sebagai Pemimpin Petugas Peran Kebakaran, C sebagai Regu Penanggulangan Kebakaran, B sebagai Koordinator Unit Penanggulangan Kebakaran, dan A sebagai Ahli K3 Spesialis Penanggulangan Kebakaran.
+
+Lampiran II menamai Paket B sebagai **Tingkat Ahli Pratama**. Jadi, nama katalog “Petugas Damkar Kelas B” perlu dijelaskan sebagai pembinaan Paket B/Tingkat Ahli Pratama yang berkaitan dengan peran Koordinator Unit, bukan Ketua Regu. “Ketua Regu” bukan padanan resmi tingkat B dalam keputusan ini.
+
+### Regulasi utama dan status
+
+JDIH Kemnaker mencatat Kepmenaker KEP.186/MEN/1999 tentang Unit Penanggulangan Kebakaran di Tempat Kerja berstatus **berlaku**:
+- JDIH Kemnaker — metadata dan status: https://jdih.kemnaker.go.id/peraturan/detail/3122/keputusan-menteri-tenaga-kerja-nomor-186-tahun-1999
+- Naskah resmi PDF: https://jdih.kemnaker.go.id/asset/data_puu/1999kmnaker186.pdf
+- UU Nomor 1 Tahun 1970 tentang Keselamatan Kerja: https://peraturan.bpk.go.id/Details/47618/uu-no-1-tahun-1970
+
+### Tugas dan syarat Koordinator Unit (Pasal 9)
+
+Tugas Koordinator Unit:
+- memimpin penanggulangan kebakaran sebelum bantuan instansi berwenang tiba;
+- menyusun program kerja dan kegiatan penanggulangan kebakaran; dan
+- mengusulkan anggaran, sarana, serta fasilitas penanggulangan kebakaran kepada pengurus.
+
+Syarat formal untuk ditunjuk sebagai Koordinator Unit:
+- sehat jasmani dan rohani;
+- pendidikan minimal SLTA;
+- bekerja pada perusahaan yang bersangkutan dengan masa kerja minimal lima tahun; dan
+- telah mengikuti kursus teknis penanggulangan kebakaran tingkat Dasar I (Paket D), Dasar II (Paket C), dan Ahli K3 Pratama (Paket B).
+
+Pasal 9 tidak menyebut batas usia khusus. Jangan menambahkan batas usia dari persyaratan anggota Regu pada Pasal 8 untuk peran Koordinator Unit. Persyaratan formal penunjukan juga jangan disajikan seolah-olah semuanya merupakan dokumen administrasi pendaftaran kelas Adyuta.
+
+### Kurikulum Paket B dan durasi
+
+Lampiran II menetapkan Paket B/Tingkat Ahli Pratama sebanyak **60 jam pelajaran @45 menit**. Topik kurikulum:
+1. Sistem pengawasan K3 dan kebijakan/program pengembangan pembinaan serta pengawasan.
+2. Sistem manajemen K3 (dokumen 1999 merujuk Permenaker PER.05/MEN/1996; penyampaian saat ini harus memperhatikan regulasi SMK3 yang berlaku).
+3. Konsep perencanaan sistem proteksi kebakaran: peraturan/standar proteksi dan penerapan 5R.
+4. Teknik inspeksi: evaluasi potensi bahaya, penanganan benda/pekerjaan berbahaya, instalasi listrik dan penyalur petir, serta manajemen pengamanan kebakaran.
+5. Sistem pelaporan kecelakaan dan kebakaran, analisis kasus, dan kewajiban pelaporan.
+6. Asuransi kebakaran.
+7. Perilaku manusia saat menghadapi kebakaran.
+8. Manual tanggap darurat dan skenario latihan penanggulangan kebakaran terpadu.
+9. Teknik pemeriksaan dan pengujian sistem proteksi kebakaran.
+10. Praktik/kunjungan tempat kerja, diskusi/perumusan, dan evaluasi.
+
+Angka 60 JP adalah durasi kursus pada kurikulum regulasi, bukan janji durasi angkatan Adyuta. Jadwal, pembagian praktik, dan metode penyelenggaraan Adyuta tetap perlu konfirmasi internal.
+
+### Audit kandidat Pusattraining
+
+Berkas `damkar-kelas-b.md` diperiksa penuh. Kandidat menyebut Kelas B sebagai Ketua Regu; ini harus dikoreksi berdasarkan Pasal 9 dan Lampiran III. Kandidat juga mencantumkan topik seperti sistem pengawasan/manajemen K3, perencanaan proteksi, inspeksi, pelaporan, asuransi, perilaku manusia, manual darurat, pemeriksaan/pengujian, praktik, dan evaluasi. Sebagian besar dapat dipetakan ke kurikulum Paket B, tetapi daftar master harus mengikuti Lampiran II, bukan klaim kurikulum penyedia.
+
+Tidak diadopsi: metode offline, batch 8–14 Desember 2026, Hotel Ibis Jakarta Cawang, biaya, kontak Tiara, kuota, fasilitas, dan fakta operasional penyelenggara. Klaim pendidikan minimal SMA dipertahankan hanya sebagai bagian dari syarat formal Pasal 9; bukan otomatis daftar dokumen pendaftaran kelas.
+
+### Keputusan konten master Adyuta
+
+- Pertahankan nama whitelist “Petugas Damkar Kelas B”; jelaskan padanan Paket B/Tingkat Ahli Pratama dan Koordinator Unit Penanggulangan Kebakaran.
+- Tegaskan bahwa “Ketua Regu” tidak sama dengan Koordinator Unit/Tingkat B.
+- Buat 12 section dengan ID eksplisit dan component visual eksplisit.
+- Pisahkan Tujuan Program dan Tujuan Pembelajaran.
+- Ringkas kurikulum Lampiran II menjadi 7–8 kelompok bahasan tanpa menghilangkan substansi.
+- Cantumkan 60 JP sebagai acuan regulasi, bukan durasi kelas Adyuta.
+- Jelaskan syarat formal Pasal 9 dan bedakan dari administrasi pendaftaran.
+- Jadwal, metode, lokasi, biaya, instruktur, dan batch Adyuta tetap tidak diisi tanpa konfirmasi internal.
+
+**Status:** riset regulasi dan audit kandidat selesai untuk penyusunan master ringkas.
