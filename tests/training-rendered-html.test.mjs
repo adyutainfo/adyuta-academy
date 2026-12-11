@@ -17,6 +17,13 @@ const expectedIds = [
   'konsultasi-program',
 ];
 
+function sectionTagById(id) {
+  const pattern = new RegExp('<section\\b(?=[^>]*\\bid="' + id + '")[^>]*>', 'g');
+  const matches = [...html.matchAll(pattern)];
+  assert.equal(matches.length, 1, 'section #' + id + ' harus muncul tepat satu kali pada HTML hasil build');
+  return matches[0][0];
+}
+
 function sectionById(id) {
   const pattern = new RegExp('<section\\b(?=[^>]*\\bid="' + id + '")[^>]*>([\\s\\S]*?)</section>', 'g');
   const matches = [...html.matchAll(pattern)];
