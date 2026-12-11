@@ -1,13 +1,14 @@
 ---
 import SiteLayout from '@/layouts/SiteLayout.astro';
+import PageHero from '@/components/PageHero.astro';
+import Breadcrumb from '@/components/Breadcrumb.astro';
 ---
 <SiteLayout title="Kontak | Adyuta Academy" description="Informasi kontak Adyuta Academy.">
-  <section class="page-hero"><div class="container"><span class="eyebrow">Get in touch</span><h1 class="section-title">Hubungi Adyuta Academy</h1><p class="lead">Gunakan informasi kontak resmi untuk bertanya tentang program dan layanan.</p></div></section>
+  <Breadcrumb items={[{ label: 'Beranda', href: '/' }, { label: 'Kontak' }]} />
+  <PageHero eyebrow="Get in touch" title="Hubungi Adyuta Academy" description="Gunakan informasi kontak resmi untuk bertanya tentang program dan layanan." />
   <section class="container page-content"><div class="contact-panel"><span class="eyebrow">Official contact</span><h2>Kanal komunikasi resmi</h2><p>Nomor telepon, alamat email, alamat kantor, dan kanal pendaftaran akan dicantumkan setelah diverifikasi. Kami tidak menampilkan kontak sementara agar pengunjung tidak diarahkan ke informasi yang keliru.</p></div></section>
 </SiteLayout>
 <style>
-.page-hero { padding: 76px 0 60px; background: #eeece5; }
-.page-hero .section-title { margin-bottom: 12px; }
 .page-content { padding-block: 60px 110px; }
 .contact-panel { max-width: 760px; padding: 36px; background: white; border: 1px solid var(--color-line); }
 .contact-panel h2 { margin: 14px 0 8px; font-size: 1.6rem; }
