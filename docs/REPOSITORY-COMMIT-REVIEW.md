@@ -480,4 +480,4 @@ Master dibuat dengan 12 block, 12 component eksplisit, 12 ID section unik, tujua
 
 Jadwal, durasi, biaya, metode, lokasi, instruktur, dan administrasi Adyuta tidak dikarang. Featured image masih fallback generik dan perlu aset visual kontekstual.
 
-**Status:** CI awal run #276 gagal pada kontrak deskripsi (harus diawali tepat `Teknisi K3 Listrik adalah ...`). Deskripsi telah diperbaiki pada commit `642a1619bfc48118b640f99005b21940515aa5ef`. Run #277/#279 menguji snapshot sebelum perbaikan dan tidak dapat dianggap sebagai verifikasi versi terbaru. Menunggu CI baru.
+**Status:** selesai. CI awal run #276 gagal pada kontrak deskripsi dan telah diperbaiki pada commit `642a1619bfc48118b640f99005b21940515aa5ef`. Workflow run `48764303200` (run #281) pada commit tersebut berstatus `success`; unit tests, Astro/TypeScript check + production build, rendered HTML tests, dan smoke test development server seluruhnya sukses. Fixture mencakup 16 master dengan 191 ID section (11 + 15 × 12).
