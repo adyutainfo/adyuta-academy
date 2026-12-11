@@ -160,3 +160,16 @@ Pedoman Bagian 16 `docs/CONTENT-MODEL.md` juga diperjelas: ringkasan 3–5 fakta
 **Verifikasi CI:** workflow run `48731594776` pada commit konten `902a5c2` selesai dengan conclusion `success`. Langkah unit tests, Astro/TypeScript check + build, rendered HTML tests, dan smoke test development server semuanya sukses. Catatan penting: rendered HTML test yang saat ini berjalan hanya membaca halaman Calon Ahli K3 Listrik; kelulusan langkah tersebut belum membuktikan struktur HTML Calon Ahli K3 Umum.
 
 **Status temuan:** R-03 dan R-06 telah ditangani pada level konten dan build. R-05 dikoreksi: jumlah 12 kini benar setelah tujuan program dan tujuan pembelajaran dipisahkan. R-04 tetap terbuka sampai `tests/training-rendered-html.test.mjs` memeriksa halaman Calon Ahli K3 Umum beserta 12 ID, satu H2 per section, tidak ada section bersarang, dan variant yang benar.
+
+
+## Tindak lanjut R-04 — rendered HTML dua master (2026-12-11)
+
+**Commit test:** `4a9213ff0f1bbae334bac1d1132a8060635e63eb`
+
+File `tests/training-rendered-html.test.mjs` kini memeriksa dua halaman hasil build:
+- Calon Ahli K3 Listrik: 11 ID section.
+- Calon Ahli K3 Umum: 12 ID section, termasuk section terpisah `tujuan-program` dan `tujuan-pembelajaran`.
+
+Untuk setiap ID yang diharapkan, test memeriksa section muncul tepat satu kali, memiliki tepat satu H2 yang tidak kosong, tidak mengandung section bersarang, dan class hasil render sesuai variant frontmatter. Test tetap dijalankan melalui script `npm run test:render` setelah production build.
+
+**Status R-04:** cakupan test sudah diperluas pada source. CI untuk commit `4a9213f` belum ditemukan saat pencatatan; status kelulusan runtime/hasil build masih menunggu workflow.
