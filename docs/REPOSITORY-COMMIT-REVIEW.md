@@ -256,3 +256,20 @@ Kandidat Pusattraining `operator-mesin-produksi-perkakas-kelas-1.md` diperiksa. 
 Rendered HTML test kini memeriksa tujuh master: Listrik (11 section), Umum (12), Boiler Kelas I (12), Boiler Kelas II (12), Penggerak Mula I (12), Penggerak Mula II (12), dan PTP I (12), total **83 ID section**. Setiap ID diuji muncul tepat sekali, satu H2 non-kosong, tanpa section bersarang, dan class variant sesuai frontmatter.
 
 **Batas verifikasi:** CI tidak mengonfirmasi jadwal, biaya, metode, durasi angkatan, lokasi, instruktur, persyaratan administrasi kelas, atau kesiapan operasional Adyuta. Status regulasi perlu diperiksa kembali saat konten dipublikasikan.
+
+
+## Pemeriksaan master kedelapan — Operator PTP II (2026-12-11)
+
+**Commit konten awal:** `c08a852afc51c46be1077992963eeff8595ba443`  
+**Commit koreksi FAQ:** `cfae145dfa53d2313f7a9e3faba45eb049be730a`  
+**Commit rendered HTML test:** `52af09d5e212de8599c2f2c30d23cc3ff868a8a9`
+
+Kandidat Pusattraining `operator-mesin-produksi-perkakas-kelas-2.md` diperiksa. Label “Kelas 2 (Manual)” tidak dianggap sebagai istilah hukum. Master Adyuta memetakan Operator PTP II pada Operator Mesin Perkakas dan Produksi Kelas II; Pasal 125 Permenaker 38/2016 menetapkan kewenangan kelas II pada mesin konvensional. Persyaratan formal dibedakan dari administrasi kelas, dan ketentuan peningkatan ke kelas I (pengalaman dua tahun terus-menerus serta lulus uji) dicantumkan. Durasi empat hari dan detail penyelenggara tidak diadopsi.
+
+**Verifikasi CI:**
+- Run `48733572212` pada commit konten `cfae145`: success.
+- Run `48733587613` pada commit rendered HTML test `52af09d`: success untuk unit tests, check/build, rendered HTML tests, dan smoke test.
+
+Rendered HTML test kini memeriksa delapan master: Listrik (11 section), Umum (12), Boiler Kelas I (12), Boiler Kelas II (12), Penggerak Mula I (12), Penggerak Mula II (12), PTP I (12), dan PTP II (12), total **95 ID section**. Setiap ID diuji muncul tepat sekali, satu H2 non-kosong, tanpa section bersarang, dan class variant sesuai frontmatter.
+
+**Batas verifikasi:** CI tidak mengonfirmasi jadwal, biaya, metode, durasi angkatan, lokasi, instruktur, persyaratan administrasi kelas, atau kesiapan operasional Adyuta. Status regulasi perlu diperiksa kembali saat konten dipublikasikan.
