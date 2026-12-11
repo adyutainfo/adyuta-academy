@@ -1104,3 +1104,39 @@ Kandidat betracom/pusattraining/src/content/trainings/training-tkpk-2.md diperik
 - Konten menegaskan bahwa TKPK II bukan kelas pemula dan menyebut prasyarat 500 jam kerja tingkat I yang tercatat di buku kerja.
 - Batas kewenangan TKPK II dan TKPK III dijelaskan eksplisit. Tidak mengklaim TKPK II berwenang menyusun rencana sistem keselamatan atau melakukan pemeriksaan angkur internal.
 - Jadwal dan informasi operasional kelas Adyuta yang belum dikonfirmasi tidak ditampilkan sebagai fakta. Featured image masih fallback generik dan memerlukan aset TKPK II yang relevan serta QA visual.
+
+
+## Audit kandidat tambahan 23/28: Juru Ikat (Rigger)
+
+**Tanggal riset:** 11 Desember 2026  
+**Master Academy:** `src/content/trainings/juru-ikat-rigger.md`  
+**Slug:** `juru-ikat-rigger`  
+**ID internal:** 23  
+**Status sumber:** tidak ditemukan padanan Pusattraining yang dapat dipastikan setara dalam audit berkas yang tersedia; master disusun dari regulasi resmi dan kurikulum pembinaan pada lampirannya.
+
+### Dasar regulasi dan ruang lingkup
+
+- **Permenaker Nomor 8 Tahun 2020 tentang K3 Pesawat Angkat dan Pesawat Angkut** menjadi acuan utama. JDIH Kemnaker menampilkan peraturan ini sebagai berlaku; JDIH BPK mencatat pencabutan sebagian oleh Permenaker 11/2026. Pencabutan sebagian tersebut menyasar Pasal 1 angka 5, Pasal 141 ayat (4), dan Pasal 173 ayat (3), bukan Pasal 157 atau Pasal 166 yang menjadi dasar persyaratan dan tugas Juru Ikat.
+- **Pasal 157** menetapkan persyaratan penunjukan Juru Ikat: pendidikan minimal SMA/sederajat; pengalaman minimal satu tahun di bidangnya; sehat untuk bekerja menurut keterangan dokter; usia minimal 19 tahun; memiliki sertifikat kompetensi bidangnya; dan memiliki Lisensi K3. Persyaratan ini tidak otomatis menjadi syarat administrasi pendaftaran kelas.
+- **Pasal 166** menetapkan tugas Juru Ikat: identifikasi bahaya pengikatan benda kerja dan alat bantu; penerapan teknik/syarat K3 pengikatan; pemilihan alat bantu dan kelengkapannya berdasarkan kapasitas beban kerja aman; pengecekan kondisi pengikatan dan alat bantu; serta perawatan alat bantu. Kewenangannya meliputi pengikatan berdasarkan prosedur dan hasil perhitungan, pemeriksaan alat bantu sebelum digunakan, serta pemberian aba-aba pengoperasian pesawat angkat dan pesawat angkut.
+- **Pasal 169 ayat (2)** mengatur kewajiban mematuhi ketentuan K3, melaksanakan prosedur pengikatan aman, mengisi buku kerja, dan membuat laporan harian. **Pasal 171** melarang pengusaha/pengurus mempekerjakan Juru Ikat yang tidak memiliki Lisensi K3.
+- **Lampiran Pedoman Pembinaan K3** memuat 11 pokok materi: kebijakan K3; peraturan K3 bidang pesawat angkat/angkut; dasar K3 dan APD; pengetahuan tali kawat baja; alat bantu angkat/angkut; cara pengikatan; perhitungan berat beban dan keseimbangan; isyarat/aba-aba; sebab kecelakaan dan pencegahannya; manajemen perawatan; evaluasi teori dan praktik. Durasi pembinaan tercantum **30 JP atau disesuaikan dengan kebutuhan**. Master mengelompokkan pokok-pokok tersebut menjadi tujuh kelompok ringkas tanpa mengarang pembagian JP per materi.
+- **Permenaker Nomor 11 Tahun 2026** dipakai untuk menjelaskan status pencabutan sebagian, bukan sebagai sumber kompetensi teknis Juru Ikat.
+
+### Keputusan konten Adyuta
+
+- Master menggunakan 12 block dengan 12 component eksplisit dan ID section unik: `pengantar-program`, `ringkasan-program`, `deskripsi-program`, `tujuan-program`, `tujuan-pembelajaran`, `sasaran-peserta`, `materi-pelatihan`, `persyaratan-peserta`, `dasar-hukum`, `faq-pelatihan`, `jadwal-pelatihan`, dan `konsultasi-program`.
+- Tujuan program dan tujuan pembelajaran dipisahkan. Materi mengikuti Lampiran; 30 JP disebut sebagai acuan regulatif, bukan durasi kalender angkatan Adyuta.
+- Peran Juru Ikat dibedakan dari operator dan pemeriksa/penguji pesawat. Pemeriksaan alat bantu sebelum digunakan tidak dipasarkan sebagai kewenangan pemeriksaan/pengujian pesawat atau penetapan kelayakan.
+- Persyaratan formal Pasal 157 dibedakan dari administrasi kelas. Sertifikat kompetensi dan Lisensi K3 tidak dijanjikan otomatis oleh keikutsertaan pelatihan.
+- Jadwal, biaya, metode, lokasi, instruktur, dan persyaratan administrasi angkatan Adyuta tidak dikarang; jadwal memakai empty state.
+- Featured image masih memakai fallback WebP generik dengan alt yang spesifik. Aset visual rigger yang benar-benar kontekstual dan visual QA masih diperlukan.
+
+### Sumber resmi
+
+- JDIH Kemnaker — Permenaker 8/2020: https://jdih.kemnaker.go.id/peraturan/detail/1668/peraturan-menteri-ketenagakerjaan-nomor-8-tahun-2020
+- JDIH Kemnaker — Permenaker 11/2026: https://jdih.kemnaker.go.id/peraturan/detail/3070/peraturan-menteri-ketenagakerjaan-nomor-11-tahun-2026
+- JDIH BPK — status Permenaker 8/2020: https://peraturan.bpk.go.id/Details/163270/permenaker-no-8-tahun-2020
+- Naskah Lampiran Permenaker 8/2020 (materi pembinaan Juru Ikat): https://jdih.kemnaker.go.id/asset/data_puu/Permen_8_Tahun_2020.pdf#page=113
+
+**Status:** master dan fixture rendered HTML telah dibuat. Menunggu hasil CI dan pemeriksaan akhir sebelum backlog ditandai selesai.
