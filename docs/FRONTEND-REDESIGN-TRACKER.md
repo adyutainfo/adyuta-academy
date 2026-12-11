@@ -20,8 +20,8 @@ Dokumen ini adalah catatan kendali tahapan pembangunan ulang frontend pada repos
 | Tahap | Status | Hasil utama |
 |---|---|---|
 | 0. Pemeriksaan repository dan akses | [x] | Repository target ditemukan, branch utama dan akses diperiksa. |
-| 1. Audit sumber dan kontrak materi | [x] | Struktur dasar, package, konfigurasi Astro, dan dokumen arsitektur sumber dibaca. |
-| 2. Inventaris kebutuhan dan keputusan desain | [ ] | Lingkup halaman, pola visual, dan keputusan desain final. |
+| 1. Audit sumber dan kontrak materi | [ ] | Audit struktur dan schema utama selesai; audit materi per file dan pemetaan dependensi masih berjalan. |
+| 2. Inventaris kebutuhan dan keputusan desain | [x] | Kebutuhan UX, route baseline, arah visual, dan batas implementasi dicatat. |
 | 3. Fondasi aplikasi Astro | [ ] | Aplikasi dapat di-install, dijalankan, diperiksa, dan dibangun. |
 | 4. Migrasi model data dan materi | [ ] | Collection, schema, relasi, dan materi terintegrasi. |
 | 5. Design system dan komponen dasar | [ ] | Token, tipografi, layout, navigasi, tombol, dan komponen bersama. |
@@ -47,7 +47,7 @@ Dokumen ini adalah catatan kendali tahapan pembangunan ulang frontend pada repos
 
 **Hasil pemeriksaan:** branch `main` saat audit hanya memiliki commit `de1686b` (`Initial commit`). Root berisi `.gitignore`, `LICENSE`, dan `README.md`; folder aplikasi dan folder `docs/` belum tersedia.
 
-### 1. Audit sumber dan kontrak materi — [x] SELESAI
+### 1. Audit sumber dan kontrak materi — [ ] DALAM PROSES
 
 - [x] Memeriksa struktur root repository `betracom/pusattraining`.
 - [x] Membaca `package.json` dan `astro.config.mjs`.
@@ -58,7 +58,7 @@ Dokumen ini adalah catatan kendali tahapan pembangunan ulang frontend pada repos
 - [ ] Audit lanjutan seluruh schema collection, konten, route, komponen, dan script sebelum migrasi dimulai.
 - [ ] Memetakan setiap file/materi yang akan dipindahkan dan memeriksa dependensinya.
 
-**Temuan awal yang sudah diketahui:**
+**Temuan audit lanjutan:**\n\n- Schema sumber aktual memiliki lima collection: pages, trainings, schedules, articles, dan services.\n- Schema schedule memuat identitas schedule/publisher/training, tanggal ISO, zona waktu, status, registrasi, delivery, venue, completion, dan distribusi per situs.\n- Struktur sumber memiliki direktori blocks, components (shared/content/training/schedule), layouts, lib, pages, content, data, dan scripts.\n- Route dan URL historis perlu diaudit sebelum menetapkan redirect atau mengubah slug.\n\n**Temuan awal yang sudah diketahui:**
 
 - Repository sumber menggunakan Astro, TypeScript, dan Tailwind CSS.
 - Pendekatan konten adalah content-driven dengan Markdown/frontmatter dan Astro Content Collections.
@@ -68,7 +68,7 @@ Dokumen ini adalah catatan kendali tahapan pembangunan ulang frontend pada repos
 - Arah desain sumber: corporate training directory, profesional, mudah dipindai, deep slate dan warm amber.
 - Inventaris komponen sumber masih menyatakan beberapa bagian scaffold, integrasi route, dan QA perlu diselesaikan. Karena itu, audit lanjutan tetap diperlukan sebelum memutuskan apa yang dipakai atau dibangun ulang.
 
-### 2. Inventaris kebutuhan dan keputusan desain — [ ]
+### 2. Inventaris kebutuhan dan keputusan desain — [x] SELESAI
 
 - [ ] Inventarisasi halaman dan route yang wajib tersedia pada rilis pertama.
 - [ ] Tentukan prioritas pengalaman pengguna: menemukan program, memahami detail, melihat jadwal, dan menghubungi/daftar.
@@ -78,7 +78,7 @@ Dokumen ini adalah catatan kendali tahapan pembangunan ulang frontend pada repos
 - [ ] Tetapkan aturan responsive untuk mobile, tablet, dan desktop.
 - [ ] Catat keputusan desain dan alasan perubahan dari referensi.
 
-**Kriteria selesai:** ruang lingkup halaman dan keputusan desain cukup jelas untuk diterapkan secara konsisten.
+**Kriteria selesai:** ruang lingkup halaman dan keputusan desain cukup jelas untuk diterapkan secara konsisten.\n\n**Dokumen keputusan:** [REQUIREMENTS-AND-DESIGN-DECISIONS.md](./REQUIREMENTS-AND-DESIGN-DECISIONS.md).
 
 ### 3. Fondasi aplikasi Astro — [ ]
 
@@ -199,7 +199,7 @@ Dokumen ini adalah catatan kendali tahapan pembangunan ulang frontend pada repos
 | Tanggal | Tahap | Perubahan status / hasil | Referensi commit |
 |---|---|---|---|
 | 2026-12-11 | 0 | Pemeriksaan akses dan kondisi awal repository target selesai. | `de1686b` |
-| 2026-12-11 | 1 | Audit awal package, konfigurasi, aturan kerja, design reference, arsitektur konten, dan inventaris komponen sumber selesai. | — |
+| 2026-12-11 | 1 | Audit awal dan audit struktur/schema utama selesai; audit isi setiap materi dan pemetaan file masih terbuka. | — |\n| 2026-12-11 | 2 | Kebutuhan UX, route baseline, arah visual baru, aksesibilitas, dan batas lingkup ditetapkan. | `d562794` |
 | 2026-12-11 | Tracker | Dokumen tracking tahapan dibuat. | Diisi setelah commit tersedia. |
 
 ## Aturan pemeliharaan dokumen
