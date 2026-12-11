@@ -349,7 +349,7 @@ const pages = [
       ['konsultasi-program', 'cta-section--banner'],
     ],
   },
-]; 
+];
 
 function sectionMatches(html, id) {
   const escapedId = id.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -397,7 +397,7 @@ test('rendered HTML fixtures use unique section IDs for every training page', ()
   }
 });
 
-test('rendered HTML fixtures cover 18 training pages and 215 section IDs', () => {
+test('rendered HTML fixtures cover 19 training pages and 227 section IDs', () => {
   assert.equal(pages.length, 19);
   assert.equal(pages.reduce((total, page) => total + page.sections.length, 0), 227);
 });
