@@ -358,3 +358,8 @@ test('rendered HTML fixtures use unique section IDs for every training page', ()
     assert.equal(new Set(ids).size, ids.length, page.name + ': fixture tidak boleh mengulang section ID');
   }
 });
+
+test('rendered HTML fixtures cover 17 training pages and 203 section IDs', () => {
+  assert.equal(pages.length, 17);
+  assert.equal(pages.reduce((total, page) => total + page.sections.length, 0), 203);
+});
