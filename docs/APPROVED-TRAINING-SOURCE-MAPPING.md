@@ -25,7 +25,7 @@ Dokumen ini memisahkan tiga hal: program yang disetujui Adyuta, berkas yang tamp
 | Teknisi K3 Listrik | `teknisi-k3-listrik.md` | Kandidat kuat; audit isi |
 | Teknisi K3 Ruang Terbatas (CSE) | `training-k3-bahaya-confined-space.md` | Audit isi selesai; padanan sesuai Teknisi K3 Ruang Terbatas menurut Permenaker 11/2023, dengan batas kewenangan personel dibedakan |
 | Teknisi Perancah | `teknisi-k3-perancah.md` | Audit isi selesai; topik diverifikasi terhadap SKKNI Operasi Scaffolding dan batas peran teknisi/supervisi |
-| TKBT I | Belum ditemukan berkas tingkat I yang cocok | Jangan turunkan atau menyalin isi TKBT II sebagai TKBT I |
+| TKBT I | Tidak ada kandidat tingkat I yang cocok; disusun dari Permenaker 9/2016 dan Kepmenaker 393/2020 | Audit regulasi selesai; jangan menyalin isi TKBT II atau TKPK I |
 | TKBT II | `training-tkbt-2.md` | Kandidat kuat; audit isi |
 | TKPK I | `training-tkpk-1.md` | Kandidat kuat; audit isi |
 | TKPK II | `training-tkpk-2.md` | Kandidat kuat; audit isi |
@@ -990,3 +990,32 @@ Tidak diadopsi sebagai fakta Adyuta: klaim durasi lima hari, metode blended, jad
 - Featured image masih memakai fallback generik; perlu aset visual teknisi perancah yang kontekstual dan visual QA.
 
 **Status riset dan verifikasi:** selesai. Workflow run `48767588141` (run #303) pada commit fixture `9d8c0ed` sukses; unit tests, Astro/TypeScript check + production build, rendered HTML tests, dan smoke test development server seluruhnya lulus. Fixture mencakup 18 master dengan **215 ID section**.
+
+
+---
+
+## Audit regulasi dan penyusunan master: TKBT I (2026-12-11)
+
+**Kandidat sumber:** audit mapping sebelumnya tidak menemukan berkas TKBT I yang sesuai. Berkas TKBT II (training-tkbt-2.md) dan TKPK I (training-tkpk-1.md) diperiksa sebagai pembanding nomenklatur, tetapi tidak dijadikan template isi. Materi TKBT I disusun dari ketentuan resmi.
+
+### Temuan regulasi dan batas kualifikasi
+
+- **Permenaker Nomor 9 Tahun 2016** tentang K3 dalam Pekerjaan pada Ketinggian berstatus berlaku pada JDIH Kemnaker.
+- Pasal 35–36 menempatkan TKBT I sebagai salah satu kualifikasi tenaga kerja bangunan tinggi. TKBT I bekerja pada lantai kerja tetap dan/atau sementara; tugasnya menggunakan perlindungan jatuh berupa jala, bantalan, atau tali pembatas gerak (*work restraint*), serta bergerak menuju/meninggalkan lantai kerja menggunakan tangga.
+- TKBT II pada Pasal 37 memiliki lingkup tambahan pergerakan horizontal/vertikal pada struktur bangunan dan pekerjaan pada posisi/tempat kerja miring. Lingkup tersebut tidak boleh dipindahkan ke TKBT I.
+- TKBT (tenaga kerja bangunan tinggi) berbeda dari TKPK/tenaga kerja pada ketinggian yang memiliki ruang lingkup tambahan akses tali (*rope access*) sesuai jenjang. Master TKBT I tidak menjanjikan kompetensi akses tali, penyelamatan teknis, perancangan angkur, atau kewenangan TKBT II.
+- Lampiran Permenaker 9/2016 menetapkan persyaratan kualifikasi TKBT I: mampu membaca, menulis, dan matematika sederhana; sehat jasmani dan rohani tanpa kekurangan fungsi tubuh yang dapat menyebabkan bahaya saat bekerja di ketinggian; serta lulus evaluasi pembinaan TKBT I. Persyaratan ini tidak sama dengan persyaratan administrasi pendaftaran kelas.
+- Kurikulum Lampiran E menetapkan total **10 JP**: peraturan K3 pekerjaan pada ketinggian (2 JP); karakteristik lantai kerja tetap/sementara (2 JP); alat pencegah dan penahan jatuh kolektif serta alat pembatas gerak (2 JP); prinsip faktor jatuh (1 JP); teori/praktik penggunaan tangga (1 JP); evaluasi teori (1 JP); dan evaluasi praktik (1 JP).
+- Lampiran juga menetapkan materi dasar disampaikan oleh tenaga pembina dari Kemnaker/dinas ketenagakerjaan, materi inti dan penunjang oleh instruktur yang terdaftar, serta 1 JP setara 45 menit. Ketentuan penyelenggaraan dan penerbitan sertifikat pembinaan/Lisensi K3 mengikuti prosedur yang berlaku; keikutsertaan kelas tidak menjamin lisensi otomatis.
+- **Kepmenaker Nomor 393 Tahun 2020** tentang SKKNI K3 dalam Pekerjaan Ketinggian berstatus berlaku dan mencabut Kepmenakertrans KEP.325/MEN/XII/2011. Digunakan sebagai acuan kompetensi pendukung, sedangkan ruang lingkup dan kurikulum TKBT I tetap merujuk Permenaker 9/2016.
+
+### Keputusan konten Adyuta
+
+- Nama whitelist **TKBT I**, slug tkbt-i, ID internal 19.
+- Master dibuat dengan 12 block, 12 component eksplisit, dan 12 ID section unik; tujuan program dan tujuan pembelajaran dipisahkan.
+- Materi mengikuti tujuh baris kurikulum resmi TKBT I dan menyatakan total kurikulum rujukan 10 JP, bukan durasi kalender atau jadwal angkatan Adyuta.
+- Sasaran peserta dijelaskan secara umum berdasarkan konteks tugas; persyaratan kualifikasi dicantumkan sesuai Lampiran tanpa menambahkan syarat pendidikan minimum yang tidak disebut untuk TKBT I.
+- Jadwal, biaya, durasi kalender, metode, lokasi, instruktur, administrasi angkatan, dan keluaran sertifikasi Adyuta tidak dikarang. Jadwal menggunakan empty state.
+- Featured image masih memakai fallback generik; perlu aset visual pekerja TKBT I yang kontekstual dan QA visual.
+
+**Status:** materi dan audit regulasi selesai; rendered HTML fixture ditambahkan untuk diverifikasi melalui CI.
