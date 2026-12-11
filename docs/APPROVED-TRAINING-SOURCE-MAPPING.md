@@ -961,3 +961,32 @@ Tidak diadopsi sebagai fakta Adyuta: klaim durasi lima hari, metode blended, jad
 
 
 **Verifikasi implementasi:** master dibuat pada commit `ab31209`, deskripsi diperbaiki pada `048d162`, dan fixture dirampungkan pada `5eccb26`. Workflow run `48766659494` (run #294) sukses untuk unit tests, check/build, rendered HTML tests, dan smoke test. Cakupan fixture 17 master dengan 203 ID section.
+
+
+---
+
+## Audit isi kandidat: Teknisi Perancah (2026-12-11)
+
+**Kandidat Pusattraining:** `betracom/pusattraining/src/content/trainings/teknisi-k3-perancah.md`, diperiksa penuh. Kandidat memuat bahasan dasar perancah, jenis dan komponen, standar teknis, pemeriksaan, penilaian beban, pemasangan/pembongkaran, bahaya pekerjaan di ketinggian, dan praktik lapangan. Kandidat juga memuat durasi empat hari, metode blended, lokasi, biaya/jadwal, persyaratan pendidikan dan administrasi, serta klaim sertifikat/lisensi dari penyedia. Semua fakta operasional tersebut tidak dipindahkan ke Adyuta karena bukan bukti penyelenggaraan angkatan Adyuta.
+
+### Temuan regulasi dan kompetensi
+
+- **Kepmenaker Nomor 46 Tahun 2022** menetapkan SKKNI Kategori Konstruksi, Golongan Pokok Konstruksi Khusus Bidang Operasi Scaffolding dan berstatus berlaku pada JDIH Kemnaker. Keputusan ini mencabut Kepmenaker 214 Tahun 2017. SKKNI menjadi acuan penyusunan jenjang kualifikasi, pendidikan/pelatihan, dan sertifikasi kompetensi.
+- SKKNI memuat unit F.43SCF00.008.3 (K3 scaffolding), F.43SCF00.009.3 (komunikasi di tempat kerja), F.43SCF00.010.3 (K3 bekerja di ketinggian pada scaffolding), F.43SCF00.012.3 (persiapan lokasi), F.43SCF00.013.3 (memasang simple scaffold), F.43SCF00.014.3 (memasang complex scaffold), dan F.43SCF00.015.2 (membongkar scaffolding).
+- Batas kompetensi sistem harus dijelaskan. Pada unit F.43SCF00.013.3, simple scaffold adalah sistem sederhana berisiko dan berkekompleksan rendah pada landasan normal/rata; kewenangan operasi diberikan kepada scaffolder tingkat dasar/level 2 dan tingkat lanjut/level 1. Pada unit F.43SCF00.014.3, complex scaffold adalah sistem lanjutan yang tidak memenuhi kriteria simple scaffold dan kewenangan operasinya hanya untuk scaffolder tingkat lanjut/level 1.
+- SKKNI memisahkan unit pemasangan/pembongkaran dari F.43SCF00.016.3 (mengawasi proses operasi scaffolding) dan F.43SCF00.017.2 (memeriksa hasil pemasangan scaffolding). Unit pemeriksaan hasil pemasangan mencakup verifikasi/penetapan kelayakan, scafftag, dan pemeriksaan periodik. Karena itu, master Teknisi Perancah tidak mengatribusikan kewenangan supervisi, inspeksi formal, persetujuan kelayakan, atau pemasangan scafftag secara otomatis kepada teknisi.
+- **PER.01/MEN/1980** tentang K3 pada Konstruksi Bangunan berstatus berlaku pada JDIH Kemnaker. Pasal 1 mendefinisikan perancah sebagai platform/peralatan sementara untuk menopang tenaga kerja, bahan, dan alat pada pekerjaan konstruksi termasuk pemeliharaan dan pembongkaran. Pasal 12–13 mengatur penyediaan perancah yang sesuai dan aman serta lantai papan yang kuat/rapat; pagar pengaman diwajibkan pada kondisi yang diatur.
+- **Permenaker 9/2016** tentang K3 dalam Pekerjaan pada Ketinggian berstatus berlaku. Aturan ini dipakai sebagai acuan pengendalian risiko kerja pada ketinggian, bukan sebagai pengganti SKKNI Operasi Scaffolding.
+- **Keputusan Dirjen PHI dan Wasnaker Nomor 20/DJPPK/VI/2004** tentang Sertifikasi Kompetensi K3 Bidang Konstruksi Bangunan tercatat berstatus berlaku pada TemanK3 Kemnaker. Naskah lengkap/diktum yang dapat memastikan rincian persyaratan dan keluaran khusus Teknisi Perancah tidak berhasil diverifikasi; master tidak mengarang persyaratan pendidikan, pengalaman, masa berlaku, atau lisensi berdasarkan keputusan tersebut.
+- **KEP.74/PPK/XII/2013** berjudul Lisensi K3 Bidang Supervisi Perancah dan berstatus berlaku pada TemanK3 Kemnaker. Keputusan ini adalah acuan jenjang supervisi, bukan dasar menyamakan teknisi dan supervisor. Lampirannya mensyaratkan peserta pembinaan supervisi telah mengikuti pembinaan Teknisi Perancah. Persyaratan pembinaan supervisi tidak boleh dipindahkan menjadi persyaratan masuk kelas Teknisi Perancah.
+
+### Keputusan konten Adyuta
+
+- Pertahankan nama whitelist **Teknisi Perancah** dan slug `teknisi-perancah`.
+- Master dibuat dengan 12 block, 12 component eksplisit, 12 ID section unik, tujuan program dan tujuan pembelajaran terpisah, serta tujuh kelompok materi pokok yang diperinci menjadi 12 bahasan.
+- Materi menekankan pembacaan gambar/instruksi, persiapan lokasi dan landasan, material/komponen, K3 dan kerja di ketinggian, pemasangan simple/complex scaffold sesuai tingkat kompetensi, pemeliharaan dasar, pembongkaran, komunikasi, dan pelaporan.
+- Batas peran dibuat eksplisit: teknisi melaksanakan pekerjaan teknis sesuai kompetensi; supervisi operasi dan pemeriksaan hasil pemasangan/penetapan kelayakan merupakan unit kompetensi yang berbeda.
+- Tidak menetapkan pendidikan minimal, pengalaman kerja, durasi empat hari, metode blended, biaya, lokasi, instruktur, administrasi, sertifikat, atau Lisensi K3 sebagai fakta Adyuta. Detail kelas dan skema pembinaan/sertifikasi harus dikonfirmasi.
+- Featured image masih memakai fallback generik; perlu aset visual teknisi perancah yang kontekstual dan visual QA.
+
+**Status riset:** selesai untuk penyusunan master; status verifikasi build dan rendered HTML menunggu CI.
