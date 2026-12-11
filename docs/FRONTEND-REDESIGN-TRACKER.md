@@ -577,4 +577,4 @@ Catatan progres: keputusan ini telah dimasukkan ke model konten dan dokumen arah
 - Tidak dicantumkan durasi resmi karena Permenaker 38/2016 tidak menetapkan JP pembinaan program ini. Jadwal, metode, lokasi, biaya, instruktur, dan administrasi Adyuta perlu konfirmasi.
 - Rendered HTML test diperluas untuk memeriksa 12 section halaman ini.
 
-**Status:** master dibuat pada commit `829485a`, copy FAQ diperjelas pada `c70557c`, dan rendered HTML test diperluas pada `89f8009`. CI masih menunggu hasil akhir.
+**Status:** master dibuat pada commit `829485a`, copy FAQ diperjelas pada `c70557c`, dan rendered HTML test diperluas pada `89f8009`. CI run `48733324572` pada commit test dan run `48733384976` pada commit konten akhir sama-sama sukses. Halaman Operator PTP I lolos pemeriksaan HTML 12 ID, satu H2 per section, tanpa nested section, dan variant sesuai frontmatter.
