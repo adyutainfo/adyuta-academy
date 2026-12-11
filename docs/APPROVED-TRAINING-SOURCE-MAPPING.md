@@ -110,3 +110,77 @@ Berkas contoh `docs/SAMPLE-CONTENT-TRAINING-AHLI-K3-UMUM.md` telah tersedia pada
 - Permenaker Nomor 13 Tahun 2025 tentang P2K3 — JDIH Kemnaker mencatat berlaku dan menyatakan pencabutan PER.04/MEN/1987.
 
 Status: master konten Adyuta telah dibuat. Klaim operasional Adyuta (durasi angkatan, biaya, jadwal, metode, persyaratan administratif final, penyelenggaraan/sertifikasi) tetap harus dikonfirmasi sebelum halaman diperlakukan sebagai penawaran final.
+
+
+## Audit isi kandidat ketiga: Operator Boiler Kelas I
+
+**Tanggal riset:** 11 Desember 2026  
+**Program whitelist Adyuta:** Operator Boiler Kelas I  
+**Slug Adyuta:** `operator-boiler-kelas-i`  
+**Kandidat sumber:** `betracom/pusattraining/src/content/trainings/operator-boiler-tingkat-1.md`  
+**Status padanan:** kandidat kuat untuk topik Operator Pesawat Uap kelas I; istilah “Tingkat 1” pada sumber dinormalisasi menjadi nama program resmi Adyuta “Kelas I”.
+
+### Sumber utama dan hasil verifikasi regulasi
+
+1. **Permenaker Nomor 4 Tahun 2025 tentang Operator Pesawat Uap** — berlaku sejak 21 Mei 2025 dan secara eksplisit mencabut PER.01/MEN/1988. Ini menjadi rujukan utama; materi tidak boleh lagi mengutip PER.01/MEN/1988 sebagai ketentuan yang masih berlaku.
+2. **UU Nomor 1 Tahun 1970 tentang Keselamatan Kerja** — dasar umum kewajiban keselamatan kerja.
+3. **Undang-Undang Uap Tahun 1930 (Stoom Ordonnantie 1930)** dan **Peraturan Uap Tahun 1930 (Stoom Verordening 1930)** — disebut sebagai dasar hukum dalam Permenaker 4/2025.
+4. **PP Nomor 50 Tahun 2012 tentang Penerapan SMK3** — rujukan sistem manajemen K3 yang disebut dalam konsiderans Permenaker 4/2025.
+
+Tautan resmi:
+- JDIH Kemnaker — Permenaker 4/2025: https://jdih.kemnaker.go.id/peraturan/detail/2684
+- Naskah resmi PDF Permenaker 4/2025: https://jdih.kemnaker.go.id/asset/data_puu/2025pmnaker004.pdf
+- JDIH BPK — metadata dan status Permenaker 4/2025: https://peraturan.bpk.go.id/Details/319729/permenaker-no-4-tahun-2025
+- JDIH BPK — UU Nomor 1 Tahun 1970: https://peraturan.bpk.go.id/Details/47618/uu-no-1-tahun-1970
+- JDIH BPK — PP Nomor 50 Tahun 2012: https://peraturan.bpk.go.id/Details/5263/pp-no-50-tahun-2012
+
+### Pokok ketentuan Permenaker 4/2025 yang relevan
+
+- **Pasal 5:** pemakai pesawat uap wajib mempekerjakan operator yang memiliki kompetensi dan kewenangan. Kompetensi dibuktikan dengan Sertifikat Kompetensi Kerja; kewenangan dibuktikan dengan Lisensi K3.
+- **Pasal 5 ayat (3) dan Pasal 11:** SKKNI operator ditetapkan paling lama dua tahun sejak peraturan diundangkan. Jika SKKNI belum ditetapkan, Sertifikat Kompetensi Kerja dapat menggunakan Surat Keterangan Pembinaan K3 yang diterbitkan Direktur Jenderal setelah peserta mengikuti pembinaan sesuai Lampiran II. Jangan menyatakan jalur transisi ini masih tersedia tanpa memeriksa status SKKNI terbaru ketika halaman dipublikasikan.
+- **Pasal 8:** syarat operator kelas I adalah usia minimal 20 tahun, sehat untuk bekerja menurut keterangan dokter, pengalaman minimal dua tahun membantu pelayanan/pengoperasian pesawat uap **atau** pendidikan minimal SLTA/sederajat, memiliki Sertifikat Kompetensi Kerja sesuai bidang, dan memiliki Lisensi K3 Operator Pesawat Uap kelas I. Ini adalah kualifikasi formal operator/lisensi, bukan otomatis syarat administrasi untuk sekadar mengikuti kelas pelatihan.
+- **Pasal 9–10:** permohonan lisensi memerlukan dokumen sesuai ketentuan; lisensi berlaku lima tahun dan dapat diperpanjang.
+- **Pasal 12:** Lisensi K3 berlaku selama operator bekerja pada perusahaan yang mengajukan permohonan (dengan pengecualian khusus untuk pemakai perorangan rumah tangga). Jangan menyederhanakan lisensi sebagai sertifikat pelatihan yang bebas dipakai tanpa memperhatikan status hubungan kerja.
+- **Pasal 14:** tugas operator meliputi pemeriksaan kondisi dan perlengkapan keselamatan sebelum operasi, pemantauan selama operasi, identifikasi potensi bahaya, penerapan teknik/persyaratan operasi, dan pelayanan/pengoperasian yang aman.
+- **Pasal 15:** operator kelas I berwenang melayani/mengoperasikan ketel uap dengan kapasitas uap lebih dari 10 ton/jam; juga sterilizer, oil heater, atau peralatan sejenis untuk semua ukuran; menghentikan operasi bila perlengkapan keselamatan tidak berfungsi baik/rusak; serta mengawasi operator kelas II bila diperlukan beberapa operator.
+- **Pasal 16:** operator wajib mengikuti prosedur kerja aman, tidak meninggalkan tempat pelayanan/pengoperasian, mengisi laporan harian (antara lain tekanan kerja, produksi uap, debit air pengisi, pH air, bahan bakar, parameter lain dan tindakan), serta melaporkan kerusakan/gangguan. Operator kelas I juga membimbing dan berkoordinasi dengan operator kelas II.
+
+### Kualifikasi kelas dan kapasitas — jangan sederhanakan secara keliru
+
+Lampiran I membedakan konfigurasi instalasi:
+- Untuk satu ketel uap pada ruangan terpisah: kelas I mulai kapasitas >10 sampai <20 T/jam; pada kapasitas yang lebih tinggi dapat dibutuhkan kombinasi/jumlah operator kelas I dan II sesuai tabel.
+- Untuk beberapa ketel uap paralel dalam satu ruangan yang tidak terpisah, kebutuhan kelas dan jumlah operator dihitung berdasarkan kapasitas masing-masing dan total kapasitas (EQ), bukan hanya ambang satu ketel.
+- Untuk beberapa ketel uap dengan kontrol otomatis yang saling terhubung, tabel khusus berlaku.
+- Jangan tampilkan klaim “semua boiler di atas 10 ton/jam cukup satu operator kelas I”; itu tidak benar untuk seluruh rentang kapasitas/konfigurasi.
+
+### Materi pembinaan resmi — Lampiran II
+
+Lampiran II Permenaker 4/2025 menetapkan materi pembinaan K3 Operator Pesawat Uap. Total untuk kelas I adalah **60 Jam Pelajaran (JP)** (kelas II 40 JP), dengan rincian kelompok:
+- Dasar: kebijakan dan dasar K3; peraturan perundang-undangan pesawat uap (6 JP).
+- Inti: jenis pesawat uap dan cara kerja; fungsi appendages/perlengkapan; air pengisi dan pengolahan; sebab peledakan; cara pengoperasian; persiapan pemeriksaan/pengujian; troubleshooting; bahan bakar dan pembakaran; analisis kecelakaan/peledakan.
+- Penunjang kelas I: pengetahuan instalasi listrik ketel uap, bahan, konstruksi, pemeriksaan tidak merusak, inspeksi dan reparasi.
+- Evaluasi: teori dan praktik, masing-masing 5 JP.
+
+60 JP adalah durasi materi pembinaan yang ditetapkan dalam lampiran regulasi, bukan klaim jadwal atau durasi angkatan Adyuta. Pelaksanaan kelas, metode, fasilitas, instruktur, dan pembagian teori/praktik Adyuta tetap harus dikonfirmasi.
+
+### Audit kandidat Pusattraining
+
+Berkas `operator-boiler-tingkat-1.md` diperiksa penuh. Ia memuat enam block inti dan topik tentang prinsip kerja boiler, perlengkapan keselamatan, air umpan, pengoperasian, troubleshooting, bahan bakar/pembakaran, inspeksi, pengujian, serta praktik. Kandidat berguna sebagai peta topik, tetapi:
+- Penamaan “Tingkat 1” dinormalisasi ke “Kelas I” sesuai whitelist dan nomenklatur regulasi.
+- Penjelasan sumber mengenai kelas I hanya berdasarkan kapasitas >10 T/jam tidak cukup untuk mewakili seluruh Lampiran I; gunakan keterangan ringkas dan beri konteks konfigurasi instalasi.
+- Materi lama yang menyebut PER.01/MEN/1988 harus diperbarui ke Permenaker 4/2025.
+- Harga Rp7.000.000, kontak Tiara, metode blended, jadwal 2026, lokasi, persyaratan dokumen komersial, dan klaim penyelenggara tidak boleh dipindahkan ke Adyuta.
+- Jangan menganggap peserta otomatis memperoleh Sertifikat Kompetensi Kerja atau Lisensi K3 hanya karena mengikuti pelatihan.
+- Jangan mempublikasikan syarat pendaftaran kelas sebagai persyaratan legal operator tanpa menjelaskan perbedaan antara administrasi pelatihan dan kualifikasi formal.
+
+### Keputusan konten master Adyuta
+
+- Pertahankan 6 jenis block yang didukung renderer, dengan ID frontmatter unik.
+- Pisahkan tujuan program dari tujuan pembelajaran; masing-masing 3–5 butir singkat.
+- Materi diringkas menjadi 5–8 kelompok berdasarkan Lampiran II, bukan menyalin daftar panjang sumber.
+- Jelaskan perbedaan kompetensi (sertifikat) dan kewenangan (Lisensi K3).
+- Persyaratan harus menyatakan kualifikasi formal kelas I sesuai Pasal 8, tetapi jangan menyatakan seluruhnya sebagai prasyarat ikut kelas Adyuta.
+- Cantumkan 60 JP hanya sebagai acuan pembinaan resmi Lampiran II, bukan jadwal Adyuta.
+- Jadwal, biaya, metode, lokasi, instruktur, dan persyaratan administrasi kelas Adyuta tetap kosong/perlu konfirmasi sampai ada data internal yang sah.
+
+**Status:** riset regulasi dan audit kandidat selesai untuk penyusunan master ringkas. Verifikasi status SKKNI dan rincian operasional kelas Adyuta tetap perlu dilakukan sebelum klaim terkait dipublikasikan.
