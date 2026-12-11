@@ -63,7 +63,8 @@ Sebelum setiap jenis block dirender:
 
 - Jangan mengimpor semua file sumber secara otomatis. Master pelatihan menjadi materi inti yang diaudit per record; jadwal/batch historis lintas tahun Pusattraining tidak dimigrasikan sebagai jadwal Adyuta.
 - Pertahankan identitas sumber hanya setelah memastikan tidak terjadi benturan dengan ID target.
-- Jangan mewariskan brand, kontak, harga, lokasi, staf, CTA, atau klaim milik BETRACOM/Pusattraining ke Adyuta Academy. Identitas target wajib diambil dari src/lib/organization.ts.\n- Struktur dan kelengkapan halaman master training harus mengikuti standar penyajian Pusattraining; renderer yang belum mendukung block sumber tidak boleh dijadikan alasan menghilangkan materi penting.
+- Jangan mewariskan brand, kontak, harga, lokasi, staf, CTA, atau klaim milik BETRACOM/Pusattraining ke Adyuta Academy. Identitas target wajib diambil dari src/lib/organization.ts.
+- Struktur dan kelengkapan halaman master training harus mengikuti standar penyajian Pusattraining; renderer yang belum mendukung block sumber tidak boleh dijadikan alasan menghilangkan materi penting.
 - Schedule historis lintas tahun sumber diabaikan. Schedule target hanya dibuat dari batch baru yang dikonfirmasi untuk PT. Adyuta Buana Mandiri, bukan dari publisher/tanggal/status sumber.
 - Draft tidak ditampilkan pada halaman publik.
 - Artikel dan brosur memiliki tujuan serta template yang berbeda.
