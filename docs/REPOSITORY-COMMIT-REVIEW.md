@@ -539,3 +539,20 @@ Sumber utama: Permenaker 9/2016 (JDIH Kemnaker, status berlaku), khususnya Pasal
 Master src/content/trainings/tkbt-i.md memiliki 12 block dengan 12 component eksplisit dan 12 ID section unik. Tujuan program dan tujuan pembelajaran dipisahkan. Kurikulum mengikuti tujuh baris materi resmi berjumlah 10 JP; persyaratan kualifikasi mengikuti Lampiran. Materi menegaskan bahwa TKBT I terbatas pada pekerjaan di lantai kerja tetap/sementara dengan perlindungan yang ditentukan dan akses tangga. Tidak ada penyamaan dengan TKBT II atau TKPK/rope access, serta tidak ada klaim kewenangan penyelamatan teknis atau perancangan angkur.
 
 Tidak ditemukan klaim durasi kalender, metode, biaya, lokasi, instruktur, jadwal, administrasi kelas, atau penerbitan Lisensi K3 otomatis. Featured image masih menggunakan fallback generik. Fixture rendered HTML diverifikasi pada commit `b185823`. Workflow run `48768810563` (run #313) berakhir dengan conclusion `success`; unit tests, Astro/TypeScript check + production build, rendered HTML tests, dan smoke test development server seluruhnya lulus. Cakupan fixture menjadi 19 master dengan **227 ID section**; setiap ID muncul tepat sekali, memiliki satu H2 non-kosong, tanpa nested section, dan class sesuai fixture. Tidak ada temuan penghambat pada master ini.
+
+
+---
+
+## Review konten: TKBT II (2026-12-11)
+
+**Sumber utama:** Permenaker Nomor 9 Tahun 2016 tentang K3 dalam Pekerjaan pada Ketinggian, status JDIH Kemnaker: berlaku. Pasal 37 menetapkan tugas dan kewenangan TKBT II; Lampiran bagian B menetapkan persyaratan kualifikasi; Lampiran bagian E menetapkan kurikulum 20 JP. Kepmenaker 393/2020 (JDIH Kemnaker: berlaku) digunakan sebagai acuan SKKNI pendukung.
+
+Kandidat Pusattraining `training-tkbt-2.md` diperiksa penuh. Materi sumber dipakai sebagai peta topik saja; informasi penyedia seperti durasi tiga hari, blended/full offline, jadwal, biaya, lokasi, dan administrasi tidak diwariskan ke Adyuta.
+
+Master `src/content/trainings/tkbt-ii.md` memiliki 12 block, 12 component eksplisit, dan 12 ID section unik. Tujuan Program dan Tujuan Pembelajaran dipisahkan. Materi mencakup seluruh alokasi kurikulum resmi 20 JP: peraturan K3 (2), karakteristik lantai kerja (1), perlindungan jatuh dan pembatas gerak (1), faktor jatuh (1), prosedur kerja aman (2), pergerakan struktur horizontal/vertikal (4), kerja pada struktur/posisi miring (1), sistem katrol (1), pertolongan darurat (2), evaluasi teori (2), dan evaluasi praktik (3).
+
+Batas kualifikasi dinyatakan eksplisit: TKBT II adalah kelompok metode pencegahan jatuh, bukan akses tali TKPK. Materi pertolongan darurat tidak dipasarkan sebagai sertifikasi penyelamatan teknis tersendiri. Persyaratan kualifikasi mengikuti Lampiran B: minimum SD/sederajat, kondisi jasmani dan rohani sesuai ketentuan, dan lulus evaluasi pembinaan. Tidak ditambahkan prasyarat lisensi TKBT I atau pengalaman kerja yang tidak disebut sebagai persyaratan TKBT II.
+
+Jadwal, durasi kalender, metode, biaya, lokasi, instruktur, administrasi kelas, dan jaminan penerbitan Lisensi K3 tidak diklaim. Featured image masih menggunakan fallback generik dan memerlukan aset visual TKBT II serta QA visual.
+
+**Status verifikasi:** master dan fixture telah dibuat; menunggu hasil CI untuk penutupan review.
