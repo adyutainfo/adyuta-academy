@@ -18,8 +18,8 @@ const expectedIds = [
 ];
 
 function sectionById(id) {
-  const escaped = id.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-  const matches = [...html.matchAll(new RegExp(`<section\\b(?=[^>]*\\bid=["']${escaped}["'])[^>]*>([\\s\\S]*?)<\\/section>`, 'g'))];
+  const pattern = new RegExp('<section\\\\b(?=[^>]*\\\\bid="' + id + '")[^>]*>([\\\\s\\\\S]*?)<\\\\/section>', 'g');
+  const matches = [...html.matchAll(pattern)];
   assert.equal(matches.length, 1, `section #${id} harus muncul tepat satu kali pada HTML hasil build`);
   return matches[0][1];
 }
