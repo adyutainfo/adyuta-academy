@@ -1076,4 +1076,4 @@ Tidak diadopsi sebagai fakta Adyuta: klaim durasi lima hari, metode blended, jad
 - Jadwal, durasi kalender, metode, biaya, lokasi, instruktur, administrasi angkatan, usia minimum, dan jaminan penerbitan Lisensi K3 Adyuta tidak dikarang. Jadwal menggunakan empty state.
 - Featured image masih memakai fallback generik; perlu aset visual TKPK I yang kontekstual dan visual QA.
 
-**Status riset:** selesai. Verifikasi render dan CI dicatat setelah fixture TKPK I dijalankan.
+**Status riset dan verifikasi:** selesai. Workflow run `48770504713` (run #326) pada commit fixture `b92f4aa` berakhir dengan conclusion `success`; unit tests, Astro/TypeScript check + production build, rendered HTML tests, dan smoke test development server seluruhnya lulus. Cakupan fixture menjadi 21 master dengan **251 ID section**.
