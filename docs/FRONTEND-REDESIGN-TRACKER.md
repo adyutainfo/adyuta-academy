@@ -429,3 +429,6 @@ Telah ditambahkan matriks variant eksplisit pada schema Astro, validator, render
 Validator kini memeriksa variant sesuai type dan memastikan heading H2 efektif tersedia (`noticeTitle` untuk intro, `title` untuk block lain). Fallback tanpa block diubah menjadi empty-state `div` tanpa `section`, sehingga tidak menciptakan section tanpa ID.
 
 **Belum selesai:** fixture HTML untuk keenam block, pengujian tepat satu section/satu H2 pada hasil render, validasi struktur semua master training, serta visual QA setiap variant. Prioritas A tetap terbuka.
+
+
+**Verifikasi CI tahap implementasi variant:** workflow untuk commit `22e3133` berhasil (unit tests, Astro/TypeScript check, production build, dan smoke test dev server). Workflow tersebut mencakup schema variant, renderer dengan empty-state non-section, serta test kontrak yang telah diperbarui. Setelah itu ada perbaikan kecil format pesan error pada commit `1d7f107`; CI untuk commit tersebut masih perlu dipantau. Verifikasi ini tidak mencakup fixture HTML/render assertion atau visual QA.
