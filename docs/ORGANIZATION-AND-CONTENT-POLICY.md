@@ -125,7 +125,7 @@ Nilai `id` dipetakan langsung ke atribut HTML section, misalnya:
 - type: training-content-section
   id: tujuan-pelatihan
   title: Tujuan Pelatihan
-``
+```
 
 menjadi:
 
