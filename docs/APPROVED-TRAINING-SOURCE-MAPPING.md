@@ -1018,4 +1018,4 @@ Tidak diadopsi sebagai fakta Adyuta: klaim durasi lima hari, metode blended, jad
 - Jadwal, biaya, durasi kalender, metode, lokasi, instruktur, administrasi angkatan, dan keluaran sertifikasi Adyuta tidak dikarang. Jadwal menggunakan empty state.
 - Featured image masih memakai fallback generik; perlu aset visual pekerja TKBT I yang kontekstual dan QA visual.
 
-**Status:** materi dan audit regulasi selesai; rendered HTML fixture ditambahkan untuk diverifikasi melalui CI.
+**Status:** selesai. Fixture rendered HTML diverifikasi pada commit `b185823`; workflow run `48768810563` (run #313) sukses untuk unit tests, Astro/TypeScript check + production build, rendered HTML tests, dan smoke test development server. Cakupan menjadi 19 master dengan 227 ID section.
