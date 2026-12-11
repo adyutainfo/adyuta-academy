@@ -572,4 +572,4 @@ Batas kewenangan tingkat I dinyatakan eksplisit: pembuatan angkur harus di bawah
 
 Jadwal, durasi kalender, metode, biaya, lokasi, instruktur, administrasi kelas, dan jaminan penerbitan Lisensi K3 tidak diklaim. Featured image masih menggunakan fallback generik dan memerlukan aset visual TKPK I serta QA visual.
 
-**Status verifikasi:** master dan fixture telah dibuat; menunggu hasil CI untuk penutupan review.
+**Status verifikasi:** selesai. Workflow run `48770504713` (run #326) pada commit fixture `b92f4aa` berakhir dengan conclusion `success`. Unit tests, Astro/TypeScript check + production build, rendered HTML tests, dan smoke test development server seluruhnya lulus. Cakupan fixture menjadi 21 master dengan **251 ID section**; setiap ID muncul tepat sekali, memiliki satu H2 non-kosong, tanpa nested section, dan class sesuai fixture. Tidak ditemukan blocker pada konten atau hasil render.
