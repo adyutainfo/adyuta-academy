@@ -510,6 +510,6 @@ Catatan progres: keputusan ini telah dimasukkan ke model konten dan dokumen arah
 
 - [x] Perluas `tests/training-rendered-html.test.mjs` agar memeriksa halaman Calon Ahli K3 Listrik (11 section) dan Calon Ahli K3 Umum (12 section).
 - [x] Untuk setiap ID yang ditentukan, periksa kemunculan tepat satu kali, tepat satu H2 tidak kosong, tidak ada section bersarang, serta class variant sesuai frontmatter.
-- [ ] Tunggu dan verifikasi workflow CI pada commit test `4a9213f`; jangan menutup QA sampai test benar-benar dijalankan pada hasil production build.
+- [x] Workflow CI commit perbaikan test `4a9213f`, run `48731928144`, sukses: unit tests, Astro/TypeScript check + production build, rendered HTML tests kedua halaman, dan smoke test.
 
-**Catatan:** R-04 telah ditangani pada source test, tetapi status validasi CI masih terbuka. Master Calon Ahli K3 Umum belum ditandai final sampai workflow terkait sukses.
+**Catatan:** R-04 telah ditangani dan CI terverifikasi pada run `48731928144`. Master Calon Ahli K3 Umum kini lolos validasi struktur rendered HTML (12 ID, satu H2 per section, tanpa nested section, variant sesuai frontmatter). Status final konten masih bergantung pada kelengkapan riset dan QA konten/visual berikutnya.
