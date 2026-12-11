@@ -128,6 +128,24 @@ const pages = [
       ['konsultasi-program', 'cta-block--banner'],
     ],
   },
+  {
+    name: 'Operator PTP II',
+    path: '../dist/pelatihan/operator-ptp-ii/index.html',
+    sections: [
+      ['pengantar-program', 'notice-block--notice'],
+      ['ringkasan-program', 'content-section--cards'],
+      ['deskripsi-program', 'content-section--default'],
+      ['tujuan-program', 'content-section--cards'],
+      ['tujuan-pembelajaran', 'content-section--cards'],
+      ['sasaran-peserta', 'content-section--default'],
+      ['materi-pelatihan', 'content-section--numbered'],
+      ['persyaratan-peserta', 'content-section--default'],
+      ['dasar-hukum', 'content-section--default'],
+      ['faq-pelatihan', 'content-section--accordion'],
+      ['jadwal-pelatihan', 'content-section--cards'],
+      ['konsultasi-program', 'cta-block--banner'],
+    ],
+  },
 ];
 
 function sectionMatches(html, id) {
