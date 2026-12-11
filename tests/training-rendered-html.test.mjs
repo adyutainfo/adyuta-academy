@@ -402,8 +402,7 @@ const pages = [
       ['jadwal-pelatihan', 'schedule-section--cards'],
       ['konsultasi-program', 'cta-section--banner'],
     ],
-  },,
-
+  },
   {
     name: 'Juru Ikat (Rigger)',
     path: '../dist/pelatihan/juru-ikat-rigger/index.html',
