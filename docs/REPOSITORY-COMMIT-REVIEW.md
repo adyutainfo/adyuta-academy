@@ -421,3 +421,23 @@ Master terdiri dari 12 block dengan 12 component eksplisit dan 12 ID section uni
 **Verifikasi CI:** run awal `48761242317` pada commit `7d04334` gagal pada Check and build karena slug di master tidak sama dengan whitelist bisnis pada `src/lib/approved-training-programs.ts`. Unit tests sukses; rendered HTML dan smoke test terlewati. Slug `slug` dan `trainingSlug` diselaraskan dengan katalog resmi `petugas-k3-penyelamat-ruang-terbatas` pada commit `7aa494e`, dan fixture route diperbarui pada commit `5ac7ce1`. Workflow ulang `48761377363` (run #259) pada commit test `5ac7ce1` selesai dengan conclusion `success`: unit tests, Astro/TypeScript check + production build, rendered HTML tests, dan smoke test development server seluruhnya sukses. Fixture mencakup tiga belas master dengan **155 ID section** (11 + 12 × 12). Setiap ID diuji muncul tepat sekali, memiliki satu H2 non-kosong, tidak memiliki nested section, dan class sesuai fixture.
 
 **Batas verifikasi:** CI tidak mengonfirmasi kesiapan angkatan, biaya, durasi, metode, lokasi, instruktur, administrasi, penunjukan petugas, status penyelenggara, sertifikat kompetensi, atau penerbitan Lisensi K3. Featured image masih menggunakan fallback generik dan memerlukan visual QA/penggantian aset relevan.
+
+
+---
+
+## Pemeriksaan master keempat belas — Supervisi Perancah (2026-12-11)
+
+**Commit master:** `691d52540ddf8103929fe72dabe3af361a1f414c`  
+**Commit rendered HTML test:** `9546d6f5a73a5681fe3e8306e108e342fb78d6ef`
+
+Kandidat `betracom/pusattraining/src/content/trainings/supervisi-k3-perancah.md` diperiksa penuh. Kandidat dipakai hanya sebagai peta topik. Klaim durasi lima hari, metode blended, batch, biaya, lokasi, platform, fasilitas, instruktur, dan administrasi penyedia tidak diadopsi sebagai fakta Adyuta.
+
+Rujukan khusus adalah KEP.74/PPK/XII/2013 tentang Lisensi K3 Bidang Supervisi Perancah; TemanK3 Kemnaker mencatat status berlaku. Lampiran keputusan menetapkan persyaratan pembinaan berupa sehat, pendidikan minimal SLTA dengan pengalaman minimal dua tahun di bidang perancah, dan telah mengikuti pembinaan Teknisi Perancah. Lampiran menetapkan pembinaan sekurang-kurangnya 50 jam. Angka ini adalah acuan keputusan, bukan durasi kelas Adyuta. Lisensi berlaku tiga tahun dan dapat diperpanjang.
+
+Kepmenaker 46/2022 menetapkan SKKNI Operasi Scaffolding dan mencabut Kepmenaker 214/2017. Unit F.43SCF00.016.3 mengatur pengawasan proses operasi, termasuk pemeriksaan kompetensi personel dan kepatuhan prosedur pemasangan/pembongkaran. Unit F.43SCF00.017.2 mengatur pemeriksaan hasil pemasangan, verifikasi melalui scafftag, pemeriksaan periodik, dan dokumentasi. Permenaker 9/2016 Pasal 15, PER.01/MEN/1980, dan UU 1/1970 menjadi acuan keselamatan tambahan.
+
+Master terdiri dari 12 block dengan 12 component eksplisit dan 12 ID section unik; Tujuan Program dan Tujuan Pembelajaran dipisah; delapan kelompok materi dan lima FAQ disertakan. Persyaratan pembinaan dibedakan dari administrasi kelas. Master tidak menjanjikan penerbitan Lisensi K3 otomatis. Jadwal dan informasi operasional Adyuta tetap empty state/konfirmasi.
+
+**Verifikasi CI:** menunggu workflow run pada commit test `9546d6f`. Cakupan fixture setelah penambahan ini menjadi empat belas master dengan **167 ID section** (11 + 13 × 12). Setiap ID diuji muncul tepat sekali, memiliki satu H2 non-kosong, tanpa nested section, dan class sesuai fixture.
+
+**Batas verifikasi:** CI tidak mengonfirmasi status penunjukan PJK3, penerbitan Lisensi K3 untuk peserta, durasi aktual angkatan Adyuta, biaya, jadwal, metode, lokasi, instruktur, atau kesiapan operasional. Featured image masih menggunakan fallback generik dan memerlukan visual QA/penggantian aset relevan.
