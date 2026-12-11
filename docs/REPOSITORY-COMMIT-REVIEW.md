@@ -207,3 +207,19 @@ Riset kandidat dan regulasi dicatat pada `docs/APPROVED-TRAINING-SOURCE-MAPPING.
 Rendered HTML test kini memeriksa empat master: Listrik (11 section), Umum (12), Boiler Kelas I (12), dan Boiler Kelas II (12), total **47 ID section**. Setiap ID diuji muncul tepat sekali, satu H2 non-kosong, tanpa section bersarang, dan class variant sesuai frontmatter.
 
 **Batas verifikasi:** CI tidak mengonfirmasi jadwal, biaya, metode, lokasi, instruktur, persyaratan administrasi kelas, status SKKNI terbaru, atau kesiapan operasional Adyuta. Seluruhnya tetap perlu verifikasi internal sebelum dipublikasikan.
+
+
+## Pemeriksaan master kelima — Operator Penggerak Mula I (2026-12-11)
+
+**Commit konten:** `6cb02565be6d5a7bb620ab67eb25ccc91118019a`  
+**Commit rendered HTML test:** `7142336cf0edadc5012a8c26d31c09974c44f863`
+
+Riset regulasi dicatat di `docs/APPROVED-TRAINING-SOURCE-MAPPING.md`. Tidak ditemukan kandidat Pusattraining langsung; konten dibangun dari Permenaker 38/2016 dan pembanding outline penyedia eksternal. Master tidak membatasi cakupan pada genset, menyebut motor bakar dan turbin, membedakan kincir angin yang memiliki ketentuan tersendiri, dan menjelaskan ambang kewenangan kelas I >214,47 HP beserta kebutuhan operator kelas II menurut Tabel E. Tidak dicantumkan durasi pelatihan yang tidak ditetapkan regulasi.
+
+**Verifikasi CI:**
+- Run `48732760801` pada commit `6cb0256`: success untuk unit tests, check/build, rendered HTML tests, dan smoke test.
+- Run `48732777767` pada commit `7142336`: success setelah rendered HTML test diperluas untuk halaman Operator Penggerak Mula I.
+
+Rendered HTML test kini memeriksa lima master: Listrik (11 section), Umum (12), Boiler Kelas I (12), Boiler Kelas II (12), dan Penggerak Mula I (12), total **59 ID section**. Setiap ID diuji muncul tepat sekali, satu H2 non-kosong, tanpa section bersarang, dan class variant sesuai frontmatter.
+
+**Batas verifikasi:** CI tidak mengonfirmasi jadwal, biaya, metode, durasi angkatan, lokasi, instruktur, persyaratan administrasi kelas, atau kesiapan operasional Adyuta. Status regulasi perlu diperiksa kembali saat konten dipublikasikan.
