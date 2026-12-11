@@ -44,7 +44,7 @@ button { color: inherit; }
 :where(button, a, input, select, textarea, summary) {
   -webkit-tap-highlight-color: transparent;
 }
-:where(button, input, select, textarea) :disabled,
+:where(button, input, select, textarea):disabled,
 :where(button, input, select, textarea)[aria-disabled="true"] {
   cursor: not-allowed;
 }
