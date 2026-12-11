@@ -50,7 +50,7 @@ const rendered = blocks.map((block) => ({
     ) : block.type === 'training-summary' ? (
       <section id={block.id} class:list={['content-section', `content-section--${block.variant}`]}>
         {block.eyebrow && <span class="eyebrow">{block.eyebrow}</span>}
-        <h2>{block.title || 'Ringkasan program'}</h2>
+        <h2>{block.title}</h2>
         <div class="summary-grid">
           {block.items.map((item) => (
             <article class="summary-item">
@@ -71,7 +71,7 @@ const rendered = blocks.map((block) => ({
     ) : block.type === 'training-faq' ? (
       <section id={block.id} class:list={['content-section', `content-section--${block.variant}`]}>
         {block.eyebrow && <span class="eyebrow">{block.eyebrow}</span>}
-        <h2>{block.title || 'Pertanyaan umum'}</h2>
+        <h2>{block.title}</h2>
         {block.description && <p class="section-description">{block.description}</p>}
         <div class="faq-list">
           {block.items.map((item) => item.question && item.answer && (
@@ -82,7 +82,7 @@ const rendered = blocks.map((block) => ({
     ) : block.type === 'training-schedule-list' ? (
       <section id={block.id} class:list={['content-section', 'schedule-section', `content-section--${block.variant}`]}>
         {block.eyebrow && <span class="eyebrow">{block.eyebrow}</span>}
-        <h2>{block.title || 'Jadwal pelaksanaan'}</h2>
+        <h2>{block.title}</h2>
         {schedules.length > 0 ? (
           <div class="schedule-list">
             {schedules.map((schedule) => (
@@ -98,7 +98,7 @@ const rendered = blocks.map((block) => ({
     ) : block.type === 'training-cta' ? (
       <section id={block.id} class:list={['cta-block', `cta-block--${block.variant}`]}>
         {block.eyebrow && <span class="eyebrow">{block.eyebrow}</span>}
-        <div><h2>{block.title || 'Konsultasikan kebutuhan pelatihan'}</h2>{block.description && <p>{block.description}</p>}</div>
+        <div><h2>{block.title}</h2>{block.description && <p>{block.description}</p>}</div>
         <a class="button button-primary" href={organizationLinks.whatsapp} target="_blank" rel="noreferrer">{block.actionLabel || 'Konsultasikan program'} ↗</a>
       </section>
     ) : null
