@@ -58,7 +58,7 @@ Dokumen ini adalah catatan kendali tahapan pembangunan ulang frontend pada repos
 - [ ] Audit lanjutan seluruh schema collection, konten, route, komponen, dan script sebelum migrasi dimulai.
 - [ ] Memetakan setiap file/materi yang akan dipindahkan dan memeriksa dependensinya.
 
-**Temuan audit lanjutan:**\n\n- Schema sumber aktual memiliki lima collection: pages, trainings, schedules, articles, dan services.\n- Schema schedule memuat identitas schedule/publisher/training, tanggal ISO, zona waktu, status, registrasi, delivery, venue, completion, dan distribusi per situs.\n- Struktur sumber memiliki direktori blocks, components (shared/content/training/schedule), layouts, lib, pages, content, data, dan scripts.\n- Route dan URL historis perlu diaudit sebelum menetapkan redirect atau mengubah slug.\n\n**Temuan awal yang sudah diketahui:**
+**Temuan audit lanjutan:**\n\n- Inventaris hitungan dan risiko migrasi dicatat pada [SOURCE-CONTENT-INVENTORY.md](./SOURCE-CONTENT-INVENTORY.md).\n\n- Schema sumber aktual memiliki lima collection: pages, trainings, schedules, articles, dan services.\n- Schema schedule memuat identitas schedule/publisher/training, tanggal ISO, zona waktu, status, registrasi, delivery, venue, completion, dan distribusi per situs.\n- Struktur sumber memiliki direktori blocks, components (shared/content/training/schedule), layouts, lib, pages, content, data, dan scripts.\n- Route dan URL historis perlu diaudit sebelum menetapkan redirect atau mengubah slug.\n\n**Temuan awal yang sudah diketahui:**
 
 - Repository sumber menggunakan Astro, TypeScript, dan Tailwind CSS.
 - Pendekatan konten adalah content-driven dengan Markdown/frontmatter dan Astro Content Collections.
@@ -199,7 +199,7 @@ Dokumen ini adalah catatan kendali tahapan pembangunan ulang frontend pada repos
 | Tanggal | Tahap | Perubahan status / hasil | Referensi commit |
 |---|---|---|---|
 | 2026-12-11 | 0 | Pemeriksaan akses dan kondisi awal repository target selesai. | `de1686b` |
-| 2026-12-11 | 1 | Audit awal dan audit struktur/schema utama selesai; audit isi setiap materi dan pemetaan file masih terbuka. | — |\n| 2026-12-11 | 2 | Kebutuhan UX, route baseline, arah visual baru, aksesibilitas, dan batas lingkup ditetapkan. | `d562794` |\n| 2026-12-11 | 3 | Scaffold Astro/Tailwind, layout, homepage, katalog awal, dan route informasi dibuat. Build belum diuji karena jaringan lingkungan tidak dapat mengakses GitHub. | `d843c7e`, `1d4c1b0` |
+| 2026-12-11 | 1 | Audit awal dan audit struktur/schema utama selesai; audit isi setiap materi dan pemetaan file masih terbuka. | — |\n| 2026-12-11 | 2 | Kebutuhan UX, route baseline, arah visual baru, aksesibilitas, dan batas lingkup ditetapkan. | `d562794` |\n| 2026-12-11 | 3 | Scaffold Astro/Tailwind, layout, homepage, katalog awal, dan route informasi dibuat. Build belum diuji karena jaringan lingkungan tidak dapat mengakses GitHub. | `d843c7e`, `1d4c1b0` |\n| 2026-12-11 | 1 | Inventaris jumlah konten sumber dan risiko migrasi dicatat; audit isi per record masih terbuka. | `e3522e7` |
 | 2026-12-11 | Tracker | Dokumen tracking tahapan dibuat. | Diisi setelah commit tersedia. |
 
 ## Aturan pemeliharaan dokumen
