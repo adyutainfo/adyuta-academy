@@ -1077,3 +1077,30 @@ Tidak diadopsi sebagai fakta Adyuta: klaim durasi lima hari, metode blended, jad
 - Featured image masih memakai fallback generik; perlu aset visual TKPK I yang kontekstual dan visual QA.
 
 **Status riset dan verifikasi:** selesai. Workflow run `48770504713` (run #326) pada commit fixture `b92f4aa` berakhir dengan conclusion `success`; unit tests, Astro/TypeScript check + production build, rendered HTML tests, dan smoke test development server seluruhnya lulus. Cakupan fixture menjadi 21 master dengan **251 ID section**.
+
+
+---
+
+## TKPK II — Tenaga Kerja Pada Ketinggian Tingkat II (2026-12-11)
+
+**Acuan utama:** Permenaker Nomor 9 Tahun 2016 tentang K3 dalam Pekerjaan pada Ketinggian (JDIH Kemnaker: berlaku), khususnya Pasal 38 huruf b, Lampiran B, dan Lampiran F. Kepmenaker Nomor 393 Tahun 2020 tentang SKKNI K3 dalam Pekerjaan Ketinggian (JDIH Kemnaker: berlaku) digunakan sebagai acuan kompetensi pendukung; keputusan ini mencabut Kepmenakertrans KEP.325/MEN/XII/2011.
+
+### Temuan kewenangan dan persyaratan
+
+- Pasal 38 huruf b menetapkan empat kewenangan TKPK II: membuat angkur secara mandiri; mengawasi TKPK I dalam pembuatan angkur; mengawasi TKPK I; dan melakukan upaya pertolongan dalam keadaan darurat pada ketinggian untuk tim kerja.
+- Pasal 38 huruf c menempatkan penyusunan perencanaan sistem keselamatan bekerja pada ketinggian dan pemeriksaan angkur untuk keperluan internal pada jenjang TKPK III. Konten TKPK II tidak boleh mengklaim kedua kewenangan tersebut.
+- Lampiran B menetapkan persyaratan kualifikasi TKPK II: minimum pendidikan SLTP/sederajat; sehat jasmani dan rohani serta tidak memiliki kekurangan fungsi tubuh yang dapat menyebabkan bahaya saat bekerja pada ketinggian; memiliki sertifikat pelatihan K3 TKPK I dan lisensi kerja yang masih berlaku; memiliki pengalaman 500 jam kerja pada ketinggian tingkat I yang dibuktikan dalam buku kerja; dan lulus evaluasi pembinaan TKPK II.
+- Kurikulum Lampiran F menetapkan 35 JP: dasar-dasar K3 dan peraturan terkait bekerja di ketinggian (3 JP); teknik penyelamatan korban pada tali (12 JP); sistem jalur penambat (anchor line) tingkat lanjut (10 JP); teknik pemanjatan struktur tingkat lanjut (2 JP); penentuan exclusion zone dan perlindungan pihak ketiga (1 JP); evaluasi teori (2 JP); evaluasi praktik (5 JP).
+- Beban 35 JP adalah kurikulum regulasi, bukan durasi kalender penyelenggaraan Adyuta.
+
+### Audit kandidat Pusattraining
+
+Kandidat betracom/pusattraining/src/content/trainings/training-tkpk-2.md diperiksa penuh. Kandidat menempatkan TKPK II sebagai jenjang lanjutan dan mencantumkan prasyarat sertifikat/lisensi TKPK I. Namun, daftar materi yang dicantumkan bercampur dengan topik TKBT II, antara lain karakteristik lantai kerja tetap/sementara, perlindungan jatuh kolektif, faktor jatuh, pergerakan horizontal/vertikal pada struktur, posisi miring, dan sistem katrol. Topik tersebut tidak digunakan sebagai daftar kurikulum TKPK II Adyuta karena tidak sesuai dengan Lampiran F untuk TKPK II. Durasi lima hari, blended, lokasi BATC Bogor, fasilitas, jadwal, biaya, administrasi, dan kontak penyedia juga tidak diwariskan.
+
+### Keputusan konten Adyuta
+
+- Master src/content/trainings/tkpk-ii.md menggunakan ID internal 22 dan slug tkpk-ii.
+- Struktur terdiri atas 12 block/section dengan ID eksplisit dan unik: pengantar, ringkasan, deskripsi, tujuan program, tujuan pembelajaran, sasaran peserta, materi, persyaratan, dasar hukum, FAQ, jadwal, dan CTA.
+- Konten menegaskan bahwa TKPK II bukan kelas pemula dan menyebut prasyarat 500 jam kerja tingkat I yang tercatat di buku kerja.
+- Batas kewenangan TKPK II dan TKPK III dijelaskan eksplisit. Tidak mengklaim TKPK II berwenang menyusun rencana sistem keselamatan atau melakukan pemeriksaan angkur internal.
+- Jadwal dan informasi operasional kelas Adyuta yang belum dikonfirmasi tidak ditampilkan sebagai fakta. Featured image masih fallback generik dan memerlukan aset TKPK II yang relevan serta QA visual.
