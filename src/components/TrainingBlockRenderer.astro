@@ -61,14 +61,14 @@ const rendered = blocks.map((block) => ({
         </div>
       </section>
     ) : block.type === 'training-content-section' ? (
-      <section class="content-section">
+      <section id={block.id} class="content-section">
         {block.eyebrow && <span class="eyebrow">{block.eyebrow}</span>}
         <h2>{block.title}</h2>
         {block.description && <p class="section-description">{block.description}</p>}
         {block.items.length > 0 && <div class="content-items">{block.items.map((item) => <article><h3>{item.title}</h3>{item.description && <p>{item.description}</p>}</article>)}</div>}
       </section>
     ) : block.type === 'training-faq' ? (
-      <section class="content-section">
+      <section id={block.id} class="content-section">
         {block.eyebrow && <span class="eyebrow">{block.eyebrow}</span>}
         <h2>{block.title || 'Pertanyaan umum'}</h2>
         {block.description && <p class="section-description">{block.description}</p>}
