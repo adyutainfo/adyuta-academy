@@ -73,3 +73,36 @@ Selain collection tersebut, repository memiliki direktori kategori di bawah page
 ## 6. Kesimpulan
 
 Repository sumber menyediakan bahan konten yang cukup besar: 133 master training dan 116 schedule Markdown, ditambah halaman, artikel, serta layanan. Pekerjaan berikutnya adalah audit per record dan pemetaan relasi, bukan langsung mengimpor semua file. Sampai proses itu selesai, halaman katalog dan jadwal pada target tetap menggunakan empty state.
+
+## 7. Pemeriksaan sampel frontmatter dan konten
+
+Sampel yang dibaca langsung dari file sumber:
+
+- `trainings/ahli-k3-umum.md`
+- `trainings/operator-forklift.md`
+- `pages/categories/ahli-k3.md`
+- `pages/home.md`
+- `articles/pelatihan-ahli-k3-listrik.md`
+- `services/perpanjang-lisensi-k3.md`
+- satu schedule Ahli K3 Umum pada Desember 2026.
+
+Temuan penting:
+
+1. Master training memuat copy editorial, hero, CTA, trust items, dan blocks. Beberapa field operasional seperti `price` dan `duration` bersifat opsional; jangan menganggap tersedia atau masih berlaku untuk target.
+2. Konten training dapat mengandung nama BETRACOM, staf tertentu, WhatsApp, lokasi praktik, klaim PJK3, harga, dan detail penyelenggaraan. Semua itu adalah informasi spesifik sumber dan tidak boleh otomatis dipindahkan ke Adyuta Academy.
+3. Relasi `trainingId` opsional pada training dan `trainingSlug` pada schedule memiliki fungsi berbeda. Schedule merujuk master melalui slug yang stabil.
+4. Record schedule contoh memakai `publisherId: pusattrainingk3` dan `sites.main.enabled: true`. Nilai publisher/distribusi harus ditinjau ulang untuk target, bukan diganti massal tanpa keputusan.
+5. Schedule contoh tanggal 1–14 Desember 2026 menggunakan status `scheduled`; karena tanggal audit adalah 11 Desember 2026, status tersebut perlu direkonsiliasi terhadap tanggal dan sumber sebelum dipakai. Jangan menyalin status operasional tanpa validasi.
+6. Artikel contoh secara eksplisit membedakan informasi jadwal historis dari pendaftaran aktif. Pola editorial ini harus dipertahankan saat migrasi.
+7. Halaman kategori menggunakan `id` yang menjadi referensi `categoryIds` pada master training. Relasi kategori harus dimigrasikan berdasarkan ID, bukan kecocokan label.
+8. Service memiliki hero, section, dan CTA sendiri. Link CTA dan data kontak di dalamnya tetap perlu diverifikasi.
+
+## 8. Aturan transformasi untuk Adyuta Academy
+
+- Jangan mengganti string BETRACOM/Pusattraining secara otomatis menjadi Adyuta Academy; lakukan penulisan ulang yang sesuai fakta entitas target.
+- Jangan memindahkan nomor WhatsApp, nama staf, email, alamat, lokasi, legalitas, harga, atau janji layanan dari sumber ke target tanpa persetujuan dan verifikasi.
+- Simpan atribusi dan asal-usul data dalam catatan migrasi agar sumber fakta dapat ditelusuri.
+- Pisahkan materi pelatihan yang bersifat umum dari materi promosi milik penyelenggara asal.
+- Untuk setiap training, validasi nama resmi, definisi, ruang lingkup, persyaratan, dan skema sertifikasi terhadap sumber yang relevan.
+- Untuk setiap schedule, verifikasi publisher, tanggal, status, lokasi/metode, CTA, dan kelayakan distribusi ke situs target.
+- Jadikan data kosong sebagai empty state; jangan mengisi field wajib dengan data contoh yang tampak nyata.
