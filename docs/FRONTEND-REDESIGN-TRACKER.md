@@ -799,4 +799,4 @@ Catatan progres: keputusan ini telah dimasukkan ke model konten dan dokumen arah
 - Fixture rendered HTML diperbarui untuk 21 master dan **251 ID section**. Jadwal, durasi kalender, metode, biaya, lokasi, instruktur, administrasi angkatan, usia minimum, dan keluaran sertifikasi Adyuta tidak diklaim tanpa konfirmasi internal.
 - Featured image masih menggunakan fallback generik dan memerlukan aset TKPK I yang kontekstual serta visual QA.
 
-**Status:** master dan fixture telah dibuat. Menunggu hasil CI untuk menyatakan tahap selesai.
+**Status:** selesai. Workflow run `48770489077` (run #325) pada commit master `9b91277` dan run `48770504713` (run #326) pada commit fixture `b92f4aa` berakhir dengan conclusion `success`. Unit tests, Astro/TypeScript check + production build, rendered HTML tests, dan smoke test development server seluruhnya lulus. Cakupan fixture menjadi 21 master dengan **251 ID section** (12 + 20 × 12).
