@@ -513,3 +513,16 @@ Catatan progres: keputusan ini telah dimasukkan ke model konten dan dokumen arah
 - [x] Workflow CI commit perbaikan test `4a9213f`, run `48731928144`, sukses: unit tests, Astro/TypeScript check + production build, rendered HTML tests kedua halaman, dan smoke test.
 
 **Catatan:** R-04 telah ditangani dan CI terverifikasi pada run `48731928144`. Master Calon Ahli K3 Umum kini lolos validasi struktur rendered HTML (12 ID, satu H2 per section, tanpa nested section, variant sesuai frontmatter). Status final konten masih bergantung pada kelengkapan riset dan QA konten/visual berikutnya.
+
+
+### Prioritas B — master ketiga: Operator Boiler Kelas I (2026-12-11)
+
+- Audit kandidat `betracom/pusattraining/src/content/trainings/operator-boiler-tingkat-1.md` selesai; kandidat digunakan untuk peta topik, bukan untuk mewariskan harga, jadwal, metode, lokasi, kontak, atau klaim penyelenggara.
+- Riset regulasi resmi dicatat di `docs/APPROVED-TRAINING-SOURCE-MAPPING.md`. Rujukan utama adalah Permenaker Nomor 4 Tahun 2025 tentang Operator Pesawat Uap, yang berlaku dan mencabut PER.01/MEN/1988.
+- Lampiran II Permenaker 4/2025 menetapkan materi pembinaan kelas I sebanyak 60 JP. Angka ini adalah acuan regulasi, bukan janji durasi angkatan Adyuta.
+- Materi ringkas mengikuti Lampiran II dan dipadatkan menjadi tujuh kelompok topik.
+- Persyaratan formal operator kelas I dibedakan dari administrasi untuk mengikuti kelas pelatihan. Sertifikat kompetensi dan Lisensi K3 dijelaskan sebagai bukti yang berbeda.
+- Master dibuat pada `src/content/trainings/operator-boiler-kelas-i.md` dengan ID internal 3, slug whitelist, 12 block ber-ID eksplisit, variant tervalidasi, serta section tujuan program dan tujuan pembelajaran terpisah.
+- Jadwal, metode, lokasi, biaya, dan dokumen pendaftaran kelas Adyuta tidak diisi tanpa konfirmasi internal.
+
+**Status:** master dibuat pada commit `66f1832`; CI run `48732279785` masih berjalan saat catatan ini dibuat. Belum dinyatakan lolos sampai workflow selesai dan hasilnya diperiksa.
