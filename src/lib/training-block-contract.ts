@@ -73,5 +73,5 @@ export function collectTrainingBlockIssues(trainings: TrainingMaster[]): string[
 
 export function assertTrainingBlockContract(trainings: TrainingMaster[]): void {
   const issues = collectTrainingBlockIssues(trainings);
-  if (issues.length > 0) throw new Error(`Kontrak block training gagal (${issues.length} masalah):\\n- ${issues.join('\\n- ')}`);
+  if (issues.length > 0) throw new Error(`Kontrak block training gagal (${issues.length} masalah):\n- ${issues.join('\n- ')}`);
 }
