@@ -22,9 +22,9 @@ Dokumen ini adalah catatan kendali tahapan pembangunan ulang frontend pada repos
 | 0. Pemeriksaan repository dan akses | [x] | Repository target ditemukan, branch utama dan akses diperiksa. |
 | 1. Audit sumber dan kontrak materi | [ ] | Audit struktur dan schema utama selesai; audit materi per file dan pemetaan dependensi masih berjalan. |
 | 2. Inventaris kebutuhan dan keputusan desain | [x] | Kebutuhan UX, route baseline, arah visual, dan batas implementasi dicatat. |
-| 3. Fondasi aplikasi Astro | [ ] | Aplikasi dapat di-install, dijalankan, diperiksa, dan dibangun. |
+| 3. Fondasi aplikasi Astro | [ ] | Konfigurasi dan halaman awal sudah dibuat; install, check, dan build belum dapat diverifikasi. |
 | 4. Migrasi model data dan materi | [ ] | Collection, schema, relasi, dan materi terintegrasi. |
-| 5. Design system dan komponen dasar | [ ] | Token, tipografi, layout, navigasi, tombol, dan komponen bersama. |
+| 5. Design system dan komponen dasar | [ ] | Baseline warna, tipografi, layout, header, footer, dan tombol mulai diterapkan; QA aksesibilitas/responsive masih berjalan. |
 | 6. Implementasi halaman utama dan katalog | [ ] | Homepage, katalog, kategori, dan pencarian/filter. |
 | 7. Implementasi detail pelatihan dan jadwal | [ ] | Detail program, daftar jadwal, kalender/arsip, dan detail batch. |
 | 8. Implementasi artikel dan halaman informasi | [ ] | Artikel, halaman statis, kontak, dan blok konten. |
@@ -80,7 +80,7 @@ Dokumen ini adalah catatan kendali tahapan pembangunan ulang frontend pada repos
 
 **Kriteria selesai:** ruang lingkup halaman dan keputusan desain cukup jelas untuk diterapkan secara konsisten.\n\n**Dokumen keputusan:** [REQUIREMENTS-AND-DESIGN-DECISIONS.md](./REQUIREMENTS-AND-DESIGN-DECISIONS.md).
 
-### 3. Fondasi aplikasi Astro — [ ]
+### 3. Fondasi aplikasi Astro — [ ] DALAM PROSES
 
 - [ ] Siapkan `package.json`, lockfile, versi Node, dan scripts.
 - [ ] Siapkan konfigurasi Astro dan TypeScript.
@@ -91,7 +91,7 @@ Dokumen ini adalah catatan kendali tahapan pembangunan ulang frontend pada repos
 - [ ] Pastikan perintah install, dev, check, dan build berjalan.
 - [ ] Dokumentasikan cara menjalankan proyek.
 
-**Kriteria selesai:** aplikasi Astro dapat dijalankan secara lokal dan production build berhasil.
+**Kriteria selesai:** aplikasi Astro dapat dijalankan secara lokal dan production build berhasil.\n\n**Catatan verifikasi:** percobaan checkout untuk menjalankan npm terhambat karena lingkungan eksekusi tidak dapat me-resolve host GitHub. Karena itu, install, check, dan build belum dinyatakan lulus.
 
 ### 4. Migrasi model data dan materi — [ ]
 
@@ -106,7 +106,7 @@ Dokumen ini adalah catatan kendali tahapan pembangunan ulang frontend pada repos
 
 **Kriteria selesai:** seluruh materi yang disepakati termuat, tervalidasi, dan dapat diakses melalui model konten.
 
-### 5. Design system dan komponen dasar — [ ]
+### 5. Design system dan komponen dasar — [ ] DALAM PROSES
 
 - [ ] Buat design tokens dan global styles.
 - [ ] Implementasikan tipografi, container, grid, dan breakpoint.
@@ -118,7 +118,7 @@ Dokumen ini adalah catatan kendali tahapan pembangunan ulang frontend pada repos
 
 **Kriteria selesai:** komponen dasar konsisten, responsive, dan siap dipakai lintas halaman.
 
-### 6. Halaman utama dan katalog — [ ]
+### 6. Halaman utama dan katalog — [ ] DALAM PROSES
 
 - [ ] Bangun homepage dengan hero dan jalur pencarian program yang jelas.
 - [ ] Tampilkan kategori dan program unggulan dari data aktual.
@@ -199,7 +199,7 @@ Dokumen ini adalah catatan kendali tahapan pembangunan ulang frontend pada repos
 | Tanggal | Tahap | Perubahan status / hasil | Referensi commit |
 |---|---|---|---|
 | 2026-12-11 | 0 | Pemeriksaan akses dan kondisi awal repository target selesai. | `de1686b` |
-| 2026-12-11 | 1 | Audit awal dan audit struktur/schema utama selesai; audit isi setiap materi dan pemetaan file masih terbuka. | — |\n| 2026-12-11 | 2 | Kebutuhan UX, route baseline, arah visual baru, aksesibilitas, dan batas lingkup ditetapkan. | `d562794` |
+| 2026-12-11 | 1 | Audit awal dan audit struktur/schema utama selesai; audit isi setiap materi dan pemetaan file masih terbuka. | — |\n| 2026-12-11 | 2 | Kebutuhan UX, route baseline, arah visual baru, aksesibilitas, dan batas lingkup ditetapkan. | `d562794` |\n| 2026-12-11 | 3 | Scaffold Astro/Tailwind, layout, homepage, katalog awal, dan route informasi dibuat. Build belum diuji karena jaringan lingkungan tidak dapat mengakses GitHub. | `d843c7e`, `1d4c1b0` |
 | 2026-12-11 | Tracker | Dokumen tracking tahapan dibuat. | Diisi setelah commit tersedia. |
 
 ## Aturan pemeliharaan dokumen
