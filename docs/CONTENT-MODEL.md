@@ -149,3 +149,28 @@ Pola konseptual:
 ```
 
 Aturan ini menjadi kontrak semantik, aksesibilitas, content model, dan implementasi renderer untuk seluruh block Adyuta yang menghasilkan `<section>`.
+
+
+## 13. Hasil audit awal renderer dan celah kontrak
+
+Audit statis terhadap `src/components/TrainingBlockRenderer.astro`, `src/lib/training-block-contract.ts`, `src/content.config.ts`, dan test yang tersedia menemukan:
+
+| Jenis block | Elemen section | H2 saat ini | Catatan |
+|---|---:|---:|---|
+| `training-detail-intro` | 1 | 1 | H2 berasal dari `noticeTitle`, bukan `title`. |
+| `training-summary` | 1 | 1 | H2 memakai `title` dengan fallback. |
+| `training-content-section` | 1 | 1 | H2 memakai `title`; item memakai H3. |
+| `training-faq` | 1 | 1 | H2 memakai `title` dengan fallback; pertanyaan memakai elemen `summary`, bukan heading. |
+| `training-schedule-list` | 1 | 1 | H2 memakai `title` dengan fallback; kartu memakai H3. |
+| `training-cta` | 1 | 1 | H2 memakai `title` dengan fallback. |
+
+Temuan yang harus ditangani sebelum kontrak dinyatakan final:
+
+1. Schema Astro saat ini mendefinisikan `blocks` sebagai array record fleksibel (`z.record(...)`); bentuk block dan properti penting belum divalidasi di schema.
+2. Validator block memeriksa enam tipe, ID, dan kelengkapan tipe, tetapi belum memeriksa judul H2 yang efektif maupun variant.
+3. Cabang fallback ketika `blocks` kosong menghasilkan satu `<section>` tanpa ID block. Ini tidak sesuai prinsip bahwa identitas section berasal dari data. Fallback tersebut harus diubah menjadi empty-state non-section atau dihapus dari halaman training.
+4. Keenam cabang normal saat ini masing-masing memiliki satu H2. Belum ada test yang memeriksa HTML hasil render; empat test yang ada hanya menguji ID pada validator.
+5. Belum ada properti `variant` yang dibaca renderer maupun divalidasi. Variant tidak boleh dianggap sudah tersedia hanya karena beberapa layout internal menggunakan grid.
+6. `training-content-section` saat ini selalu memakai grid untuk item; pilihan `default/cards/numbered/two-column` belum menjadi kontrak data yang dapat dipilih dan diuji.
+
+Status: **audit statis awal selesai, audit hasil HTML belum selesai**. Jangan mencentang kriteria HTML fixture, variant, atau kesesuaian aksesibilitas sebelum implementasi dan test render benar-benar tersedia.
