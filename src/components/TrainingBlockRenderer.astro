@@ -8,6 +8,7 @@ interface Props {
   blocks?: Record<string, unknown>[];
   schedules?: ScheduleItem[];
 }
+import { organizationLinks } from '@/lib/organization';
 const { blocks = [], schedules = [] } = Astro.props;
 
 const textValue = (value: unknown): string => typeof value === 'string' ? value : '';
@@ -96,7 +97,7 @@ const rendered = blocks.map((block) => ({
       <section class="cta-block">
         {block.eyebrow && <span class="eyebrow">{block.eyebrow}</span>}
         <div><h2>{block.title || 'Konsultasikan kebutuhan pelatihan'}</h2>{block.description && <p>{block.description}</p>}</div>
-        <a class="button button-primary" href="/kontak/">Konsultasikan program ↗</a>
+        <a class="button button-primary" href={organizationLinks.whatsapp} target="_blank" rel="noreferrer">Konsultasikan program ↗</a>
       </section>
     ) : null
   ))}
