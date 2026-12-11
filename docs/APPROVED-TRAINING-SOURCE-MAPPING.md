@@ -989,4 +989,4 @@ Tidak diadopsi sebagai fakta Adyuta: klaim durasi lima hari, metode blended, jad
 - Tidak menetapkan pendidikan minimal, pengalaman kerja, durasi empat hari, metode blended, biaya, lokasi, instruktur, administrasi, sertifikat, atau Lisensi K3 sebagai fakta Adyuta. Detail kelas dan skema pembinaan/sertifikasi harus dikonfirmasi.
 - Featured image masih memakai fallback generik; perlu aset visual teknisi perancah yang kontekstual dan visual QA.
 
-**Status riset:** selesai untuk penyusunan master; status verifikasi build dan rendered HTML menunggu CI.
+**Status riset dan verifikasi:** selesai. Workflow run `48767588141` (run #303) pada commit fixture `9d8c0ed` sukses; unit tests, Astro/TypeScript check + production build, rendered HTML tests, dan smoke test development server seluruhnya lulus. Fixture mencakup 18 master dengan **215 ID section**.
