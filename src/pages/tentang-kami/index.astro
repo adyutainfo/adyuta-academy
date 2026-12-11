@@ -2,15 +2,19 @@
 import SiteLayout from '@/layouts/SiteLayout.astro';
 import PageHero from '@/components/PageHero.astro';
 import Breadcrumb from '@/components/Breadcrumb.astro';
+import { organization } from '@/lib/organization';
 ---
-<SiteLayout title="Tentang Adyuta Academy" description="Mengenal Adyuta Academy.">
+<SiteLayout title="Tentang Adyuta Academy | PT. Adyuta Buana Mandiri" description="Mengenal Adyuta Academy, platform informasi program pelatihan dari PT. Adyuta Buana Mandiri.">
   <Breadcrumb items={[{ label: 'Beranda', href: '/' }, { label: 'Tentang kami' }]} />
-  <PageHero eyebrow="About the academy" title="Tentang Adyuta Academy" description="Portal informasi untuk membantu pengunjung mengenali program dan kebutuhan pengembangan kompetensi." />
-  <section class="container page-content"><div class="about-panel"><h2>Informasi institusi</h2><p>Profil organisasi, ruang lingkup kegiatan, legalitas, dan informasi penyelenggara akan ditampilkan setelah materi resmi tersedia dan diverifikasi.</p></div></section>
+  <PageHero eyebrow="About the academy" title="Tentang Adyuta Academy" description="Platform informasi program pelatihan dan pengembangan kompetensi profesional yang dikelola oleh PT. Adyuta Buana Mandiri." />
+  <section class="container page-content">
+    <div class="about-panel"><span class="eyebrow">Profil perusahaan</span><h2>{organization.legalName}</h2><p>Adyuta Academy merupakan platform informasi program pelatihan yang dikelola oleh {organization.legalName}. Situs ini membantu pengunjung mengenali tujuan, ruang lingkup, dan informasi setiap program sebelum menghubungi penyelenggara.</p><p>Informasi pelaksanaan dan jadwal akan dipublikasikan berdasarkan ketersediaan serta konfirmasi resmi dari Adyuta.</p></div>
+  </section>
 </SiteLayout>
 <style>
 .page-content { padding-block: 60px 110px; }
-.about-panel { max-width: 760px; padding: 36px; background: white; border: 1px solid var(--color-line); }
-.about-panel h2 { margin-top: 0; font-size: 1.6rem; }
-.about-panel p { margin-bottom: 0; color: var(--color-muted); }
+.about-panel { max-width: 820px; padding: 36px; background: white; border: 1px solid var(--color-line); }
+.about-panel h2 { margin: 14px 0 12px; font-size: 1.8rem; letter-spacing: -.04em; }
+.about-panel p { color: var(--color-muted); }
+.about-panel p:last-child { margin-bottom: 0; }
 </style>
