@@ -318,3 +318,23 @@ Delapan master yang diperbarui menetapkan `featuredImage.src` ke `/images/hero/t
 ### Status
 
 Commit `41b5399` lulus CI dan memperluas kemampuan renderer serta image pipeline. Tidak ada perubahan kode aplikasi yang dilakukan dalam review ini. Temuan R-10 dan R-11 dicatat untuk tindak lanjut; visual QA pada viewport nyata dan audit aksesibilitas/performa tetap diperlukan.
+
+
+## Pemeriksaan master kesembilan — Petugas Damkar Kelas A (2026-12-11)
+
+**Commit konten awal:** `d917998a06ed4897461549b4759f7a51424c2731`  
+**Commit koreksi frontmatter:** `f769d32aa447bff74347d0a1766704d2faa10256`  
+**Commit rendered HTML test:** `1f5907b4f01ab31cfe08aa62178a28ce360a712e`
+
+Kandidat Pusattraining `damkar-kelas-a.md` diperiksa penuh dan digunakan hanya sebagai peta topik. Rujukan utama Kepmenaker KEP.186/MEN/1999 masih berstatus berlaku menurut JDIH Kemnaker. Master membedakan nama katalog “Petugas Damkar Kelas A”, Paket A/Tingkat Ahli Madya pada Lampiran II, dan peran formal Ahli K3 Spesialis Penanggulangan Kebakaran pada Pasal 10 serta Lampiran III. Persyaratan formal ditulis sesuai Pasal 10: sehat jasmani/rohani, D3 teknik, masa kerja lima tahun pada perusahaan yang bersangkutan, riwayat pembinaan Dasar I, Dasar II, Ahli K3 Pratama, dan Ahli Madya, serta surat penunjukan. Kurikulum 60 JP disebut sebagai acuan regulasi, bukan durasi kelas Adyuta.
+
+Master memiliki 12 block dengan ID eksplisit, component visual eksplisit, tujuan program/pembelajaran terpisah, tujuh kelompok materi, dan lima FAQ. Jadwal, biaya, metode, lokasi, dan fakta operasional Adyuta tidak diambil dari kandidat sumber.
+
+**Verifikasi CI:**
+- Run awal `48757958045` gagal pada `Check and build` karena frontmatter master belum memiliki delimiter penutup. Unit tests pada run tersebut sukses.
+- Kesalahan delimiter diperbaiki pada commit `f769d32`.
+- Run `48758071821` pada commit `f769d32` sukses untuk seluruh langkah: unit tests, Astro/TypeScript check + build, rendered HTML tests, dan smoke test development server.
+
+Rendered HTML test kini memeriksa sembilan master dengan total **107 ID section**. Untuk halaman Damkar Kelas A, seluruh 12 ID diuji muncul tepat sekali, satu H2 non-kosong, tanpa nested section, dan class komponen sesuai fixture.
+
+**Batas verifikasi:** CI tidak mengonfirmasi kesiapan angkatan, biaya, metode, lokasi, instruktur, persyaratan administrasi kelas, ataupun status penunjukan peserta. Featured image masih menggunakan aset fallback generik dan perlu visual QA/penggantian aset relevan sebelum halaman dipublikasikan sebagai halaman visual final.
