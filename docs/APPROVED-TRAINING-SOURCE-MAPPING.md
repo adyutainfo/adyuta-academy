@@ -930,4 +930,4 @@ Tidak diadopsi sebagai fakta Adyuta: klaim durasi lima hari, metode blended, jad
 - Jadwal, biaya, durasi, metode, lokasi, instruktur, dokumen administrasi, dan batch Adyuta tetap menunggu konfirmasi internal.
 - Featured image masih fallback generik; perlu aset visual pekerjaan teknisi listrik yang relevan dan QA visual.
 
-**Status riset:** selesai untuk penyusunan master; status CI dan rendered HTML masih menunggu.
+**Status riset dan verifikasi:** selesai. Workflow run `48764303200` (run #281) pada commit master yang telah diperbaiki berstatus `success`, termasuk check/build dan rendered HTML tests.
