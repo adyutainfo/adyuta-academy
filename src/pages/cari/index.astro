@@ -1,0 +1,137 @@
+---
+import SiteLayout from '@/layouts/SiteLayout.astro';
+import Breadcrumb from '@/components/Breadcrumb.astro';
+import { getValidatedContent } from '@/lib/content';
+
+const { pages, trainings, schedules, articles, services } = await getValidatedContent();
+const published = <T extends { data: { draft?: boolean } }>(records: T[]) => records.filter(({ data }) => !data.draft);
+const searchEntries = [
+  ...published(trainings).map(({ data }) => ({
+    title: data.title,
+    description: data.description,
+    type: 'Pelatihan',
+    href: `/pelatihan/${data.slug}/`,
+    text: JSON.stringify(data),
+  })),
+  ...published(pages).map(({ data }) => ({
+    title: data.title,
+    description: data.description,
+    type: data.pageType === 'category' ? 'Kategori' : 'Halaman',
+    href: data.pageType === 'category' ? `/pelatihan/${data.slug}/` : '/pelatihan/',
+    text: JSON.stringify(data),
+  })),
+  ...published(schedules).map(({ data }) => ({
+    title: data.title,
+    description: data.description,
+    type: 'Jadwal',
+    href: '/jadwal/',
+    text: JSON.stringify(data),
+  })),
+  ...published(articles).map(({ data }) => ({
+    title: data.title,
+    description: data.description,
+    type: data.type === 'brochure' ? 'Brosur' : 'Artikel',
+    href: '/artikel/',
+    text: JSON.stringify(data),
+  })),
+  ...published(services).map(({ data }) => ({
+    title: data.title,
+    description: data.description,
+    type: 'Layanan',
+    href: '/layanan/',
+    text: JSON.stringify(data),
+  })),
+].map(({ text, ...entry }) => ({ ...entry, searchText: text.toLocaleLowerCase('id-ID') }));
+---
+
+<SiteLayout title="Cari | Adyuta Academy" description="Cari informasi program pelatihan dan seluruh konten Adyuta Academy.">
+  <Breadcrumb items={[{ label: 'Beranda', href: '/' }, { label: 'Cari' }]} />
+  <section class="search-hero">
+    <div class="container">
+      <span class="eyebrow">Search the academy</span>
+      <h1 class="section-title">Temukan informasi yang Anda perlukan.</h1>
+      <p class="lead">Cari program, jadwal, artikel, layanan, dan halaman informasi dari satu tempat.</p>
+      <form class="search-form" action="/cari/" method="get" role="search">
+        <label for="global-search">Cari seluruh konten</label>
+        <div>
+          <input id="global-search" name="q" type="search" placeholder="Contoh: K3 listrik, boiler, jadwal" autocomplete="off" />
+          <button type="submit">Cari <span aria-hidden="true">↗</span></button>
+        </div>
+      </form>
+    </div>
+  </section>
+  <section class="container search-results" aria-live="polite">
+    <div class="search-results__header">
+      <h2 id="search-heading">Semua konten</h2>
+      <span id="search-count">{searchEntries.length} hasil</span>
+    </div>
+    <div class="search-list" id="search-list">
+      {searchEntries.map((entry) => (
+        <article class="search-result" data-search-text={entry.searchText}>
+          <span class="search-result__type">{entry.type}</span>
+          <div>
+            <h3><a href={entry.href}>{entry.title}</a></h3>
+            <p>{entry.description}</p>
+          </div>
+          <a class="search-result__link" href={entry.href} aria-label={`Buka ${entry.title}`}>↗</a>
+        </article>
+      ))}
+    </div>
+    <div class="search-empty" id="search-empty" hidden>
+      <h2>Tidak ada hasil yang cocok.</h2>
+      <p>Coba kata kunci lain atau gunakan istilah yang lebih umum.</p>
+    </div>
+  </section>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const input = document.querySelector('#global-search');
+    const cards = Array.from(document.querySelectorAll('[data-search-text]'));
+    const count = document.querySelector('#search-count');
+    const heading = document.querySelector('#search-heading');
+    const empty = document.querySelector('#search-empty');
+    const filter = (value) => {
+      const query = value.trim().toLocaleLowerCase('id-ID');
+      let visible = 0;
+      cards.forEach((card) => {
+        const matches = !query || card.dataset.searchText?.includes(query);
+        card.hidden = !matches;
+        if (matches) visible += 1;
+      });
+      if (count) count.textContent = `${visible} hasil`;
+      if (heading) heading.textContent = query ? `Hasil untuk “${value.trim()}”` : 'Semua konten';
+      if (empty) empty.hidden = visible > 0;
+    };
+    if (input instanceof HTMLInputElement) {
+      input.value = params.get('q') ?? '';
+      filter(input.value);
+      input.addEventListener('input', () => filter(input.value));
+    }
+  </script>
+</SiteLayout>
+
+<style>
+  .search-hero { padding: 70px 0 54px; background: #eeece5; }
+  .search-hero .section-title { max-width: 760px; margin-bottom: 12px; }
+  .search-hero .lead { margin: 0; }
+  .search-form { max-width: 760px; margin-top: 32px; }
+  .search-form label { display: block; margin-bottom: 8px; font-size: .8rem; font-weight: 800; }
+  .search-form > div { display: flex; border: 1px solid var(--color-ink); background: white; }
+  .search-form input { flex: 1; min-width: 0; padding: 15px 17px; border: 0; outline: 0; background: transparent; }
+  .search-form button { padding: 0 22px; color: white; border: 0; background: var(--color-ink); font-weight: 800; cursor: pointer; }
+  .search-results { padding-block: 42px 100px; }
+  .search-results__header { display: flex; justify-content: space-between; gap: 20px; align-items: baseline; margin-bottom: 18px; border-bottom: 1px solid var(--color-line); }
+  .search-results__header h2 { margin: 0 0 12px; font-size: 1.35rem; letter-spacing: -.035em; }
+  .search-results__header span { color: var(--color-muted); font-size: .82rem; }
+  .search-list { display: grid; gap: 1px; background: var(--color-line); border-top: 1px solid var(--color-line); }
+  .search-result { display: grid; grid-template-columns: 120px minmax(0, 1fr) 30px; gap: 22px; align-items: start; padding: 22px; background: white; }
+  .search-result__type { color: var(--color-orange); font-size: .68rem; font-weight: 850; letter-spacing: .1em; text-transform: uppercase; }
+  .search-result h3 { margin: 0 0 6px; font-size: 1.08rem; line-height: 1.25; }
+  .search-result h3 a:hover { color: var(--color-orange); }
+  .search-result p { max-width: 760px; margin: 0; color: var(--color-muted); font-size: .9rem; }
+  .search-result__link { color: var(--color-orange); font-size: 1.2rem; font-weight: 800; }
+  .search-empty { padding: 44px 24px; border: 1px solid var(--color-line); text-align: center; background: white; }
+  .search-empty h2 { margin: 0 0 8px; font-size: 1.25rem; }
+  .search-empty p { margin: 0; color: var(--color-muted); }
+  @media (max-width: 650px) { .search-hero { padding: 56px 0 44px; } .search-result { grid-template-columns: 1fr 24px; gap: 8px 14px; padding: 20px 16px; } .search-result__type { grid-column: 1 / -1; } .search-result p { font-size: .86rem; } }
+</style>

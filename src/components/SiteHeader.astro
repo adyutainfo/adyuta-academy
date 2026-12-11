@@ -19,6 +19,11 @@ const currentPath = Astro.url.pathname;
         <a href={item.href} aria-current={currentPath.startsWith(item.href) ? 'page' : undefined}>{item.label}</a>
       ))}
     </nav>
+    <form class="header-search" action="/cari/" method="get" role="search">
+      <label class="visually-hidden" for="header-search">Cari seluruh konten</label>
+      <input id="header-search" name="q" type="search" placeholder="Cari" aria-label="Cari seluruh konten" />
+      <button type="submit" aria-label="Buka pencarian">⌕</button>
+    </form>
     <a class="header-contact" href="/kontak/">Hubungi kami <span aria-hidden="true">↗</span></a>
     <details class="mobile-menu">
       <summary aria-label="Buka navigasi"><span></span><span></span></summary>
@@ -26,6 +31,11 @@ const currentPath = Astro.url.pathname;
         {navItems.map((item) => <a href={item.href}>{item.label}</a>)}
         <a href="/kontak/">Kontak</a>
       </nav>
+      <form class="mobile-search" action="/cari/" method="get" role="search">
+        <label class="visually-hidden" for="mobile-search">Cari seluruh konten</label>
+        <input id="mobile-search" name="q" type="search" placeholder="Cari konten" />
+        <button type="submit">Cari</button>
+      </form>
     </details>
   </div>
 </header>
@@ -41,6 +51,9 @@ const currentPath = Astro.url.pathname;
 .desktop-nav { display: flex; align-items: center; gap: clamp(14px, 2.1vw, 30px); }
 .desktop-nav a { color: #46565c; font-size: .83rem; font-weight: 650; }
 .desktop-nav a:hover, .desktop-nav a[aria-current="page"] { color: var(--color-orange); }
+.header-search { display: flex; align-items: center; width: 142px; border: 1px solid var(--color-line); background: white; }
+.header-search input { min-width: 0; width: 100%; padding: 8px 9px; border: 0; outline: 0; background: transparent; font-size: .78rem; }
+.header-search button { width: 32px; height: 32px; padding: 0; color: var(--color-orange); border: 0; background: transparent; font-size: 1.15rem; cursor: pointer; }
 .header-contact { padding: 12px 16px; color: white; background: var(--color-ink); font-size: .82rem; font-weight: 750; white-space: nowrap; }
 .header-contact span { margin-left: 8px; color: #ff9b6d; }
 .mobile-menu { display: none; position: relative; }
@@ -50,6 +63,7 @@ const currentPath = Astro.url.pathname;
 .mobile-menu nav { position: absolute; right: 0; top: 52px; width: 220px; display: grid; padding: 10px; background: white; border: 1px solid var(--color-line); box-shadow: 0 16px 32px #14232d1a; }
 .mobile-menu nav a { padding: 11px 12px; font-size: .9rem; }
 .mobile-menu nav a:hover { background: var(--color-paper); }
-@media(max-width: 900px) { .desktop-nav { gap: 14px; } .desktop-nav a { font-size: .78rem; } }
-@media(max-width: 760px) { .desktop-nav, .header-contact { display: none; } .mobile-menu { display: block; } .header-inner { min-height: 72px; } }
+.mobile-search { display: none; }
+@media(max-width: 1050px) { .desktop-nav { gap: 14px; } .desktop-nav a { font-size: .78rem; } .header-search { width: 112px; } }
+@media(max-width: 760px) { .desktop-nav, .header-contact, .header-search { display: none; } .mobile-menu { display: block; } .header-inner { min-height: 72px; } .mobile-search { display: flex; gap: 6px; padding: 10px; border-top: 1px solid var(--color-line); background: white; } .mobile-search input { min-width: 0; flex: 1; padding: 9px; border: 1px solid var(--color-line); } .mobile-search button { padding: 0 12px; color: white; border: 0; background: var(--color-ink); font-size: .8rem; font-weight: 800; } }
 </style>

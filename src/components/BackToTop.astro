@@ -1,0 +1,23 @@
+<button class="back-to-top" type="button" data-back-to-top hidden aria-label="Kembali ke atas">
+  <span aria-hidden="true">↑</span>
+  <span>Kembali ke atas</span>
+</button>
+
+<script is:inline>
+  const backToTop = document.querySelector('[data-back-to-top]');
+  if (backToTop) {
+    const updateVisibility = () => backToTop.toggleAttribute('hidden', window.scrollY < 520);
+    window.addEventListener('scroll', updateVisibility, { passive: true });
+    updateVisibility();
+    backToTop.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    });
+  }
+</script>
+
+<style>
+  .back-to-top { position: fixed; right: 24px; bottom: 24px; z-index: 15; display: inline-flex; align-items: center; gap: 9px; min-height: 42px; padding: 0 14px; color: white; border: 1px solid #ffffff2e; border-radius: 999px; background: var(--color-deep); box-shadow: 0 10px 24px #14232d26; font-size: .75rem; font-weight: 800; cursor: pointer; transition: transform .2s ease, background .2s ease; }
+  .back-to-top:hover { background: var(--color-orange); transform: translateY(-3px); }
+  .back-to-top span:first-child { color: #ffb18d; font-size: 1.1rem; line-height: 1; }
+  @media (max-width: 650px) { .back-to-top { right: 16px; bottom: 16px; min-width: 42px; width: 42px; justify-content: center; padding: 0; } .back-to-top span:last-child { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; } }
+</style>
