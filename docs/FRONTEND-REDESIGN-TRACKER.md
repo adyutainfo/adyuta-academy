@@ -782,3 +782,21 @@ Catatan progres: keputusan ini telah dimasukkan ke model konten dan dokumen arah
 - Featured image masih menggunakan fallback generik dan memerlukan aset TKBT II yang kontekstual serta visual QA.
 
 **Status:** selesai. Workflow run `48769802085` (run #318) pada commit fixture `62d08ede` berakhir dengan conclusion `success`. Unit tests, Astro/TypeScript check + production build, rendered HTML tests, dan smoke test development server seluruhnya lulus. Cakupan fixture menjadi 20 master dengan **239 ID section** (12 + 19 × 12).
+
+
+---
+
+### Prioritas C — master kedua puluh satu: TKPK I (2026-12-11)
+
+- Kandidat Pusattraining `src/content/trainings/training-tkpk-1.md` diperiksa penuh. Kandidat tersebut mencampurkan sejumlah materi yang lebih dekat ke lingkup TKBT II (lantai kerja tetap/sementara, gerakan struktur, posisi miring, dan katrol); topik tersebut tidak disalin sebagai kurikulum resmi TKPK I. Informasi penyedia berupa durasi lima hari, blended, lokasi BATC, usia minimum, serta dokumen administrasi juga tidak dipindahkan menjadi fakta Adyuta.
+- Acuan utama: Permenaker 9/2016 (JDIH Kemnaker: berlaku), khususnya Pasal 38 dan Lampiran B serta F. TKPK adalah kelompok kualifikasi yang mencakup metode akses tali (*rope access*), berbeda dari TKBT yang berfokus pada metode pencegahan jatuh (*fall protection*).
+- Pasal 38 membatasi TKPK I pada pembuatan angkur di bawah pengawasan TKPK II dan/atau III serta upaya pertolongan diri sendiri. Tidak ditambahkan kewenangan membuat angkur mandiri, pengawasan pekerja lain, atau pertolongan darurat tim.
+- Persyaratan kualifikasi Lampiran B: minimum pendidikan SD/sederajat, sehat jasmani dan rohani tanpa kekurangan fungsi tubuh yang membahayakan saat bekerja pada ketinggian, serta lulus evaluasi pembinaan TKPK I. Tidak ditambahkan usia minimum karena tidak tercantum dalam persyaratan kualifikasi tersebut.
+- Kurikulum Lampiran F berjumlah **30 JP**: peraturan K3 (2); identifikasi bahaya akses tali (1); *suspension intolerance* (1); faktor jatuh (1); pemilihan/pemeriksaan/pemakaian peralatan akses tali (1); simpul dan angkur dasar (2); manuver pada tali (10); pemanjatan struktur (3); teknik pertolongan diri sendiri dan korban menuju arah turun dengan alat turun (2); evaluasi teori (2); evaluasi praktik (5). Satu JP setara 45 menit; ini beban kurikulum, bukan durasi kalender kelas Adyuta.
+- Materi penunjang kurikulum yang menyebut pertolongan diri sendiri dan korban dijelaskan terpisah dari kewenangan operasional Pasal 38 yang bagi TKPK I adalah pertolongan diri sendiri. Tidak dipakai untuk mengklaim kewenangan penyelamatan tim.
+- Kepmenaker 393/2020 (JDIH Kemnaker: berlaku) dicatat sebagai acuan SKKNI pendukung dan mencabut Kepmenakertrans KEP.325/MEN/XII/2011.
+- Master `src/content/trainings/tkpk-i.md` dibuat dengan ID internal 21, slug whitelist `tkpk-i`, 12 block, 12 component eksplisit, 12 ID section unik, serta tujuan program dan tujuan pembelajaran terpisah.
+- Fixture rendered HTML diperbarui untuk 21 master dan **251 ID section**. Jadwal, durasi kalender, metode, biaya, lokasi, instruktur, administrasi angkatan, usia minimum, dan keluaran sertifikasi Adyuta tidak diklaim tanpa konfirmasi internal.
+- Featured image masih menggunakan fallback generik dan memerlukan aset TKPK I yang kontekstual serta visual QA.
+
+**Status:** master dan fixture telah dibuat. Menunggu hasil CI untuk menyatakan tahap selesai.
