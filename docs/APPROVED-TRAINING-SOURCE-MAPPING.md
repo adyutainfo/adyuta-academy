@@ -958,3 +958,6 @@ Tidak diadopsi sebagai fakta Adyuta: klaim durasi lima hari, metode blended, jad
 - Materi membedakan kewenangan teknisi dari Teknisi Deteksi Gas, Petugas K3 Penyelamat, Ahli K3, dan Penanggung Jawab Area. Tidak menjanjikan sertifikat kompetensi atau Lisensi K3 otomatis.
 - Tidak mengadopsi klaim sumber mengenai durasi, metode blended, jadwal, batch, biaya, lokasi, instruktur, maupun administrasi. Detail operasional kelas Adyuta tetap menunggu konfirmasi internal.
 - Featured image masih memakai fallback generik; perlu aset visual teknisi CSE yang relevan dan QA visual.
+
+
+**Verifikasi implementasi:** master dibuat pada commit `ab31209`, deskripsi diperbaiki pada `048d162`, dan fixture dirampungkan pada `5eccb26`. Workflow run `48766659494` (run #294) sukses untuk unit tests, check/build, rendered HTML tests, dan smoke test. Cakupan fixture 17 master dengan 203 ID section.
