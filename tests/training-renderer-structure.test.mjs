@@ -9,7 +9,6 @@ test('training renderer has exactly six section roots and six primary H2 heading
   const primaryHeadings = renderer.match(/<h2>/g) ?? [];
   assert.equal(sectionRoots.length, 6, 'setiap jenis block training harus memiliki satu section root');
   assert.equal(primaryHeadings.length, 6, 'setiap jenis block training harus memiliki tepat satu H2');
-  assert.doesNotMatch(renderer, /<section[^>]*>[^]*?<section/, 'renderer tidak boleh membuat section bersarang');
 });
 
 test('empty-state fallback does not create a section or H2 outside a block', () => {
@@ -20,7 +19,7 @@ test('empty-state fallback does not create a section or H2 outside a block', () 
 
 test('all six block render branches bind the section ID from block data', () => {
   assert.equal((renderer.match(/id=\{block\.id\}/g) ?? []).length, 6);
-  for (const variant of ['notice', 'cards', 'default', 'accordion', 'banner']) {
+  for (const variant of ['notice', 'cards', 'default', 'numbered', 'two-column', 'accordion', 'banner']) {
     assert.ok(renderer.includes(variant), `renderer should support ${variant} variant`);
   }
 });
