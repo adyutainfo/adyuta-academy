@@ -184,3 +184,60 @@ Berkas `operator-boiler-tingkat-1.md` diperiksa penuh. Ia memuat enam block inti
 - Jadwal, biaya, metode, lokasi, instruktur, dan persyaratan administrasi kelas Adyuta tetap kosong/perlu konfirmasi sampai ada data internal yang sah.
 
 **Status:** riset regulasi dan audit kandidat selesai untuk penyusunan master ringkas. Verifikasi status SKKNI dan rincian operasional kelas Adyuta tetap perlu dilakukan sebelum klaim terkait dipublikasikan.
+
+
+## Audit isi kandidat keempat: Operator Boiler Kelas II
+
+**Tanggal riset:** 11 Desember 2026  
+**Program whitelist Adyuta:** Operator Boiler Kelas II  
+**Slug Adyuta:** `operator-boiler-kelas-ii`  
+**Kandidat sumber:** `betracom/pusattraining/src/content/trainings/operator-boiler-tingkat-2.md`  
+**Status padanan:** kandidat kuat untuk topik Operator Pesawat Uap kelas II; istilah “Tingkat 2” dinormalisasi menjadi “Kelas II” mengikuti whitelist Adyuta.
+
+### Regulasi dan ketentuan kelas II
+
+Rujukan hukum utama sama dengan program kelas I, yaitu **Permenaker Nomor 4 Tahun 2025 tentang Operator Pesawat Uap** (berlaku sejak 21 Mei 2025 dan mencabut PER.01/MEN/1988), UU Nomor 1 Tahun 1970, Undang-Undang Uap Tahun 1930, Peraturan Uap Tahun 1930, dan PP Nomor 50 Tahun 2012.
+
+Ketentuan kelas II yang perlu dijaga akurasinya:
+- **Pasal 8 ayat (2):** usia minimal 19 tahun; sehat untuk bekerja menurut keterangan dokter; pengalaman minimal satu tahun membantu pelayanan/pengoperasian pesawat uap **atau** pendidikan minimal SLTP/sederajat; memiliki Sertifikat Kompetensi Kerja sesuai bidang; dan memiliki Lisensi K3 Operator Pesawat Uap kelas II.
+- **Pasal 11:** apabila SKKNI operator belum ditetapkan, Sertifikat Kompetensi Kerja dapat menggunakan Surat Keterangan Pembinaan K3 yang diterbitkan Direktur Jenderal setelah pembinaan sesuai Lampiran II. Status SKKNI harus diverifikasi kembali saat materi dipublikasikan/peserta mengurus lisensi.
+- **Pasal 15 ayat (2):** operator kelas II berwenang melayani dan mengoperasikan ketel uap dengan kapasitas uap paling tinggi 10 ton/jam; juga sterilizer, oil heater, atau peralatan sejenis untuk semua ukuran; serta menghentikan operasi jika perlengkapan keselamatan tidak berfungsi baik atau rusak.
+- **Pasal 16:** operator wajib mematuhi K3 dan prosedur kerja aman, tidak meninggalkan tempat pelayanan/pengoperasian, mengisi laporan harian parameter operasi, dan melaporkan gangguan/kerusakan.
+- **Pasal 10:** Lisensi K3 berlaku lima tahun dan dapat diperpanjang.
+
+### Kapasitas dan jumlah operator — batas interpretasi
+
+Lampiran I untuk satu ketel uap pada ruangan terpisah mencantumkan satu operator kelas II pada kapasitas sampai dengan 10 T/jam. Namun instalasi beberapa ketel uap yang dipasang paralel pada satu ruangan tidak terpisah mempunyai tabel jumlah operator tersendiri, termasuk konfigurasi kontrol otomatis. Karena itu, jangan menulis klaim umum bahwa “setiap boiler sampai 10 ton/jam hanya membutuhkan satu operator kelas II” tanpa menyebut konfigurasi satu ketel/ruangan terpisah dan pengecualian perhitungan instalasi jamak.
+
+### Materi pembinaan resmi — Lampiran II
+
+Lampiran II Permenaker 4/2025 menetapkan **40 Jam Pelajaran (JP)** untuk pembinaan kelas II. Kelompok materi:
+- Dasar: kebijakan dan dasar K3; peraturan perundang-undangan pesawat uap.
+- Inti: jenis pesawat uap dan cara kerja; fungsi appendages/perlengkapan; air pengisi dan pengolahan; sebab peledakan; cara pengoperasian; persiapan pemeriksaan/pengujian; troubleshooting.
+- Penunjang: materi instalasi listrik ketel, bahan, konstruksi, pemeriksaan tidak merusak, dan inspeksi/reparasi pada tabel Lampiran II tidak diberi alokasi JP untuk kelas II.
+- Evaluasi: teori 5 JP dan praktik 5 JP.
+
+40 JP merupakan acuan materi pembinaan resmi kelas II, bukan durasi atau jadwal angkatan Adyuta. Metode, fasilitas, instruktur, lokasi, dan porsi praktik aktual harus dikonfirmasi internal.
+
+### Audit kandidat Pusattraining
+
+Berkas `operator-boiler-tingkat-2.md` diperiksa penuh. Topiknya meliputi dasar K3, regulasi, jenis dan prinsip kerja, pengoperasian, appendages, air pengisi, sebab peledakan, pemeriksaan/pengujian, instalasi listrik, bahan bakar/pembakaran, dan praktik. Kandidat dipakai sebagai peta topik, bukan template panjang atau sumber fakta operasional Adyuta.
+
+Tidak diadopsi:
+- harga sumber Rp5.500.000;
+- kontak Tiara dan CTA penyelenggara;
+- metode blended/teori online dan praktik offline;
+- jadwal, lokasi, dan fasilitas;
+- persyaratan administrasi komersial sumber seperti ukuran/jumlah pasfoto, surat pernyataan, perangkat, dan APD yang diklaim khusus oleh penyelenggara.
+
+### Keputusan konten master Adyuta
+
+- Gunakan nama program resmi “Operator Boiler Kelas II” dan slug whitelist `operator-boiler-kelas-ii`.
+- Ringkas materi Lampiran II menjadi 5–7 kelompok.
+- Pisahkan tujuan program dan tujuan pembelajaran.
+- Jelaskan persyaratan formal operator kelas II menurut Pasal 8 sebagai kualifikasi operator/lisensi, bukan otomatis sebagai seluruh syarat pendaftaran kelas.
+- Cantumkan 40 JP sebagai acuan regulasi Lampiran II, bukan durasi kelas Adyuta.
+- Bedakan sertifikat kompetensi dan Lisensi K3; jangan menjanjikan keduanya otomatis diperoleh setelah pelatihan.
+- Jadwal, biaya, metode, lokasi, instruktur, dan administrasi Adyuta tetap perlu konfirmasi internal.
+
+**Status:** riset regulasi dan audit kandidat selesai untuk penyusunan master ringkas. Status SKKNI dan informasi operasional kelas Adyuta tetap harus diperiksa sebelum dipublikasikan sebagai fakta.
