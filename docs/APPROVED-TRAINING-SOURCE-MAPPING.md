@@ -413,3 +413,48 @@ Outline eksternal membantu memetakan topik seperti dasar K3, regulasi, mesin, ke
 - Jadwal, biaya, metode, lokasi, instruktur, dan dokumen pendaftaran Adyuta tetap perlu konfirmasi internal.
 
 **Status:** padanan regulasi paling kuat telah teridentifikasi dan riset selesai untuk penyusunan master ringkas. Nama katalog “PTP I” tetap dipertahankan, dengan penjelasan eksplisit mengenai padanan operator mesin perkakas dan produksi kelas I.
+
+
+## Audit regulasi dan padanan kedelapan: Operator PTP II
+
+**Tanggal riset:** 11 Desember 2026  
+**Program whitelist Adyuta:** Operator PTP II  
+**Slug Adyuta:** `operator-ptp-ii`  
+**Kandidat sumber Pusattraining:** `betracom/pusattraining/src/content/trainings/operator-mesin-produksi-perkakas-kelas-2.md`  
+**Padanan regulasi:** Operator Mesin Perkakas dan Produksi Kelas II dalam Permenaker 38/2016.
+
+### Keputusan padanan dan batas istilah
+
+Kandidat Pusattraining memakai nomenklatur “Kelas 2 (Manual)”. Istilah “manual” merupakan label program penyelenggara, bukan nama klasifikasi hukum. Permenaker 38/2016 membagi operator mesin perkakas dan produksi menjadi kelas II dan kelas I; Pasal 125 ayat (2) menetapkan kewenangan kelas II untuk mengoperasikan mesin perkakas dan produksi konvensional. Karena itu, padanan katalog yang paling konsisten untuk Operator PTP II adalah **Operator Mesin Perkakas dan Produksi Kelas II**. Jangan menganggap setiap mesin manual otomatis masuk kelas II tanpa memeriksa jenis mesin dan tugasnya.
+
+### Regulasi dan kualifikasi formal
+
+Rujukan utama adalah Permenaker Nomor 38 Tahun 2016 tentang K3 Pesawat Tenaga dan Produksi. Status JDIH BPK mencatat peraturan masih berlaku dengan pencabutan sebagian oleh Permenaker 11/2026 pada pasal-pasal tertentu; ketentuan operator mesin perkakas dan produksi Pasal 116–127 tidak termasuk daftar pasal yang dicabut sebagian.
+
+- **Pasal 117 ayat (1):** operator kelas II harus berpendidikan minimal SLTP/sederajat dan/atau memiliki pengalaman paling sedikit tiga tahun membantu pengoperasian di bidangnya; sehat menurut keterangan dokter; berusia minimal 21 tahun; dan memiliki Lisensi K3.
+- **Pasal 125 ayat (2):** operator mesin perkakas dan produksi kelas II berwenang mengoperasikan mesin perkakas dan produksi konvensional.
+- **Pasal 117 ayat (3):** operator kelas II dapat ditingkatkan menjadi kelas I setelah memiliki pengalaman sebagai operator sesuai kelasnya minimal dua tahun terus-menerus dan lulus uji sesuai kualifikasi. Peningkatan bukan otomatis.
+- **Pasal 127:** operator wajib memeriksa kondisi dan alat pengaman sebelum operasi, bertanggung jawab atas pengoperasian aman, tidak meninggalkan tempat pengoperasian selama mesin hidup, menghentikan dan melaporkan bila alat pengaman/perlengkapan rusak, serta mematuhi tindakan pengamanan.
+
+### Ruang lingkup materi dan durasi
+
+Permenaker 38/2016 tidak menetapkan durasi JP/hari pembinaan Operator Mesin Perkakas dan Produksi Kelas II. Area pembelajaran ringkas:
+- dasar K3 dan peraturan pesawat tenaga dan produksi;
+- jenis, fungsi, dan prinsip kerja mesin perkakas/produksi konvensional;
+- sistem kendali, alat pengaman, pelindung titik operasi, dan penghenti darurat;
+- pemeriksaan pra-operasi, prosedur pengoperasian, pemantauan, dan penghentian aman;
+- identifikasi bahaya mekanis, listrik, material, dan lingkungan kerja;
+- troubleshooting dasar, pelaporan, pemeliharaan, dan pengamanan sebelum perbaikan.
+
+Kandidat sumber mencantumkan durasi empat hari serta metode blended, tetapi ini informasi penyelenggara, bukan durasi yang ditetapkan Permenaker dan bukan informasi kelas Adyuta. Harga, jadwal, metode, lokasi, fasilitas, instruktur, dan dokumen pendaftaran sumber tidak diadopsi.
+
+### Keputusan konten master Adyuta
+
+- Gunakan nama whitelist “Operator PTP II” dan jelaskan padanannya sebagai Operator Mesin Perkakas dan Produksi Kelas II.
+- Terangkan bahwa istilah “Manual” pada sumber merupakan label penyelenggara; kewenangan hukum kelas II adalah mesin perkakas/produksi konvensional.
+- Bedakan persyaratan formal operator (SLTP dan/atau pengalaman 3 tahun, sehat, usia minimal 21 tahun, Lisensi K3) dari administrasi pendaftaran kelas.
+- Jelaskan jalur peningkatan ke kelas I memerlukan pengalaman dua tahun terus-menerus dan lulus uji.
+- Jangan mencantumkan durasi resmi karena tidak ditetapkan Permenaker 38/2016.
+- Jadwal, biaya, metode, lokasi, instruktur, dan persyaratan administrasi Adyuta tetap perlu konfirmasi internal.
+
+**Status:** kandidat sumber dan padanan regulasi telah diaudit; riset selesai untuk penyusunan master ringkas.
