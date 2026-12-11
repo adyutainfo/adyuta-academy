@@ -2,7 +2,9 @@
 
 **Tanggal audit:** 2026-12-11  
 **Sumber:** `betracom/pusattraining`, branch `main`  
-**Target:** adyutainfo/adyuta-academy  \n**Entitas target:** PT. Adyuta Buana Mandiri  \n**Kebijakan:** materi master pelatihan diaudit untuk penyajian ulang; jadwal/batch historis lintas tahun tidak dimigrasikan.
+**Target:** adyutainfo/adyuta-academy  
+**Entitas target:** PT. Adyuta Buana Mandiri  
+**Kebijakan:** materi master pelatihan diaudit untuk penyajian ulang; jadwal/batch historis lintas tahun tidak dimigrasikan.
 
 ## 1. Hitungan file konten
 
