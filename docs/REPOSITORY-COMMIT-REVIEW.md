@@ -157,4 +157,6 @@ Temuan R-03 ditindaklanjuti dengan penyuntingan `src/content/trainings/calon-ahl
 
 Pedoman Bagian 16 `docs/CONTENT-MODEL.md` juga diperjelas: ringkasan 3–5 fakta, tujuan program 3–5 butir, dan tujuan pembelajaran 3–5 hasil belajar. Tracker serta audit sumber diperbarui agar tidak lagi menyamakan kedua jenis tujuan.
 
-**Status temuan:** R-03 dan R-06 telah ditangani pada level konten. R-05 dikoreksi secara substansi (jumlah 12 kini sesuai), tetapi entri tracker dan pengujian render masih perlu diperiksa ulang. R-04 tetap terbuka: rendered HTML test belum mencakup halaman Calon Ahli K3 Umum. Belum ada klaim bahwa CI untuk commit konten ini telah lulus.
+**Verifikasi CI:** workflow run `48731594776` pada commit konten `902a5c2` selesai dengan conclusion `success`. Langkah unit tests, Astro/TypeScript check + build, rendered HTML tests, dan smoke test development server semuanya sukses. Catatan penting: rendered HTML test yang saat ini berjalan hanya membaca halaman Calon Ahli K3 Listrik; kelulusan langkah tersebut belum membuktikan struktur HTML Calon Ahli K3 Umum.
+
+**Status temuan:** R-03 dan R-06 telah ditangani pada level konten dan build. R-05 dikoreksi: jumlah 12 kini benar setelah tujuan program dan tujuan pembelajaran dipisahkan. R-04 tetap terbuka sampai `tests/training-rendered-html.test.mjs` memeriksa halaman Calon Ahli K3 Umum beserta 12 ID, satu H2 per section, tidak ada section bersarang, dan variant yang benar.
