@@ -664,4 +664,4 @@ Catatan progres: keputusan ini telah dimasukkan ke model konten dan dokumen arah
 - Master `src/content/trainings/petugas-k3-penyelamat-ruang-terbatas-rescuer.md` dibuat dengan 12 section, ID dan component eksplisit, tujuan program/pembelajaran terpisah, delapan kelompok materi, serta lima FAQ.
 - Jadwal, biaya, durasi, metode, lokasi, instruktur, dan administrasi kelas tetap perlu konfirmasi internal.
 
-**Status:** master dan rendered HTML fixture telah dikomit; menunggu hasil CI.
+**Status:** master dan rendered HTML fixture telah dikomit; CI awal gagal karena slug master memakai akhiran `-rescuer`, sementara whitelist resmi menetapkan slug `petugas-k3-penyelamat-ruang-terbatas`. Frontmatter `slug`/`trainingSlug` dan fixture route telah diselaraskan; menunggu hasil CI ulang.
