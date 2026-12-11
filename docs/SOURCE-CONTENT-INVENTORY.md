@@ -2,7 +2,7 @@
 
 **Tanggal audit:** 2026-12-11  
 **Sumber:** `betracom/pusattraining`, branch `main`  
-**Target:** `adyutainfo/adyuta-academy`
+**Target:** adyutainfo/adyuta-academy  \n**Entitas target:** PT. Adyuta Buana Mandiri  \n**Kebijakan:** materi master pelatihan diaudit untuk penyajian ulang; jadwal/batch historis lintas tahun tidak dimigrasikan.
 
 ## 1. Hitungan file konten
 
@@ -65,8 +65,8 @@ Selain collection tersebut, repository memiliki direktori kategori di bawah page
 1. Jangan menyalin seluruh 287 file secara otomatis.
 2. Pertahankan struktur collection dan relasi sebagai dasar, lalu adaptasikan schema secara sadar ke target.
 3. Audit materi secara bertahap, mulai dari master training dan kategori yang diprioritaskan.
-4. Pisahkan data faktual dari copy presentasi; jangan memindahkan harga/tanggal/status historis sebagai penawaran aktif tanpa verifikasi.
-5. Migrasikan jadwal setelah master training target tersedia dan relasi dapat divalidasi.
+4. Pertahankan kelengkapan dan hierarki penyajian master training seperti Pusattraining, tetapi tulis ulang identitas dan promosi agar sesuai PT. Adyuta Buana Mandiri. Jangan memindahkan harga/tanggal/status historis sebagai penawaran aktif.
+5. Jangan migrasikan schedule lama; buat record jadwal hanya dari batch Adyuta baru yang dikonfirmasi.
 6. Pertahankan artikel sebagai editorial dan layanan sebagai entitas terpisah.
 7. Catat slug lama dan URL sumber sebelum menentukan route/redirect baru.
 
