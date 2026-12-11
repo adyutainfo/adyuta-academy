@@ -228,9 +228,8 @@ Dokumen ini adalah catatan kendali tahapan pembangunan ulang frontend pada repos
 | 2026-12-11 | 7 | Route dinamis untuk landing kategori dan detail program dibuat; jadwal terkait difilter dari relasi master training. Belum diuji dengan data nyata. | `749ee05` |
 | 2026-12-11 | 7 | Renderer block detail training dibuat dan dihubungkan ke route dinamis. Menunggu hasil CI dan QA dengan data migrasi. | `252f27d`, `ed4cf91` |
 | 2026-12-11 | Dokumentasi | README dilengkapi tautan inventaris sumber dan model konten. | `fcf889e` |
-| 2026-12-11 | Identitas & konten | Identitas PT. Adyuta Buana Mandiri, kontak resmi, aturan abaikan jadwal historis, dan standar penyajian master training sesuai Pusattraining ditetapkan. | `759e29a`, `9e58a05`, `40dbaaa`, `f9da70d`, `b4fc505`, `f0d8d1e`, `730d845`, `460598a`, `e85670a` |
 | 2026-12-11 | Identitas & konten | Identitas PT. Adyuta Buana Mandiri, kontak resmi, aturan abaikan jadwal historis, dan standar penyajian master training sesuai Pusattraining ditetapkan. | `759e29a`, `9e58a05`, `40dbaaa`, `f9da70d`, `b4fc505`, `f0d8d1e`, `730d845`, `460598a`, `e85670a`, `060554d` |
-| 2026-12-11 | Tracker | Dokumen tracking tahapan dibuat. | Diisi setelah commit tersedia. |
+| 2026-12-11 | Dokumentasi | Kebijakan organisasi, aturan migrasi tanpa jadwal historis, model konten, inventaris sumber, dan README diperbarui serta dinormalisasi. | `bb07371`, `dd15f19`, `62f00f9`, `630b5a1`, `846a63e` |
 
 ## Aturan pemeliharaan dokumen
 
