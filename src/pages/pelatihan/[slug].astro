@@ -3,6 +3,7 @@ import SiteLayout from '@/layouts/SiteLayout.astro';
 import PageHero from '@/components/PageHero.astro';
 import Breadcrumb from '@/components/Breadcrumb.astro';
 import EmptyState from '@/components/EmptyState.astro';
+import TrainingBlockRenderer from '@/components/TrainingBlockRenderer.astro';
 import { getValidatedContent } from '@/lib/content';
 
 type ProgramCard = { title: string; slug: string; description: string };
@@ -14,6 +15,7 @@ interface Props {
   slug: string;
   programs?: ProgramCard[];
   schedules?: ScheduleCard[];
+  blocks?: Record<string, unknown>[];
 }
 export async function getStaticPaths() {
   const { pages, trainings, schedules } = await getValidatedContent();
@@ -47,6 +49,7 @@ export async function getStaticPaths() {
       title: data.title,
       description: data.description,
       slug: data.slug,
+      blocks: data.blocks,
       schedules: publishedSchedules
         .filter(({ data: schedule }) => schedule.trainingSlug === data.trainingSlug)
         .map(({ data: schedule }) => ({
@@ -61,9 +64,9 @@ export async function getStaticPaths() {
 
   return [...categoryPaths, ...trainingPaths];
 }
-const { kind, title, description, slug, programs = [], schedules: upcomingSchedules = [] } = Astro.props;
+const { kind, title, description, programs = [], schedules: upcomingSchedules = [], blocks = [] } = Astro.props;
 ---
-<SiteLayout title={`${title} | Adyuta Academy`} description={description}>
+<SiteLayout title={title + ' | Adyuta Academy'} description={description}>
   <Breadcrumb items={[{ label: 'Beranda', href: '/' }, { label: 'Pelatihan', href: '/pelatihan/' }, { label: title }]} />
   <PageHero eyebrow={kind === 'category' ? 'Training category' : 'Training program'} title={title} description={description} />
 
@@ -72,7 +75,7 @@ const { kind, title, description, slug, programs = [], schedules: upcomingSchedu
       {programs.length > 0 ? (
         <div class="program-grid">
           {programs.map((program) => (
-            <a class="program-card" href={`/pelatihan/${program.slug}/`}>
+            <a class="program-card" href={'/pelatihan/' + program.slug + '/'}>
               <span class="eyebrow">Program pelatihan</span>
               <h2>{program.title}</h2>
               <p>{program.description}</p>
@@ -86,25 +89,7 @@ const { kind, title, description, slug, programs = [], schedules: upcomingSchedu
     </section>
   ) : (
     <section class="container detail-content">
-      <div class="program-intro">
-        <span class="eyebrow">Informasi program</span>
-        <h2>Tentang program ini</h2>
-        <p>{description}</p>
-      </div>
-      <div class="schedule-section">
-        <div><span class="eyebrow">Training schedule</span><h2>Jadwal pelaksanaan</h2></div>
-        {upcomingSchedules.length > 0 ? (
-          <div class="schedule-list">
-            {upcomingSchedules.map((schedule) => (
-              <article class="schedule-card">
-                <div><span class="schedule-status">{schedule.status === 'ongoing' ? 'Sedang berlangsung' : 'Terjadwal'}</span><h3>{schedule.title}</h3><p>{schedule.dateLabel}</p></div>
-              </article>
-            ))}
-          </div>
-        ) : (
-          <EmptyState eyebrow="Schedule information" title="Belum ada jadwal mendatang" description="Jadwal akan ditampilkan setelah batch yang relevan tersedia dan status pelaksanaannya diverifikasi." actionLabel="Kembali ke katalog" href="/pelatihan/" />
-        )}
-      </div>
+      <TrainingBlockRenderer blocks={blocks} schedules={upcomingSchedules} />
     </section>
   )}
 </SiteLayout>
@@ -118,14 +103,5 @@ const { kind, title, description, slug, programs = [], schedules: upcomingSchedu
 .program-card p { margin: 0; color: var(--color-muted); font-size: .92rem; }
 .card-link { display: flex; justify-content: space-between; margin-top: auto; padding-top: 24px; font-size: .82rem; font-weight: 800; }
 .card-link b { color: var(--color-orange); }
-.program-intro { max-width: 760px; padding: 34px; background: white; border: 1px solid var(--color-line); }
-.program-intro h2, .schedule-section h2 { margin: 12px 0; font-size: 1.8rem; letter-spacing: -.04em; }
-.program-intro p { margin-bottom: 0; color: var(--color-muted); }
-.schedule-section { margin-top: 64px; }
-.schedule-list { display: grid; gap: 12px; margin-top: 22px; }
-.schedule-card { padding: 22px 24px; background: white; border: 1px solid var(--color-line); }
-.schedule-card h3 { margin: 7px 0 2px; font-size: 1.1rem; }
-.schedule-card p { margin: 0; color: var(--color-muted); font-size: .9rem; }
-.schedule-status { color: var(--color-orange); font-size: .68rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
-@media(max-width:650px) { .program-grid { grid-template-columns: 1fr; } .program-intro { padding: 25px; } }
+@media(max-width:650px) { .program-grid { grid-template-columns: 1fr; } }
 </style>
