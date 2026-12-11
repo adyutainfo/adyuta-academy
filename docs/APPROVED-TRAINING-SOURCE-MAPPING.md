@@ -33,8 +33,8 @@ Dokumen ini memisahkan tiga hal: program yang disetujui Adyuta, berkas yang tamp
 ## Temuan awal
 
 - 22 program resmi telah memiliki satu identitas katalog Adyuta masing-masing.
-- 15 program memiliki kandidat berkas sumber yang layak diperiksa lebih lanjut; sebagian masih memerlukan verifikasi kesetaraan nama/ruang lingkup.
-- 7 program belum memiliki padanan sumber yang dapat dinyatakan aman pada audit awal: Operator Penggerak Mula I/II, Operator PTP I/II (kandidat masih belum terverifikasi), Teknisi K3 Deteksi Gas Ruang Terbatas, dan TKBT I. Catatan ini sengaja konservatif; bukan pernyataan bahwa materi tersebut tidak ada di luar berkas yang diperiksa.
+- 18 program memiliki kandidat berkas sumber untuk diperiksa lebih lanjut; sebagian masih memerlukan verifikasi kesetaraan nama/ruang lingkup.
+- 4 program belum memiliki kandidat berkas sumber langsung pada audit awal: Operator Penggerak Mula I/II, Teknisi K3 Deteksi Gas Ruang Terbatas, dan TKBT I. Kandidat Operator PTP I/II serta Teknisi K3 Ruang Terbatas (CSE) masih perlu verifikasi kesetaraan. Catatan ini sengaja konservatif; bukan pernyataan bahwa materi tersebut tidak ada di luar berkas yang diperiksa.
 - Berkas sumber memuat blok `training-detail-intro`, `training-summary`, `training-cta`, `training-schedule-list`, `training-content-section`, dan `training-faq`. Renderer Adyuta harus diuji terhadap seluruh struktur tersebut.
 - Schedule/batch sumber tidak menjadi data jadwal Adyuta. Blok jadwal dalam master sumber harus ditinjau dan ditulis ulang agar tidak menampilkan batch atau CTA penyelenggara lama.
 
