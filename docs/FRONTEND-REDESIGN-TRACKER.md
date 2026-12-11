@@ -277,3 +277,14 @@ Dokumen ini adalah catatan kendali tahapan pembangunan ulang frontend pada repos
 | 2026-12-11 | 6 | Pencarian katalog diubah menjadi pencarian sisi-klien agar bekerja pada halaman statis Astro; empty state dan penghitung hasil ikut diperbaiki. CI untuk commit implementasi terakhir sedang berjalan saat pencatatan. Renderer block training belum diaudit penuh dan belum ada materi master yang dimigrasikan. | `d863d92`, `e552456` |
 
 | 2026-12-11 | 7 | Kontrak kelengkapan renderer dibuat: setiap master wajib memiliki enam block inti dan block yang belum didukung akan menggagalkan validasi, bukan diabaikan. Belum ada migrasi master untuk menguji render visual; tahap ini tetap dalam proses. | `c73c65a`, `5de6384`, `69fd045` |
+
+
+### Ketentuan tambahan: ID pada block konten
+
+- [ ] Tambahkan field `id` bertipe string pada setiap block frontmatter yang dirender menjadi `<section>`. Field ini merupakan ekstensi skema Adyuta karena tidak tersedia pada frontmatter Pusattraining.
+- [ ] Petakan `block.id` langsung menjadi atribut HTML `<section id="..." class="...">`; class tetap mengikuti jenis block.
+- [ ] Wajibkan ID non-kosong, unik dalam satu master, stabil, dan menggunakan format `kebab-case`.
+- [ ] Hilangkan ID section yang di-hard-code di renderer (termasuk ID jadwal); seluruh ID berasal dari block data.
+- [ ] Tambahkan validasi schema/runtime dan uji hasil HTML untuk semua jenis block.
+
+Contoh: `id: tujuan-pelatihan` pada frontmatter menghasilkan `<section id="tujuan-pelatihan" class="content-section">`.
