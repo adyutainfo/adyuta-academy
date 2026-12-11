@@ -145,7 +145,7 @@ blocks:
     description: "Informasi berikut merangkum ketentuan umum; rincian penyelenggaraan Adyuta perlu dikonfirmasi."
     items:
       - question: "Apa padanan Operator PTP I dalam regulasi?"
-        answer: "Program ini dipetakan pada Operator Mesin Perkakas dan Produksi Kelas I dalam Permenaker 38/2016. Kelompok tersebut berbeda dari operator penggerak mula dan operator tanur."
+        answer: "Program ini dipetakan pada Operator Mesin Perkakas dan Produksi Kelas I dalam Permenaker 38/2016. Istilah “otomatis” yang digunakan sebagian penyelenggara bukan klasifikasi hukum tersendiri; kewenangan kelas I menurut Pasal 125 adalah mengoperasikan mesin CNC."
       - question: "Apa kewenangan operator kelas I dan perbedaannya dengan kelas II?"
         answer: "Pasal 125 menetapkan kelas I berwenang mengoperasikan mesin berbasis komputer kontrol numerik (CNC), sedangkan kelas II berwenang mengoperasikan mesin perkakas dan produksi konvensional."
       - question: "Apa persyaratan formal operator kelas I?"
