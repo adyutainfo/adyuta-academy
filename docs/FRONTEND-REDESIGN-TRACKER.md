@@ -526,3 +526,16 @@ Catatan progres: keputusan ini telah dimasukkan ke model konten dan dokumen arah
 - Jadwal, metode, lokasi, biaya, dan dokumen pendaftaran kelas Adyuta tidak diisi tanpa konfirmasi internal.
 
 **Status:** master dibuat pada commit `66f1832`; CI run `48732279785` sukses (unit tests, check/build, rendered HTML test, dan smoke test). Setelah itu rendered HTML test diperluas untuk master ketiga pada commit `de4a3c9`; run `48732354763` juga sukses. Master ini telah lolos validasi schema/build dan pemeriksaan HTML hasil build.
+
+
+### Prioritas B — master keempat: Operator Boiler Kelas II (2026-12-11)
+
+- Audit kandidat `betracom/pusattraining/src/content/trainings/operator-boiler-tingkat-2.md` selesai; kandidat dipakai untuk peta topik, bukan sumber harga, jadwal, metode, lokasi, kontak, atau klaim penyelenggara Adyuta.
+- Riset regulasi dicatat di `docs/APPROVED-TRAINING-SOURCE-MAPPING.md`; rujukan utama Permenaker Nomor 4 Tahun 2025 tentang Operator Pesawat Uap.
+- Lampiran II menetapkan materi pembinaan kelas II sebanyak 40 JP. Angka ini dicatat sebagai acuan regulasi, bukan durasi angkatan Adyuta.
+- Persyaratan formal operator kelas II dibedakan dari administrasi kelas pelatihan.
+- Master dibuat di `src/content/trainings/operator-boiler-kelas-ii.md` dengan ID internal 4, slug whitelist, 12 block ber-ID eksplisit, variant tervalidasi, serta section tujuan program dan tujuan pembelajaran terpisah.
+- Jadwal, metode, lokasi, biaya, dan dokumen pendaftaran kelas Adyuta tidak diisi tanpa konfirmasi internal.
+- Rendered HTML test diperluas agar memeriksa halaman kelas II beserta 12 ID, satu H2 per section, tidak ada section bersarang, dan class variant.
+
+**Status:** master dibuat pada commit `45f22a5`; workflow konten dan workflow rendered HTML test masih menunggu hasil akhir. Jangan menandai master lolos sampai CI selesai.
