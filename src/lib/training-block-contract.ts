@@ -18,8 +18,15 @@ const trainingBlockComponents = {
 
 const requiredTrainingBlockTypes = Object.keys(trainingBlockVariants) as Array<keyof typeof trainingBlockVariants>;
 type TrainingBlock = Record<string, unknown>;
-type TrainingMaster = { trainingSlug: string; blocks?: TrainingBlock[] };
+type TrainingMaster = { trainingSlug: string; title?: string; description?: string; blocks?: TrainingBlock[] };
 const sectionIdPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+
+export function isValidTrainingDefinition(title: unknown, description: unknown): boolean {
+  return typeof title === 'string'
+    && title.trim().length > 0
+    && typeof description === 'string'
+    && description.startsWith(`${title} adalah `);
+}
 
 export function isValidTrainingSectionId(value: unknown): value is string {
   return typeof value === 'string' && sectionIdPattern.test(value);
@@ -44,6 +51,9 @@ function effectiveHeading(block: TrainingBlock, type: string): string {
 export function collectTrainingBlockIssues(trainings: TrainingMaster[]): string[] {
   const issues: string[] = [];
   for (const training of trainings) {
+    if (!isValidTrainingDefinition(training.title, training.description)) {
+      issues.push(`Training ${training.trainingSlug}: description wajib diawali tepat dengan "${String(training.title ?? '').trim()} adalah ...".`);
+    }
     const blocks = training.blocks ?? [];
     const present = new Set<string>();
     const seenIds = new Set<string>();
