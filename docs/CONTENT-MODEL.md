@@ -221,3 +221,35 @@ Catatan audit awal pada Bagian 13 merupakan baseline sebelum implementasi dan te
 **CI terverifikasi:** commit `b40edb3d7a17c42956e81a41a4b2dd2c27be4d65`, run `48710895446`, seluruh job sukses: unit tests, check/build, rendered HTML tests, dan smoke test.
 
 Dengan demikian, kontrak renderer telah stabil untuk memulai migrasi master berikutnya. Setiap master baru tetap harus lulus schema, validator, build, dan QA HTML. QA visual/responsif variant masih harus diselesaikan pada tahap design system/frontend.
+## 16. Standar konten ringkas dan visualisasi modern
+
+### Konten training
+File `docs/SAMPLE-CONTENT-TRAINING-AHLI-K3-UMUM.md` menjadi acuan utama untuk panjang, kepadatan, dan gaya ringkas konten training Adyuta. Konten panjang pada repository referensi hanya digunakan sebagai sumber riset topik/fakta, bukan sebagai standar panjang atau template penulisan.
+
+Standar ringkas:
+- Pengantar: satu paragraf pendek dan satu catatan penting bila diperlukan.
+- Ringkasan: 4–5 poin inti.
+- Deskripsi: satu paragraf sekitar 50–80 kata.
+- Tujuan: 3–5 butir.
+- Sasaran peserta: 3–4 butir.
+- Materi: 5–8 kelompok topik.
+- Persyaratan: singkat dan hanya memuat hal yang terverifikasi.
+- Dasar hukum: regulasi relevan dengan keterangan satu baris.
+- FAQ: 3–5 pertanyaan penting.
+- Jadwal: hanya batch Adyuta terverifikasi; jika belum ada, tampilkan empty state yang jujur.
+- CTA: satu tindakan utama yang jelas.
+
+Hindari pengulangan antar-section, paragraf panjang, dan uraian tambahan yang tidak membantu keputusan peserta. Jangan mengisi fakta operasional atau klaim kompetensi/sertifikasi tanpa sumber yang sesuai.
+
+### Prioritas visualisasi frontend
+Adyuta Academy mengutamakan **visualisasi informasi modern** daripada menambah panjang teks. Konten ringkas harus disajikan melalui hierarki visual yang kuat dan komponen yang membantu pengunjung memahami serta membandingkan informasi dengan cepat.
+
+Prioritas presentasi meliputi:
+- ringkasan fakta dalam cards dan visual hierarchy yang jelas;
+- layout editorial modern, grid responsif, whitespace terukur, dan tipografi kontemporer;
+- ikon, ilustrasi, foto, diagram, timeline, atau visual data bila relevan dan memiliki dasar faktual/aset yang layak;
+- komponen interaktif yang fungsional—misalnya accordion, filter, pencarian, atau navigasi anchor—bila meningkatkan pemahaman dan kegunaan;
+- animasi/micro-interaction yang halus dan tidak mengganggu, dengan dukungan reduced-motion;
+- konsistensi desain, aksesibilitas, performa, dan keterbacaan di mobile maupun desktop.
+
+Visualisasi tidak boleh menjadi dekorasi kosong: setiap elemen harus menyampaikan informasi, memperjelas struktur, atau membantu tindakan pengguna. Jangan membuat grafik/angka ilustratif seolah-olah data nyata, jangan memakai foto stok seolah dokumentasi Adyuta, dan jangan menambahkan interaksi hanya demi efek. Visual QA responsif merupakan kriteria wajib sebelum design system/frontend dinyatakan selesai.
