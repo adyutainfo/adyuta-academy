@@ -149,3 +149,16 @@ Aturan struktur frontend: **1 section = 1 component section = tepat 1 H2**.
 - Jika diperlukan lebih dari satu H2 untuk topik-topik mandiri, masing-masing harus menjadi section/component terpisah dengan ID unik.
 
 Kontrak ini berlaku untuk seluruh jenis block yang menghasilkan `<section>` dan wajib dipenuhi oleh renderer serta data frontmatter.
+
+
+## 6B. Status audit implementasi kontrak section
+
+Audit statis awal pada `TrainingBlockRenderer.astro` menunjukkan enam cabang block normal masing-masing menghasilkan satu `<section>` dan satu `<h2>`. Namun, ini belum membuktikan HTML akhir karena belum tersedia fixture/test render.
+
+Celah implementasi yang wajib ditutup:
+- fallback saat daftar block kosong tidak boleh menghasilkan section tanpa ID dari data;
+- schema dan validator harus memeriksa struktur block serta judul H2 efektif;
+- variant harus menjadi properti data yang eksplisit dan divalidasi per jenis block;
+- fixture render harus menguji tepat satu section, tepat satu H2, ID yang sesuai, serta tidak adanya section/H2 tambahan dari component anak.
+
+Status audit: **parsial — struktur statis enam cabang normal sesuai, tetapi kontrak belum final**.
