@@ -355,3 +355,18 @@ Rendered HTML test kini memeriksa sembilan master dengan total **107 ID section*
 
 ### Hasil dan implikasi
 CI sukses. Validasi ini kini menjadi kontrak wajib untuk semua master training yang diproses validator. Master baru harus memulai deskripsi frontmatter dengan judul persis, diikuti kata “adalah”; periksa juga batas panjang definisi yang diberlakukan oleh skrip/check lain. Perubahan tidak mengubah kontrak section ID, H2, atau pemilihan komponen visual.
+
+
+## Pemeriksaan master kesepuluh — Petugas Damkar Kelas B (2026-12-11)
+
+**Commit master:** `079c32f2f292dbb5fa244bc7faec0d754e2407b5`  
+**Commit rendered HTML test:** `6a93f28be1ee01e224d32a0bac8a012116ecf0ff`  
+**CI:** run `48759398232`, conclusion `success`.
+
+Kandidat Pusattraining `damkar-kelas-b.md` diperiksa penuh. Istilah kandidat “Ketua Regu” tidak dipakai karena bertentangan dengan pemetaan Kepmenaker KEP.186/MEN/1999. Pasal 9 dan Lampiran III memetakan tingkat B sebagai Koordinator Unit Penanggulangan Kebakaran; Lampiran II memetakan Paket B sebagai Tingkat Ahli Pratama. Syarat formal Pasal 9 dicantumkan lengkap: sehat jasmani/rohani, minimal SLTA, masa kerja minimal lima tahun pada perusahaan yang bersangkutan, serta kursus Dasar I, Dasar II, dan Ahli K3 Pratama. Pasal 9 tidak menyebut batas usia khusus. Kurikulum Paket B sebanyak 60 JP @45 menit dicantumkan sebagai acuan regulasi, bukan durasi kelas Adyuta.
+
+Master memiliki `12` block, `12` pilihan component eksplisit, dan `12` ID unik; terdiri atas 12 section dengan Tujuan Program dan Tujuan Pembelajaran terpisah, tujuh kelompok materi, serta lima FAQ. Definisi frontmatter dimulai dengan judul persis diikuti “adalah”, sesuai validator kontrak terbaru. Jadwal, metode, lokasi, biaya, instruktur, batch, dan fakta operasional Pusattraining tidak dimigrasikan ke Adyuta.
+
+**Verifikasi CI:** run `48759398232` sukses untuk unit tests, Astro/TypeScript check + production build, rendered HTML tests, dan smoke test development server. Rendered HTML test mencakup sepuluh master dengan total **119 ID section**. Untuk halaman Damkar Kelas B, seluruh 12 ID diuji muncul tepat sekali, memiliki satu H2 non-kosong, tanpa nested section, dan class section sesuai fixture.
+
+**Batas verifikasi:** CI tidak mengonfirmasi kesiapan angkatan, biaya, metode, lokasi, instruktur, dokumen administrasi kelas, maupun keputusan penunjukan Koordinator Unit. Featured image masih menggunakan aset fallback generik dan memerlukan visual QA/penggantian gambar relevan.
