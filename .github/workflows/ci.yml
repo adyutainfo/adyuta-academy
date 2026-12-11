@@ -23,3 +23,16 @@ jobs:
         run: npm install
       - name: Check and build
         run: npm run build
+      - name: Smoke test development server
+        run: |
+          npm run dev -- --host 127.0.0.1 > /tmp/astro-dev.log 2>&1 &
+          server_pid=$!
+          trap 'kill "$server_pid" || true' EXIT
+          for attempt in $(seq 1 30); do
+            if curl --fail --silent http://127.0.0.1:4321/ > /dev/null; then
+              exit 0
+            fi
+            sleep 2
+          done
+          cat /tmp/astro-dev.log
+          exit 1
