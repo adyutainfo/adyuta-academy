@@ -556,3 +556,20 @@ Batas kualifikasi dinyatakan eksplisit: TKBT II adalah kelompok metode pencegaha
 Jadwal, durasi kalender, metode, biaya, lokasi, instruktur, administrasi kelas, dan jaminan penerbitan Lisensi K3 tidak diklaim. Featured image masih menggunakan fallback generik dan memerlukan aset visual TKBT II serta QA visual.
 
 **Status verifikasi:** selesai. Workflow run `48769802085` (run #318) pada commit fixture `62d08ede` berakhir dengan conclusion `success`. Unit tests, Astro/TypeScript check + production build, rendered HTML tests, dan smoke test development server seluruhnya lulus. Cakupan fixture menjadi 20 master dengan **239 ID section**; setiap ID muncul tepat sekali, memiliki satu H2 non-kosong, tanpa nested section, dan class sesuai fixture. Tidak ditemukan blocker pada konten atau hasil render.
+
+
+---
+
+## Review konten: TKPK I (2026-12-11)
+
+**Sumber utama:** Permenaker Nomor 9 Tahun 2016 tentang K3 dalam Pekerjaan pada Ketinggian, status JDIH Kemnaker: berlaku. Pasal 38 menetapkan tugas dan kewenangan TKPK I; Lampiran bagian B menetapkan persyaratan kualifikasi; Lampiran bagian F menetapkan kurikulum 30 JP. Kepmenaker 393/2020 (JDIH Kemnaker: berlaku) digunakan sebagai acuan SKKNI pendukung.
+
+Kandidat Pusattraining `training-tkpk-1.md` diperiksa penuh. Kontennya memuat topik seperti lantai kerja tetap/sementara, pergerakan struktur, posisi miring, dan katrol yang bukan daftar kurikulum resmi TKPK I Lampiran F; topik itu tidak dipindahkan ke materi inti. Durasi lima hari, blended, lokasi BATC, usia minimum 18 tahun, dan administrasi penyedia tidak dianggap sebagai fakta Adyuta.
+
+Master `src/content/trainings/tkpk-i.md` memiliki 12 block, 12 component eksplisit, dan 12 ID section unik. Tujuan Program dan Tujuan Pembelajaran dipisahkan. Materi mengikuti seluruh alokasi kurikulum resmi 30 JP: peraturan K3 (2), identifikasi bahaya akses tali (1), *suspension intolerance* (1), faktor jatuh (1), peralatan akses tali (1), simpul dan angkur dasar (2), manuver tali (10), pemanjatan struktur (3), teknik pertolongan diri sendiri/korban menuju arah turun dengan alat turun (2), evaluasi teori (2), dan evaluasi praktik (5).
+
+Batas kewenangan tingkat I dinyatakan eksplisit: pembuatan angkur harus di bawah pengawasan TKPK II/III dan upaya pertolongan operasional dibatasi pada diri sendiri menurut Pasal 38. Materi penunjang kurikulum tentang teknik pertolongan diri sendiri dan korban tidak dipasarkan sebagai kewenangan penyelamatan tim. Persyaratan kualifikasi mengikuti Lampiran B: minimum SD/sederajat, kondisi jasmani dan rohani sesuai ketentuan, serta lulus evaluasi pembinaan. Tidak ditambahkan usia minimum, prasyarat lisensi TKPK sebelumnya, atau pengalaman kerja yang tidak dinyatakan sebagai syarat TKPK I.
+
+Jadwal, durasi kalender, metode, biaya, lokasi, instruktur, administrasi kelas, dan jaminan penerbitan Lisensi K3 tidak diklaim. Featured image masih menggunakan fallback generik dan memerlukan aset visual TKPK I serta QA visual.
+
+**Status verifikasi:** master dan fixture telah dibuat; menunggu hasil CI untuk penutupan review.
