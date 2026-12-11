@@ -299,3 +299,15 @@ Contoh: `id: tujuan-pelatihan` pada frontmatter menghasilkan `<section id="tujua
 | 2026-12-11 | 7 / test tooling | CI mengungkap file test TypeScript ikut masuk pemeriksaan `tsc` tanpa deklarasi Node. Test dipindahkan ke JavaScript `.mjs` dan script `npm test` diperbarui; commit perbaikan terakhir `d53938d` masih berjalan. Workflow sebelumnya pada commit `1c351ef` berhasil setelah konfigurasi typecheck diperbaiki. | `2c7cfae`, `43d76c5`, `d53938d`, `1c351ef` |
 
 | 2026-12-11 | 7 / verifikasi migrasi pertama | Workflow commit `43d76c5` berhasil: unit test (4/4), Astro/TypeScript check, build, dan smoke test dev server lulus. Materi Calon Ahli K3 Listrik telah lolos build; QA visual dan konfirmasi internal atas silabus/persyaratan/durasi tetap terbuka. | `43d76c5` |
+
+### Ketentuan tambahan: struktur section dan variasi component
+
+Aturan wajib frontend/content model: **1 section dibentuk oleh 1 component section dengan tepat 1 H2**.
+
+- [x] Tetapkan satu component section menghasilkan satu `<section>` dan satu `<h2>` utama.
+- [x] Tetapkan component anak (card, badge, list item, accordion item, icon, dan elemen dekoratif) tidak otomatis menjadi section atau memiliki H2 sendiri.
+- [x] Izinkan banyak variasi tampilan pada component section yang sama (contoh `default`, `cards`, `numbered`, `accordion`, `two-column`) tanpa mengubah ID atau menambah H2.
+- [x] Tetapkan topik mandiri yang membutuhkan H2 berbeda harus dipisah menjadi section/component tersendiri dengan ID unik.
+- [ ] Audit dan sesuaikan implementasi renderer agar setiap component section yang menghasilkan `<section>` memiliki tepat satu H2; uji seluruh enam jenis block dengan fixture HTML.
+
+Detail kontrak dicatat pada [CONTENT-MODEL.md](./CONTENT-MODEL.md#12-kontrak-struktur-section-dan-component) dan [REQUIREMENTS-AND-DESIGN-DECISIONS.md](./REQUIREMENTS-AND-DESIGN-DECISIONS.md#6a-kontrak-section-dan-component).
