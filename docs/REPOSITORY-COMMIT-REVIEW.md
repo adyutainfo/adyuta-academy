@@ -611,4 +611,14 @@ Fixture rendered HTML diperluas ke 22 master dan 263 ID section. **CI terverifik
 
 ### Status verifikasi
 
-Rendered HTML fixture telah ditambahkan. Hasil workflow CI pada HEAD ini harus diperiksa sebelum menyatakan tahap selesai. Aset visual rigger yang spesifik dan QA visual masih terbuka.
+Rendered HTML fixture telah ditambahkan. Workflow run `48773402320` pada commit `2c55f5c` sukses. Unit tests, Astro/TypeScript check + production build, rendered HTML tests, dan smoke test development server lulus. Fixture mencakup 23 halaman training dan 275 ID section. Aset visual rigger yang spesifik dan QA visual masih terbuka.
+
+
+### Tindak lanjut hasil CI dan penutupan tahap
+
+- CI pertama gagal karena master baru belum terdaftar pada whitelist katalog. Setelah audit regulasi dan konten selesai, Juru Ikat ditambahkan sebagai program ke-23 di `src/lib/approved-training-programs.ts` pada commit `0afa8df`.
+- CI berikutnya menemukan assertion jumlah fixture masih mengunci angka 22 halaman/263 section. Assertion diperbarui menjadi 23 halaman/275 section.
+- Commit final test: `2c55f5ccf024d520997bb7e7af9c799895534226`.
+- Workflow run `48773402320` berakhir `success`. Seluruh langkah utama: unit tests, check/build, rendered HTML tests, dan dev-server smoke test berhasil.
+- Tidak ada perubahan terhadap 22 master awal. Juru Ikat ditambahkan sebagai program ke-23.
+- Status tahap konten: **selesai dan lolos CI**. Status visual: **belum selesai**, karena featured image masih fallback generik dan belum ada visual QA viewport.
