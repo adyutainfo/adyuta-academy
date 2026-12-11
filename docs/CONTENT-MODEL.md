@@ -82,3 +82,8 @@ Daftar resmi 22 program berada di `src/lib/approved-training-programs.ts`. Slug 
 Katalog publik membaca daftar resmi tersebut. Jika master konten belum tersedia, program tetap terlihat sebagai bagian dari cakupan resmi dengan status materi sedang disiapkan; halaman detail hanya ditautkan setelah konten Adyuta benar-benar tersedia. Ini mencegah katalog seolah-olah lengkap dengan halaman kosong atau klaim yang belum diverifikasi.
 
 Padanan berkas sumber dicatat terpisah pada `docs/APPROVED-TRAINING-SOURCE-MAPPING.md`. Kandidat yang belum terbukti setara tidak boleh dimigrasikan secara otomatis. ID sumber tidak dipakai sebagai ID Adyuta.
+
+
+## 9. Kontrak kelengkapan block master training
+
+Renderer Adyuta saat ini mendukung enam jenis block inti: `training-detail-intro`, `training-summary`, `training-content-section`, `training-faq`, `training-schedule-list`, dan `training-cta`. Kontrak pada `src/lib/training-block-contract.ts` memeriksa setiap master training agar keenam jenis tersebut tersedia dan tidak ada jenis block yang belum didukung renderer. Pemeriksaan dijalankan melalui `getValidatedContent()`, sehingga konten yang tidak lengkap atau berpotensi hilang diam-diam akan menggagalkan proses validasi/build. Konten section boleh muncul lebih dari sekali untuk memisahkan tujuan, ruang lingkup, sasaran peserta, persyaratan, dan materi.
