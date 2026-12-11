@@ -191,3 +191,19 @@ Riset sumber dan regulasi dicatat pada `docs/APPROVED-TRAINING-SOURCE-MAPPING.md
 Rendered HTML test kini memeriksa tiga master (Listrik 11 section, Umum 12 section, Boiler Kelas I 12 section), total 35 ID section. Setiap ID diuji muncul tepat sekali, satu H2 non-kosong, tidak ada section bersarang, dan class variant sesuai frontmatter.
 
 **Catatan batas verifikasi:** kelulusan build/test tidak mengonfirmasi jadwal, biaya, metode, lokasi, instruktur, persyaratan administrasi kelas, status SKKNI terbaru, atau kesiapan operasional Adyuta. Semua itu tetap memerlukan verifikasi internal sebelum dipublikasikan sebagai fakta.
+
+
+## Pemeriksaan master keempat — Operator Boiler Kelas II (2026-12-11)
+
+**Commit konten:** `45f22a531f2431dcc6e586a78f4e493f8a9bb721`  
+**Commit rendered HTML test:** `c5c21458a4cb3bb075f80555fa4e533b6e69cfa7`
+
+Riset kandidat dan regulasi dicatat pada `docs/APPROVED-TRAINING-SOURCE-MAPPING.md`. Master `src/content/trainings/operator-boiler-kelas-ii.md` disusun dengan Permenaker 4/2025 sebagai rujukan utama. Lampiran II menetapkan materi pembinaan kelas II sebesar 40 JP. Konten memisahkan tujuan program dan tujuan pembelajaran, meringkas materi menjadi tujuh kelompok, membedakan kualifikasi formal operator dari administrasi kelas, dan tidak mengadopsi harga/jadwal/metode/lokasi penyelenggara sumber.
+
+**Verifikasi CI:**
+- Run `48732523832` pada commit `45f22a5`: success untuk unit tests, check/build, rendered HTML tests, dan smoke test.
+- Run `48732538117` pada commit `c5c2145`: success setelah rendered HTML test diperluas untuk halaman Operator Boiler Kelas II.
+
+Rendered HTML test kini memeriksa empat master: Listrik (11 section), Umum (12), Boiler Kelas I (12), dan Boiler Kelas II (12), total **47 ID section**. Setiap ID diuji muncul tepat sekali, satu H2 non-kosong, tanpa section bersarang, dan class variant sesuai frontmatter.
+
+**Batas verifikasi:** CI tidak mengonfirmasi jadwal, biaya, metode, lokasi, instruktur, persyaratan administrasi kelas, status SKKNI terbaru, atau kesiapan operasional Adyuta. Seluruhnya tetap perlu verifikasi internal sebelum dipublikasikan.
