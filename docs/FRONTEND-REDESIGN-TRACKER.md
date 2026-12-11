@@ -680,4 +680,4 @@ Catatan progres: keputusan ini telah dimasukkan ke model konten dan dokumen arah
 - Jadwal, biaya, metode, lokasi, instruktur, batch, dan fakta operasional Adyuta tetap perlu konfirmasi internal.
 - Featured image masih menggunakan fallback generik; penggantian aset kontekstual dan visual QA tetap menjadi pekerjaan terpisah.
 
-**Status:** master dan fixture rendered HTML telah dibuat; menunggu CI pada commit fixture dan pemeriksaan akhir.
+**Status:** selesai. Workflow run `48761991893` (run #265) pada commit fixture `9546d6f` selesai dengan conclusion `success`; unit tests, Astro/TypeScript check + production build, rendered HTML tests, dan smoke test development server seluruhnya sukses. Cakupan rendered HTML kini empat belas master dengan **167 ID section** (11 + 13 × 12). Setiap ID diuji muncul tepat sekali, memiliki satu H2 non-kosong, tanpa nested section, dan class sesuai fixture.
