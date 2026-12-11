@@ -763,4 +763,4 @@ Catatan progres: keputusan ini telah dimasukkan ke model konten dan dokumen arah
 - Master src/content/trainings/tkbt-i.md dibuat dengan ID internal 19, slug whitelist tkbt-i, 12 block, 12 component eksplisit, 12 ID section unik, tujuan program/pembelajaran terpisah, dan tujuh kelompok kurikulum.
 - Jadwal, durasi kalender, metode, biaya, lokasi, instruktur, dokumen administrasi, dan keluaran sertifikasi Adyuta tidak diklaim tanpa konfirmasi internal. Featured image masih fallback generik dan memerlukan aset TKBT I yang kontekstual serta visual QA.
 
-**Status:** master dan audit regulasi selesai; rendered HTML fixture telah ditambahkan dan menunggu CI.
+**Status:** selesai. Rendered HTML fixture diverifikasi pada commit `b185823`; workflow run `48768810563` (run #313) berakhir dengan conclusion `success`. Unit tests, Astro/TypeScript check + production build, rendered HTML tests, dan smoke test development server seluruhnya sukses. Fixture mencakup 19 master dengan **227 ID section** (12 + 18 × 12); setiap ID muncul tepat sekali, memiliki satu H2 non-kosong, tanpa nested section, dan class sesuai fixture.
