@@ -1,0 +1,22 @@
+import { getCollection } from 'astro:content';
+import { assertContentRelations } from '@/lib/content-relations';
+
+export async function getValidatedContent() {
+  const [pages, trainings, schedules, articles, services] = await Promise.all([
+    getCollection('pages'),
+    getCollection('trainings'),
+    getCollection('schedules'),
+    getCollection('articles'),
+    getCollection('services'),
+  ]);
+
+  assertContentRelations({
+    pages: pages.map(({ data }) => data),
+    trainings: trainings.map(({ data }) => data),
+    schedules: schedules.map(({ data }) => data),
+    articles: articles.map(({ data }) => data),
+    services: services.map(({ data }) => data),
+  });
+
+  return { pages, trainings, schedules, articles, services };
+}
