@@ -2,15 +2,32 @@
 import SiteLayout from '@/layouts/SiteLayout.astro';
 import PageHero from '@/components/PageHero.astro';
 import Breadcrumb from '@/components/Breadcrumb.astro';
+import { organization, organizationLinks } from '@/lib/organization';
 ---
-<SiteLayout title="Kontak | Adyuta Academy" description="Informasi kontak Adyuta Academy.">
+<SiteLayout title="Kontak | Adyuta Academy" description="Hubungi PT. Adyuta Buana Mandiri melalui email, WhatsApp, atau kunjungi alamat kantor kami di Cilegon, Banten.">
   <Breadcrumb items={[{ label: 'Beranda', href: '/' }, { label: 'Kontak' }]} />
-  <PageHero eyebrow="Get in touch" title="Hubungi Adyuta Academy" description="Gunakan informasi kontak resmi untuk bertanya tentang program dan layanan." />
-  <section class="container page-content"><div class="contact-panel"><span class="eyebrow">Official contact</span><h2>Kanal komunikasi resmi</h2><p>Nomor telepon, alamat email, alamat kantor, dan kanal pendaftaran akan dicantumkan setelah diverifikasi. Kami tidak menampilkan kontak sementara agar pengunjung tidak diarahkan ke informasi yang keliru.</p></div></section>
+  <PageHero eyebrow="Get in touch" title="Hubungi Adyuta Academy" description="Sampaikan pertanyaan mengenai program pelatihan dan kebutuhan pengembangan kompetensi Anda." />
+  <section class="container page-content">
+    <div class="contact-heading"><span class="eyebrow">PT. Adyuta Buana Mandiri</span><h2>Kami siap membantu Anda.</h2><p>Gunakan kanal komunikasi resmi berikut untuk menghubungi tim Adyuta Academy.</p></div>
+    <div class="contact-grid">
+      <article class="contact-card"><span class="contact-label">Email</span><h3>{organization.email}</h3><a href={organizationLinks.email}>Kirim email <span aria-hidden="true">↗</span></a></article>
+      <article class="contact-card"><span class="contact-label">WhatsApp</span><h3>{organization.whatsappDisplay}</h3><a href={organizationLinks.whatsapp} target="_blank" rel="noreferrer">Hubungi melalui WhatsApp <span aria-hidden="true">↗</span></a></article>
+      <article class="contact-card address-card"><span class="contact-label">Alamat</span><h3>{organization.address}</h3><a href={organizationLinks.map} target="_blank" rel="noreferrer">Lihat lokasi <span aria-hidden="true">↗</span></a></article>
+      <article class="contact-card"><span class="contact-label">Jam operasional</span><h3>{organization.operatingDays}</h3><p>{organization.operatingHours}</p></article>
+    </div>
+  </section>
 </SiteLayout>
 <style>
-.page-content { padding-block: 60px 110px; }
-.contact-panel { max-width: 760px; padding: 36px; background: white; border: 1px solid var(--color-line); }
-.contact-panel h2 { margin: 14px 0 8px; font-size: 1.6rem; }
-.contact-panel p { margin-bottom: 0; color: var(--color-muted); }
+.page-content { padding-block: 58px 110px; }
+.contact-heading { max-width: 650px; margin-bottom: 30px; }
+.contact-heading h2 { margin: 12px 0 8px; font-size: clamp(1.8rem, 4vw, 2.6rem); letter-spacing: -.045em; }
+.contact-heading p { color: var(--color-muted); }
+.contact-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.contact-card { min-height: 190px; display: flex; flex-direction: column; align-items: flex-start; padding: 25px; background: white; border: 1px solid var(--color-line); }
+.contact-label { color: var(--color-muted); font-size: .72rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+.contact-card h3 { margin: 20px 0 8px; font-size: 1.2rem; line-height: 1.4; overflow-wrap: anywhere; }
+.contact-card p { margin: 0; color: var(--color-muted); }
+.contact-card a { margin-top: auto; padding-top: 20px; color: var(--color-orange); font-size: .84rem; font-weight: 800; }
+.contact-card a span { margin-left: 5px; }
+@media(max-width: 650px) { .contact-grid { grid-template-columns: 1fr; } }
 </style>
