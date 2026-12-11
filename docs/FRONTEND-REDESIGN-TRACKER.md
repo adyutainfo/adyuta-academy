@@ -6,8 +6,8 @@ Dokumen ini adalah catatan kendali tahapan pembangunan ulang frontend pada repos
 
 - **Repository implementasi:** `adyutainfo/adyuta-academy`.
 - **Repository sumber materi dan acuan:** `betracom/pusattraining`.
-- **Tujuan:** membangun aplikasi dan pengalaman frontend baru di Adyuta Academy dengan memanfaatkan materi, kontrak data, dan pembelajaran arsitektur dari repository sumber.
-- **Prinsip:** materi dan fakta pelatihan tidak boleh dikarang; identitas serta relasi data harus dipertahankan; implementasi visual dan kode aplikasi berada di repository target.
+- **Tujuan:** membangun situs baru untuk PT. Adyuta Buana Mandiri dengan mengambil standar kelengkapan penyajian master pelatihan dari Pusattraining.
+- **Prinsip:** identitas dan operasional target harus milik Adyuta; jadwal/batch historis lintas tahun Pusattraining diabaikan; struktur penyajian master training wajib mengikuti benchmark Pusattraining; materi teknis tidak boleh dikarang.
 
 ## Arti status
 
@@ -58,7 +58,17 @@ Dokumen ini adalah catatan kendali tahapan pembangunan ulang frontend pada repos
 - [ ] Audit lanjutan seluruh schema collection, konten, route, komponen, dan script sebelum migrasi dimulai.
 - [ ] Memetakan setiap file/materi yang akan dipindahkan dan memeriksa dependensinya.
 
-**Temuan audit lanjutan:**\n\n- Inventaris hitungan, sampel frontmatter, dan risiko migrasi dicatat pada [SOURCE-CONTENT-INVENTORY.md](./SOURCE-CONTENT-INVENTORY.md).\n- Konten sumber mengandung brand, kontak, harga, lokasi, dan status jadwal milik BETRACOM/Pusattraining; data tersebut tidak boleh diwariskan otomatis ke Adyuta Academy.\n\n- Schema sumber aktual memiliki lima collection: pages, trainings, schedules, articles, dan services.\n- Schema schedule memuat identitas schedule/publisher/training, tanggal ISO, zona waktu, status, registrasi, delivery, venue, completion, dan distribusi per situs.\n- Struktur sumber memiliki direktori blocks, components (shared/content/training/schedule), layouts, lib, pages, content, data, dan scripts.\n- Route dan URL historis perlu diaudit sebelum menetapkan redirect atau mengubah slug.\n\n**Temuan awal yang sudah diketahui:**
+**Temuan audit lanjutan:**
+
+- Inventaris hitungan, sampel frontmatter, dan risiko migrasi dicatat pada [SOURCE-CONTENT-INVENTORY.md](./SOURCE-CONTENT-INVENTORY.md).
+- Konten sumber mengandung brand, kontak, harga, lokasi, dan status jadwal milik BETRACOM/Pusattraining; data tersebut tidak boleh diwariskan otomatis ke Adyuta Academy.
+
+- Schema sumber aktual memiliki lima collection: pages, trainings, schedules, articles, dan services.
+- Schema schedule memuat identitas schedule/publisher/training, tanggal ISO, zona waktu, status, registrasi, delivery, venue, completion, dan distribusi per situs.
+- Struktur sumber memiliki direktori blocks, components (shared/content/training/schedule), layouts, lib, pages, content, data, dan scripts.
+- Route dan URL historis perlu diaudit sebelum menetapkan redirect atau mengubah slug.
+
+**Temuan awal yang sudah diketahui:**
 
 - Repository sumber menggunakan Astro, TypeScript, dan Tailwind CSS.
 - Pendekatan konten adalah content-driven dengan Markdown/frontmatter dan Astro Content Collections.
@@ -78,7 +88,13 @@ Dokumen ini adalah catatan kendali tahapan pembangunan ulang frontend pada repos
 - [ ] Tetapkan aturan responsive untuk mobile, tablet, dan desktop.
 - [ ] Catat keputusan desain dan alasan perubahan dari referensi.
 
-**Kriteria selesai:** ruang lingkup halaman dan keputusan desain cukup jelas untuk diterapkan secara konsisten.\n\n**Dokumen keputusan:** [REQUIREMENTS-AND-DESIGN-DECISIONS.md](./REQUIREMENTS-AND-DESIGN-DECISIONS.md).\n\n**Aturan baru yang mengikat:** identitas perusahaan, kontak, dan jam operasional berasal dari PT. Adyuta Buana Mandiri. Jadwal/batch historis lintas tahun Pusattraining tidak digunakan. Master pelatihan harus mempertahankan kedalaman dan hierarki penyajian Pusattraining; detail penerimaan ada di [ORGANIZATION-AND-CONTENT-POLICY.md](./ORGANIZATION-AND-CONTENT-POLICY.md).
+**Kriteria selesai:** ruang lingkup halaman dan keputusan desain cukup jelas untuk diterapkan secara konsisten.
+
+**Dokumen keputusan:** [REQUIREMENTS-AND-DESIGN-DECISIONS.md](./REQUIREMENTS-AND-DESIGN-DECISIONS.md).
+
+**Aturan baru yang mengikat:** identitas perusahaan, kontak, dan jam operasional berasal dari PT. Adyuta Buana Mandiri. Jadwal/batch historis lintas tahun Pusattraining tidak digunakan. Master pelatihan harus mempertahankan kedalaman dan hierarki penyajian Pusattraining; detail penerimaan ada di [ORGANIZATION-AND-CONTENT-POLICY.md](./ORGANIZATION-AND-CONTENT-POLICY.md).
+
+**Aturan baru yang mengikat:** identitas perusahaan, kontak, dan jam operasional berasal dari PT. Adyuta Buana Mandiri. Jadwal/batch historis lintas tahun Pusattraining tidak digunakan. Master pelatihan harus mempertahankan kedalaman dan hierarki penyajian Pusattraining; detail penerimaan ada di [ORGANIZATION-AND-CONTENT-POLICY.md](./ORGANIZATION-AND-CONTENT-POLICY.md).
 
 ### 3. Fondasi aplikasi Astro — [ ] DALAM PROSES
 
@@ -91,7 +107,9 @@ Dokumen ini adalah catatan kendali tahapan pembangunan ulang frontend pada repos
 - [ ] Pastikan perintah install, dev, check, dan build berjalan.
 - [ ] Dokumentasikan cara menjalankan proyek.
 
-**Kriteria selesai:** aplikasi Astro dapat dijalankan secara lokal dan production build berhasil.\n\n**Catatan verifikasi:** GitHub Actions berhasil menjalankan `npm install`, `npm run check`, `npm run build`, dan smoke test `npm run dev` pada commit `0371303`. Lockfile belum di-commit; siapkan sebelum rilis/deployment agar dependency reproducible.
+**Kriteria selesai:** aplikasi Astro dapat dijalankan secara lokal dan production build berhasil.
+
+**Catatan verifikasi:** GitHub Actions berhasil menjalankan `npm install`, `npm run check`, `npm run build`, dan smoke test `npm run dev` pada commit `0371303`. Lockfile belum di-commit; siapkan sebelum rilis/deployment agar dependency reproducible.
 
 ### 4. Migrasi model data dan materi — [ ] DALAM PROSES
 
@@ -104,7 +122,9 @@ Dokumen ini adalah catatan kendali tahapan pembangunan ulang frontend pada repos
 - [ ] Pastikan pemisahan master training dan schedule/batch tetap konsisten.
 - [x] Buat pemeriksaan otomatis dasar untuk identitas dan relasi wajib; perlu test serta penyesuaian setelah data dimigrasikan.
 
-**Dokumen model:** [CONTENT-MODEL.md](./CONTENT-MODEL.md).\n\n**Kriteria selesai:** seluruh materi yang disepakati termuat, tervalidasi, dan dapat diakses melalui model konten.
+**Dokumen model:** [CONTENT-MODEL.md](./CONTENT-MODEL.md).
+
+**Kriteria selesai:** seluruh materi yang disepakati termuat, tervalidasi, dan dapat diakses melalui model konten.
 
 ### 5. Design system dan komponen dasar — [ ] DALAM PROSES
 
@@ -199,8 +219,18 @@ Dokumen ini adalah catatan kendali tahapan pembangunan ulang frontend pada repos
 | Tanggal | Tahap | Perubahan status / hasil | Referensi commit |
 |---|---|---|---|
 | 2026-12-11 | 0 | Pemeriksaan akses dan kondisi awal repository target selesai. | `de1686b` |
-| 2026-12-11 | 1 | Audit awal dan audit struktur/schema utama selesai; audit isi setiap materi dan pemetaan file masih terbuka. | — |\n| 2026-12-11 | 2 | Kebutuhan UX, route baseline, arah visual baru, aksesibilitas, dan batas lingkup ditetapkan. | `d562794` |\n| 2026-12-11 | 3 | Scaffold Astro/Tailwind, layout, homepage, katalog awal, route informasi, dan workflow CI dibuat. `npm install`, check, build, serta smoke test dev lulus pada run commit `0371303`; lockfile belum di-commit. | `d843c7e`, `1d4c1b0`, `183512f`, `5c06d7d`, `ea65ac4`, `0371303` |\n| 2026-12-11 | 1 | Inventaris jumlah konten sumber, sampel frontmatter, dan risiko migrasi dicatat; audit isi per record masih terbuka. | `e3522e7`, `d0fa0ec` |\n| 2026-12-11 | 5 | Komponen PageHero, Breadcrumb, EmptyState, dan SectionHeading dibuat serta mulai dipakai lintas route. | `74ff303`, `70609ca`, `e70ffd8`, `ccea453`, `89ff8e1` |\n| 2026-12-11 | 4 | Schema awal lima collection, validasi tanggal/timezone, dan helper pemeriksaan identitas/relasi dibuat. Runtime check dan migrasi data masih menunggu. | `486554d`, `536b672`, `bfa56bc`, `83391a8`, `512b1cf`, `313b23a` |\n| 2026-12-11 | 7 | Route dinamis untuk landing kategori dan detail program dibuat; jadwal terkait difilter dari relasi master training. Belum diuji dengan data nyata. | `749ee05` |\n| 2026-12-11 | 7 | Renderer block detail training dibuat dan dihubungkan ke route dinamis. Menunggu hasil CI dan QA dengan data migrasi. | `252f27d`, `ed4cf91` |\n| 2026-12-11 | Dokumentasi | README dilengkapi tautan inventaris sumber dan model konten. | `fcf889e` |
-| 2026-12-11 | Identitas & konten | Identitas PT. Adyuta Buana Mandiri, kontak resmi, aturan abaikan jadwal historis, dan standar penyajian master training sesuai Pusattraining ditetapkan. | `759e29a`, `9e58a05`, `40dbaaa`, `f9da70d`, `b4fc505`, `f0d8d1e`, `730d845`, `460598a`, `e85670a` |\n| 2026-12-11 | Tracker | Dokumen tracking tahapan dibuat. | Diisi setelah commit tersedia. |
+| 2026-12-11 | 1 | Audit awal dan audit struktur/schema utama selesai; audit isi setiap materi dan pemetaan file masih terbuka. | — |
+| 2026-12-11 | 2 | Kebutuhan UX, route baseline, arah visual baru, aksesibilitas, dan batas lingkup ditetapkan. | `d562794` |
+| 2026-12-11 | 3 | Scaffold Astro/Tailwind, layout, homepage, katalog awal, route informasi, dan workflow CI dibuat. `npm install`, check, build, serta smoke test dev lulus pada run commit `0371303`; lockfile belum di-commit. | `d843c7e`, `1d4c1b0`, `183512f`, `5c06d7d`, `ea65ac4`, `0371303` |
+| 2026-12-11 | 1 | Inventaris jumlah konten sumber, sampel frontmatter, dan risiko migrasi dicatat; audit isi per record masih terbuka. | `e3522e7`, `d0fa0ec` |
+| 2026-12-11 | 5 | Komponen PageHero, Breadcrumb, EmptyState, dan SectionHeading dibuat serta mulai dipakai lintas route. | `74ff303`, `70609ca`, `e70ffd8`, `ccea453`, `89ff8e1` |
+| 2026-12-11 | 4 | Schema awal lima collection, validasi tanggal/timezone, dan helper pemeriksaan identitas/relasi dibuat. Runtime check dan migrasi data masih menunggu. | `486554d`, `536b672`, `bfa56bc`, `83391a8`, `512b1cf`, `313b23a` |
+| 2026-12-11 | 7 | Route dinamis untuk landing kategori dan detail program dibuat; jadwal terkait difilter dari relasi master training. Belum diuji dengan data nyata. | `749ee05` |
+| 2026-12-11 | 7 | Renderer block detail training dibuat dan dihubungkan ke route dinamis. Menunggu hasil CI dan QA dengan data migrasi. | `252f27d`, `ed4cf91` |
+| 2026-12-11 | Dokumentasi | README dilengkapi tautan inventaris sumber dan model konten. | `fcf889e` |
+| 2026-12-11 | Identitas & konten | Identitas PT. Adyuta Buana Mandiri, kontak resmi, aturan abaikan jadwal historis, dan standar penyajian master training sesuai Pusattraining ditetapkan. | `759e29a`, `9e58a05`, `40dbaaa`, `f9da70d`, `b4fc505`, `f0d8d1e`, `730d845`, `460598a`, `e85670a` |
+| 2026-12-11 | Identitas & konten | Identitas PT. Adyuta Buana Mandiri, kontak resmi, aturan abaikan jadwal historis, dan standar penyajian master training sesuai Pusattraining ditetapkan. | `759e29a`, `9e58a05`, `40dbaaa`, `f9da70d`, `b4fc505`, `f0d8d1e`, `730d845`, `460598a`, `e85670a`, `060554d` |
+| 2026-12-11 | Tracker | Dokumen tracking tahapan dibuat. | Diisi setelah commit tersedia. |
 
 ## Aturan pemeliharaan dokumen
 
