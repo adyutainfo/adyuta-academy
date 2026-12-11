@@ -413,3 +413,19 @@ Audit statis pada branch `main` mencakup `TrainingBlockRenderer.astro`, `trainin
 - Test yang ada hanya menguji ID; belum menguji HTML hasil render, jumlah section/H2, atribut ID, dan heading hierarchy.
 
 **Status Prioritas A:** audit statis awal selesai; belum memenuhi kriteria selesai. Checklist renderer, variant, dan fixture HTML tetap terbuka. Jangan mulai migrasi massal dengan menganggap renderer sudah final.
+
+
+### Implementasi awal kontrak variant training (2026-12-11)
+
+Telah ditambahkan matriks variant eksplisit pada schema Astro, validator, renderer, dan master Calon Ahli K3 Listrik.
+
+- Intro: `notice`
+- Summary: `cards`
+- Content section: `default`, `cards`, `numbered`, `two-column`
+- FAQ: `accordion`
+- Schedule: `cards`
+- CTA: `banner`
+
+Validator kini memeriksa variant sesuai type dan memastikan heading H2 efektif tersedia (`noticeTitle` untuk intro, `title` untuk block lain). Fallback tanpa block diubah menjadi empty-state `div` tanpa `section`, sehingga tidak menciptakan section tanpa ID.
+
+**Belum selesai:** fixture HTML untuk keenam block, pengujian tepat satu section/satu H2 pada hasil render, validasi struktur semua master training, serta visual QA setiap variant. Prioritas A tetap terbuka.
