@@ -161,14 +161,13 @@ blocks:
         answer: "Lampiran II menetapkan 25 jam pelajaran, dengan satu jam pelajaran selama 45 menit. Angka ini adalah durasi kurikulum regulasi, bukan konfirmasi durasi angkatan Adyuta."
       - question: "Apakah peserta otomatis memperoleh sertifikat Kemnaker?"
         answer: "Pasal 13 menyatakan tenaga kerja yang telah mengikuti kursus teknis penanggulangan kebakaran berhak mendapat sertifikat yang ditandatangani Menteri atau pejabat yang ditunjuk. Pasal 14 mengatur penyelenggaraan kursus oleh PJK3 yang telah ditunjuk. Status penyelenggara dan proses sertifikasi untuk suatu angkatan harus dikonfirmasi."
-  - type: training-schedule
+  - type: training-schedule-list
     component: ocla-schedule-grid
     id: jadwal-pelatihan
     variant: cards
-    eyebrow: "JADWAL DAN ANGKATAN"
-    title: "Jadwal Petugas Damkar Kelas D"
-    emptyTitle: "Jadwal belum tersedia"
-    emptyDescription: "Belum ada jadwal angkatan Adyuta yang dipublikasikan untuk program ini. Hubungi tim untuk mengonfirmasi rencana pelaksanaan."
+    eyebrow: "JADWAL PELAKSANAAN"
+    title: "Jadwal Pelatihan Petugas Damkar Kelas D"
+    emptyMessage: "Belum ada jadwal Adyuta yang dikonfirmasi. Hubungi tim Adyuta Academy untuk menanyakan rencana pelaksanaan terbaru."
   - type: training-cta
     component: cerry-contact-banner
     id: konsultasi-program
