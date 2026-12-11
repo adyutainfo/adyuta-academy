@@ -1,0 +1,32 @@
+---
+type: "schedule"
+id: 118
+ulid: "01M9C1K4000000000000000057"
+scheduleId: "adyuta-118"
+scheduleSlug: "calon-ahli-k3-umum"
+publisherId: "adyuta-academy"
+trainingSlug: "calon-ahli-k3-umum"
+batchNo: "118"
+slug: "calon-ahli-k3-umum-2027-04-05"
+title: "Jadwal Calon Ahli K3 Umum — 5–20 April 2027"
+description: "Jadwal Calon Ahli K3 Umum pada 5–20 April 2027."
+startDate: "2027-04-05T00:00:00+07:00"
+endDate: "2027-04-20T23:59:59+07:00"
+dateLabel: "5–20 April 2027"
+timezone: "Asia/Jakarta"
+pubDate: "2026-12-11T00:00:00Z"
+updatedDate: "2026-12-11T00:00:00Z"
+draft: false
+status: "scheduled"
+source: "training"
+month: "April"
+program: "Calon Ahli K3 Umum"
+days: "Senin – Selasa"
+duration: "12"
+field: "Umum"
+jp: ""
+note: ""
+venue:
+  name: "Adyuta Academy"
+  address: "Griya Sambirata Permai 2 No. 3, Cibeber, Cilegon, Banten 42423"
+---

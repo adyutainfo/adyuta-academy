@@ -1,0 +1,32 @@
+---
+type: "schedule"
+id: 90
+ulid: "01M9C1K400000000000000004B"
+scheduleId: "adyuta-90"
+scheduleSlug: "operator-ptp-ii"
+publisherId: "adyuta-academy"
+trainingSlug: "operator-ptp-ii"
+batchNo: "90"
+slug: "operator-ptp-ii-2027-02-15"
+title: "Jadwal Operator PTP II — 15–18 Februari 2027"
+description: "Jadwal Operator PTP II pada 15–18 Februari 2027."
+startDate: "2027-02-15T00:00:00+07:00"
+endDate: "2027-02-18T23:59:59+07:00"
+dateLabel: "15–18 Februari 2027"
+timezone: "Asia/Jakarta"
+pubDate: "2026-12-11T00:00:00Z"
+updatedDate: "2026-12-11T00:00:00Z"
+draft: false
+status: "scheduled"
+source: "training"
+month: "Februari"
+program: "Operator PTP II"
+days: "Senin – Kamis"
+duration: "4"
+field: "PTP"
+jp: ""
+note: "Kelas bersama II, I. Ujian II: Kamis, 18 Feb."
+venue:
+  name: "Adyuta Academy"
+  address: "Griya Sambirata Permai 2 No. 3, Cibeber, Cilegon, Banten 42423"
+---

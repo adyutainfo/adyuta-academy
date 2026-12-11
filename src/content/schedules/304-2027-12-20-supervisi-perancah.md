@@ -1,0 +1,32 @@
+---
+type: "schedule"
+id: 304
+ulid: "01M9C1K40000000000000000B1"
+scheduleId: "adyuta-304"
+scheduleSlug: "supervisi-perancah"
+publisherId: "adyuta-academy"
+trainingSlug: "supervisi-perancah"
+batchNo: "304"
+slug: "supervisi-perancah-2027-12-20"
+title: "Jadwal Supervisi Perancah — 20–28 Desember 2027"
+description: "Jadwal Supervisi Perancah pada 20–28 Desember 2027."
+startDate: "2027-12-20T00:00:00+07:00"
+endDate: "2027-12-28T23:59:59+07:00"
+dateLabel: "20–28 Desember 2027"
+timezone: "Asia/Jakarta"
+pubDate: "2026-12-11T00:00:00Z"
+updatedDate: "2026-12-11T00:00:00Z"
+draft: false
+status: "scheduled"
+source: "training"
+month: "Desember"
+program: "Supervisi Perancah"
+days: "Senin – Selasa"
+duration: "6"
+field: "Ketinggian"
+jp: ""
+note: "Libur cuti bersama Natal (24 Des) tidak dihitung."
+venue:
+  name: "Adyuta Academy"
+  address: "Griya Sambirata Permai 2 No. 3, Cibeber, Cilegon, Banten 42423"
+---

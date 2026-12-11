@@ -24,7 +24,13 @@ export interface TrainingBlock {
 }
 
 export interface ScheduleItem {
+  startDate: string;
+  scheduleSlug: string;
   title: string;
   dateLabel: string;
   status: string;
+  venue: {
+    name: string;
+    address: string;
+  };
 }

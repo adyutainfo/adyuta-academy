@@ -1,0 +1,32 @@
+---
+type: "schedule"
+id: 367
+ulid: "01M9C1K40000000000000000D0"
+scheduleId: "adyuta-367"
+scheduleSlug: "operator-crane-kelas-iii"
+publisherId: "adyuta-academy"
+trainingSlug: "operator-crane-kelas-iii"
+batchNo: "367"
+slug: "operator-crane-kelas-iii-2027-09-28"
+title: "Jadwal Operator Crane Kelas III — 28–30 September 2027"
+description: "Jadwal Operator Crane Kelas III pada 28–30 September 2027."
+startDate: "2027-09-28T00:00:00+07:00"
+endDate: "2027-09-30T23:59:59+07:00"
+dateLabel: "28–30 September 2027"
+timezone: "Asia/Jakarta"
+pubDate: "2026-12-11T00:00:00Z"
+updatedDate: "2026-12-11T00:00:00Z"
+draft: false
+status: "scheduled"
+source: "paa"
+month: "September"
+program: "Operator Crane Kelas III"
+days: "Selasa – Kamis"
+duration: "3"
+field: "PAA"
+jp: "30"
+note: ""
+venue:
+  name: "Adyuta Academy"
+  address: "Griya Sambirata Permai 2 No. 3, Cibeber, Cilegon, Banten 42423"
+---

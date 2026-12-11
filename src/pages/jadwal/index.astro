@@ -2,13 +2,40 @@
 import SiteLayout from '@/layouts/SiteLayout.astro';
 import PageHero from '@/components/PageHero.astro';
 import Breadcrumb from '@/components/Breadcrumb.astro';
-import EmptyState from '@/components/EmptyState.astro';
+import ScheduleDirectory from '@/components/schedule/ScheduleDirectory.astro';
+import { getValidatedContent } from '@/lib/content';
+import { resolveScheduleVenue } from '@/lib/schedule';
+import { organization } from '@/lib/organization';
+
+const { schedules } = await getValidatedContent();
+const publishedSchedules = schedules
+  .filter(({ data }) => !data.draft)
+  .sort((a, b) => a.data.startDate.localeCompare(b.data.startDate) || a.data.id - b.data.id)
+  .map(({ data }) => ({
+    id: data.id,
+    slug: data.slug,
+    scheduleSlug: data.scheduleSlug,
+    title: data.title,
+    trainingSlug: data.trainingSlug,
+    program: data.program ?? data.title,
+    dateLabel: data.dateLabel,
+    startDate: data.startDate,
+    endDate: data.endDate,
+    days: data.days ?? '',
+    duration: data.duration ?? '',
+    field: data.field ?? '',
+    jp: data.jp ?? '',
+    note: data.note ?? '',
+    source: data.source ?? 'training' as const,
+    venue: resolveScheduleVenue(data.venue),
+  }));
+const venue = resolveScheduleVenue({ name: organization.academyName, address: organization.address });
 ---
 <SiteLayout title="Jadwal Pelatihan | Adyuta Academy" description="Informasi jadwal pelaksanaan program pelatihan Adyuta Academy.">
   <Breadcrumb items={[{ label: 'Beranda', href: '/' }, { label: 'Jadwal' }]} />
-  <PageHero eyebrow="Training schedule" title="Jadwal pelatihan" description="Periksa informasi batch pelaksanaan yang tersedia. Setiap jadwal terhubung dengan program pelatihan induknya." />
+  <PageHero eyebrow="Training schedule" title="Jadwal pelatihan" description="Baca kalender pelaksanaan program K3 dan Pesawat Angkat dan Angkut Adyuta Academy. Pilih program, periksa tanggal, lalu konfirmasikan ketersediaannya kepada tim kami." />
   <section class="container page-content">
-    <EmptyState eyebrow="Schedule directory" title="Informasi jadwal sedang disiapkan" description="Jadwal akan ditampilkan setelah data batch, tanggal, status, dan relasi program selesai diverifikasi." actionLabel="Lihat katalog pelatihan" href="/pelatihan/" />
+    <ScheduleDirectory schedules={publishedSchedules} venue={venue} />
   </section>
 </SiteLayout>
 <style>.page-content { padding-block: 60px 110px; }</style>

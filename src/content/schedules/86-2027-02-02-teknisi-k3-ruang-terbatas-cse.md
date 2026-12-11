@@ -1,0 +1,32 @@
+---
+type: "schedule"
+id: 86
+ulid: "01M9C1K4000000000000000047"
+scheduleId: "adyuta-86"
+scheduleSlug: "teknisi-k3-ruang-terbatas-cse"
+publisherId: "adyuta-academy"
+trainingSlug: "teknisi-k3-ruang-terbatas-cse"
+batchNo: "86"
+slug: "teknisi-k3-ruang-terbatas-cse-2027-02-02"
+title: "Jadwal Teknisi K3 Ruang Terbatas (CSE) — 2–4 Februari 2027"
+description: "Jadwal Teknisi K3 Ruang Terbatas (CSE) pada 2–4 Februari 2027."
+startDate: "2027-02-02T00:00:00+07:00"
+endDate: "2027-02-04T23:59:59+07:00"
+dateLabel: "2–4 Februari 2027"
+timezone: "Asia/Jakarta"
+pubDate: "2026-12-11T00:00:00Z"
+updatedDate: "2026-12-11T00:00:00Z"
+draft: false
+status: "scheduled"
+source: "training"
+month: "Februari"
+program: "Teknisi K3 Ruang Terbatas (CSE)"
+days: "Selasa – Kamis"
+duration: "3"
+field: "Ruang Terbatas"
+jp: ""
+note: ""
+venue:
+  name: "Adyuta Academy"
+  address: "Griya Sambirata Permai 2 No. 3, Cibeber, Cilegon, Banten 42423"
+---

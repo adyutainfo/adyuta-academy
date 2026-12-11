@@ -1,0 +1,32 @@
+---
+type: "schedule"
+id: 359
+ulid: "01M9C1K40000000000000000CR"
+scheduleId: "adyuta-359"
+scheduleSlug: "operator-alat-berat"
+publisherId: "adyuta-academy"
+trainingSlug: "operator-alat-berat"
+batchNo: "359"
+slug: "operator-alat-berat-2027-08-24"
+title: "Jadwal Operator Alat Berat — 24–27 Agustus 2027"
+description: "Jadwal Operator Alat Berat pada 24–27 Agustus 2027."
+startDate: "2027-08-24T00:00:00+07:00"
+endDate: "2027-08-27T23:59:59+07:00"
+dateLabel: "24–27 Agustus 2027"
+timezone: "Asia/Jakarta"
+pubDate: "2026-12-11T00:00:00Z"
+updatedDate: "2026-12-11T00:00:00Z"
+draft: false
+status: "scheduled"
+source: "paa"
+month: "Agustus"
+program: "Operator Alat Berat"
+days: "Selasa – Jumat"
+duration: "4"
+field: "PAA"
+jp: "40"
+note: ""
+venue:
+  name: "Adyuta Academy"
+  address: "Griya Sambirata Permai 2 No. 3, Cibeber, Cilegon, Banten 42423"
+---

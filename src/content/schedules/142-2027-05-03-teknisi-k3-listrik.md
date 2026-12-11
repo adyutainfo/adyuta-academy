@@ -1,0 +1,32 @@
+---
+type: "schedule"
+id: 142
+ulid: "01M9C1K400000000000000005Z"
+scheduleId: "adyuta-142"
+scheduleSlug: "teknisi-k3-listrik"
+publisherId: "adyuta-academy"
+trainingSlug: "teknisi-k3-listrik"
+batchNo: "142"
+slug: "teknisi-k3-listrik-2027-05-03"
+title: "Jadwal Teknisi K3 Listrik — 3–12 Mei 2027"
+description: "Jadwal Teknisi K3 Listrik pada 3–12 Mei 2027."
+startDate: "2027-05-03T00:00:00+07:00"
+endDate: "2027-05-12T23:59:59+07:00"
+dateLabel: "3–12 Mei 2027"
+timezone: "Asia/Jakarta"
+pubDate: "2026-12-11T00:00:00Z"
+updatedDate: "2026-12-11T00:00:00Z"
+draft: false
+status: "scheduled"
+source: "training"
+month: "Mei"
+program: "Teknisi K3 Listrik"
+days: "Senin – Rabu"
+duration: "7"
+field: "Listrik"
+jp: ""
+note: "Libur Kenaikan Yesus Kristus (6 Mei) tidak dihitung."
+venue:
+  name: "Adyuta Academy"
+  address: "Griya Sambirata Permai 2 No. 3, Cibeber, Cilegon, Banten 42423"
+---

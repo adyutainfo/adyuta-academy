@@ -1,0 +1,32 @@
+---
+type: "schedule"
+id: 328
+ulid: "01M9C1K40000000000000000BS"
+scheduleId: "adyuta-328"
+scheduleSlug: "operator-forklift-kelas-ii"
+publisherId: "adyuta-academy"
+trainingSlug: "operator-forklift-kelas-ii"
+batchNo: "328"
+slug: "operator-forklift-kelas-ii-2027-03-16"
+title: "Jadwal Operator Forklift Kelas II — 16–18 Maret 2027"
+description: "Jadwal Operator Forklift Kelas II pada 16–18 Maret 2027."
+startDate: "2027-03-16T00:00:00+07:00"
+endDate: "2027-03-18T23:59:59+07:00"
+dateLabel: "16–18 Maret 2027"
+timezone: "Asia/Jakarta"
+pubDate: "2026-12-11T00:00:00Z"
+updatedDate: "2026-12-11T00:00:00Z"
+draft: false
+status: "scheduled"
+source: "paa"
+month: "Maret"
+program: "Operator Forklift Kelas II"
+days: "Selasa – Kamis"
+duration: "3"
+field: "PAA"
+jp: "30"
+note: ""
+venue:
+  name: "Adyuta Academy"
+  address: "Griya Sambirata Permai 2 No. 3, Cibeber, Cilegon, Banten 42423"
+---

@@ -1,0 +1,32 @@
+---
+type: "schedule"
+id: 207
+ulid: "01M9C1K4000000000000000080"
+scheduleId: "adyuta-207"
+scheduleSlug: "calon-ahli-k3-listrik"
+publisherId: "adyuta-academy"
+trainingSlug: "calon-ahli-k3-listrik"
+batchNo: "207"
+slug: "calon-ahli-k3-listrik-2027-08-09"
+title: "Jadwal Calon Ahli K3 Listrik — 9–25 Agustus 2027"
+description: "Jadwal Calon Ahli K3 Listrik pada 9–25 Agustus 2027."
+startDate: "2027-08-09T00:00:00+07:00"
+endDate: "2027-08-25T23:59:59+07:00"
+dateLabel: "9–25 Agustus 2027"
+timezone: "Asia/Jakarta"
+pubDate: "2026-12-11T00:00:00Z"
+updatedDate: "2026-12-11T00:00:00Z"
+draft: false
+status: "scheduled"
+source: "training"
+month: "Agustus"
+program: "Calon Ahli K3 Listrik"
+days: "Senin – Rabu"
+duration: "12"
+field: "Listrik"
+jp: ""
+note: "Libur HUT RI (17 Agt) tidak dihitung."
+venue:
+  name: "Adyuta Academy"
+  address: "Griya Sambirata Permai 2 No. 3, Cibeber, Cilegon, Banten 42423"
+---

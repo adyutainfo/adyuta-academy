@@ -1,0 +1,32 @@
+---
+type: "schedule"
+id: 70
+ulid: "01M9C1K400000000000000003Q"
+scheduleId: "adyuta-70"
+scheduleSlug: "petugas-damkar-kelas-d"
+publisherId: "adyuta-academy"
+trainingSlug: "petugas-damkar-kelas-d"
+batchNo: "70"
+slug: "petugas-damkar-kelas-d-2027-01-04"
+title: "Jadwal Petugas Damkar Kelas D — 4–7 Januari 2027"
+description: "Jadwal Petugas Damkar Kelas D pada 4–7 Januari 2027."
+startDate: "2027-01-04T00:00:00+07:00"
+endDate: "2027-01-07T23:59:59+07:00"
+dateLabel: "4–7 Januari 2027"
+timezone: "Asia/Jakarta"
+pubDate: "2026-12-11T00:00:00Z"
+updatedDate: "2026-12-11T00:00:00Z"
+draft: false
+status: "scheduled"
+source: "training"
+month: "Januari"
+program: "Petugas Damkar Kelas D"
+days: "Senin – Kamis"
+duration: "3"
+field: "Kebakaran"
+jp: ""
+note: "Kelas bersama Kelas D, C, B, A. Ujian Kelas D: Kamis, 7 Jan. Libur Isra Mikraj (5 Jan) tidak dihitung."
+venue:
+  name: "Adyuta Academy"
+  address: "Griya Sambirata Permai 2 No. 3, Cibeber, Cilegon, Banten 42423"
+---

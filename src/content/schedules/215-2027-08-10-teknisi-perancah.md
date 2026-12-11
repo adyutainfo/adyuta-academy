@@ -1,0 +1,32 @@
+---
+type: "schedule"
+id: 215
+ulid: "01M9C1K4000000000000000088"
+scheduleId: "adyuta-215"
+scheduleSlug: "teknisi-perancah"
+publisherId: "adyuta-academy"
+trainingSlug: "teknisi-perancah"
+batchNo: "215"
+slug: "teknisi-perancah-2027-08-10"
+title: "Jadwal Teknisi Perancah — 10–13 Agustus 2027"
+description: "Jadwal Teknisi Perancah pada 10–13 Agustus 2027."
+startDate: "2027-08-10T00:00:00+07:00"
+endDate: "2027-08-13T23:59:59+07:00"
+dateLabel: "10–13 Agustus 2027"
+timezone: "Asia/Jakarta"
+pubDate: "2026-12-11T00:00:00Z"
+updatedDate: "2026-12-11T00:00:00Z"
+draft: false
+status: "scheduled"
+source: "training"
+month: "Agustus"
+program: "Teknisi Perancah"
+days: "Selasa – Jumat"
+duration: "4"
+field: "Ketinggian"
+jp: ""
+note: ""
+venue:
+  name: "Adyuta Academy"
+  address: "Griya Sambirata Permai 2 No. 3, Cibeber, Cilegon, Banten 42423"
+---

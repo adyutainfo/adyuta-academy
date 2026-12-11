@@ -1,0 +1,216 @@
+---
+import { schedulePath } from '@/lib/schedule-path';
+
+interface ScheduleVenue {
+  name: string;
+  address: string;
+}
+
+export interface ScheduleDirectoryItem {
+  id: number;
+  slug: string;
+  scheduleSlug: string;
+  title: string;
+  trainingSlug: string;
+  program: string;
+  dateLabel: string;
+  startDate: string;
+  endDate: string;
+  days: string;
+  duration: string;
+  field: string;
+  jp: string;
+  note: string;
+  source: 'training' | 'paa';
+  venue: ScheduleVenue;
+}
+
+interface Props {
+  schedules: ScheduleDirectoryItem[];
+  venue: ScheduleVenue;
+}
+
+const { schedules, venue } = Astro.props;
+const years = [...new Set(schedules.map((schedule) => schedule.startDate.slice(0, 4)))];
+const fields = [...new Set(schedules.map((schedule) => schedule.field).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'id'));
+const months = [...new Set(schedules.map((schedule) => schedule.startDate.slice(0, 7)))];
+const today = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Jakarta' });
+const upcomingCount = schedules.filter((schedule) => schedule.endDate.slice(0, 10) >= today).length;
+const monthLabel = (month: string) => new Intl.DateTimeFormat('id-ID', { month: 'long', year: 'numeric', timeZone: 'Asia/Jakarta' })
+  .format(new Date(`${month}-01T12:00:00Z`));
+const statusOf = (schedule: ScheduleDirectoryItem) => schedule.endDate.slice(0, 10) < today ? 'Selesai' : schedule.startDate.slice(0, 10) <= today ? 'Berlangsung' : 'Akan datang';
+const sourceLabel = (source: ScheduleDirectoryItem['source']) => source === 'paa' ? 'Pesawat Angkat dan Angkut' : 'Pelatihan K3';
+---
+
+<section class="schedule-directory" aria-labelledby="schedule-directory-title">
+  <div class="schedule-directory__intro">
+    <div>
+      <span class="eyebrow">Kalender {years.join(' / ')}</span>
+      <h2 id="schedule-directory-title">Pilih waktu yang paling sesuai.</h2>
+    </div>
+    <p>Gunakan kalender ini untuk membaca jadwal berdasarkan program, bulan, dan bidang. Tanggal pelaksanaan mengikuti data kalender Adyuta dan tetap perlu dikonfirmasi sebelum pendaftaran.</p>
+  </div>
+
+  <div class="schedule-directory__stats" aria-label="Ringkasan jadwal">
+    <div><strong>{schedules.length}</strong><span>jadwal tercatat</span></div>
+    <div><strong>{upcomingCount}</strong><span>aktif / mendatang</span></div>
+    <div><strong>{months.length}</strong><span>bulan pelaksanaan</span></div>
+  </div>
+
+  <div class="schedule-directory__venue">
+    <span class="schedule-directory__venue-label">Venue default</span>
+    <strong>{venue.name}</strong>
+    <span>{venue.address}</span>
+  </div>
+
+  <form class="schedule-directory__filters" aria-label="Filter jadwal">
+    <label>
+      <span>Cari program</span>
+      <input id="schedule-search" type="search" placeholder="Contoh: operator crane" autocomplete="off" />
+    </label>
+    <label>
+      <span>Bulan</span>
+      <select id="schedule-month">
+        <option value="">Semua bulan</option>
+        {months.map((month) => <option value={month}>{monthLabel(month)}</option>)}
+      </select>
+    </label>
+    <label>
+      <span>Bidang</span>
+      <select id="schedule-field">
+        <option value="">Semua bidang</option>
+        {fields.map((field) => <option value={field.toLocaleLowerCase('id')}>{field}</option>)}
+      </select>
+    </label>
+    <button class="button button-outline" id="schedule-reset" type="reset">Reset</button>
+  </form>
+
+  <p class="schedule-directory__result" id="schedule-result" aria-live="polite">{schedules.length} dari {schedules.length} jadwal</p>
+
+  <div class="schedule-directory__list" id="schedule-list">
+    {schedules.map((schedule) => {
+      const status = statusOf(schedule);
+      const searchText = [schedule.program, schedule.field, schedule.note, sourceLabel(schedule.source)].join(' ').toLocaleLowerCase('id');
+      return (
+        <article class="schedule-entry" data-search={searchText} data-month={schedule.startDate.slice(0, 7)} data-field={schedule.field.toLocaleLowerCase('id')}>
+          <div class="schedule-entry__date" aria-label={`Mulai ${schedule.dateLabel}`}>
+            <span>{schedule.startDate.slice(8, 10)}</span>
+            <small>{monthLabel(schedule.startDate.slice(0, 7)).split(' ')[0]}</small>
+            <em>{schedule.startDate.slice(0, 4)}</em>
+          </div>
+          <div class="schedule-entry__body">
+            <div class="schedule-entry__meta">
+              <span>{sourceLabel(schedule.source)}</span>
+              {schedule.field && <span>· {schedule.field}</span>}
+              <b class:list={{ 'is-active': status !== 'Selesai' }}>{status}</b>
+            </div>
+            <h3><a href={schedulePath(schedule)}>{schedule.program}</a></h3>
+            <p class="schedule-entry__range">{schedule.dateLabel}{schedule.days && ` · ${schedule.days}`}</p>
+            <p class="schedule-entry__venue">{schedule.venue.name} · {schedule.venue.address}</p>
+            {schedule.note && <p class="schedule-entry__note">{schedule.note}</p>}
+          </div>
+          <div class="schedule-entry__facts">
+            {schedule.duration && <span><strong>{schedule.duration}</strong> hari</span>}
+            {schedule.jp && <span><strong>{schedule.jp}</strong> JP</span>}
+            <a href={schedulePath(schedule)}>Detail jadwal <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      );
+    })}
+  </div>
+
+  <div class="schedule-directory__empty" id="schedule-empty" hidden>
+    <strong>Jadwal tidak ditemukan.</strong>
+    <span>Coba ubah kata kunci atau pilihan filter.</span>
+  </div>
+</section>
+
+<script>
+  const search = document.querySelector<HTMLInputElement>('#schedule-search');
+  const month = document.querySelector<HTMLSelectElement>('#schedule-month');
+  const field = document.querySelector<HTMLSelectElement>('#schedule-field');
+  const reset = document.querySelector<HTMLButtonElement>('#schedule-reset');
+  const result = document.querySelector<HTMLElement>('#schedule-result');
+  const empty = document.querySelector<HTMLElement>('#schedule-empty');
+  const entries = [...document.querySelectorAll<HTMLElement>('.schedule-entry')];
+
+  const filter = () => {
+    const query = search?.value.trim().toLocaleLowerCase('id') ?? '';
+    let visible = 0;
+    entries.forEach((entry) => {
+      const matches = (!query || (entry.dataset.search ?? '').includes(query))
+        && (!month?.value || entry.dataset.month === month.value)
+        && (!field?.value || entry.dataset.field === field.value);
+      entry.hidden = !matches;
+      if (matches) visible += 1;
+    });
+    if (result) result.textContent = `${visible} dari ${entries.length} jadwal`;
+    if (empty) empty.hidden = visible > 0;
+  };
+
+  search?.addEventListener('input', filter);
+  month?.addEventListener('change', filter);
+  field?.addEventListener('change', filter);
+  reset?.addEventListener('click', () => requestAnimationFrame(filter));
+</script>
+
+<style>
+  .schedule-directory { padding: 0 0 100px; }
+  .schedule-directory__intro { display: grid; grid-template-columns: minmax(0, 1fr) minmax(280px, 430px); gap: 48px; align-items: end; padding: 0 0 28px; border-bottom: 1px solid var(--color-line); }
+  .schedule-directory h2 { max-width: 620px; margin: 14px 0 0; font-size: clamp(2rem, 4.8vw, 4rem); line-height: 1; letter-spacing: -.055em; }
+  .schedule-directory__intro p { margin: 0; color: var(--color-muted); }
+  .schedule-directory__stats { display: flex; gap: 34px; padding: 22px 0; border-bottom: 1px solid var(--color-line); }
+  .schedule-directory__stats div { display: grid; gap: 2px; min-width: 130px; }
+  .schedule-directory__stats strong { font-size: 1.7rem; line-height: 1; }
+  .schedule-directory__stats span, .schedule-directory__venue span { color: var(--color-muted); font-size: .78rem; }
+  .schedule-directory__venue { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: baseline; padding: 18px 20px; border-left: 3px solid var(--color-orange); background: #fffaf5; }
+  .schedule-directory__venue-label { width: 100%; color: var(--color-orange) !important; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+  .schedule-directory__filters { display: grid; grid-template-columns: minmax(220px, 1.7fr) repeat(2, minmax(150px, 1fr)) auto; gap: 10px; align-items: end; padding: 26px 0 12px; }
+  .schedule-directory__filters label { display: grid; gap: 6px; }
+  .schedule-directory__filters label span { font-size: .74rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+  .schedule-directory__filters input, .schedule-directory__filters select { width: 100%; min-height: 48px; padding: 0 13px; border: 1px solid #b8c2bf; border-radius: var(--radius-sm); background: #fff; color: var(--color-ink); }
+  .schedule-directory__filters input:focus, .schedule-directory__filters select:focus { border-color: var(--color-orange); }
+  .schedule-directory__filters .button { min-height: 48px; }
+  .schedule-directory__result { margin: 10px 0 12px; color: var(--color-muted); font-size: .84rem; }
+  .schedule-directory__list { border-top: 1px solid var(--color-line); }
+  .schedule-entry { display: grid; grid-template-columns: 96px minmax(0, 1fr) 130px; gap: 24px; align-items: center; padding: 22px 0; border-bottom: 1px solid var(--color-line); }
+  .schedule-entry[hidden] { display: none; }
+  .schedule-entry__date { display: grid; justify-items: center; align-content: center; min-height: 88px; padding: 10px 4px; color: var(--color-orange); background: #fff0e4; border-top: 3px solid var(--color-orange); }
+  .schedule-entry__date span { font-size: 2rem; font-weight: 850; line-height: 1; letter-spacing: -.06em; }
+  .schedule-entry__date small { font-weight: 800; text-transform: uppercase; }
+  .schedule-entry__date em { color: var(--color-muted); font-size: .72rem; font-style: normal; }
+  .schedule-entry__meta { display: flex; flex-wrap: wrap; align-items: center; gap: 5px 8px; color: var(--color-muted); font-size: .72rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }
+  .schedule-entry__meta b { margin-left: 5px; color: var(--color-muted); }
+  .schedule-entry__meta b.is-active { color: #27734e; }
+  .schedule-entry h3 { margin: 5px 0 2px; font-size: 1.18rem; line-height: 1.2; }
+  .schedule-entry h3 a:hover, .schedule-entry__facts a:hover { color: var(--color-orange); }
+  .schedule-entry__range, .schedule-entry__venue, .schedule-entry__note { margin: 0; color: var(--color-muted); font-size: .86rem; }
+  .schedule-entry__venue { margin-top: 4px; font-size: .78rem; }
+  .schedule-entry__facts { display: grid; gap: 5px; justify-items: end; color: var(--color-muted); font-size: .8rem; text-align: right; }
+  .schedule-entry__facts strong { color: var(--color-ink); font-size: 1rem; }
+  .schedule-entry__facts a { margin-top: 6px; color: var(--color-orange); font-weight: 800; }
+  .schedule-directory__empty { padding: 28px 0; color: var(--color-muted); }
+  .schedule-directory__empty[hidden] { display: none; }
+  .schedule-directory__empty span { display: block; }
+  @media (max-width: 780px) {
+    .schedule-directory__intro { grid-template-columns: 1fr; gap: 16px; }
+    .schedule-directory__filters { grid-template-columns: 1fr 1fr; }
+    .schedule-directory__filters label:first-child { grid-column: 1 / -1; }
+    .schedule-directory__filters .button { width: max-content; }
+    .schedule-entry { grid-template-columns: 72px minmax(0, 1fr); gap: 16px; }
+    .schedule-entry__facts { grid-column: 2; display: flex; justify-content: flex-start; align-items: center; gap: 12px; text-align: left; }
+  }
+  @media (max-width: 480px) {
+    .schedule-directory__stats { gap: 16px; }
+    .schedule-directory__stats div { min-width: 0; }
+    .schedule-directory__stats strong { font-size: 1.35rem; }
+    .schedule-directory__stats span { font-size: .68rem; }
+    .schedule-directory__filters { grid-template-columns: 1fr; }
+    .schedule-directory__filters label:first-child { grid-column: auto; }
+    .schedule-entry { grid-template-columns: 62px minmax(0, 1fr); gap: 12px; padding: 18px 0; }
+    .schedule-entry__date { min-height: 76px; }
+    .schedule-entry__date span { font-size: 1.6rem; }
+    .schedule-entry__facts { grid-column: 2; flex-wrap: wrap; }
+  }
+  @media (prefers-reduced-motion: reduce) { .schedule-entry { transition: none; } }
+</style>

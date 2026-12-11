@@ -1,0 +1,32 @@
+---
+type: "schedule"
+id: 151
+ulid: "01M9C1K4000000000000000068"
+scheduleId: "adyuta-151"
+scheduleSlug: "petugas-k3-penyelamat-ruang-terbatas-rescuer"
+publisherId: "adyuta-academy"
+trainingSlug: "petugas-k3-penyelamat-ruang-terbatas"
+batchNo: "151"
+slug: "petugas-k3-penyelamat-ruang-terbatas-rescuer-2027-05-10"
+title: "Jadwal Petugas K3 Penyelamat Ruang Terbatas (Rescuer) — 10–14 Mei 2027"
+description: "Jadwal Petugas K3 Penyelamat Ruang Terbatas (Rescuer) pada 10–14 Mei 2027."
+startDate: "2027-05-10T00:00:00+07:00"
+endDate: "2027-05-14T23:59:59+07:00"
+dateLabel: "10–14 Mei 2027"
+timezone: "Asia/Jakarta"
+pubDate: "2026-12-11T00:00:00Z"
+updatedDate: "2026-12-11T00:00:00Z"
+draft: false
+status: "scheduled"
+source: "training"
+month: "Mei"
+program: "Petugas K3 Penyelamat Ruang Terbatas (Rescuer)"
+days: "Senin – Jumat"
+duration: "5"
+field: "Ruang Terbatas"
+jp: ""
+note: ""
+venue:
+  name: "Adyuta Academy"
+  address: "Griya Sambirata Permai 2 No. 3, Cibeber, Cilegon, Banten 42423"
+---

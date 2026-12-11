@@ -1,0 +1,32 @@
+---
+type: "schedule"
+id: 164
+ulid: "01M9C1K400000000000000006N"
+scheduleId: "adyuta-164"
+scheduleSlug: "teknisi-k3-listrik"
+publisherId: "adyuta-academy"
+trainingSlug: "teknisi-k3-listrik"
+batchNo: "164"
+slug: "teknisi-k3-listrik-2027-06-21"
+title: "Jadwal Teknisi K3 Listrik — 21–29 Juni 2027"
+description: "Jadwal Teknisi K3 Listrik pada 21–29 Juni 2027."
+startDate: "2027-06-21T00:00:00+07:00"
+endDate: "2027-06-29T23:59:59+07:00"
+dateLabel: "21–29 Juni 2027"
+timezone: "Asia/Jakarta"
+pubDate: "2026-12-11T00:00:00Z"
+updatedDate: "2026-12-11T00:00:00Z"
+draft: false
+status: "scheduled"
+source: "training"
+month: "Juni"
+program: "Teknisi K3 Listrik"
+days: "Senin – Selasa"
+duration: "7"
+field: "Listrik"
+jp: ""
+note: ""
+venue:
+  name: "Adyuta Academy"
+  address: "Griya Sambirata Permai 2 No. 3, Cibeber, Cilegon, Banten 42423"
+---

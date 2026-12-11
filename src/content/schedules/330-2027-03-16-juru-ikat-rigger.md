@@ -1,0 +1,32 @@
+---
+type: "schedule"
+id: 330
+ulid: "01M9C1K40000000000000000BV"
+scheduleId: "adyuta-330"
+scheduleSlug: "juru-ikat-rigger"
+publisherId: "adyuta-academy"
+trainingSlug: "juru-ikat-rigger"
+batchNo: "330"
+slug: "juru-ikat-rigger-2027-03-16"
+title: "Jadwal Juru Ikat (Rigger) — 16–18 Maret 2027"
+description: "Jadwal Juru Ikat (Rigger) pada 16–18 Maret 2027."
+startDate: "2027-03-16T00:00:00+07:00"
+endDate: "2027-03-18T23:59:59+07:00"
+dateLabel: "16–18 Maret 2027"
+timezone: "Asia/Jakarta"
+pubDate: "2026-12-11T00:00:00Z"
+updatedDate: "2026-12-11T00:00:00Z"
+draft: false
+status: "scheduled"
+source: "paa"
+month: "Maret"
+program: "Juru Ikat (Rigger)"
+days: "Selasa – Kamis"
+duration: "3"
+field: "PAA"
+jp: "30"
+note: ""
+venue:
+  name: "Adyuta Academy"
+  address: "Griya Sambirata Permai 2 No. 3, Cibeber, Cilegon, Banten 42423"
+---

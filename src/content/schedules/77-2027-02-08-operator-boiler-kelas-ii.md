@@ -1,0 +1,32 @@
+---
+type: "schedule"
+id: 77
+ulid: "01M9C1K400000000000000003Y"
+scheduleId: "adyuta-77"
+scheduleSlug: "operator-boiler-kelas-ii"
+publisherId: "adyuta-academy"
+trainingSlug: "operator-boiler-kelas-ii"
+batchNo: "77"
+slug: "operator-boiler-kelas-ii-2027-02-08"
+title: "Jadwal Operator Boiler Kelas II — 8–11 Februari 2027"
+description: "Jadwal Operator Boiler Kelas II pada 8–11 Februari 2027."
+startDate: "2027-02-08T00:00:00+07:00"
+endDate: "2027-02-11T23:59:59+07:00"
+dateLabel: "8–11 Februari 2027"
+timezone: "Asia/Jakarta"
+pubDate: "2026-12-11T00:00:00Z"
+updatedDate: "2026-12-11T00:00:00Z"
+draft: false
+status: "scheduled"
+source: "training"
+month: "Februari"
+program: "Operator Boiler Kelas II"
+days: "Senin – Kamis"
+duration: "4"
+field: "PUBT"
+jp: ""
+note: "Kelas bersama Kelas II, I. Ujian Kelas II: Kamis, 11 Feb."
+venue:
+  name: "Adyuta Academy"
+  address: "Griya Sambirata Permai 2 No. 3, Cibeber, Cilegon, Banten 42423"
+---

@@ -1,0 +1,32 @@
+---
+type: "schedule"
+id: 180
+ulid: "01M9C1K4000000000000000075"
+scheduleId: "adyuta-180"
+scheduleSlug: "petugas-damkar-kelas-d"
+publisherId: "adyuta-academy"
+trainingSlug: "petugas-damkar-kelas-d"
+batchNo: "180"
+slug: "petugas-damkar-kelas-d-2027-06-07"
+title: "Jadwal Petugas Damkar Kelas D — 7–9 Juni 2027"
+description: "Jadwal Petugas Damkar Kelas D pada 7–9 Juni 2027."
+startDate: "2027-06-07T00:00:00+07:00"
+endDate: "2027-06-09T23:59:59+07:00"
+dateLabel: "7–9 Juni 2027"
+timezone: "Asia/Jakarta"
+pubDate: "2026-12-11T00:00:00Z"
+updatedDate: "2026-12-11T00:00:00Z"
+draft: false
+status: "scheduled"
+source: "training"
+month: "Juni"
+program: "Petugas Damkar Kelas D"
+days: "Senin – Rabu"
+duration: "3"
+field: "Kebakaran"
+jp: ""
+note: "Kelas bersama Kelas D, C, B, A. Ujian Kelas D: Rabu, 9 Jun."
+venue:
+  name: "Adyuta Academy"
+  address: "Griya Sambirata Permai 2 No. 3, Cibeber, Cilegon, Banten 42423"
+---

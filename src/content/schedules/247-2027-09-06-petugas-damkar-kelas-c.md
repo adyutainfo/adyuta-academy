@@ -1,0 +1,32 @@
+---
+type: "schedule"
+id: 247
+ulid: "01M9C1K4000000000000000098"
+scheduleId: "adyuta-247"
+scheduleSlug: "petugas-damkar-kelas-c"
+publisherId: "adyuta-academy"
+trainingSlug: "petugas-damkar-kelas-c"
+batchNo: "247"
+slug: "petugas-damkar-kelas-c-2027-09-06"
+title: "Jadwal Petugas Damkar Kelas C — 6–13 September 2027"
+description: "Jadwal Petugas Damkar Kelas C pada 6–13 September 2027."
+startDate: "2027-09-06T00:00:00+07:00"
+endDate: "2027-09-13T23:59:59+07:00"
+dateLabel: "6–13 September 2027"
+timezone: "Asia/Jakarta"
+pubDate: "2026-12-11T00:00:00Z"
+updatedDate: "2026-12-11T00:00:00Z"
+draft: false
+status: "scheduled"
+source: "training"
+month: "September"
+program: "Petugas Damkar Kelas C"
+days: "Senin – Senin"
+duration: "6"
+field: "Kebakaran"
+jp: ""
+note: "Kelas bersama Kelas D, C, B, A. Ujian Kelas C: Senin, 13 Sep."
+venue:
+  name: "Adyuta Academy"
+  address: "Griya Sambirata Permai 2 No. 3, Cibeber, Cilegon, Banten 42423"
+---

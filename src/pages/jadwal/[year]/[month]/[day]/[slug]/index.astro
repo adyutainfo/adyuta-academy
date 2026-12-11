@@ -1,0 +1,69 @@
+---
+import SiteLayout from '@/layouts/SiteLayout.astro';
+import Breadcrumb from '@/components/Breadcrumb.astro';
+import PageHero from '@/components/PageHero.astro';
+import { getValidatedContent } from '@/lib/content';
+import { resolveScheduleVenue } from '@/lib/schedule';
+
+export async function getStaticPaths() {
+  const { schedules, trainings } = await getValidatedContent();
+  const trainingBySlug = new Map(trainings.map(({ data }) => [data.trainingSlug, data]));
+
+  return schedules.filter(({ data }) => !data.draft).map(({ data }) => ({
+    params: {
+      year: data.startDate.slice(0, 4),
+      month: data.startDate.slice(5, 7),
+      day: data.startDate.slice(8, 10),
+      slug: data.scheduleSlug,
+    },
+    props: { schedule: data, training: trainingBySlug.get(data.trainingSlug) },
+  }));
+}
+
+const { schedule, training } = Astro.props;
+const venue = resolveScheduleVenue(schedule.venue);
+const sourceLabel = schedule.source === 'paa' ? 'Pesawat Angkat dan Angkut' : 'Pelatihan K3';
+---
+
+<SiteLayout title={`${schedule.title} | Adyuta Academy`} description={schedule.description} serviceTitle={training?.title}>
+  <Breadcrumb items={[{ label: 'Beranda', href: '/' }, { label: 'Jadwal', href: '/jadwal/' }, { label: schedule.title }]} />
+  <PageHero eyebrow="Detail jadwal" title={schedule.title} description={schedule.description} />
+  <section class="container schedule-detail">
+    <div class="schedule-detail__main">
+      <div class="schedule-detail__label">{sourceLabel}{schedule.field ? ` · ${schedule.field}` : ''}</div>
+      <h2>Informasi pelaksanaan</h2>
+      <dl class="schedule-detail__facts">
+        <div><dt>Tanggal</dt><dd>{schedule.dateLabel}</dd></div>
+        {schedule.days && <div><dt>Hari</dt><dd>{schedule.days}</dd></div>}
+        {schedule.duration && <div><dt>Durasi</dt><dd>{schedule.duration} hari</dd></div>}
+        {schedule.jp && <div><dt>Beban pembelajaran</dt><dd>{schedule.jp} JP</dd></div>}
+        <div><dt>Status</dt><dd>{schedule.status === 'ongoing' ? 'Sedang berlangsung' : schedule.status === 'completed' ? 'Selesai' : 'Terjadwal'}</dd></div>
+      </dl>
+      {schedule.note && <p class="schedule-detail__note">{schedule.note}</p>}
+    </div>
+    <aside class="schedule-detail__aside">
+      <span class="eyebrow">Venue</span>
+      <h2>{venue.name}</h2>
+      <p>{venue.address}</p>
+      {training && <a class="button button-outline" href={`/pelatihan/${training.trainingSlug}/`}>Lihat program pelatihan <span aria-hidden="true">↗</span></a>}
+    </aside>
+  </section>
+</SiteLayout>
+
+<style>
+  .schedule-detail { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(260px, .65fr); gap: 18px; padding-block: 54px 110px; }
+  .schedule-detail__main, .schedule-detail__aside { padding: 30px; border: 1px solid var(--color-line); background: var(--color-white); }
+  .schedule-detail__main { border-top: 4px solid var(--color-orange); }
+  .schedule-detail__label { color: var(--color-orange); font-size: .76rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+  .schedule-detail h2 { margin: 12px 0 22px; font-size: clamp(1.7rem, 3vw, 2.5rem); line-height: 1.08; letter-spacing: -.045em; }
+  .schedule-detail__facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 0; border-top: 1px solid var(--color-line); }
+  .schedule-detail__facts div { padding: 17px 14px 17px 0; border-bottom: 1px solid var(--color-line); }
+  .schedule-detail dt { color: var(--color-muted); font-size: .76rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+  .schedule-detail dd { margin: 3px 0 0; font-weight: 750; }
+  .schedule-detail__note, .schedule-detail__aside p { color: var(--color-muted); }
+  .schedule-detail__aside { align-self: start; background: #fffaf5; }
+  .schedule-detail__aside h2 { margin-bottom: 8px; }
+  .schedule-detail__aside p { margin: 0 0 24px; }
+  @media (max-width: 700px) { .schedule-detail { grid-template-columns: 1fr; padding-block: 36px 80px; } }
+  @media (max-width: 480px) { .schedule-detail__main, .schedule-detail__aside { padding: 22px; } .schedule-detail__facts { grid-template-columns: 1fr; } }
+</style>

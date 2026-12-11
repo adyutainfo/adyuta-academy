@@ -1,0 +1,32 @@
+---
+type: "schedule"
+id: 223
+ulid: "01M9C1K400000000000000008G"
+scheduleId: "adyuta-223"
+scheduleSlug: "operator-ptp-i"
+publisherId: "adyuta-academy"
+trainingSlug: "operator-ptp-i"
+batchNo: "223"
+slug: "operator-ptp-i-2027-08-02"
+title: "Jadwal Operator PTP I — 2–6 Agustus 2027"
+description: "Jadwal Operator PTP I pada 2–6 Agustus 2027."
+startDate: "2027-08-02T00:00:00+07:00"
+endDate: "2027-08-06T23:59:59+07:00"
+dateLabel: "2–6 Agustus 2027"
+timezone: "Asia/Jakarta"
+pubDate: "2026-12-11T00:00:00Z"
+updatedDate: "2026-12-11T00:00:00Z"
+draft: false
+status: "scheduled"
+source: "training"
+month: "Agustus"
+program: "Operator PTP I"
+days: "Senin – Jumat"
+duration: "5"
+field: "PTP"
+jp: ""
+note: "Kelas bersama II, I. Ujian I: Jumat, 6 Agt."
+venue:
+  name: "Adyuta Academy"
+  address: "Griya Sambirata Permai 2 No. 3, Cibeber, Cilegon, Banten 42423"
+---

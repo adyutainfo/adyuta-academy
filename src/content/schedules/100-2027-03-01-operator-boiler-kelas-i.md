@@ -1,0 +1,32 @@
+---
+type: "schedule"
+id: 100
+ulid: "01M9C1K400000000000000004N"
+scheduleId: "adyuta-100"
+scheduleSlug: "operator-boiler-kelas-i"
+publisherId: "adyuta-academy"
+trainingSlug: "operator-boiler-kelas-i"
+batchNo: "100"
+slug: "operator-boiler-kelas-i-2027-03-01"
+title: "Jadwal Operator Boiler Kelas I — 1–5 Maret 2027"
+description: "Jadwal Operator Boiler Kelas I pada 1–5 Maret 2027."
+startDate: "2027-03-01T00:00:00+07:00"
+endDate: "2027-03-05T23:59:59+07:00"
+dateLabel: "1–5 Maret 2027"
+timezone: "Asia/Jakarta"
+pubDate: "2026-12-11T00:00:00Z"
+updatedDate: "2026-12-11T00:00:00Z"
+draft: false
+status: "scheduled"
+source: "training"
+month: "Maret"
+program: "Operator Boiler Kelas I"
+days: "Senin – Jumat"
+duration: "5"
+field: "PUBT"
+jp: ""
+note: "Kelas bersama Kelas II, I. Ujian Kelas I: Jumat, 5 Mar."
+venue:
+  name: "Adyuta Academy"
+  address: "Griya Sambirata Permai 2 No. 3, Cibeber, Cilegon, Banten 42423"
+---

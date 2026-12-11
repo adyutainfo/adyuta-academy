@@ -1,0 +1,32 @@
+---
+type: "schedule"
+id: 97
+ulid: "01M9C1K400000000000000004J"
+scheduleId: "adyuta-97"
+scheduleSlug: "calon-ahli-k3-listrik"
+publisherId: "adyuta-academy"
+trainingSlug: "calon-ahli-k3-listrik"
+batchNo: "97"
+slug: "calon-ahli-k3-listrik-2027-03-01"
+title: "Jadwal Calon Ahli K3 Listrik — 1–24 Maret 2027"
+description: "Jadwal Calon Ahli K3 Listrik pada 1–24 Maret 2027."
+startDate: "2027-03-01T00:00:00+07:00"
+endDate: "2027-03-24T23:59:59+07:00"
+dateLabel: "1–24 Maret 2027"
+timezone: "Asia/Jakarta"
+pubDate: "2026-12-11T00:00:00Z"
+updatedDate: "2026-12-11T00:00:00Z"
+draft: false
+status: "scheduled"
+source: "training"
+month: "Maret"
+program: "Calon Ahli K3 Listrik"
+days: "Senin – Rabu"
+duration: "12"
+field: "Listrik"
+jp: ""
+note: "Libur Nyepi (8 Mar), Idul Fitri & cuti bersama (9–15 Mar) tidak dihitung."
+venue:
+  name: "Adyuta Academy"
+  address: "Griya Sambirata Permai 2 No. 3, Cibeber, Cilegon, Banten 42423"
+---

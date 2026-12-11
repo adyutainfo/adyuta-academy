@@ -1,0 +1,32 @@
+---
+type: "schedule"
+id: 271
+ulid: "01M9C1K40000000000000000A0"
+scheduleId: "adyuta-271"
+scheduleSlug: "petugas-damkar-kelas-a"
+publisherId: "adyuta-academy"
+trainingSlug: "petugas-damkar-kelas-a"
+batchNo: "271"
+slug: "petugas-damkar-kelas-a-2027-10-04"
+title: "Jadwal Petugas Damkar Kelas A — 4–13 Oktober 2027"
+description: "Jadwal Petugas Damkar Kelas A pada 4–13 Oktober 2027."
+startDate: "2027-10-04T00:00:00+07:00"
+endDate: "2027-10-13T23:59:59+07:00"
+dateLabel: "4–13 Oktober 2027"
+timezone: "Asia/Jakarta"
+pubDate: "2026-12-11T00:00:00Z"
+updatedDate: "2026-12-11T00:00:00Z"
+draft: false
+status: "scheduled"
+source: "training"
+month: "Oktober"
+program: "Petugas Damkar Kelas A"
+days: "Senin – Rabu"
+duration: "6"
+field: "Kebakaran"
+jp: ""
+note: "Kelas bersama Kelas D, C, B, A. Materi 5 hari, Ujian Kelas A: Rabu, 13 Okt."
+venue:
+  name: "Adyuta Academy"
+  address: "Griya Sambirata Permai 2 No. 3, Cibeber, Cilegon, Banten 42423"
+---

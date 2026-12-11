@@ -1,0 +1,32 @@
+---
+type: "schedule"
+id: 307
+ulid: "01M9C1K40000000000000000B4"
+scheduleId: "adyuta-307"
+scheduleSlug: "teknisi-k3-deteksi-gas-ruang-terbatas"
+publisherId: "adyuta-academy"
+trainingSlug: "teknisi-k3-deteksi-gas-ruang-terbatas"
+batchNo: "307"
+slug: "teknisi-k3-deteksi-gas-ruang-terbatas-2027-12-21"
+title: "Jadwal Teknisi K3 Deteksi Gas Ruang Terbatas — 21–23 Desember 2027"
+description: "Jadwal Teknisi K3 Deteksi Gas Ruang Terbatas pada 21–23 Desember 2027."
+startDate: "2027-12-21T00:00:00+07:00"
+endDate: "2027-12-23T23:59:59+07:00"
+dateLabel: "21–23 Desember 2027"
+timezone: "Asia/Jakarta"
+pubDate: "2026-12-11T00:00:00Z"
+updatedDate: "2026-12-11T00:00:00Z"
+draft: false
+status: "scheduled"
+source: "training"
+month: "Desember"
+program: "Teknisi K3 Deteksi Gas Ruang Terbatas"
+days: "Selasa – Kamis"
+duration: "3"
+field: "Ruang Terbatas"
+jp: ""
+note: ""
+venue:
+  name: "Adyuta Academy"
+  address: "Griya Sambirata Permai 2 No. 3, Cibeber, Cilegon, Banten 42423"
+---

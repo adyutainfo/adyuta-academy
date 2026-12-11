@@ -1,0 +1,32 @@
+---
+type: "schedule"
+id: 206
+ulid: "01M9C1K400000000000000007Z"
+scheduleId: "adyuta-206"
+scheduleSlug: "calon-ahli-k3-umum"
+publisherId: "adyuta-academy"
+trainingSlug: "calon-ahli-k3-umum"
+batchNo: "206"
+slug: "calon-ahli-k3-umum-2027-08-02"
+title: "Jadwal Calon Ahli K3 Umum — 2–18 Agustus 2027"
+description: "Jadwal Calon Ahli K3 Umum pada 2–18 Agustus 2027."
+startDate: "2027-08-02T00:00:00+07:00"
+endDate: "2027-08-18T23:59:59+07:00"
+dateLabel: "2–18 Agustus 2027"
+timezone: "Asia/Jakarta"
+pubDate: "2026-12-11T00:00:00Z"
+updatedDate: "2026-12-11T00:00:00Z"
+draft: false
+status: "scheduled"
+source: "training"
+month: "Agustus"
+program: "Calon Ahli K3 Umum"
+days: "Senin – Rabu"
+duration: "12"
+field: "Umum"
+jp: ""
+note: "Libur HUT RI (17 Agt) tidak dihitung."
+venue:
+  name: "Adyuta Academy"
+  address: "Griya Sambirata Permai 2 No. 3, Cibeber, Cilegon, Banten 42423"
+---

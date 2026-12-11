@@ -1,0 +1,32 @@
+---
+type: "schedule"
+id: 363
+ulid: "01M9C1K40000000000000000CW"
+scheduleId: "adyuta-363"
+scheduleSlug: "operator-crane-kelas-i"
+publisherId: "adyuta-academy"
+trainingSlug: "operator-crane-kelas-i"
+batchNo: "363"
+slug: "operator-crane-kelas-i-2027-08-23"
+title: "Jadwal Operator Crane Kelas I — 23–27 Agustus 2027"
+description: "Jadwal Operator Crane Kelas I pada 23–27 Agustus 2027."
+startDate: "2027-08-23T00:00:00+07:00"
+endDate: "2027-08-27T23:59:59+07:00"
+dateLabel: "23–27 Agustus 2027"
+timezone: "Asia/Jakarta"
+pubDate: "2026-12-11T00:00:00Z"
+updatedDate: "2026-12-11T00:00:00Z"
+draft: false
+status: "scheduled"
+source: "paa"
+month: "Agustus"
+program: "Operator Crane Kelas I"
+days: "Senin – Jumat"
+duration: "5"
+field: "PAA"
+jp: "50"
+note: ""
+venue:
+  name: "Adyuta Academy"
+  address: "Griya Sambirata Permai 2 No. 3, Cibeber, Cilegon, Banten 42423"
+---

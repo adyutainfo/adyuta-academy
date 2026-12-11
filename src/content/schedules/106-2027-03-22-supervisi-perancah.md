@@ -1,0 +1,32 @@
+---
+type: "schedule"
+id: 106
+ulid: "01M9C1K400000000000000004V"
+scheduleId: "adyuta-106"
+scheduleSlug: "supervisi-perancah"
+publisherId: "adyuta-academy"
+trainingSlug: "supervisi-perancah"
+batchNo: "106"
+slug: "supervisi-perancah-2027-03-22"
+title: "Jadwal Supervisi Perancah — 22–31 Maret 2027"
+description: "Jadwal Supervisi Perancah pada 22–31 Maret 2027."
+startDate: "2027-03-22T00:00:00+07:00"
+endDate: "2027-03-31T23:59:59+07:00"
+dateLabel: "22–31 Maret 2027"
+timezone: "Asia/Jakarta"
+pubDate: "2026-12-11T00:00:00Z"
+updatedDate: "2026-12-11T00:00:00Z"
+draft: false
+status: "scheduled"
+source: "training"
+month: "Maret"
+program: "Supervisi Perancah"
+days: "Senin – Rabu"
+duration: "6"
+field: "Ketinggian"
+jp: ""
+note: "Libur Wafat Yesus Kristus & cuti bersama (25–26 Mar) tidak dihitung."
+venue:
+  name: "Adyuta Academy"
+  address: "Griya Sambirata Permai 2 No. 3, Cibeber, Cilegon, Banten 42423"
+---

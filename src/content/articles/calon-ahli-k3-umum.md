@@ -1,0 +1,98 @@
+---
+type: "article"
+id: 389
+ulid: "01KCVZJQ7M0000000000000389"
+slug: "calon-ahli-k3-umum"
+title: "Calon Ahli K3 Umum"
+description: "Mengenal posisi calon Ahli K3 Umum, fokus pembinaan, persyaratan yang perlu diverifikasi, serta perbedaan antara sertifikat calon Ahli K3 dan penunjukan resmi di tempat kerja."
+pubDate: "2026-12-11T00:00:00Z"
+updatedDate: "2026-12-11T00:00:00Z"
+author: "Tim Editorial Adyuta"
+category: "K3 Umum"
+tags:
+  - "K3 umum"
+  - "Ahli K3"
+  - "keselamatan kerja"
+draft: false
+trainingId: 2
+blocks:
+  - type: "article-intro"
+    title: "Apa yang dimaksud calon Ahli K3 Umum?"
+    paragraphs:
+      - "Calon Ahli K3 Umum adalah peserta yang sedang mengikuti pembinaan dan proses sertifikasi kompetensi untuk mempersiapkan diri menjalankan peran Ahli Keselamatan dan Kesehatan Kerja umum. Fokusnya mencakup prinsip K3 lintas bidang, pengawasan, pengendalian risiko, dan penerapan program K3 di tempat kerja."
+      - "Status calon tidak sama dengan penunjukan resmi. Sertifikat calon Ahli K3 merupakan bagian dari proses, sedangkan Keputusan Penunjukan sebagai Ahli K3 di perusahaan atau tempat kerja mengikuti persyaratan dan keputusan pejabat yang berwenang."
+  - type: "article-table"
+    id: "tahapan-dan-kewenangan"
+    title: "Bedakan pembinaan, sertifikasi, dan penunjukan"
+    description: "Ketiga istilah ini saling berkaitan, tetapi memiliki fungsi dan konsekuensi yang berbeda."
+    table:
+      columns:
+        - "Tahap"
+        - "Fungsi"
+        - "Hasil atau status"
+      rows:
+        -
+          - "Pembinaan"
+          - "Mempelajari dasar hukum, teori, dan aplikasi pengawasan K3."
+          - "Peserta mengikuti proses belajar dan evaluasi."
+        -
+          - "Sertifikasi kompetensi"
+          - "Menilai pemahaman atau kompetensi calon sesuai pedoman dan skema yang digunakan."
+          - "Peserta yang lulus dapat memperoleh sertifikat sesuai ketentuan."
+        -
+          - "Penunjukan"
+          - "Menetapkan seseorang untuk menjalankan peran Ahli K3 di perusahaan atau tempat kerja."
+          - "Bukan akibat otomatis dari keikutsertaan pelatihan."
+  - type: "article-section"
+    id: "fokus-pembinaan"
+    title: "Fokus pembinaan Calon Ahli K3 Umum"
+    description: "Pedoman sertifikasi kompetensi calon Ahli K3 Umum memuat materi dasar yang membangun pemahaman dari kebijakan sampai penerapan pengawasan."
+    items:
+      - title: "Kebijakan pengawasan K3"
+        description: "Peserta mengenali arah kebijakan, tujuan pengawasan, dan tanggung jawab pihak-pihak yang terlibat dalam penyelenggaraan K3."
+      - title: "Dasar hukum pengawasan K3"
+        description: "Peserta mempelajari kerangka peraturan dan cara menghubungkan kewajiban hukum dengan kondisi nyata di tempat kerja."
+      - title: "Teori keselamatan dan kesehatan kerja"
+        description: "Materi membangun dasar untuk memahami bahaya, risiko, kecelakaan kerja, penyakit akibat kerja, serta prinsip pencegahan."
+      - title: "Aplikasi pengawasan keselamatan kerja"
+        description: "Peserta berlatih menerapkan pengenalan bahaya, penilaian risiko, pengendalian, pemeriksaan kondisi kerja, dan pelaporan dalam lingkup keselamatan kerja."
+      - title: "Aplikasi pengawasan kesehatan kerja"
+        description: "Peserta diperkenalkan pada penerapan pengawasan aspek kesehatan kerja dan hubungan antara kondisi kerja, paparan, serta upaya pencegahannya."
+  - type: "article-section"
+    id: "durasi-dan-evaluasi"
+    title: "Durasi materi dan evaluasi"
+    description: "Kepmenakertrans KEP.239/MEN/2003 menetapkan materi dasar pada kursus klasikal atau pembekalan sekurang-kurangnya 120 jam pelajaran, dengan satu jam pelajaran berdurasi 45 menit."
+    items:
+      - title: "Jalur pembinaan"
+        description: "Pedoman memuat jalur kursus klasikal atau pelatihan dan pembekalan materi K3 oleh pegawai pengawas fungsional. Pendidikan formal K3 juga disebut sebagai jalur yang terintegrasi selama pendidikan berlangsung."
+      - title: "Ujian tulis"
+        description: "Kelulusan ditentukan melalui ujian tulis yang diberikan oleh Tim Evaluasi Ahli K3 yang ditunjuk oleh Direktorat Jenderal terkait. Pelaksanaan batch tetap perlu dikonfirmasi kepada penyelenggara."
+      - title: "Sertifikat calon Ahli K3"
+        description: "Peserta yang lulus dapat memperoleh sertifikat calon Ahli K3 Umum sesuai ketentuan. Sertifikat tersebut menjadi salah satu syarat dalam proses penerbitan Keputusan Penunjukan, bukan pengganti keputusan tersebut."
+  - type: "article-section"
+    id: "persyaratan-dan-dokumen"
+    title: "Persyaratan dan dokumen yang perlu diverifikasi"
+    description: "Persyaratan pendaftaran dapat mengikuti skema, penyelenggara, dan batch. Jangan menggunakan daftar umum sebagai pengganti pengumuman resmi."
+    items:
+      - title: "Kualifikasi calon peserta"
+        description: "Calon peserta perlu memastikan latar belakang pendidikan, pengalaman kerja, kondisi kesehatan, status pekerjaan, dan persyaratan lain yang diminta dalam skema pembinaan atau proses penunjukan."
+      - title: "Dokumen administrasi"
+        description: "Dokumen yang mungkin diminta meliputi identitas, ijazah, riwayat hidup, bukti pengalaman kerja, surat keterangan sehat, surat keterangan bekerja penuh, sertifikat pendidikan K3, dan pas foto. Daftar final harus mengikuti permintaan resmi."
+      - title: "Konfirmasi sebelum pendaftaran"
+        description: "Pastikan siapa penerbit sertifikat, bentuk evaluasi, durasi aktual, status penyelenggara, keluaran program, dan tahapan setelah lulus sebelum mengirim dokumen pribadi atau melakukan pembayaran."
+  - type: "article-section"
+    id: "peran-di-tempat-kerja"
+    title: "Peran Ahli K3 Umum di tempat kerja"
+    description: "Setelah memperoleh penunjukan dan kewenangan yang sesuai, Ahli K3 Umum membantu pimpinan perusahaan atau pengurus dalam menyelenggarakan dan meningkatkan usaha K3."
+    items:
+      - title: "Membantu penerapan program K3"
+        description: "Peran dapat mencakup memberi masukan, membantu perencanaan, memantau pelaksanaan, dan mendorong perbaikan berkelanjutan sesuai tanggung jawab yang diberikan."
+      - title: "Membantu pengawasan kepatuhan"
+        description: "Ahli K3 Umum dapat membantu mengawasi penerapan ketentuan K3 di tempat kerja melalui identifikasi kondisi, evaluasi, rekomendasi pengendalian, dan pelaporan."
+      - title: "Bekerja dalam batas penunjukan"
+        description: "Kewenangan tidak boleh diperluas hanya berdasarkan gelar pelatihan. Tugas, pelaporan, dan keputusan yang dapat dilakukan harus mengikuti penunjukan, kompetensi, serta peraturan yang berlaku."
+  - type: "article-notice"
+    id: "catatan-penting"
+    title: "Catatan penting"
+    text: "Informasi program, jadwal, durasi batch, dokumen pendaftaran, evaluasi, biaya, sertifikat, dan tahapan penunjukan dapat berubah atau berbeda. Konfirmasikan informasi terbaru kepada penyelenggara dan pejabat berwenang sebelum mengambil keputusan."
+---

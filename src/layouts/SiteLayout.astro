@@ -7,8 +7,9 @@ import '@/styles/global.css';
 interface Props {
   title: string;
   description: string;
+  serviceTitle?: string;
 }
-const { title, description } = Astro.props;
+const { title, description, serviceTitle } = Astro.props;
 const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site) : undefined;
 ---
 <!doctype html>
@@ -26,7 +27,7 @@ const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site) : undefin
     <a class="skip-link" href="#main-content">Lewati ke konten utama</a>
     <SiteHeader />
     <main id="main-content"><slot /></main>
-    <SiteFooter />
+    <SiteFooter serviceTitle={serviceTitle} />
     <BackToTop />
   </body>
 </html>

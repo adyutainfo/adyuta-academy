@@ -1,0 +1,32 @@
+---
+type: "schedule"
+id: 172
+ulid: "01M9C1K400000000000000006X"
+scheduleId: "adyuta-172"
+scheduleSlug: "supervisi-perancah"
+publisherId: "adyuta-academy"
+trainingSlug: "supervisi-perancah"
+batchNo: "172"
+slug: "supervisi-perancah-2027-06-21"
+title: "Jadwal Supervisi Perancah — 21–28 Juni 2027"
+description: "Jadwal Supervisi Perancah pada 21–28 Juni 2027."
+startDate: "2027-06-21T00:00:00+07:00"
+endDate: "2027-06-28T23:59:59+07:00"
+dateLabel: "21–28 Juni 2027"
+timezone: "Asia/Jakarta"
+pubDate: "2026-12-11T00:00:00Z"
+updatedDate: "2026-12-11T00:00:00Z"
+draft: false
+status: "scheduled"
+source: "training"
+month: "Juni"
+program: "Supervisi Perancah"
+days: "Senin – Senin"
+duration: "6"
+field: "Ketinggian"
+jp: ""
+note: ""
+venue:
+  name: "Adyuta Academy"
+  address: "Griya Sambirata Permai 2 No. 3, Cibeber, Cilegon, Banten 42423"
+---

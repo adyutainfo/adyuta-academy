@@ -6,9 +6,11 @@ import EmptyState from '@/components/EmptyState.astro';
 import TrainingBlockRenderer from '@/components/TrainingBlockRenderer.astro';
 import { getValidatedContent } from '@/lib/content';
 import { resolveTrainingFeaturedImage, type FeaturedImage } from '@/lib/featured-image';
+import { resolveScheduleVenue } from '@/lib/schedule';
+import { schedulePath } from '@/lib/schedule-path';
 
 type ProgramCard = { title: string; slug: string; description: string };
-type ScheduleCard = { title: string; dateLabel: string; status: string; isPast: boolean };
+type ScheduleCard = { startDate: string; scheduleSlug: string; title: string; dateLabel: string; status: string; venue: { name: string; address: string }; isPast: boolean };
 interface Props {
   kind: 'category' | 'training';
   title: string;
@@ -56,9 +58,12 @@ export async function getStaticPaths() {
       schedules: publishedSchedules
         .filter(({ data: schedule }) => schedule.trainingSlug === data.trainingSlug)
         .map(({ data: schedule }) => ({
+          startDate: schedule.startDate,
+          scheduleSlug: schedule.scheduleSlug,
           title: schedule.title,
           dateLabel: schedule.dateLabel,
           status: schedule.status,
+          venue: resolveScheduleVenue(schedule.venue),
           isPast: schedule.endDate.slice(0, 10) < today,
         }))
         .filter((schedule) => !schedule.isPast && ['scheduled', 'ongoing'].includes(schedule.status)),
@@ -69,7 +74,7 @@ export async function getStaticPaths() {
 }
 const { kind, title, description, featuredImage, programs = [], schedules: upcomingSchedules = [], blocks = [] } = Astro.props;
 ---
-<SiteLayout title={title + ' | Adyuta Academy'} description={description}>
+<SiteLayout title={title + ' | Adyuta Academy'} description={description} serviceTitle={kind === 'training' ? title : undefined}>
   <Breadcrumb items={[{ label: 'Beranda', href: '/' }, { label: 'Pelatihan', href: '/pelatihan/' }, { label: title }]} />
   <PageHero eyebrow={kind === 'category' ? 'Training category' : 'Training program'} title={title} description={description} definedTerm={kind === 'training'} featuredImage={kind === 'training' ? featuredImage : undefined} />
 

@@ -1,0 +1,32 @@
+---
+type: "schedule"
+id: 344
+ulid: "01M9C1K40000000000000000C9"
+scheduleId: "adyuta-344"
+scheduleSlug: "operator-crane-kelas-ii"
+publisherId: "adyuta-academy"
+trainingSlug: "operator-crane-kelas-ii"
+batchNo: "344"
+slug: "operator-crane-kelas-ii-2027-05-25"
+title: "Jadwal Operator Crane Kelas II — 25–28 Mei 2027"
+description: "Jadwal Operator Crane Kelas II pada 25–28 Mei 2027."
+startDate: "2027-05-25T00:00:00+07:00"
+endDate: "2027-05-28T23:59:59+07:00"
+dateLabel: "25–28 Mei 2027"
+timezone: "Asia/Jakarta"
+pubDate: "2026-12-11T00:00:00Z"
+updatedDate: "2026-12-11T00:00:00Z"
+draft: false
+status: "scheduled"
+source: "paa"
+month: "Mei"
+program: "Operator Crane Kelas II"
+days: "Selasa – Jumat"
+duration: "4"
+field: "PAA"
+jp: "40"
+note: ""
+venue:
+  name: "Adyuta Academy"
+  address: "Griya Sambirata Permai 2 No. 3, Cibeber, Cilegon, Banten 42423"
+---

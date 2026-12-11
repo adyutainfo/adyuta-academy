@@ -1,0 +1,56 @@
+---
+interface ArticleItem { title?: string; description?: string }
+interface ArticleTable { columns?: string[]; rows?: string[][] }
+interface ArticleBlock {
+  type?: string;
+  id?: string;
+  title?: string;
+  description?: string;
+  paragraphs?: string[];
+  text?: string;
+  items?: ArticleItem[];
+  table?: ArticleTable;
+}
+
+interface Props { blocks: Record<string, unknown>[] }
+const blocks = Astro.props.blocks as ArticleBlock[];
+---
+
+<div class="article-blocks">
+  {blocks.map((block) => (
+    <section id={block.id} class:list={['article-section', { 'article-section--notice': block.type === 'article-notice', 'article-section--table': block.type === 'article-table' }]}>
+      {block.title && <h2>{block.title}</h2>}
+      {block.description && <p class="article-section__description">{block.description}</p>}
+      {block.paragraphs?.map((paragraph) => <p>{paragraph}</p>)}
+      {block.items && <div class="article-items">{block.items.map((item) => <div><h3>{item.title}</h3><p>{item.description}</p></div>)}</div>}
+      {block.text && <p>{block.text}</p>}
+      {block.table && <div class="article-table-wrap" role="region" aria-label={block.title || 'Tabel artikel'} tabindex="0">
+        <table>
+          <thead><tr>{block.table.columns?.map((column) => <th scope="col">{column}</th>)}</tr></thead>
+          <tbody>{block.table.rows?.map((row) => <tr>{row.map((cell) => <td>{cell}</td>)}</tr>)}</tbody>
+        </table>
+      </div>}
+    </section>
+  ))}
+</div>
+
+<style>
+  .article-section { padding: 30px 0; border-bottom: 1px solid var(--color-line); }
+  .article-section h2 { margin: 0 0 14px; font-size: clamp(1.65rem, 3vw, 2.35rem); line-height: 1.1; letter-spacing: -.045em; }
+  .article-section h3 { margin: 0 0 5px; font-size: 1.05rem; line-height: 1.25; }
+  .article-section p { color: var(--color-muted); }
+  .article-section__description { margin-top: 0; }
+  .article-items { display: grid; gap: 18px; margin-top: 22px; }
+  .article-items > div { padding-left: 18px; border-left: 3px solid #f0c4aa; }
+  .article-items p { margin: 0; }
+  .article-section--notice { margin-top: 24px; padding: 24px; border: 1px solid #edc6ad; background: #fff8f2; }
+  .article-section--notice p { margin-bottom: 0; }
+  .article-table-wrap { overflow-x: auto; margin-top: 22px; border: 1px solid var(--color-line); background: var(--color-white); }
+  .article-table-wrap:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; }
+  table { width: 100%; min-width: 620px; border-collapse: collapse; text-align: left; }
+  th, td { padding: 15px 16px; vertical-align: top; border-bottom: 1px solid var(--color-line); }
+  th { color: var(--color-ink); background: #f6f3ed; font-size: .76rem; letter-spacing: .08em; text-transform: uppercase; }
+  td { color: var(--color-muted); font-size: .92rem; }
+  tbody tr:last-child td { border-bottom: 0; }
+  tbody tr:nth-child(even) { background: #fffaf5; }
+</style>

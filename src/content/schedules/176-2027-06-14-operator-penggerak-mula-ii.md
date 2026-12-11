@@ -1,0 +1,32 @@
+---
+type: "schedule"
+id: 176
+ulid: "01M9C1K4000000000000000071"
+scheduleId: "adyuta-176"
+scheduleSlug: "operator-penggerak-mula-ii"
+publisherId: "adyuta-academy"
+trainingSlug: "operator-penggerak-mula-ii"
+batchNo: "176"
+slug: "operator-penggerak-mula-ii-2027-06-14"
+title: "Jadwal Operator Penggerak Mula II — 14–17 Juni 2027"
+description: "Jadwal Operator Penggerak Mula II pada 14–17 Juni 2027."
+startDate: "2027-06-14T00:00:00+07:00"
+endDate: "2027-06-17T23:59:59+07:00"
+dateLabel: "14–17 Juni 2027"
+timezone: "Asia/Jakarta"
+pubDate: "2026-12-11T00:00:00Z"
+updatedDate: "2026-12-11T00:00:00Z"
+draft: false
+status: "scheduled"
+source: "training"
+month: "Juni"
+program: "Operator Penggerak Mula II"
+days: "Senin – Kamis"
+duration: "4"
+field: "PTP"
+jp: ""
+note: "Kelas bersama II, I. Ujian II: Kamis, 17 Jun."
+venue:
+  name: "Adyuta Academy"
+  address: "Griya Sambirata Permai 2 No. 3, Cibeber, Cilegon, Banten 42423"
+---

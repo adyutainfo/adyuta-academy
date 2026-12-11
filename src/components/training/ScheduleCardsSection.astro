@@ -1,5 +1,6 @@
 ---
 import type { ScheduleItem, TrainingBlock } from './sectionTypes';
+import { schedulePath } from '@/lib/schedule-path';
 
 interface Props { block: TrainingBlock; schedules: ScheduleItem[] }
 const { block, schedules } = Astro.props;
@@ -13,8 +14,9 @@ const { block, schedules } = Astro.props;
       {schedules.map((schedule) => (
         <article class="schedule-card">
           <span class="schedule-status">{schedule.status === 'ongoing' ? 'Sedang berlangsung' : 'Terjadwal'}</span>
-          <h3>{schedule.title}</h3>
+          <h3><a href={schedulePath(schedule)}>{schedule.title}</a></h3>
           <p>{schedule.dateLabel}</p>
+          <p class="schedule-venue">{schedule.venue.name} · {schedule.venue.address}</p>
         </article>
       ))}
     </div>

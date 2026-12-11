@@ -1,11 +1,26 @@
 ---
 import { organization, organizationLinks } from '@/lib/organization';
+
+interface Props {
+  serviceTitle?: string;
+}
+
+const { serviceTitle = 'pelatihan dan pengembangan kompetensi profesional' } = Astro.props;
+const serviceLabel = /\bpelatihan\b/i.test(serviceTitle) ? serviceTitle : `pelatihan ${serviceTitle}`;
+const brandName = ['A', 'D', 'Y', 'U', 'T', 'A'];
+const brandAcademy = ['A', 'C', 'A', 'D', 'E', 'M', 'Y'];
 ---
 <footer class="site-footer">
   <div class="container footer-top">
     <div class="footer-identity">
-      <a class="footer-brand" href="/">ADYUTA<span>ACADEMY</span></a>
-      <p>Portal informasi program pelatihan dan pengembangan kompetensi profesional.</p>
+      <a class="footer-brand" href="/" aria-label="Adyuta Academy, beranda">
+        <img src={organization.logoMark} alt="" width="48" height="48" />
+        <span class="footer-brand-name">
+          <span class="footer-brand-line">{brandName.map((letter) => <span>{letter}</span>)}</span>
+          <span class="footer-brand-line footer-brand-line--academy">{brandAcademy.map((letter) => <span>{letter}</span>)}</span>
+        </span>
+      </a>
+      <p>{organization.legalName} melayani jasa {serviceLabel}.</p>
       <strong class="legal-name">{organization.legalName}</strong>
     </div>
     <div class="footer-links">
@@ -19,8 +34,11 @@ import { organization, organizationLinks } from '@/lib/organization';
 <style>
 .site-footer { padding: 64px 0 22px; color: #e9efed; background: var(--color-ink); }
 .footer-top { display: flex; justify-content: space-between; gap: 50px; padding-bottom: 48px; }
-.footer-brand { display: inline-flex; gap: 8px; font-size: 1.15rem; font-weight: 900; letter-spacing: .08em; }
-.footer-brand span { color: #f28a5a; }
+.footer-brand { display: inline-flex; align-items: center; gap: 12px; }
+.footer-brand img { display: block; width: 48px; height: 48px; }
+.footer-brand-name { display: grid; width: 110px; color: white; font-size: 1.15rem; font-weight: 900; line-height: 1.05; }
+.footer-brand-line { display: flex; justify-content: space-between; width: 100%; }
+.footer-brand-line--academy { margin-top: 4px; color: #f28a5a; font-size: .62rem; }
 .footer-top p { max-width: 330px; color: #aebbbd; font-size: .9rem; }
 .legal-name { display: block; margin-top: 22px; color: white; font-size: .82rem; }
 .footer-links { display: flex; gap: clamp(28px, 5vw, 72px); }

@@ -1,0 +1,32 @@
+---
+type: "schedule"
+id: 133
+ulid: "01M9C1K400000000000000005P"
+scheduleId: "adyuta-133"
+scheduleSlug: "operator-penggerak-mula-i"
+publisherId: "adyuta-academy"
+trainingSlug: "operator-penggerak-mula-i"
+batchNo: "133"
+slug: "operator-penggerak-mula-i-2027-04-26"
+title: "Jadwal Operator Penggerak Mula I — 26–30 April 2027"
+description: "Jadwal Operator Penggerak Mula I pada 26–30 April 2027."
+startDate: "2027-04-26T00:00:00+07:00"
+endDate: "2027-04-30T23:59:59+07:00"
+dateLabel: "26–30 April 2027"
+timezone: "Asia/Jakarta"
+pubDate: "2026-12-11T00:00:00Z"
+updatedDate: "2026-12-11T00:00:00Z"
+draft: false
+status: "scheduled"
+source: "training"
+month: "April"
+program: "Operator Penggerak Mula I"
+days: "Senin – Jumat"
+duration: "5"
+field: "PTP"
+jp: ""
+note: "Kelas bersama II, I. Ujian I: Jumat, 30 Apr."
+venue:
+  name: "Adyuta Academy"
+  address: "Griya Sambirata Permai 2 No. 3, Cibeber, Cilegon, Banten 42423"
+---
