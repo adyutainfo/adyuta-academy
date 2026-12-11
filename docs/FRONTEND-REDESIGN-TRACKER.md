@@ -747,4 +747,4 @@ Catatan progres: keputusan ini telah dimasukkan ke model konten dan dokumen arah
 - Persyaratan peserta, sertifikat, Lisensi K3, dan administrasi tidak dipresentasikan sebagai otomatis. Jadwal, durasi, metode, biaya, lokasi, instruktur, dan dokumen angkatan Adyuta tetap perlu konfirmasi internal.
 - Featured image masih memakai fallback generik; perlu aset visual teknisi perancah yang kontekstual dan QA visual.
 
-**Status:** master dan riset sumber selesai; rendered HTML fixture, CI, serta penutupan verifikasi masih menunggu.
+**Status:** selesai. Rendered HTML fixture ditambahkan pada commit `9d8c0ed`; workflow run `48767588141` (run #303) selesai dengan conclusion `success`. Unit tests, Astro/TypeScript check + production build, rendered HTML tests, dan smoke test development server seluruhnya sukses. Cakupan fixture menjadi 18 master dengan **215 ID section** (11 + 17 × 12); setiap ID diuji muncul tepat sekali, memiliki satu H2 non-kosong, tidak memiliki nested section, dan class sesuai fixture.
