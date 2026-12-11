@@ -24,7 +24,7 @@ Dokumen ini memisahkan tiga hal: program yang disetujui Adyuta, berkas yang tamp
 | Teknisi K3 Deteksi Gas Ruang Terbatas | Belum ditemukan padanan langsung | Jangan anggap materi CSE umum setara dengan kompetensi deteksi gas |
 | Teknisi K3 Listrik | `teknisi-k3-listrik.md` | Kandidat kuat; audit isi |
 | Teknisi K3 Ruang Terbatas (CSE) | `training-k3-bahaya-confined-space.md` | Audit isi selesai; padanan sesuai Teknisi K3 Ruang Terbatas menurut Permenaker 11/2023, dengan batas kewenangan personel dibedakan |
-| Teknisi Perancah | `teknisi-k3-perancah.md` | Kandidat kuat; audit isi dan nomenklatur |
+| Teknisi Perancah | `teknisi-k3-perancah.md` | Audit isi selesai; topik diverifikasi terhadap SKKNI Operasi Scaffolding dan batas peran teknisi/supervisi |
 | TKBT I | Belum ditemukan berkas tingkat I yang cocok | Jangan turunkan atau menyalin isi TKBT II sebagai TKBT I |
 | TKBT II | `training-tkbt-2.md` | Kandidat kuat; audit isi |
 | TKPK I | `training-tkpk-1.md` | Kandidat kuat; audit isi |
