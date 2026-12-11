@@ -586,3 +586,29 @@ Master src/content/trainings/tkpk-ii.md dibuat setelah pemeriksaan commit terbar
 Konten menegaskan empat kewenangan TKPK II pada Pasal 38 huruf b dan membedakannya dari kewenangan TKPK III untuk menyusun perencanaan sistem keselamatan serta memeriksa angkur untuk keperluan internal. Master berisi 12 block/section dengan ID unik, Tujuan Program dan Tujuan Pembelajaran terpisah, jadwal empty state, serta tanpa klaim operasional Adyuta yang belum dikonfirmasi.
 
 Fixture rendered HTML diperluas ke 22 master dan 263 ID section. **CI terverifikasi:** run `48771369193` pada commit master `dc71655` dan run `48771445975` pada commit fixture `9e4f471` berakhir dengan conclusion `success`. Unit tests, Astro/TypeScript check + production build, rendered HTML tests, dan smoke test development server seluruhnya lulus. Featured image masih fallback generik; QA visual global dan penggantian aset belum ditutup.
+
+
+## Review tahap backlog 23/28 — Juru Ikat (Rigger)
+
+**Tanggal:** 2026-12-11  
+**HEAD review:** `2b10d509637f7544b18ad9794578a78baf02a0df`  
+**Master:** `66e77f4f5e00a68dc9f18107ecd1f6995a3cd783`  
+**Fixture:** `2b10d509637f7544b18ad9794578a78baf02a0df`
+
+### Perubahan
+
+- Menambahkan `src/content/trainings/juru-ikat-rigger.md` dengan 12 block/section dan ID eksplisit.
+- Menambahkan fixture halaman Juru Ikat pada `tests/training-rendered-html.test.mjs` untuk memeriksa ID, tepat satu H2 per section, tidak ada section bersarang, dan class variant.
+- Tidak menambahkan program ini ke whitelist katalog; sesuai aturan backlog, keputusan tersebut menunggu audit dan persetujuan terpisah.
+
+### Review konten
+
+- Materi dan persyaratan didasarkan pada Permenaker 8/2020 Pasal 157, Pasal 166, Pasal 169, Pasal 171, dan Lampiran Pedoman Pembinaan.
+- Permenaker 8/2020 telah dicabut sebagian oleh Permenaker 11/2026; pencabutan yang teridentifikasi tidak mencakup Pasal 157 dan Pasal 166.
+- 30 JP dicatat sebagai durasi pembinaan dalam Lampiran (dapat disesuaikan), bukan durasi kalender Adyuta.
+- Persyaratan penunjukan dibedakan dari syarat pendaftaran kelas; pelatihan tidak dijanjikan otomatis menghasilkan sertifikat kompetensi atau Lisensi K3.
+- Tidak ada jadwal, harga, lokasi, metode, atau instruktur yang dikarang.
+
+### Status verifikasi
+
+Rendered HTML fixture telah ditambahkan. Hasil workflow CI pada HEAD ini harus diperiksa sebelum menyatakan tahap selesai. Aset visual rigger yang spesifik dan QA visual masih terbuka.
