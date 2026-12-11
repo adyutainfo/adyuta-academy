@@ -145,8 +145,7 @@ const pages = [
       ['jadwal-pelatihan', 'schedule-section--cards'],
       ['konsultasi-program', 'cta-section--banner'],
     ],
-  },,
-
+  },
   {
     name: 'Petugas Damkar Kelas A',
     path: '../dist/pelatihan/petugas-damkar-kelas-a/index.html',
