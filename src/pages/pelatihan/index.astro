@@ -2,31 +2,75 @@
 import SiteLayout from '@/layouts/SiteLayout.astro';
 import PageHero from '@/components/PageHero.astro';
 import Breadcrumb from '@/components/Breadcrumb.astro';
-import EmptyState from '@/components/EmptyState.astro';
-const query = Astro.url.searchParams.get('q') ?? '';
+import { getValidatedContent } from '@/lib/content';
+import { approvedTrainingPrograms } from '@/lib/approved-training-programs';
+
+const query = (Astro.url.searchParams.get('q') ?? '').trim().toLocaleLowerCase('id');
+const { trainings } = await getValidatedContent();
+const published = trainings.filter(({ data }) => !data.draft);
+const programs = approvedTrainingPrograms
+  .map((program) => {
+    const entry = published.find(({ data }) => data.trainingSlug === program.slug);
+    return {
+      ...program,
+      entrySlug: entry?.data.slug,
+      description: entry?.data.description ?? 'Materi program sedang melalui proses audit dan penyusunan untuk Adyuta Academy.',
+      available: Boolean(entry),
+    };
+  })
+  .filter((program) => !query || `${program.name} ${program.description}`.toLocaleLowerCase('id').includes(query));
 ---
-<SiteLayout title="Katalog Pelatihan | Adyuta Academy" description="Jelajahi katalog program pelatihan Adyuta Academy.">
+<SiteLayout title="Katalog Pelatihan | Adyuta Academy" description="Jelajahi 22 program pelatihan resmi Adyuta Academy.">
   <Breadcrumb items={[{ label: 'Beranda', href: '/' }, { label: 'Pelatihan' }]} />
-  <PageHero eyebrow="Program directory" title="Katalog pelatihan" description="Temukan program berdasarkan bidang dan kebutuhan pengembangan kompetensi Anda." />
+  <PageHero eyebrow="22 program resmi" title="Katalog pelatihan" description="Pilih program pengembangan kompetensi sesuai bidang pekerjaan dan kebutuhan keselamatan kerja." />
   <section class="container catalog-content">
     <form action="/pelatihan/" method="get" role="search" class="catalog-search">
       <label for="catalog-query">Cari program pelatihan</label>
-      <div><input id="catalog-query" name="q" type="search" value={query} placeholder="Masukkan nama atau kata kunci" /><button type="submit">Cari ↗</button></div>
+      <div><input id="catalog-query" name="q" type="search" value={Astro.url.searchParams.get('q') ?? ''} placeholder="Masukkan nama program" /><button type="submit">Cari ↗</button></div>
     </form>
-    <EmptyState
-      eyebrow="Catalog preparation"
-      title={query ? 'Pencarian belum dapat menampilkan hasil' : 'Katalog sedang disiapkan'}
-      description={query ? 'Data program belum terhubung ke katalog. Silakan kembali setelah data pelatihan terintegrasi.' : 'Daftar program akan ditampilkan setelah materi dan identitas program selesai diaudit serta dimigrasikan.'}
-      actionLabel="Informasi lebih lanjut"
-      href="/kontak/"
-    />
+    <p class="catalog-count">Menampilkan <strong>{programs.length}</strong> dari 22 program resmi.</p>
+    {programs.length > 0 ? (
+      <div class="program-grid">
+        {programs.map((program, index) => (
+          <article class:list={['program-card', { 'is-pending': !program.available }]}>
+            <span class="program-number">{String(index + 1).padStart(2, '0')}</span>
+            <div class="program-body">
+              <span class="eyebrow">{program.available ? 'Materi tersedia' : 'Dalam persiapan'}</span>
+              <h2>{program.name}</h2>
+              <p>{program.description}</p>
+              {program.available ? (
+                <a class="card-link" href={'/pelatihan/' + program.entrySlug + '/'}>Lihat detail <b>↗</b></a>
+              ) : (
+                <span class="card-status">Detail program segera disiapkan</span>
+              )}
+            </div>
+          </article>
+        ))}
+      </div>
+    ) : (
+      <div class="no-results"><h2>Program tidak ditemukan</h2><p>Coba kata kunci atau nama program yang berbeda.</p><a href="/pelatihan/">Hapus pencarian</a></div>
+    )}
   </section>
 </SiteLayout>
 <style>
 .catalog-content { padding-block: 42px 100px; }
-.catalog-search { max-width: 620px; margin-bottom: 48px; }
+.catalog-search { max-width: 620px; margin-bottom: 20px; }
 .catalog-search label { display: block; margin-bottom: 8px; font-size: .8rem; font-weight: 800; }
 .catalog-search div { display: flex; background: white; border: 1px solid var(--color-line); }
 .catalog-search input { flex: 1; min-width: 0; padding: 14px 16px; border: 0; background: transparent; }
 .catalog-search button { padding: 0 22px; color: white; border: 0; background: var(--color-ink); font-weight: 750; cursor: pointer; }
+.catalog-count { margin: 0 0 24px; color: var(--color-muted); font-size: .88rem; }
+.program-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.program-card { display: grid; grid-template-columns: 42px minmax(0, 1fr); gap: 16px; min-height: 220px; padding: 24px; background: white; border: 1px solid var(--color-line); }
+.program-number { color: var(--color-orange); font-size: .82rem; font-weight: 850; }
+.program-body { display: flex; flex-direction: column; align-items: flex-start; }
+.program-body h2 { margin: 12px 0 8px; font-size: 1.2rem; line-height: 1.25; letter-spacing: -.03em; }
+.program-body p { margin: 0 0 18px; color: var(--color-muted); font-size: .9rem; }
+.eyebrow { font-size: .7rem; font-weight: 850; letter-spacing: .08em; text-transform: uppercase; }
+.card-link,.card-status { display: flex; justify-content: space-between; gap: 12px; margin-top: auto; padding-top: 12px; font-size: .82rem; font-weight: 800; }
+.card-link b { color: var(--color-orange); }
+.card-status { color: var(--color-muted); font-weight: 650; }
+.no-results { padding: 48px 24px; border: 1px solid var(--color-line); text-align: center; }
+.no-results p { color: var(--color-muted); }
+@media(max-width:650px) { .program-grid { grid-template-columns: 1fr; } .program-card { min-height: 190px; } }
 </style>
