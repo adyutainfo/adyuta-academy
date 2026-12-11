@@ -458,3 +458,62 @@ Kandidat sumber mencantumkan durasi empat hari serta metode blended, tetapi ini 
 - Jadwal, biaya, metode, lokasi, instruktur, dan persyaratan administrasi Adyuta tetap perlu konfirmasi internal.
 
 **Status:** kandidat sumber dan padanan regulasi telah diaudit; riset selesai untuk penyusunan master ringkas.
+
+
+## Audit regulasi dan kandidat kesembilan: Petugas Damkar Kelas A
+
+**Tanggal riset:** 11 Desember 2026  
+**Program whitelist Adyuta:** Petugas Damkar Kelas A  
+**Slug:** `petugas-damkar-kelas-a`  
+**Kandidat Pusattraining:** `betracom/pusattraining/src/content/trainings/damkar-kelas-a.md`  
+**Status padanan:** kandidat kuat untuk topik Paket A / Tingkat Ahli Madya; nomenklatur katalog Adyuta dipertahankan dengan penjelasan padanan formal.
+
+### Temuan nomenklatur — jangan samakan kelas dengan jenis bahaya kebakaran
+
+Kepmenaker KEP.186/MEN/1999 membedakan empat peran dalam unit penanggulangan kebakaran (Pasal 5): petugas peran kebakaran, regu penanggulangan kebakaran, koordinator unit, dan Ahli K3 Spesialis Penanggulangan Kebakaran. Lampiran III memetakan tingkat D sebagai pemimpin petugas peran kebakaran, C sebagai regu penanggulangan kebakaran, B sebagai koordinator unit, dan A sebagai Ahli K3 Spesialis Penanggulangan Kebakaran. Lampiran II menyebut Paket A sebagai kursus teknis Tingkat Ahli Madya. Karena itu, Kelas A bukan sekadar tingkat teknik pemadaman yang lebih tinggi.
+
+### Regulasi utama dan status
+
+JDIH Kemnaker mencatat Kepmenaker KEP.186/MEN/1999 tentang Unit Penanggulangan Kebakaran di Tempat Kerja berstatus **berlaku**. Keputusan ini ditetapkan 29 September 1999. Rujukan:
+- JDIH Kemnaker — metadata dan status: https://jdih.kemnaker.go.id/peraturan/detail/3122/keputusan-menteri-tenaga-kerja-nomor-186-tahun-1999
+- Naskah resmi PDF: https://jdih.kemnaker.go.id/asset/data_puu/1999kmnaker186.pdf
+- SE Menaker Nomor 13/MEN/XI/2015 — peningkatan pembinaan dan pengawasan K3 penanggulangan kebakaran: https://jdih.kemnaker.go.id/peraturan/detail/1184/surat-edaran-menteri-nomor-13-tahun-2015
+- UU Nomor 1 Tahun 1970 tentang Keselamatan Kerja: https://peraturan.bpk.go.id/Details/47618/uu-no-1-tahun-1970
+
+### Peran, kewenangan, dan syarat formal
+
+Pasal 10 Kepmenaker 186/1999 menetapkan tugas Ahli K3 Spesialis Penanggulangan Kebakaran, antara lain membantu mengawasi pelaksanaan peraturan, memberikan laporan kepada Menteri/pejabat yang ditunjuk, memimpin penanggulangan sebelum bantuan instansi berwenang tiba, menyusun program kerja, mengusulkan anggaran/sarana/fasilitas, dan berkoordinasi dengan instansi terkait. Wewenangnya mencakup memerintahkan penghentian atau menolak pekerjaan yang dapat menimbulkan kebakaran/peledakan serta meminta informasi penerapan syarat K3 kebakaran.
+
+Syarat Pasal 10 ayat (2):
+- sehat jasmani dan rohani;
+- pendidikan minimal D3 teknik;
+- bekerja pada perusahaan yang bersangkutan dengan masa kerja minimal lima tahun;
+- telah mengikuti kursus teknis tingkat Dasar I, Dasar II, Ahli K3 Pratama, dan Ahli Madya; dan
+- memiliki surat penunjukan dari Menteri atau pejabat yang ditunjuk.
+
+Jangan menyederhanakan syarat menjadi “D3 + sertifikat D/C/B”. Ketentuan formal menyebut D3 **teknik**, pengalaman kerja lima tahun pada perusahaan yang bersangkutan, urutan pembinaan hingga Ahli Madya, dan surat penunjukan. Sertifikat kursus tidak sama dengan surat penunjukan.
+
+### Kurikulum Paket A dan durasi
+
+Lampiran II menetapkan Paket A (Tingkat Ahli Madya) sebanyak **60 jam pelajaran @45 menit**. Topik resmi meliputi pengembangan program K3, pola komunikasi industri, fire risk assessment, analisis biaya-manfaat keselamatan, perlindungan ledakan, sistem pengendalian asap, konstruksi bangunan, dampak lingkungan kebakaran, desain keselamatan kebakaran berbasis kinerja, pemodelan/simulasi kebakaran, audit internal, desain dan evaluasi keselamatan kebakaran, praktik kunjungan laboratorium uji api, kertas kerja, diskusi/ekspose, dan evaluasi.
+
+Angka 60 JP adalah durasi kursus dalam kurikulum Lampiran II, bukan jadwal atau janji durasi kelas Adyuta. Pelaksanaan dan pembagian kegiatan angkatan Adyuta tetap harus dikonfirmasi.
+
+### Audit kandidat Pusattraining
+
+Berkas `damkar-kelas-a.md` diperiksa penuh. Kandidat menyebut Kelas A sebagai jenjang Ahli K3 Pemadam Kebakaran dan mencantumkan D3 serta sertifikat D/C/B. Topik yang dicantumkan banyak yang selaras dengan Lampiran II Paket A, termasuk fire risk assessment, performance-based design, pemodelan/simulasi, smoke control, dampak lingkungan, audit, praktik desain, dan uji api.
+
+Tidak diadopsi: biaya Rp9.500.000, metode offline, tanggal/batch, lokasi, kontak Tiara, klaim fasilitas, dan fakta operasional penyelenggara. Persyaratan sumber diselaraskan kembali dengan rumusan Pasal 10; jangan mewarisi syarat pendidikan D3 tanpa penjelasan bahwa regulasi menyebut D3 teknik dan masa kerja lima tahun.
+
+### Keputusan konten master Adyuta
+
+- Pertahankan nama katalog whitelist “Petugas Damkar Kelas A”; jelaskan padanan formalnya sebagai Ahli K3 Spesialis Penanggulangan Kebakaran dan Paket A/Tingkat Ahli Madya.
+- Buat 12 section dengan ID eksplisit dan component visual eksplisit pada setiap block.
+- Pisahkan Tujuan Program dan Tujuan Pembelajaran.
+- Ringkas kurikulum menjadi tujuh kelompok materi tanpa menghilangkan cakupan Lampiran II.
+- Jelaskan kualifikasi formal Pasal 10 secara lengkap; bedakan dari administrasi kelas.
+- Cantumkan 60 JP sebagai acuan kurikulum resmi, bukan durasi angkatan Adyuta.
+- Jangan menjanjikan sertifikat atau surat penunjukan otomatis.
+- Jadwal, metode, lokasi, biaya, dan administrasi Adyuta tetap perlu konfirmasi internal.
+
+**Status:** riset regulasi dan audit kandidat selesai untuk penyusunan master ringkas.
