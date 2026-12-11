@@ -113,3 +113,32 @@ Satu halaman pelatihan belum dianggap selesai hanya karena berhasil dirender. Ha
 - CTA mengarah ke email/WhatsApp Adyuta;
 - jadwal hanya berasal dari data Adyuta yang valid;
 - layout responsif, aksesibel, dan konsisten dengan design system Adyuta.
+
+
+## 7. Identitas section setiap block — ketentuan wajib
+
+Adyuta menambahkan properti `id` bertipe **string** pada frontmatter setiap block yang dirender menjadi elemen `<section>`. Field ini belum tersedia pada frontmatter Pusattraining, sehingga wajib ditambahkan saat menyusun atau memigrasikan master ke skema Adyuta.
+
+Nilai `id` dipetakan langsung ke atribut HTML section, misalnya:
+
+```yaml
+- type: training-content-section
+  id: tujuan-pelatihan
+  title: Tujuan Pelatihan
+``
+
+menjadi:
+
+```html
+<section id="tujuan-pelatihan" class="content-section">
+```
+
+Aturan yang harus diterapkan:
+- Semua block section-generating (intro, summary, content section, FAQ, schedule list, CTA, dan jenis sejenis yang ditambahkan kelak) wajib memiliki `id` string non-kosong.
+- Gunakan ID unik per halaman dengan format stabil `kebab-case`; jangan membuat ID secara otomatis dari judul.
+- Renderer wajib meneruskan `block.id` ke atribut HTML `id`; class tetap mengikuti tipe block.
+- Validator harus memeriksa tipe, nilai kosong, dan duplikasi ID dalam satu master.
+- Jangan hard-code ID section di komponen renderer. Termasuk section jadwal, ID-nya harus datang dari frontmatter block.
+- ID dipertahankan ketika judul atau isi block berubah agar deep link dan navigasi anchor tetap stabil.
+
+Ketentuan ini merupakan ekstensi skema Adyuta, bukan perubahan yang harus dilakukan pada repository sumber Pusattraining.
