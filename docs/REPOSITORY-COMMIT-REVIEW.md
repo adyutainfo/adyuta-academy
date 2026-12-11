@@ -528,3 +528,14 @@ PER.01/MEN/1980 (JDIH: berlaku) digunakan sebagai acuan K3 konstruksi dan persya
 Master memiliki 12 block, 12 component eksplisit, dan 12 ID section unik. Tujuan Program dan Tujuan Pembelajaran dipisah. Materi meliputi dasar K3 konstruksi, jenis/komponen, gambar kerja, persiapan lokasi, material, K3 ketinggian, pemasangan simple/complex scaffold sesuai tingkat kompetensi, pemeliharaan dasar, pembongkaran, komunikasi, dan pelaporan. Tidak ada klaim sertifikat atau Lisensi K3 otomatis. Jadwal, biaya, durasi, metode, lokasi, instruktur, dan administrasi Adyuta tidak dikarang.
 
 **Status review:** selesai. Fixture rendered HTML ditambahkan pada commit `9d8c0ed`. Workflow run `48767588141` (run #303) selesai dengan conclusion `success`: unit tests, Astro/TypeScript check + production build, rendered HTML tests, dan smoke test development server seluruhnya sukses. Cakupan fixture menjadi 18 master dengan **215 ID section**; setiap ID diuji muncul tepat sekali, memiliki satu H2 non-kosong, tanpa nested section, dan class sesuai fixture. Tidak ada temuan penghambat pada master ini.
+
+
+---
+
+## Review konten: TKBT I (2026-12-11)
+
+Sumber utama: Permenaker 9/2016 (JDIH Kemnaker, status berlaku), khususnya Pasal 35–37 dan Lampiran bagian B serta E. Kepmenaker 393/2020 (JDIH Kemnaker, status berlaku) dipakai sebagai acuan SKKNI pendukung dan menggantikan Kepmenakertrans 325/2011.
+
+Master src/content/trainings/tkbt-i.md memiliki 12 block dengan 12 component eksplisit dan 12 ID section unik. Tujuan program dan tujuan pembelajaran dipisahkan. Kurikulum mengikuti tujuh baris materi resmi berjumlah 10 JP; persyaratan kualifikasi mengikuti Lampiran. Materi menegaskan bahwa TKBT I terbatas pada pekerjaan di lantai kerja tetap/sementara dengan perlindungan yang ditentukan dan akses tangga. Tidak ada penyamaan dengan TKBT II atau TKPK/rope access, serta tidak ada klaim kewenangan penyelamatan teknis atau perancangan angkur.
+
+Tidak ditemukan klaim durasi kalender, metode, biaya, lokasi, instruktur, jadwal, administrasi kelas, atau penerbitan Lisensi K3 otomatis. Featured image masih menggunakan fallback generik. Fixture rendered HTML ditambahkan pada commit tersendiri dan perlu lulus CI sebelum review dapat ditutup.
