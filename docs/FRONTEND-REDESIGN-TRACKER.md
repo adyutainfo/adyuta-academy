@@ -729,4 +729,4 @@ Catatan progres: keputusan ini telah dimasukkan ke model konten dan dokumen arah
 - Rendered HTML fixture ditambahkan untuk route program ini. Cakupan fixture yang diharapkan menjadi 17 master dengan **203 ID section** (11 + 16 × 12); angka ini menunggu verifikasi workflow.
 - Featured image masih menggunakan fallback generik dan memerlukan aset visual CSE yang kontekstual serta visual QA.
 
-**Status:** master, audit sumber, dan fixture test telah dibuat. Menunggu hasil CI untuk unit tests, Astro/TypeScript check + production build, rendered HTML tests, dan smoke test development server.
+**Status:** selesai. CI awal run #289 gagal pada kontrak description karena nama program belum diikuti frasa tepat “adalah”; diperbaiki pada commit `048d162`. Workflow run `48766659494` (run #294) pada commit fixture `5eccb26` selesai dengan conclusion `success`. Unit tests, Astro/TypeScript check + production build, rendered HTML tests, dan smoke test development server seluruhnya sukses. Cakupan fixture menjadi 17 master dengan **203 ID section** (11 + 16 × 12). Setiap ID diuji muncul tepat sekali, memiliki satu H2 non-kosong, tanpa nested section, dan class sesuai fixture.
