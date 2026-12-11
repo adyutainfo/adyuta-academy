@@ -504,3 +504,12 @@ Penegasan arah produk: **Adyuta Academy mengutamakan visualisasi informasi moder
 - Visual QA nyata pada mobile, tablet, dan desktop, termasuk aksesibilitas, reduced-motion, dan performa, menjadi bagian wajib Prioritas C dan QA rilis.
 
 Catatan progres: keputusan ini telah dimasukkan ke model konten dan dokumen arah desain. Master Calon Ahli K3 Umum telah disunting agar mengikuti sample ringkas, termasuk pemisahan Tujuan Program dan Tujuan Pembelajaran. Status final tetap menunggu pemeriksaan CI dan rendered HTML. Master berikutnya mengikuti standar yang sama sejak awal.
+
+
+### QA rendered HTML master kedua — cakupan test diperluas (2026-12-11)
+
+- [x] Perluas `tests/training-rendered-html.test.mjs` agar memeriksa halaman Calon Ahli K3 Listrik (11 section) dan Calon Ahli K3 Umum (12 section).
+- [x] Untuk setiap ID yang ditentukan, periksa kemunculan tepat satu kali, tepat satu H2 tidak kosong, tidak ada section bersarang, serta class variant sesuai frontmatter.
+- [ ] Tunggu dan verifikasi workflow CI pada commit test `4a9213f`; jangan menutup QA sampai test benar-benar dijalankan pada hasil production build.
+
+**Catatan:** R-04 telah ditangani pada source test, tetapi status validasi CI masih terbuka. Master Calon Ahli K3 Umum belum ditandai final sampai workflow terkait sukses.
