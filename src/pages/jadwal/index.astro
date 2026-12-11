@@ -1,0 +1,16 @@
+---
+import SiteLayout from '@/layouts/SiteLayout.astro';
+---
+<SiteLayout title="Jadwal Pelatihan | Adyuta Academy" description="Informasi jadwal pelaksanaan program pelatihan Adyuta Academy.">
+  <section class="page-hero"><div class="container"><span class="eyebrow">Training schedule</span><h1 class="section-title">Jadwal pelatihan</h1><p class="lead">Periksa informasi batch pelaksanaan yang tersedia. Setiap jadwal terhubung dengan program pelatihan induknya.</p></div></section>
+  <section class="container page-content"><div class="empty-state"><span class="eyebrow">Schedule directory</span><h2>Informasi jadwal sedang disiapkan</h2><p>Jadwal akan ditampilkan setelah data batch, tanggal, status, dan relasi program selesai diverifikasi.</p><a class="button button-outline" href="/pelatihan/">Lihat katalog pelatihan ↗</a></div></section>
+</SiteLayout>
+<style>
+.page-hero { padding: 76px 0 60px; background: #eeece5; }
+.page-hero .section-title { margin-bottom: 12px; }
+.page-content { padding-block: 60px 110px; }
+.empty-state { max-width: 680px; margin: auto; padding: 52px 30px; text-align: center; background: white; border: 1px dashed #c7d0cc; }
+.empty-state .eyebrow { justify-content: center; }
+.empty-state h2 { margin: 14px 0 8px; font-size: 1.7rem; letter-spacing: -.04em; }
+.empty-state p { max-width: 470px; margin: 0 auto 22px; color: var(--color-muted); }
+</style>
