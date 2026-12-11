@@ -489,7 +489,7 @@ Audit implementasi awal dilakukan pada `global.css`, `SiteLayout.astro`, `SiteHe
 - Acuan 120 JP dari KEP.239/MEN/2003 hanya disebut sebagai acuan regulasi, bukan durasi angkatan Adyuta. Status penunjukan Ahli K3 dibedakan dari keikutsertaan pelatihan.
 - Rujukan P2K3 diperbarui ke Permenaker 13 Tahun 2025, yang mencabut PER.04/MEN/1987.
 
-**Status:** revisi konten ringkas selesai pada commit `902a5c2`; masih menunggu CI/schema/build dan pemeriksaan HTML khusus master ini. Informasi operasional Adyuta yang belum terkonfirmasi tetap dinyatakan perlu dikonfirmasi. Jumlah master tersedia 2 dari 22; 20 tersisa.
+**Status:** revisi konten ringkas selesai pada commit `902a5c2`; CI run `48731594776` lulus untuk unit tests, Astro/TypeScript check, build, rendered HTML test, dan smoke test. Namun rendered HTML test yang ada masih hanya memeriksa halaman Calon Ahli K3 Listrik, sehingga verifikasi struktur HTML master ini tetap terbuka (R-04). Informasi operasional Adyuta yang belum terkonfirmasi tetap dinyatakan perlu dikonfirmasi. Jumlah master tersedia 2 dari 22; 20 tersisa.
 
 
 ### Keputusan tambahan — konten ringkas, visualisasi modern (2026-12-11)
