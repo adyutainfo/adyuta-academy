@@ -64,6 +64,24 @@ const scheduleDate = z.string().refine(
 const contentBlocks = z.array(z.record(z.string(), z.unknown())).default([]);
 const openRecord = z.record(z.string(), z.unknown());
 
+const trainingBlock = (
+  type: string,
+  variants: [string, ...string[]],
+) => z.object({
+  type: z.literal(type),
+  id: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/),
+  variant: z.enum(variants),
+}).passthrough();
+
+const trainingBlocks = z.array(z.discriminatedUnion('type', [
+  trainingBlock('training-detail-intro', ['notice']),
+  trainingBlock('training-summary', ['cards']),
+  trainingBlock('training-content-section', ['default', 'cards', 'numbered', 'two-column']),
+  trainingBlock('training-faq', ['accordion']),
+  trainingBlock('training-schedule-list', ['cards']),
+  trainingBlock('training-cta', ['banner']),
+])).default([]);
+
 const pages = defineCollection({
   loader: glob({ base: './src/content/pages', pattern: '**/*.md' }),
   schema: z.object({
@@ -94,7 +112,7 @@ const trainings = defineCollection({
     image: z.string().optional(),
     hero: openRecord.optional(),
     trainingId: z.number().int().positive().optional(),
-    blocks: contentBlocks,
+    blocks: trainingBlocks,
     related: z.array(z.string()).optional(),
   }).passthrough(),
 });
