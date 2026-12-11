@@ -98,8 +98,8 @@ Berkas contoh `docs/SAMPLE-CONTENT-TRAINING-AHLI-K3-UMUM.md` telah tersedia pada
 - Durasi 120 jam pelajaran tidak ditulis sebagai durasi penawaran angkatan Adyuta. JDIH Kemnaker mencatat KEP.239/MEN/2003 berstatus berlaku dan merangkum acuan materi dasar minimal 120 jam pelajaran; hal ini dijelaskan sebagai acuan regulasi, bukan konfirmasi jadwal atau durasi kelas Adyuta.
 - Contoh sumber menyebut PER.02/MEN/1992 sebagai acuan penunjukan; rujukan ini dipertahankan dengan penjelasan bahwa persyaratan penunjukan tidak boleh otomatis dianggap sebagai persyaratan pendaftaran kelas.
 - Contoh menyebut Permenaker 5 Tahun 2023; klaim tersebut tidak diadopsi. Rujukan P2K3 diperbarui ke Permenaker 13 Tahun 2025 yang berstatus berlaku dan mencabut PER.04/MEN/1987.
-- Deskripsi, tujuan, sasaran, ruang lingkup materi, persyaratan, dasar hukum, FAQ, jadwal kosong, dan CTA disusun ulang untuk konteks Adyuta.
-- Seluruh 12 block yang dirender menjadi section memiliki ID eksplisit kebab-case, variant sesuai schema, dan satu heading H2 per section.
+- Deskripsi, tujuan program, tujuan pembelajaran, sasaran, ruang lingkup materi, persyaratan, dasar hukum, FAQ, jadwal kosong, dan CTA disusun ulang untuk konteks Adyuta.
+- Revisi 11 Desember 2026 merampingkan copy dan memisahkan tujuan program dari tujuan pembelajaran. Master kini memiliki 12 block section, masing-masing dengan ID eksplisit kebab-case, variant sesuai schema, dan satu heading H2 sesuai kontrak renderer.
 
 ### Sumber resmi yang diperiksa
 
