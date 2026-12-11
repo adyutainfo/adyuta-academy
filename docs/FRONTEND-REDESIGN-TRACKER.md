@@ -565,3 +565,16 @@ Catatan progres: keputusan ini telah dimasukkan ke model konten dan dokumen arah
 - Rendered HTML test diperluas untuk memeriksa 12 section master kelas II.
 
 **Status:** master dibuat pada commit `a654489`; CI run `48732960965` sukses untuk unit tests, check/build, rendered HTML test, dan smoke test. Rendered HTML test diperluas pada commit `137ecad`; run `48732975916` juga sukses. Halaman Operator Penggerak Mula II lolos pemeriksaan HTML 12 ID, satu H2 per section, tanpa nested section, dan variant sesuai frontmatter.
+
+
+### Prioritas B — master ketujuh: Operator PTP I (2026-12-11)
+
+- Kandidat sumber Pusattraining `operator-mesin-produksi-perkakas-kelas-1.md` telah diperiksa. Kandidat menggunakan istilah “Kelas 1 (Otomatis)”; istilah itu nomenklatur penyelenggara, bukan kategori hukum tersendiri.
+- Pemetaan regulasi paling kuat adalah Operator Mesin Perkakas dan Produksi Kelas I dalam Permenaker 38/2016. Pasal 125 menetapkan kewenangan kelas I pada mesin berbasis CNC; jangan menganggap semua mesin otomatis otomatis memenuhi definisi CNC.
+- Materi diringkas menjadi enam kelompok berdasarkan K3 mesin, sistem kendali, perlengkapan pengaman, pemeriksaan, troubleshooting, dan pengamanan pemeliharaan.
+- Persyaratan formal kelas I: SLTA/sederajat dan/atau pengalaman minimal lima tahun membantu pengoperasian, sehat, usia minimal 23 tahun, dan Lisensi K3.
+- Master dibuat di `src/content/trainings/operator-ptp-i.md` dengan ID internal 7, slug whitelist, 12 block ber-ID eksplisit, tujuan program/pembelajaran terpisah, serta lima FAQ ringkas.
+- Tidak dicantumkan durasi resmi karena Permenaker 38/2016 tidak menetapkan JP pembinaan program ini. Jadwal, metode, lokasi, biaya, instruktur, dan administrasi Adyuta perlu konfirmasi.
+- Rendered HTML test diperluas untuk memeriksa 12 section halaman ini.
+
+**Status:** master dibuat pada commit `829485a`, copy FAQ diperjelas pada `c70557c`, dan rendered HTML test diperluas pada `89f8009`. CI masih menunggu hasil akhir.
