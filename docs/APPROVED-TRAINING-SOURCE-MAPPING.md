@@ -14,7 +14,7 @@ Dokumen ini memisahkan tiga hal: program yang disetujui Adyuta, berkas yang tamp
 | Operator Penggerak Mula I | Tidak ada kandidat Pusattraining langsung; regulasi + outline eksternal | Audit regulasi selesai; cakupan mencakup motor bakar dan turbin, bukan hanya genset |
 | Operator Penggerak Mula II | Tidak ada kandidat Pusattraining langsung; regulasi + outline eksternal | Audit regulasi selesai; cakupan mencakup motor bakar dan turbin, bukan hanya genset |
 | Operator PTP I | `operator-mesin-produksi-perkakas-kelas-1.md` | Kandidat diaudit; nomenklatur sumber “Kelas 1 (Otomatis)” dipadankan secara hati-hati dengan kelas I CNC pada Pasal 125 |
-| Operator PTP II | `operator-mesin-produksi-perkakas-kelas-2.md` | Kandidat belum terverifikasi; pastikan PTP dan ruang lingkup program identik |
+| Operator PTP II | `operator-mesin-produksi-perkakas-kelas-2.md` | Audit selesai; istilah “Kelas 2 (Manual)” dipadankan hati-hati dengan kelas II konvensional pada Pasal 125 |
 | Petugas Damkar Kelas A | `damkar-kelas-a.md` | Kandidat kuat; audit isi |
 | Petugas Damkar Kelas B | `damkar-kelas-b.md` | Kandidat kuat; audit isi |
 | Petugas Damkar Kelas C | `damkar-kelas-c.md` | Kandidat kuat; audit isi |
@@ -34,7 +34,7 @@ Dokumen ini memisahkan tiga hal: program yang disetujui Adyuta, berkas yang tamp
 
 - 22 program resmi telah memiliki satu identitas katalog Adyuta masing-masing.
 - 18 program memiliki kandidat berkas sumber untuk diperiksa lebih lanjut; sebagian masih memerlukan verifikasi kesetaraan nama/ruang lingkup.
-- 4 program belum memiliki kandidat berkas sumber langsung pada audit awal: Operator Penggerak Mula I/II, Teknisi K3 Deteksi Gas Ruang Terbatas, dan TKBT I. Kandidat Operator PTP II serta Teknisi K3 Ruang Terbatas (CSE) masih perlu verifikasi kesetaraan; kandidat PTP I sudah diaudit dengan catatan nomenklatur otomatis bukan istilah kelas formal. Catatan ini sengaja konservatif; bukan pernyataan bahwa materi tersebut tidak ada di luar berkas yang diperiksa.
+- 4 program belum memiliki kandidat berkas sumber langsung pada audit awal: Operator Penggerak Mula I/II, Teknisi K3 Deteksi Gas Ruang Terbatas, dan TKBT I. Teknisi K3 Ruang Terbatas (CSE) masih perlu verifikasi kesetaraan; kandidat PTP I dan II sudah diaudit dengan catatan istilah “otomatis”/“manual” pada sumber bukan nomenklatur kelas formal. Catatan ini sengaja konservatif; bukan pernyataan bahwa materi tersebut tidak ada di luar berkas yang diperiksa.
 - Berkas sumber memuat blok `training-detail-intro`, `training-summary`, `training-cta`, `training-schedule-list`, `training-content-section`, dan `training-faq`. Renderer Adyuta harus diuji terhadap seluruh struktur tersebut.
 - Schedule/batch sumber tidak menjadi data jadwal Adyuta. Blok jadwal dalam master sumber harus ditinjau dan ditulis ulang agar tidak menampilkan batch atau CTA penyelenggara lama.
 
