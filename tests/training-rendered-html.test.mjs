@@ -220,6 +220,24 @@ const pages = [
       ['konsultasi-program', 'cta-section--banner'],
     ],
   },
+  {
+    name: 'Petugas K3 Penyelamat Ruang Terbatas (Rescuer)',
+    path: '../dist/pelatihan/petugas-k3-penyelamat-ruang-terbatas-rescuer/index.html',
+    sections: [
+      ['pengantar-program', 'notice-section--notice'],
+      ['ringkasan-program', 'summary-section--cards'],
+      ['deskripsi-program', 'program-brief-section'],
+      ['tujuan-program', 'program-outcomes-section'],
+      ['tujuan-pembelajaran', 'objective-path-section'],
+      ['sasaran-peserta', 'audience-grid-section'],
+      ['materi-pelatihan', 'content-section--numbered'],
+      ['persyaratan-peserta', 'requirements-section'],
+      ['dasar-hukum', 'legal-references-section'],
+      ['faq-pelatihan', 'faq-section--accordion'],
+      ['jadwal-pelatihan', 'schedule-section--cards'],
+      ['konsultasi-program', 'cta-section--banner'],
+    ],
+  },
 ];
 
 function sectionMatches(html, id) {
