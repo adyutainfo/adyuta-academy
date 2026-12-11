@@ -21,6 +21,8 @@ jobs:
           node-version: 22.22.0
       - name: Install dependencies
         run: npm install
+      - name: Unit tests
+        run: npm test
       - name: Check and build
         run: npm run build
       - name: Smoke test development server
