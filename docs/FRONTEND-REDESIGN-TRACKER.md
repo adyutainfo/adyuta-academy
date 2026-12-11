@@ -681,3 +681,18 @@ Catatan progres: keputusan ini telah dimasukkan ke model konten dan dokumen arah
 - Featured image masih menggunakan fallback generik; penggantian aset kontekstual dan visual QA tetap menjadi pekerjaan terpisah.
 
 **Status:** selesai. Workflow run `48761991893` (run #265) pada commit fixture `9546d6f` selesai dengan conclusion `success`; unit tests, Astro/TypeScript check + production build, rendered HTML tests, dan smoke test development server seluruhnya sukses. Cakupan rendered HTML kini empat belas master dengan **167 ID section** (11 + 13 × 12). Setiap ID diuji muncul tepat sekali, memiliki satu H2 non-kosong, tanpa nested section, dan class sesuai fixture.
+
+
+---
+
+### Prioritas C — master kelima belas: Teknisi K3 Deteksi Gas Ruang Terbatas (2026-12-11)
+
+- Audit source mapping tidak menemukan kandidat Pusattraining langsung. Materi CSE umum tidak dianggap setara dengan kompetensi deteksi gas; materi disusun dari regulasi dan standar resmi.
+- Acuan utama: Permenaker 11/2023. Pasal 1 angka 6 mendefinisikan penugasan Teknisi Deteksi Gas; Pasal 12 mewajibkan pengujian sebelum dan selama pekerjaan dengan alat terkalibrasi serta metode sesuai standar teknis; Pasal 19–21 mengatur personel dan pembuktian kompetensi; Pasal 27 mengatur tugas dan kewenangan pengukuran serta rekomendasi.
+- Lampiran Permenaker 11/2023 memuat Formulir Bebas Gas Berbahaya yang diterbitkan berdasarkan pengujian oleh Teknisi Deteksi Gas yang memiliki Lisensi K3. Masa berlaku formulir tidak lebih dari delapan jam sejak penerbitan.
+- Acuan kompetensi pendukung: Kepmenaker 130/2018 (SKKNI Authorized Gas Tester sektor jasa penunjang migas), Kepmenaker 118/2024 unit B.06KKK00.009.3 Mengoperasikan Alat Uji Gas di Industri Migas, serta KEP.326/MEN/XII/2011 (SKKNI Bekerja di Ruang Terbatas). Konteks sektoral masing-masing harus dijelaskan, bukan digeneralisasi ke semua industri.
+- OSHA 1910.146 digunakan hanya sebagai referensi praktik teknis urutan pengujian atmosfer; bukan pengganti ketentuan Indonesia. Jangan menampilkan angka batas aman universal untuk semua gas.
+- Master `src/content/trainings/teknisi-k3-deteksi-gas-ruang-terbatas.md` dibuat dengan 12 block, 12 component eksplisit, 12 ID unik, tujuan program dan pembelajaran terpisah, sembilan kelompok materi, serta enam FAQ.
+- Jadwal, biaya, durasi, metode, lokasi, instruktur, dokumen administrasi, dan batch Adyuta tidak diisi tanpa konfirmasi. Featured image masih fallback generik dan memerlukan aset kontekstual serta visual QA.
+
+**Status:** konten dan fixture rendered HTML disiapkan. Menunggu CI, Astro/TypeScript check + production build, rendered HTML tests, dan smoke test development server.
