@@ -314,3 +314,50 @@ Harga, jadwal, durasi komersial, fasilitas, lokasi, instruktur, persyaratan admi
 - Jadwal, biaya, metode, lokasi, instruktur, dan dokumen pendaftaran Adyuta tetap perlu konfirmasi internal.
 
 **Status:** riset regulasi dan audit sumber topik selesai untuk penyusunan master ringkas. Tidak ada kandidat Pusattraining langsung; materi harus dibangun dari sumber hukum utama dan diverifikasi agar tidak mengasumsikan seluruh penggerak mula hanya genset.
+
+
+## Audit regulasi dan sumber topik keenam: Operator Penggerak Mula II
+
+**Tanggal riset:** 11 Desember 2026  
+**Program whitelist Adyuta:** Operator Penggerak Mula II  
+**Slug Adyuta:** `operator-penggerak-mula-ii`  
+**Padanan Pusattraining:** belum ditemukan kandidat berkas langsung pada audit awal.  
+**Sumber pengayaan topik:** Permenaker 38/2016 dan outline eksternal yang sama-sama membahas penggerak mula. Outline eksternal hanya pembanding topik, bukan bukti kurikulum resmi atau informasi operasional Adyuta.
+
+### Ketentuan formal kelas II
+
+Permenaker Nomor 38 Tahun 2016 tentang K3 Pesawat Tenaga dan Produksi tetap tercatat berlaku dengan pencabutan sebagian oleh Permenaker 11/2026 pada Pasal 1 angka 2, 137, 138, dan 143. Ketentuan operator penggerak mula pada Pasal 113–127 tidak termasuk daftar pasal yang dicabut sebagian pada status JDIH BPK yang ditinjau.
+
+- **Pasal 114 ayat (1):** pendidikan minimal SLTP/sederajat dan/atau pengalaman paling sedikit tiga tahun membantu pengoperasian di bidangnya; sehat menurut keterangan dokter; usia minimal 21 tahun; dan memiliki Lisensi K3.
+- **Pasal 124 ayat (2):** operator kelas II berwenang mengoperasikan penggerak mula sesuai jenisnya dengan kapasitas sama dengan atau lebih kecil dari 214,47 HP.
+- **Pasal 114 ayat (3):** operator kelas II dapat ditunjuk menjadi operator kelas I setelah memiliki pengalaman sebagai operator sesuai kelasnya minimal dua tahun terus-menerus dan lulus uji operator sesuai kualifikasinya. Ini bukan kenaikan otomatis hanya karena masa kerja.
+- **Pasal 120–123:** mengatur dokumen permohonan lisensi, masa berlaku lima tahun, keterkaitan lisensi dengan perusahaan pemohon, dan penggunaan surat keterangan pembinaan K3 dari Direktur Jenderal apabila sertifikat kompetensi belum dapat dilaksanakan.
+- **Pasal 127:** operator wajib memeriksa kondisi dan alat pengaman sebelum operasi, bertanggung jawab atas operasi aman, tidak meninggalkan tempat pengoperasian selama mesin hidup, menghentikan dan melapor jika alat pengaman/perlengkapan rusak, serta mengikuti tindakan pengamanan yang ditetapkan.
+
+### Kewenangan dan kebutuhan jumlah operator
+
+- Penggerak mula mencakup motor bakar dan turbin (uap, air, gas); kincir angin memiliki ketentuan operator tersendiri dan tidak termasuk klasifikasi kelas I/II.
+- Operator kelas II menangani kapasitas sampai dengan 214,47 HP.
+- Lampiran Tabel E menetapkan satu operator kelas II untuk kapasitas sampai dengan 214,47 HP.
+- Untuk kapasitas di atas 214,47 HP, Tabel E mencantumkan satu operator kelas II dan satu operator kelas I; operator kelas I mengawasi/membimbing operator kelas II.
+
+### Ruang lingkup pembelajaran
+
+Permenaker 38/2016 tidak menetapkan durasi pembinaan Operator Penggerak Mula Kelas II. Karena itu, tidak boleh menyebut jumlah JP atau hari pelatihan sebagai ketentuan resmi. Area pembelajaran ringkas:
+- dasar K3 dan ketentuan pesawat tenaga dan produksi;
+- pengenalan jenis penggerak mula dan prinsip konversi energi;
+- alat pengaman, pelindung bagian bergerak, regulator, dan penghenti darurat;
+- pemeriksaan pra-operasi, pengoperasian, pemantauan, dan penghentian aman;
+- identifikasi bahaya, penanganan gangguan, dan pelaporan;
+- prinsip pemeliharaan, pengamanan sebelum perbaikan, dan koordinasi dengan pengawas/teknisi.
+
+### Keputusan konten master Adyuta
+
+- Gunakan nama “Operator Penggerak Mula II” dan slug whitelist `operator-penggerak-mula-ii`.
+- Tegaskan kewenangan kelas II sampai dengan 214,47 HP; untuk kapasitas lebih besar, Tabel E mensyaratkan kombinasi operator kelas II dan kelas I.
+- Persyaratan formal kelas II (SLTP dan/atau pengalaman 3 tahun, sehat, usia minimal 21 tahun, Lisensi K3) harus dibedakan dari administrasi pendaftaran pelatihan.
+- Jelaskan bahwa perpindahan dari kelas II ke kelas I mensyaratkan pengalaman 2 tahun terus-menerus dan lulus uji; bukan otomatis.
+- Jangan mencantumkan durasi pembinaan resmi karena tidak ditetapkan pada Permenaker 38/2016.
+- Jadwal, biaya, metode, lokasi, instruktur, dan persyaratan administrasi Adyuta tetap perlu konfirmasi internal.
+
+**Status:** riset regulasi dan audit sumber topik selesai untuk penyusunan master ringkas.
