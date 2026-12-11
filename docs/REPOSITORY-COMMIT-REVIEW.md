@@ -555,4 +555,4 @@ Batas kualifikasi dinyatakan eksplisit: TKBT II adalah kelompok metode pencegaha
 
 Jadwal, durasi kalender, metode, biaya, lokasi, instruktur, administrasi kelas, dan jaminan penerbitan Lisensi K3 tidak diklaim. Featured image masih menggunakan fallback generik dan memerlukan aset visual TKBT II serta QA visual.
 
-**Status verifikasi:** master dan fixture telah dibuat; menunggu hasil CI untuk penutupan review.
+**Status verifikasi:** selesai. Workflow run `48769802085` (run #318) pada commit fixture `62d08ede` berakhir dengan conclusion `success`. Unit tests, Astro/TypeScript check + production build, rendered HTML tests, dan smoke test development server seluruhnya lulus. Cakupan fixture menjadi 20 master dengan **239 ID section**; setiap ID muncul tepat sekali, memiliki satu H2 non-kosong, tanpa nested section, dan class sesuai fixture. Tidak ditemukan blocker pada konten atau hasil render.
