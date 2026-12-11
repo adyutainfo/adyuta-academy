@@ -41,6 +41,9 @@ blocks:
     eyebrow: "TENTANG PROGRAM"
     title: "Apa itu Pelatihan Operator Boiler Kelas I?"
     description: "Program ini membahas pembinaan kompetensi untuk melayani dan mengoperasikan pesawat uap, terutama ketel uap. Peserta mempelajari prinsip kerja, perlengkapan keselamatan, air pengisi, prosedur pengoperasian, pemantauan parameter, dan identifikasi potensi bahaya. Kualifikasi kelas operator harus ditentukan berdasarkan jenis, kapasitas, serta konfigurasi instalasi sesuai ketentuan yang berlaku."
+    items:
+      - title: "Pengoperasian sesuai kualifikasi"
+        description: "Materi pembinaan tidak menggantikan verifikasi kompetensi dan kewenangan formal operator."
 
   - type: training-content-section
     id: tujuan-program
