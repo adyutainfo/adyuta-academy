@@ -338,3 +338,20 @@ Master memiliki 12 block dengan ID eksplisit, component visual eksplisit, tujuan
 Rendered HTML test kini memeriksa sembilan master dengan total **107 ID section**. Untuk halaman Damkar Kelas A, seluruh 12 ID diuji muncul tepat sekali, satu H2 non-kosong, tanpa nested section, dan class komponen sesuai fixture.
 
 **Batas verifikasi:** CI tidak mengonfirmasi kesiapan angkatan, biaya, metode, lokasi, instruktur, persyaratan administrasi kelas, ataupun status penunjukan peserta. Featured image masih menggunakan aset fallback generik dan perlu visual QA/penggantian aset relevan sebelum halaman dipublikasikan sebagai halaman visual final.
+
+
+## Pemeriksaan commit terbaru — validasi definisi training (2026-12-11)
+
+**Commit:** `33b081d3303c3938474064747e841c63be25f85e`  
+**Judul:** `fix: enforce training definition wording`  
+**CI:** run `48759082044`, conclusion `success`.
+
+### Perubahan
+- Menambahkan `isValidTrainingDefinition(title, description)` pada `src/lib/training-block-contract.ts`.
+- Deskripsi master kini harus berupa string nonkosong dan diawali tepat dengan `[title] adalah `.
+- Validator training mengeluarkan issue bila pola definisi tersebut tidak dipenuhi.
+- Menambahkan unit test untuk definisi valid, frasa pembuka yang tidak sesuai, dan pelaporan issue pada master invalid.
+- Mengubah pembuka deskripsi Petugas Damkar Kelas A dari “merupakan” menjadi “adalah”.
+
+### Hasil dan implikasi
+CI sukses. Validasi ini kini menjadi kontrak wajib untuk semua master training yang diproses validator. Master baru harus memulai deskripsi frontmatter dengan judul persis, diikuti kata “adalah”; periksa juga batas panjang definisi yang diberlakukan oleh skrip/check lain. Perubahan tidak mengubah kontrak section ID, H2, atau pemilihan komponen visual.
