@@ -10,7 +10,7 @@ Dokumen ini memisahkan tiga hal: program yang disetujui Adyuta, berkas yang tamp
 | Calon Ahli K3 Listrik | `ahli-k3-listrik.md` | Kandidat kuat; perlu audit isi dan penyesuaian nomenklatur |
 | Calon Ahli K3 Umum | `ahli-k3-umum.md` | Kandidat kuat; perlu audit isi dan penyesuaian nomenklatur |
 | Operator Boiler Kelas I | `operator-boiler-tingkat-1.md` | Audit isi selesai; istilah dinormalisasi ke “Kelas I” dan regulasi diperbarui ke Permenaker 4/2025 |
-| Operator Boiler Kelas II | `operator-boiler-tingkat-2.md` | Kandidat kuat; verifikasi istilah kelas/tingkat |
+| Operator Boiler Kelas II | `operator-boiler-tingkat-2.md` | Audit isi selesai; istilah dinormalisasi ke “Kelas II” dan regulasi diperbarui ke Permenaker 4/2025 |
 | Operator Penggerak Mula I | Belum ditemukan padanan yang dapat dipastikan | Jangan samakan otomatis dengan operator genset |
 | Operator Penggerak Mula II | Belum ditemukan padanan yang dapat dipastikan | Jangan samakan otomatis dengan operator genset |
 | Operator PTP I | `operator-mesin-produksi-perkakas-kelas-1.md` | Kandidat belum terverifikasi; pastikan PTP dan ruang lingkup program identik |
