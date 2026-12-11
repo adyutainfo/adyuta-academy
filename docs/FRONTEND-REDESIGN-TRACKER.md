@@ -9,6 +9,35 @@ Dokumen ini adalah catatan kendali tahapan pembangunan ulang frontend pada repos
 - **Tujuan:** membangun situs baru untuk PT. Adyuta Buana Mandiri dengan mengambil standar kelengkapan penyajian master pelatihan dari Pusattraining.
 - **Prinsip:** identitas dan operasional target harus milik Adyuta; jadwal/batch historis lintas tahun Pusattraining diabaikan; struktur penyajian master training wajib mengikuti benchmark Pusattraining; materi teknis tidak boleh dikarang.
 
+## Cakupan katalog resmi Adyuta Academy
+
+**Jumlah program: 22.** Daftar berikut adalah whitelist katalog target; program lain dari Pusattraining tidak boleh ikut dimigrasikan atau ditampilkan sebagai program Adyuta.
+
+1. Calon Ahli K3 Listrik
+2. Calon Ahli K3 Umum
+3. Operator Boiler Kelas I
+4. Operator Boiler Kelas II
+5. Operator Penggerak Mula I
+6. Operator Penggerak Mula II
+7. Operator PTP I
+8. Operator PTP II
+9. Petugas Damkar Kelas A
+10. Petugas Damkar Kelas B
+11. Petugas Damkar Kelas C
+12. Petugas Damkar Kelas D
+13. Petugas K3 Penyelamat Ruang Terbatas (Rescuer)
+14. Supervisi Perancah
+15. Teknisi K3 Deteksi Gas Ruang Terbatas
+16. Teknisi K3 Listrik
+17. Teknisi K3 Ruang Terbatas (CSE)
+18. Teknisi Perancah
+19. TKBT I
+20. TKBT II
+21. TKPK I
+22. TKPK II
+
+**Aturan penyajian:** setiap master pelatihan harus memiliki kelengkapan dan hierarki informasi setara halaman pelatihan Pusattraining. Acuan hanya untuk struktur, kedalaman, dan pola penyajian konten. Identitas visual, desain halaman, tipografi, warna, komposisi, serta komponen frontend dibangun berbeda dan khas Adyuta Academy. Jadwal/batch historis sumber tidak digunakan.
+
 ## Arti status
 
 - [x] Selesai dan sudah diverifikasi.
@@ -21,7 +50,7 @@ Dokumen ini adalah catatan kendali tahapan pembangunan ulang frontend pada repos
 |---|---|---|
 | 0. Pemeriksaan repository dan akses | [x] | Repository target ditemukan, branch utama dan akses diperiksa. |
 | 1. Audit sumber dan kontrak materi | [ ] | Audit struktur dan schema utama selesai; audit materi per file dan pemetaan dependensi masih berjalan. |
-| 2. Inventaris kebutuhan dan keputusan desain | [x] | Identitas PT. Adyuta Buana Mandiri dan aturan wajib penyajian training sesuai Pusattraining ditetapkan. |
+| 2. Inventaris kebutuhan dan keputusan desain | [x] | Identitas PT. Adyuta Buana Mandiri, whitelist 22 program, standar penyajian setara Pusattraining, dan visualisasi khas Adyuta ditetapkan. |
 | 3. Fondasi aplikasi Astro | [ ] | Install, check, build, dan smoke test dev sudah lulus di CI; lockfile masih perlu disimpan. |
 | 4. Migrasi model data dan materi | [ ] | Schema awal lima collection dibuat; validasi runtime, relasi, dan migrasi record belum selesai. |
 | 5. Design system dan komponen dasar | [ ] | Token awal, layout, navigasi, header/footer, PageHero, Breadcrumb, EmptyState, dan SectionHeading tersedia; QA masih berjalan. |
@@ -92,7 +121,7 @@ Dokumen ini adalah catatan kendali tahapan pembangunan ulang frontend pada repos
 
 **Dokumen keputusan:** [REQUIREMENTS-AND-DESIGN-DECISIONS.md](./REQUIREMENTS-AND-DESIGN-DECISIONS.md).
 
-**Aturan baru yang mengikat:** identitas perusahaan, kontak, dan jam operasional berasal dari PT. Adyuta Buana Mandiri. Jadwal/batch historis lintas tahun Pusattraining tidak digunakan. Master pelatihan harus mempertahankan kedalaman dan hierarki penyajian Pusattraining; detail penerimaan ada di [ORGANIZATION-AND-CONTENT-POLICY.md](./ORGANIZATION-AND-CONTENT-POLICY.md).
+**Aturan yang mengikat:** identitas perusahaan berasal dari PT. Adyuta Buana Mandiri; jadwal historis sumber tidak digunakan; hanya 22 program dalam whitelist di atas yang menjadi katalog Adyuta. Penyajian konten setara Pusattraining, tetapi visualisasi frontend harus berbeda dan khas Adyuta.
 
 **Aturan baru yang mengikat:** identitas perusahaan, kontak, dan jam operasional berasal dari PT. Adyuta Buana Mandiri. Jadwal/batch historis lintas tahun Pusattraining tidak digunakan. Master pelatihan harus mempertahankan kedalaman dan hierarki penyajian Pusattraining; detail penerimaan ada di [ORGANIZATION-AND-CONTENT-POLICY.md](./ORGANIZATION-AND-CONTENT-POLICY.md).
 
@@ -239,3 +268,5 @@ Dokumen ini adalah catatan kendali tahapan pembangunan ulang frontend pada repos
 4. Jika keputusan arsitektur atau lingkup berubah, dokumentasikan alasan dan dampaknya sebelum melanjutkan implementasi terkait.
 5. Jika pekerjaan harus diulang karena temuan review, buka kembali checklist terkait dan catat alasannya.
 6. Dokumen ini menjadi sumber status utama; ringkasan percakapan tidak menggantikan pembaruan tracker.
+
+| 2026-12-11 | Cakupan katalog & desain | Whitelist 22 master pelatihan Adyuta ditetapkan; standar penyajian mengikuti kelengkapan Pusattraining, sedangkan visualisasi frontend harus berbeda. | Menunggu commit |
