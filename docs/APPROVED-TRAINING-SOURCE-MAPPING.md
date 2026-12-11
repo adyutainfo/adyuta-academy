@@ -668,3 +668,68 @@ Tidak diadopsi: metode offline, batch 2–8 Desember 2026, Hotel Ibis Jakarta Ca
 - Jadwal, metode, lokasi, biaya, instruktur, dan batch Adyuta tetap tidak diisi tanpa konfirmasi internal.
 
 **Status:** riset regulasi dan audit kandidat selesai untuk penyusunan master ringkas.
+
+
+---
+
+## Petugas Damkar Kelas D — sumber dan pemetaan (2026-12-11)
+
+### Sumber utama
+
+- Kepmenaker KEP.186/MEN/1999 tentang Unit Penanggulangan Kebakaran di Tempat Kerja, JDIH Kemnaker: https://jdih.kemnaker.go.id/peraturan/detail/3122/keputusan-menteri-tenaga-kerja-nomor-186-tahun-1999
+- Naskah resmi: https://jdih.kemnaker.go.id/asset/data_puu/1999kmnaker186.pdf
+- Status pada halaman JDIH saat riset: **Berlaku**.
+
+### Pemetaan peran dan syarat formal
+
+Nama katalog Adyuta “Petugas Damkar Kelas D” dipetakan pada **Petugas Peran Kebakaran** menurut Pasal 5 huruf a dan Pasal 7. Lampiran III menyebut tingkat D sebagai Pemimpin Petugas Peran Kebakaran; istilah operasional tersebut tidak boleh menggantikan nomenklatur formal Pasal 7.
+
+Tugas Pasal 7 ayat (1):
+- mengidentifikasi dan melaporkan faktor yang dapat menimbulkan bahaya kebakaran;
+- memadamkan kebakaran pada tahap awal;
+- mengarahkan evakuasi orang dan barang;
+- berkoordinasi dengan instansi terkait; dan
+- mengamankan lokasi kebakaran.
+
+Syarat untuk dapat ditunjuk menurut Pasal 7 ayat (2):
+- sehat jasmani dan rohani;
+- pendidikan minimal SLTP; dan
+- telah mengikuti kursus teknis penanggulangan kebakaran tingkat Dasar I.
+
+Jangan menyalin syarat SLTA dari program Kelas C atau persyaratan administrasi penyedia lain sebagai persyaratan formal Kelas D. Pasal 7 tidak mencantumkan batas usia.
+
+### Kurikulum Paket D (Lampiran II)
+
+Paket D adalah **Tingkat Dasar I**, total **25 jam pelajaran @45 menit**:
+1. Norma K3 penanggulangan kebakaran: dasar K3 dan peraturan terkait (4 JP).
+2. Manajemen penanggulangan kebakaran: dasar manajemen pengamanan kebakaran (2 JP).
+3. Teori api dan anatomi kebakaran: teori api, prinsip pencegahan, dan teknik pemadaman (4 JP).
+4. Pengenalan sistem proteksi kebakaran: proteksi pasif/kompartemenisasi dan proteksi aktif seperti APAR serta hidran (4 JP).
+5. Prosedur darurat bahaya kebakaran: dasar prosedur menghadapi kebakaran / Fire Emergency Plan (2 JP).
+6. Praktik pemadaman dengan APAR/hidran (6 JP).
+7. Evaluasi (3 JP).
+
+Angka 25 JP adalah kurikulum regulasi, bukan konfirmasi durasi angkatan Adyuta.
+
+### Sertifikat dan penyelenggara
+
+Pasal 13 menyebut peserta yang telah mengikuti kursus teknis sesuai Pasal 12 berhak mendapat sertifikat yang ditandatangani Menteri atau pejabat yang ditunjuk. Pasal 14 mengatur bahwa kursus diselenggarakan oleh Perusahaan Jasa Pembinaan K3 yang telah ditunjuk. Jangan menjanjikan sertifikat otomatis dari Adyuta tanpa verifikasi status penunjukan penyelenggara dan proses angkatan.
+
+### Audit kandidat Pusattraining
+
+Kandidat `betracom/pusattraining/src/content/trainings/damkar-kelas-d.md` diperiksa penuh sebagai peta topik. Materi dasar K3, manajemen kebakaran, teori api, proteksi pasif/aktif, prosedur darurat, dan praktik APAR/hidran disaring serta dicocokkan dengan Lampiran II.
+
+Tidak diadopsi: label operasional penyedia sebagai fakta hukum, metode blended, jadwal/batch 2026, biaya, kontak, alamat, fasilitas, instruktur, dan dokumen administrasi. Klaim pendidikan SMA/SLTA pada materi kandidat tidak dipakai karena Pasal 7 ayat (2) menetapkan minimum SLTP.
+
+### Keputusan konten master Adyuta
+
+- Pertahankan nama whitelist “Petugas Damkar Kelas D”; jelaskan padanan formal Petugas Peran Kebakaran dan Paket D/Tingkat Dasar I.
+- Buat 12 section dengan ID dan component eksplisit.
+- Pisahkan Tujuan Program dan Tujuan Pembelajaran.
+- Ringkas materi menjadi tujuh kelompok sesuai Lampiran II.
+- Cantumkan 25 JP sebagai acuan kurikulum regulasi, bukan durasi kelas Adyuta.
+- Tampilkan syarat formal Pasal 7 secara tepat: sehat jasmani/rohani, minimal SLTP, dan kursus Dasar I.
+- Bedakan hak sertifikat menurut Pasal 13 dengan status penunjukan PJK3 menurut Pasal 14.
+- Jadwal, metode, lokasi, biaya, instruktur, batch, dan administrasi Adyuta tetap perlu konfirmasi internal.
+
+**Status:** riset regulasi dan audit kandidat selesai untuk penyusunan master ringkas.
