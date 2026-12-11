@@ -695,4 +695,20 @@ Catatan progres: keputusan ini telah dimasukkan ke model konten dan dokumen arah
 - Master `src/content/trainings/teknisi-k3-deteksi-gas-ruang-terbatas.md` dibuat dengan 12 block, 12 component eksplisit, 12 ID unik, tujuan program dan pembelajaran terpisah, sembilan kelompok materi, serta enam FAQ.
 - Jadwal, biaya, durasi, metode, lokasi, instruktur, dokumen administrasi, dan batch Adyuta tidak diisi tanpa konfirmasi. Featured image masih fallback generik dan memerlukan aset kontekstual serta visual QA.
 
-**Status:** konten dan fixture rendered HTML disiapkan. Menunggu CI, Astro/TypeScript check + production build, rendered HTML tests, dan smoke test development server.
+**Status:** selesai. Workflow run `48763181571` (run #275) pada commit tracker `803e6df` selesai dengan conclusion `success`; unit tests, Astro/TypeScript check + production build, rendered HTML tests, dan smoke test development server seluruhnya sukses.
+
+
+---
+
+### Prioritas C — master keenam belas: Teknisi K3 Listrik (2026-12-11)
+
+- Kandidat sumber: `betracom/pusattraining/src/content/trainings/teknisi-k3-listrik.md`, dibaca penuh. Data promosi dan operasional penyedia sumber tidak dipindahkan.
+- Acuan utama: Permenaker 12/2015 jo. Permenaker 33/2015. Permenaker 12/2015 Pasal 1 angka 17 mendefinisikan Teknisi K3 Listrik sebagai tenaga teknis yang memiliki keterampilan K3 listrik dan lisensi Menteri/pejabat yang ditunjuk. Pasal 6 ayat (3) menyebut teknisi pada perusahaan/PJK3 untuk pemasangan dan pemeliharaan.
+- Kepmenaker 131/2018 (SKKNI K3 Ketenagalistrikan) membedakan ruang lingkup Ahli K3 Listrik, Teknisi K3 Listrik, dan Operator K3 Listrik. Definisi teknisi mencakup pemasangan dan pemeliharaan; jangan menyamakan kewenangannya dengan Ahli K3 Listrik yang juga mencakup perencanaan, pemeriksaan, dan pengujian.
+- Acuan tambahan: KEP.48/PPK&K3/VIII/2015 (pedoman pembinaan teknisi, status administratif perlu konfirmasi), Permen ESDM 10/2021 (Keselamatan Ketenagalistrikan), serta SNI/PUIL dan standar teknis berlaku.
+- Permenaker 11/2026 Pasal 53 mencabut ketentuan tertentu mengenai Pengawas Ketenagakerjaan spesialis bidang K3, termasuk rujukan Pasal 1 angka 13 dan Pasal 10 ayat (1) Permenaker 12/2015 dan Pasal 10 ayat (1) Permenaker 33/2015. Tidak mencabut seluruh Permenaker 12/2015; hindari mengulang kewenangan pengawas spesialis yang sudah dicabut.
+- Master `src/content/trainings/teknisi-k3-listrik.md` dibuat dengan 12 block, 12 component eksplisit, 12 ID unik, tujuan program/pembelajaran terpisah, dan 14 kelompok pokok materi. Materi menekankan bahaya listrik, persiapan kerja, LOTO, APD/perkakas/alat ukur, pemasangan, pemeliharaan, pembumian, ruang khusus, P3K, dan pelaporan.
+- Tidak menetapkan pengalaman dua tahun sebagai syarat hukum universal atau menjanjikan Lisensi K3 otomatis. Tidak mengasumsikan teknisi berwenang melakukan semua pemeriksaan/pengujian formal.
+- Jadwal, biaya, durasi, metode, lokasi, instruktur, administrasi, dan batch Adyuta tidak diisi tanpa konfirmasi. Featured image masih fallback generik dan memerlukan aset kontekstual.
+
+**Status:** konten dan fixture rendered HTML disiapkan; CI, check/build, dan hasil render masih harus diverifikasi.
