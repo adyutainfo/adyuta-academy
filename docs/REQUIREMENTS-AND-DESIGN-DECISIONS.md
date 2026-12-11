@@ -180,3 +180,19 @@ Setiap block training wajib memiliki field `variant` yang eksplisit. Variant han
 Schema Astro dan validator harus menolak variant yang tidak dikenal atau tidak sesuai type. Heading intro berasal dari `noticeTitle`; heading lima block lain berasal dari `title`. Keduanya wajib berisi teks non-kosong.
 
 Penambahan variant wajib memperbarui schema, validator, renderer, test, dan dokumen kontrak dalam satu perubahan terkoordinasi. Status implementasi awal: telah diterapkan untuk master Calon Ahli K3 Listrik; HTML fixture dan visual QA belum selesai.
+
+
+## 6D. Verifikasi kontrak renderer dan schema variant
+
+Implementasi kontrak section kini telah melewati pemeriksaan HTML hasil build pada halaman training yang tersedia.
+
+- Keenam jenis block memakai schema discriminated union dengan variant yang eksplisit.
+- Heading utama wajib berupa teks non-kosong: `noticeTitle` untuk intro dan `title` untuk block lainnya.
+- Data item summary, content section, dan FAQ memiliki bentuk yang divalidasi.
+- Setiap block merender satu section dengan satu H2; ID berasal dari frontmatter.
+- Empty state tidak menambah section di luar block.
+- Test HTML memverifikasi 11 section ID aktual, satu H2 per section, tidak ada nested section, dan class variant.
+
+CI terakhir yang diverifikasi: commit `b40edb3d7a17c42956e81a41a4b2dd2c27be4d65`, run `48710895446`, sukses pada unit test, type-check, production build, rendered HTML test, dan smoke test.
+
+Status: kontrak implementasi renderer siap digunakan untuk migrasi konten berikutnya. Visual QA responsif variant tetap bagian dari pekerjaan design system dan frontend.
