@@ -137,3 +137,15 @@ Warna status tidak boleh menjadi satu-satunya pembeda; sertakan label tekstual. 
 ## 10. Kriteria keputusan
 
 Keputusan desain ini cukup untuk memulai fondasi dan komponen dasar. Keputusan yang bergantung pada data organisasi, aset, URL legacy, atau deployment tetap terbuka dan harus ditutup sebelum rilis produksi.
+
+## 6A. Kontrak section dan component
+
+Aturan struktur frontend: **1 section = 1 component section = tepat 1 H2**.
+
+- Setiap component section merender satu elemen `<section>` dengan satu `<h2>` sebagai judul utama.
+- ID section berasal dari `id` string pada block frontmatter dan dipetakan langsung ke atribut HTML `id`.
+- Elemen anak (card, badge, daftar, accordion item, icon, dan sejenisnya) merupakan bagian dari component section, bukan section/H2 baru kecuali memang merepresentasikan topik mandiri.
+- Satu component section boleh memiliki beberapa variasi presentasi, misalnya `default`, `cards`, `numbered`, `accordion`, dan `two-column`. Variasi hanya mengubah layout/presentasi; struktur semantik, satu H2, dan ID section tetap sama.
+- Jika diperlukan lebih dari satu H2 untuk topik-topik mandiri, masing-masing harus menjadi section/component terpisah dengan ID unik.
+
+Kontrak ini berlaku untuk seluruh jenis block yang menghasilkan `<section>` dan wajib dipenuhi oleh renderer serta data frontmatter.
