@@ -481,3 +481,31 @@ Master dibuat dengan 12 block, 12 component eksplisit, 12 ID section unik, tujua
 Jadwal, durasi, biaya, metode, lokasi, instruktur, dan administrasi Adyuta tidak dikarang. Featured image masih fallback generik dan perlu aset visual kontekstual.
 
 **Status:** selesai. CI awal run #276 gagal pada kontrak deskripsi dan telah diperbaiki pada commit `642a1619bfc48118b640f99005b21940515aa5ef`. Workflow run `48764303200` (run #281) pada commit tersebut berstatus `success`; unit tests, Astro/TypeScript check + production build, rendered HTML tests, dan smoke test development server seluruhnya sukses. Fixture mencakup 16 master dengan 191 ID section (11 + 15 × 12).
+
+
+---
+
+## Tahap 17/22 — Teknisi K3 Ruang Terbatas (CSE)
+
+**Commit master:** `ab312093d21c49fcd88d231abc01fa3ca9195275`  
+**Commit rendered HTML fixture:** `fa8a4c7a4f6d35296fd55fe6534fc24b791c0762`
+
+Kandidat `betracom/pusattraining/src/content/trainings/training-k3-bahaya-confined-space.md` dibaca penuh. Berkas tersebut memang berjudul Teknisi K3 Ruang Terbatas dan dipakai sebagai peta topik. Informasi penyedia sumber—jadwal, batch, durasi tiga hari, metode blended, biaya, lokasi, instruktur, kontak, serta administrasi—tidak dimigrasikan menjadi fakta Adyuta.
+
+Acuan utama adalah Permenaker 11/2023 tentang K3 di Ruang Terbatas. Pasal 1 angka 5 mendefinisikan Teknisi K3 Ruang Terbatas sebagai pekerja/buruh yang ditunjuk Pengurus untuk melaksanakan pekerjaan di ruang terbatas. Pasal 19–20 mengatur personel K3 dan bukti kompetensi melalui sertifikat kompetensi sesuai ketentuan/SKKNI. Pasal 22 mengatur Lisensi K3: permohonan oleh Pengusaha/Pengurus atau pejabat yang ditunjuk, usia minimal 18 tahun, surat keterangan sehat untuk bekerja di ruang terbatas, sertifikat kompetensi sesuai jenis/kualifikasi, serta pas foto 2x3 berlatar merah. Ketentuan lisensi tidak boleh disamakan dengan syarat pendaftaran kelas.
+
+Pasal 26 menetapkan tugas teknisi untuk melaksanakan ketentuan K3, mengidentifikasi potensi bahaya, melaporkan kondisi tidak aman, dan membantu pemeriksaan ruang terbatas. Kewenangannya mencakup pemasangan, perakitan, pemeliharaan, perawatan, perbaikan, dan/atau pemeriksaan rangkaian, instalasi, perlengkapan, peralatan, atau komponen di ruang terbatas, serta tindakan korektif/rekomendasi penghentian pekerjaan ketika ditemukan potensi bahaya keadaan darurat.
+
+Batas kewenangan dipisahkan secara eksplisit:
+- Teknisi Deteksi Gas Ruang Terbatas memiliki kewenangan pengukuran atmosfer berbahaya dan rekomendasi hasil pengukuran (Pasal 27).
+- Petugas K3 Penyelamat Ruang Terbatas memiliki kewenangan penyelamatan (Pasal 28).
+- Izin Masuk diberikan oleh Penanggung Jawab Area setelah pemeriksaan kesesuaian syarat K3 oleh Ahli K3 (Pasal 7–8).
+- Teknisi CSE memahami koordinasi pengujian atmosfer, izin masuk, dan tanggap darurat, tetapi tidak diklaim otomatis memiliki kewenangan personel lain.
+
+KEP.326/MEN/XII/2011 menetapkan SKKNI Bekerja di Ruang Terbatas dan berstatus berlaku pada JDIH Kemnaker. Paket Teknisi Ruang Terbatas (TRT) mencakup unit regulasi, kontribusi JSA, APD, LOTO, ventilasi, penilaian perubahan kondisi, komunikasi, kontribusi izin kerja, pekerjaan sesuai prosedur, APAR, P3K, dan tanggap darurat. SKKNI mencantumkan pengalaman operator teknik minimal tiga tahun dan persyaratan kesehatan sebagai syarat keahlian TRT; master menjelaskan bahwa penerapan syarat ini pada pendaftaran kelas/skema sertifikasi harus dikonfirmasi kepada LSP dan instansi terkait, bukan diasumsikan universal.
+
+Master berisi 12 block dengan 12 component eksplisit dan 12 ID section unik. Tujuan Program dan Tujuan Pembelajaran dipisah. Materi mencakup regulasi, karakteristik ruang, identifikasi bahaya, JSA, izin masuk, LOTO, ventilasi, koordinasi pengujian atmosfer, komunikasi, APD, pelaksanaan pekerjaan teknis, perubahan kondisi, tindakan korektif, pelaporan, dan evaluasi. Delapan FAQ menjawab perbedaan peran, izin masuk, pengukuran gas, sertifikasi, pengalaman, dan informasi angkatan.
+
+**Status CI:** menunggu workflow untuk commit fixture `fa8a4c7`. Cakupan yang diharapkan 17 master dengan **203 ID section**. Belum menyatakan tahap selesai sampai unit tests, check/build, rendered HTML tests, dan smoke test lulus.
+
+**Batas verifikasi:** CI tidak memverifikasi kelayakan individu, sertifikat kompetensi, penerbitan Lisensi K3, penunjukan personel, status penyelenggara, fasilitas praktik, atau informasi operasional angkatan Adyuta. Featured image masih fallback generik dan memerlukan visual QA/penggantian aset relevan.
