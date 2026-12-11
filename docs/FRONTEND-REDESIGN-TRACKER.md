@@ -291,3 +291,5 @@ Contoh: `id: tujuan-pelatihan` pada frontmatter menghasilkan `<section id="tujua
 
 
 | 2026-12-11 | 7 / kontrak block | Validator kini mewajibkan ID section bertipe string, pola kebab-case, dan unik per master; renderer meneruskan ID dari frontmatter untuk intro, summary, content section, FAQ, schedule list, dan CTA. Pengujian render HTML dengan fixture masih perlu dilakukan. | `e73a653`, `eeddda8`, `2b03fd9` |
+
+| 2026-12-11 | 7 / QA kontrak block | Menambahkan empat unit test untuk ID valid, ID hilang, format tidak valid, dan ID duplikat; workflow CI kini menjalankan `npm test` sebelum build. Hasil workflow commit `f46ec92` masih queued saat pencatatan. | `d97ee94`, `74a169b`, `f46ec92` |
