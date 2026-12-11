@@ -1139,4 +1139,4 @@ Kandidat betracom/pusattraining/src/content/trainings/training-tkpk-2.md diperik
 - JDIH BPK — status Permenaker 8/2020: https://peraturan.bpk.go.id/Details/163270/permenaker-no-8-tahun-2020
 - Naskah Lampiran Permenaker 8/2020 (materi pembinaan Juru Ikat): https://jdih.kemnaker.go.id/asset/data_puu/Permen_8_Tahun_2020.pdf#page=113
 
-**Status:** master dan fixture rendered HTML telah dibuat. Menunggu hasil CI dan pemeriksaan akhir sebelum backlog ditandai selesai.
+**Status:** master dan fixture rendered HTML selesai diverifikasi. Workflow run `48773402320` pada commit `2c55f5c` sukses; fixture mencakup 23 halaman training dan 275 ID section. Penggantian featured image fallback dan visual QA masih terbuka.
