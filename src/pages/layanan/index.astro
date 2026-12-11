@@ -1,16 +1,14 @@
 ---
 import SiteLayout from '@/layouts/SiteLayout.astro';
+import PageHero from '@/components/PageHero.astro';
+import Breadcrumb from '@/components/Breadcrumb.astro';
+import EmptyState from '@/components/EmptyState.astro';
 ---
 <SiteLayout title="Layanan | Adyuta Academy" description="Informasi layanan Adyuta Academy.">
-  <section class="page-hero"><div class="container"><span class="eyebrow">Our services</span><h1 class="section-title">Layanan</h1><p class="lead">Informasi layanan pendukung pengembangan kompetensi dan kebutuhan organisasi.</p></div></section>
-  <section class="container page-content"><div class="empty-state"><span class="eyebrow">Service directory</span><h2>Informasi layanan sedang disiapkan</h2><p>Halaman layanan akan diisi setelah cakupan layanan dan informasi resminya diverifikasi.</p></div></section>
+  <Breadcrumb items={[{ label: 'Beranda', href: '/' }, { label: 'Layanan' }]} />
+  <PageHero eyebrow="Our services" title="Layanan" description="Informasi layanan pendukung pengembangan kompetensi dan kebutuhan organisasi." />
+  <section class="container page-content">
+    <EmptyState eyebrow="Service directory" title="Informasi layanan sedang disiapkan" description="Halaman layanan akan diisi setelah cakupan layanan dan informasi resminya diverifikasi." />
+  </section>
 </SiteLayout>
-<style>
-.page-hero { padding: 76px 0 60px; background: #eeece5; }
-.page-hero .section-title { margin-bottom: 12px; }
-.page-content { padding-block: 60px 110px; }
-.empty-state { max-width: 680px; margin: auto; padding: 52px 30px; text-align: center; background: white; border: 1px dashed #c7d0cc; }
-.empty-state .eyebrow { justify-content: center; }
-.empty-state h2 { margin: 14px 0 8px; font-size: 1.7rem; letter-spacing: -.04em; }
-.empty-state p { max-width: 470px; margin: 0 auto; color: var(--color-muted); }
-</style>
+<style>.page-content { padding-block: 60px 110px; }</style>
