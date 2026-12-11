@@ -162,3 +162,21 @@ Celah implementasi yang wajib ditutup:
 - fixture render harus menguji tepat satu section, tepat satu H2, ID yang sesuai, serta tidak adanya section/H2 tambahan dari component anak.
 
 Status audit: **parsial — struktur statis enam cabang normal sesuai, tetapi kontrak belum final**.
+
+
+## 6C. Matriks variant eksplisit untuk block training
+
+Setiap block training wajib memiliki field `variant` yang eksplisit. Variant hanya mengendalikan presentasi; tidak boleh mengubah ID section atau jumlah H2.
+
+| Block | Variant yang sah |
+|---|---|
+| training-detail-intro | notice |
+| training-summary | cards |
+| training-content-section | default, cards, numbered, two-column |
+| training-faq | accordion |
+| training-schedule-list | cards |
+| training-cta | banner |
+
+Schema Astro dan validator harus menolak variant yang tidak dikenal atau tidak sesuai type. Heading intro berasal dari `noticeTitle`; heading lima block lain berasal dari `title`. Keduanya wajib berisi teks non-kosong.
+
+Penambahan variant wajib memperbarui schema, validator, renderer, test, dan dokumen kontrak dalam satu perubahan terkoordinasi. Status implementasi awal: telah diterapkan untuk master Calon Ahli K3 Listrik; HTML fixture dan visual QA belum selesai.
