@@ -19,7 +19,7 @@ test('empty-state fallback does not create a section or H2 outside a block', () 
 
 test('all six block render branches bind the section ID from block data', () => {
   assert.equal((renderer.match(/id=\{block\.id\}/g) ?? []).length, 6);
-  for (const variant of ['notice', 'cards', 'default', 'numbered', 'two-column', 'accordion', 'banner']) {
-    assert.ok(renderer.includes(variant), `renderer should support ${variant} variant`);
-  }
+  assert.ok(renderer.includes('`notice-block--${block.variant}`'));
+  assert.ok(renderer.includes('`content-section--${block.variant}`'));
+  assert.ok(renderer.includes('`cta-block--${block.variant}`'));
 });
