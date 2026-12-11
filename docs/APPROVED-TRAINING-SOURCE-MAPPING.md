@@ -1019,3 +1019,33 @@ Tidak diadopsi sebagai fakta Adyuta: klaim durasi lima hari, metode blended, jad
 - Featured image masih memakai fallback generik; perlu aset visual pekerja TKBT I yang kontekstual dan QA visual.
 
 **Status:** selesai. Fixture rendered HTML diverifikasi pada commit `b185823`; workflow run `48768810563` (run #313) sukses untuk unit tests, Astro/TypeScript check + production build, rendered HTML tests, dan smoke test development server. Cakupan menjadi 19 master dengan 227 ID section.
+
+
+---
+
+## Audit regulasi dan penyusunan master: TKBT II (2026-12-11)
+
+**Kandidat Pusattraining:** `betracom/pusattraining/src/content/trainings/training-tkbt-2.md` diperiksa penuh. Kandidat digunakan sebagai peta topik dan pembanding struktur, bukan sumber fakta operasional Adyuta. Klaim durasi tiga hari, blended/full offline, jam pelaksanaan, biaya, jadwal, lokasi, persyaratan administrasi, serta keluaran penyedia tidak dipindahkan. Materi sumber yang menguraikan pergerakan struktur, posisi miring, katrol, dan pertolongan darurat diperiksa kembali terhadap kurikulum resmi.
+
+### Temuan regulasi dan batas kualifikasi
+
+- **Permenaker Nomor 9 Tahun 2016** tentang K3 dalam Pekerjaan pada Ketinggian berstatus berlaku pada JDIH Kemnaker.
+- Pasal 35–37 menetapkan TKBT II sebagai kualifikasi tenaga kerja bangunan tinggi. Pasal 37 menyebut pekerjaan pada lantai kerja tetap dan/atau sementara, pergerakan menuju/meninggalkan atau bekerja secara horizontal/vertikal pada struktur bangunan, serta pekerjaan pada posisi/tempat kerja miring.
+- Tugas dan kewenangan TKBT II menurut Pasal 37 ayat (2) meliputi: bekerja pada lantai kerja tetap/sementara dengan perlindungan jatuh berupa jala, bantalan, atau tali pembatas gerak (*work restraint*); akses menggunakan tangga; pergerakan horizontal/vertikal pada struktur bangunan; bekerja pada posisi/tempat kerja miring; menaikkan/menurunkan barang dengan sistem katrol; dan upaya pertolongan dalam keadaan darurat.
+- Lampiran bagian B menetapkan kualifikasi TKBT II: pendidikan minimum SD/sederajat, sehat jasmani dan rohani tanpa kekurangan fungsi tubuh yang dapat menyebabkan bahaya saat bekerja di ketinggian, serta lulus evaluasi pembinaan TKBT II. Tidak ditambahkan persyaratan pengalaman atau lisensi TKBT I sebelumnya karena Lampiran tidak menyebutkannya sebagai prasyarat kualifikasi TKBT II.
+- Lampiran bagian E menetapkan kurikulum **20 JP**: peraturan K3 pekerjaan pada ketinggian (2 JP); karakteristik lantai kerja tetap/sementara (1 JP); alat pencegah dan penahan jatuh kolektif serta alat pembatas gerak (1 JP); prinsip faktor jatuh (1 JP); prosedur kerja aman (2 JP); teori/praktik pergerakan horizontal atau vertikal menggunakan struktur bangunan (4 JP); teori/praktik bekerja aman pada struktur dan posisi/struktur miring (1 JP); teori/praktik menaikkan dan menurunkan barang dengan sistem katrol (1 JP); teori/praktik upaya penyelamatan dalam keadaan darurat (2 JP); evaluasi teori (2 JP); dan evaluasi praktik (3 JP). Satu JP setara 45 menit. Total ini adalah beban kurikulum rujukan, bukan durasi kalender kelas Adyuta.
+- Lampiran bagian B membedakan kelompok tenaga kerja bangunan tinggi yang menggunakan metode pencegahan jatuh (*fall protection*) dari kelompok tenaga kerja pada ketinggian yang memiliki kualifikasi pencegahan jatuh dan akses tali (*rope access*). Karena itu, TKBT II tidak boleh dipasarkan sebagai TKPK atau sebagai kualifikasi akses tali.
+- Upaya pertolongan dalam keadaan darurat memang tercantum pada Pasal 37 dan kurikulum TKBT II, tetapi tidak boleh diperluas menjadi klaim sertifikasi penyelamatan teknis berbasis akses tali, kewenangan pembuatan/pemeriksaan angkur, atau kompetensi TKPK tingkat tertentu.
+- **Kepmenaker Nomor 393 Tahun 2020** tentang SKKNI K3 dalam Pekerjaan Ketinggian berstatus berlaku dan mencabut Kepmenakertrans KEP.325/MEN/XII/2011. Digunakan sebagai acuan kompetensi pendukung; ruang lingkup tugas dan kurikulum TKBT II tetap merujuk Permenaker 9/2016.
+
+### Keputusan konten Adyuta
+
+- Nama whitelist **TKBT II**, slug `tkbt-ii`, ID internal 20.
+- Master dibuat dengan 12 block, 12 component eksplisit, dan 12 ID section unik; tujuan program dan tujuan pembelajaran dipisahkan.
+- Materi mengikuti seluruh 11 alokasi kurikulum TKBT II dengan jumlah 20 JP, termasuk prosedur kerja aman, pergerakan struktur, posisi miring, katrol, pertolongan darurat, serta evaluasi teori/praktik.
+- Persyaratan kualifikasi ditulis sesuai Lampiran; tidak ditambahkan pengalaman kerja, lisensi TKBT I, atau dokumen administrasi yang tidak dinyatakan sebagai syarat kualifikasi TKBT II.
+- Perbedaan TKBT I, TKBT II, dan TKPK dijelaskan. Klaim akses tali, rekayasa/pemeriksaan angkur, dan penyelamatan teknis tersendiri tidak dimasukkan.
+- Jadwal, durasi kalender, metode, biaya, lokasi, instruktur, administrasi angkatan, dan penerbitan sertifikat/Lisensi K3 Adyuta tidak dikarang. Jadwal menggunakan empty state.
+- Featured image masih memakai fallback generik; perlu aset visual TKBT II yang kontekstual dan visual QA.
+
+**Status riset:** selesai. Verifikasi render dan CI dicatat setelah fixture TKBT II dijalankan.
