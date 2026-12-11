@@ -4,6 +4,42 @@
 **Entitas pengelola:** PT. Adyuta Buana Mandiri  
 **Referensi penyajian pelatihan:** Pusattraining (betracom/pusattraining)
 
+## 0. Cakupan master pelatihan Adyuta
+
+Katalog Adyuta Academy hanya mencakup 22 program berikut. Daftar ini adalah whitelist eksplisit, bukan daftar contoh:
+
+1. Calon Ahli K3 Listrik
+2. Calon Ahli K3 Umum
+3. Operator Boiler Kelas I
+4. Operator Boiler Kelas II
+5. Operator Penggerak Mula I
+6. Operator Penggerak Mula II
+7. Operator PTP I
+8. Operator PTP II
+9. Petugas Damkar Kelas A
+10. Petugas Damkar Kelas B
+11. Petugas Damkar Kelas C
+12. Petugas Damkar Kelas D
+13. Petugas K3 Penyelamat Ruang Terbatas (Rescuer)
+14. Supervisi Perancah
+15. Teknisi K3 Deteksi Gas Ruang Terbatas
+16. Teknisi K3 Listrik
+17. Teknisi K3 Ruang Terbatas (CSE)
+18. Teknisi Perancah
+19. TKBT I
+20. TKBT II
+21. TKPK I
+22. TKPK II
+
+- Jangan mengimpor atau menampilkan program lain yang ada di Pusattraining.
+- Audit dan migrasi konten dilakukan hanya untuk 22 master ini.
+- Nama program dipertahankan sebagaimana daftar resmi ini, kecuali ada koreksi tertulis dari pemilik proyek.
+- Jumlah katalog yang diharapkan adalah tepat 22 master program; jadwal/batch bukan bagian dari hitungan master.
+
+## Aturan desain pembeda
+
+Pola penyajian informasi, hierarki, kelengkapan dan kedalaman konten mengikuti standar halaman training Pusattraining. Namun tampilan visual Adyuta harus dirancang mandiri: identitas visual, warna, tipografi, komposisi, layout, kartu, navigasi, ilustrasi/fotografi, dan detail interaksi tidak menyalin tampilan Pusattraining. Kesamaan yang diminta adalah kualitas dan pola penyajian data pelatihan, bukan kemiripan desain frontend.
+
 ## 1. Pemisahan entitas
 
 Adyuta Academy adalah situs baru yang dikelola oleh PT. Adyuta Buana Mandiri. Adyuta bukan cabang, sub-brand, penerus, atau representasi BETRACOM/Pusattraining.
