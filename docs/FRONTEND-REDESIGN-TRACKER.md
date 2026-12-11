@@ -590,4 +590,4 @@ Catatan progres: keputusan ini telah dimasukkan ke model konten dan dokumen arah
 - Jadwal, metode, lokasi, biaya, instruktur, dan persyaratan administrasi Adyuta perlu konfirmasi internal.
 - Rendered HTML test diperluas untuk memeriksa 12 section halaman ini.
 
-**Status:** master dibuat pada commit `c08a852`, FAQ diringkas pada `cfae145`, dan rendered HTML test diperluas pada `52af09d`. CI menunggu hasil akhir.
+**Status:** master dibuat pada commit `c08a852`, FAQ diringkas pada `cfae145`, dan rendered HTML test diperluas pada `52af09d`. CI run `48733572212` pada commit konten dan run `48733587613` pada commit test sama-sama sukses. Halaman Operator PTP II lolos pemeriksaan HTML 12 ID, satu H2 per section, tanpa nested section, dan variant sesuai frontmatter.
