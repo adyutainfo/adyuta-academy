@@ -87,3 +87,35 @@ Padanan berkas sumber dicatat terpisah pada `docs/APPROVED-TRAINING-SOURCE-MAPPI
 ## 9. Kontrak kelengkapan block master training
 
 Renderer Adyuta saat ini mendukung enam jenis block inti: `training-detail-intro`, `training-summary`, `training-content-section`, `training-faq`, `training-schedule-list`, dan `training-cta`. Kontrak pada `src/lib/training-block-contract.ts` memeriksa setiap master training agar keenam jenis tersebut tersedia dan tidak ada jenis block yang belum didukung renderer. Pemeriksaan dijalankan melalui `getValidatedContent()`, sehingga konten yang tidak lengkap atau berpotensi hilang diam-diam akan menggagalkan proses validasi/build. Konten section boleh muncul lebih dari sekali untuk memisahkan tujuan, ruang lingkup, sasaran peserta, persyaratan, dan materi.
+
+
+## 10. Identitas section dari block
+
+Setiap object pada `blocks` yang dirender menjadi elemen `<section>` wajib memiliki properti `id` bertipe **string** di frontmatter. Properti ini adalah identitas anchor section dan harus dipetakan langsung ke atribut HTML `id`, bukan dibuat otomatis dari judul.
+
+Contoh frontmatter:
+
+```yaml
+blocks:
+  - type: training-content-section
+    id: tujuan-pelatihan
+    title: Tujuan Pelatihan
+    description: ...
+```
+
+Hasil HTML yang diharapkan:
+
+```html
+<section id="tujuan-pelatihan" class="content-section">
+  ...
+</section>
+```
+
+Ketentuan implementasi:
+- `id` wajib berupa string non-kosong untuk setiap block yang menghasilkan `<section>`, termasuk intro, summary, content section, FAQ, schedule list, dan CTA.
+- Gunakan format stabil dan ramah URL seperti `kebab-case`; jangan memakai judul yang dapat berubah sebagai sumber ID otomatis.
+- Nilai ID harus unik dalam satu halaman/master training dan dipertahankan saat isi atau judul block diperbarui agar tautan anchor tidak rusak.
+- Renderer harus meneruskan nilai tersebut ke atribut `id` pada `<section>` yang sesuai. Class CSS tetap ditentukan oleh jenis block dan tidak menggantikan ID.
+- Validator frontmatter harus menolak ID yang hilang, bukan string, kosong, atau duplikat dalam satu master.
+- ID statis seperti `jadwal-pelatihan` tidak boleh ditanam permanen di renderer; ID section berasal dari data block.
+- Saat migrasi materi dari Pusattraining, tambahkan ID block ini karena field tersebut memang merupakan ekstensi skema Adyuta dan belum tersedia pada frontmatter sumber.
