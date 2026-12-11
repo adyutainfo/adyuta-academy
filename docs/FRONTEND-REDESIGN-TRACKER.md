@@ -748,3 +748,19 @@ Catatan progres: keputusan ini telah dimasukkan ke model konten dan dokumen arah
 - Featured image masih memakai fallback generik; perlu aset visual teknisi perancah yang kontekstual dan QA visual.
 
 **Status:** selesai. Rendered HTML fixture ditambahkan pada commit `9d8c0ed`; workflow run `48767588141` (run #303) selesai dengan conclusion `success`. Unit tests, Astro/TypeScript check + production build, rendered HTML tests, dan smoke test development server seluruhnya sukses. Cakupan fixture menjadi 18 master dengan **215 ID section** (11 + 17 × 12); setiap ID diuji muncul tepat sekali, memiliki satu H2 non-kosong, tidak memiliki nested section, dan class sesuai fixture.
+
+
+---
+
+### Prioritas C — master kesembilan belas: TKBT I (2026-12-11)
+
+- Audit mapping tidak menemukan kandidat Pusattraining TKBT I yang sesuai. TKBT II dan TKPK I diperiksa hanya sebagai pembanding ruang lingkup; tidak ada isi tingkat lain yang diturunkan menjadi TKBT I.
+- Acuan utama adalah Permenaker 9/2016 tentang K3 dalam Pekerjaan pada Ketinggian (JDIH Kemnaker: berlaku). Pasal 36 menetapkan TKBT I bekerja pada lantai kerja tetap dan/atau sementara, menggunakan perlindungan jatuh berupa jala, bantalan, atau tali pembatas gerak (*work restraint*), serta mengakses lantai kerja dengan tangga.
+- TKBT II menurut Pasal 37 memiliki tambahan pergerakan horizontal/vertikal pada struktur bangunan dan pekerjaan pada posisi miring. TKBT dibedakan dari TKPK yang mencakup akses tali sesuai jenjang. Master TKBT I tidak mengklaim kompetensi TKBT II, rope access, penyelamatan teknis, atau perancangan angkur.
+- Persyaratan kualifikasi pada Lampiran: mampu membaca, menulis, dan matematika sederhana; sehat jasmani dan rohani tanpa kekurangan fungsi tubuh yang dapat menyebabkan bahaya saat bekerja di ketinggian; serta lulus evaluasi pembinaan TKBT I. Tidak ditambahkan syarat pendidikan minimum SD karena ketentuan TKBT I tidak menyatakannya.
+- Kurikulum resmi Lampiran E berjumlah **10 JP**: peraturan K3 ketinggian (2 JP), karakteristik lantai kerja tetap/sementara (2 JP), perlindungan jatuh kolektif dan pembatas gerak (2 JP), prinsip faktor jatuh (1 JP), teori/praktik penggunaan tangga (1 JP), evaluasi teori (1 JP), dan evaluasi praktik (1 JP). Satu JP setara 45 menit. Angka ini dicantumkan sebagai beban kurikulum rujukan, bukan durasi kalender kelas Adyuta.
+- Kepmenaker 393/2020 tentang SKKNI K3 dalam Pekerjaan Ketinggian berstatus berlaku dan mencabut Kepmenakertrans KEP.325/MEN/XII/2011; digunakan sebagai acuan kompetensi pendukung.
+- Master src/content/trainings/tkbt-i.md dibuat dengan ID internal 19, slug whitelist tkbt-i, 12 block, 12 component eksplisit, 12 ID section unik, tujuan program/pembelajaran terpisah, dan tujuh kelompok kurikulum.
+- Jadwal, durasi kalender, metode, biaya, lokasi, instruktur, dokumen administrasi, dan keluaran sertifikasi Adyuta tidak diklaim tanpa konfirmasi internal. Featured image masih fallback generik dan memerlukan aset TKBT I yang kontekstual serta visual QA.
+
+**Status:** master dan audit regulasi selesai; rendered HTML fixture telah ditambahkan dan menunggu CI.
