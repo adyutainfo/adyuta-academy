@@ -42,3 +42,17 @@ test('rendered section markup does not nest another section', () => {
     assert.doesNotMatch(sectionById(id), /<section\b/i, 'section #' + id + ' tidak boleh memiliki section anak');
   }
 });
+
+test('rendered section classes reflect their explicit frontmatter variants', () => {
+  const variants = [
+    ['pengantar-program', 'notice-block--notice'],
+    ['ringkasan-program', 'content-section--cards'],
+    ['urgensi-k3-listrik', 'content-section--default'],
+    ['pertanyaan-umum', 'content-section--accordion'],
+    ['jadwal-pelatihan', 'content-section--cards'],
+    ['konsultasi-program', 'cta-block--banner'],
+  ];
+  for (const [id, className] of variants) {
+    assert.match(sectionById(id), new RegExp('class="[^"]*' + className + '[^"]*"'));
+  }
+});
