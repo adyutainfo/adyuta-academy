@@ -73,3 +73,12 @@ Sebelum setiap jenis block dirender:
 ## 7. Batas verifikasi saat ini
 
 File schema, direktori collection, loader, dan helper validasi relasi sudah dibuat. `npm install`, `npm run check`, dan `npm run build` lulus melalui GitHub Actions pada commit `0371303` saat collection masih kosong. Validasi seluruh record dan pengujian relasi terhadap data migrasi belum dijalankan. Jangan menganggap model data sudah lulus QA sampai pemeriksaan tersebut berhasil.
+
+
+## 8. Whitelist program Adyuta
+
+Daftar resmi 22 program berada di `src/lib/approved-training-programs.ts`. Slug pada daftar tersebut menjadi identitas `trainingSlug` yang diharapkan untuk setiap master Adyuta. `src/lib/content.ts` menolak master di luar whitelist agar program tambahan dari repository referensi tidak ikut tampil tanpa persetujuan.
+
+Katalog publik membaca daftar resmi tersebut. Jika master konten belum tersedia, program tetap terlihat sebagai bagian dari cakupan resmi dengan status materi sedang disiapkan; halaman detail hanya ditautkan setelah konten Adyuta benar-benar tersedia. Ini mencegah katalog seolah-olah lengkap dengan halaman kosong atau klaim yang belum diverifikasi.
+
+Padanan berkas sumber dicatat terpisah pada `docs/APPROVED-TRAINING-SOURCE-MAPPING.md`. Kandidat yang belum terbukti setara tidak boleh dimigrasikan secara otomatis. ID sumber tidak dipakai sebagai ID Adyuta.
