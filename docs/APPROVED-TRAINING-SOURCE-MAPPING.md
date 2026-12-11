@@ -12,7 +12,7 @@ Dokumen ini memisahkan tiga hal: program yang disetujui Adyuta, berkas yang tamp
 | Operator Boiler Kelas I | `operator-boiler-tingkat-1.md` | Audit isi selesai; istilah dinormalisasi ke “Kelas I” dan regulasi diperbarui ke Permenaker 4/2025 |
 | Operator Boiler Kelas II | `operator-boiler-tingkat-2.md` | Audit isi selesai; istilah dinormalisasi ke “Kelas II” dan regulasi diperbarui ke Permenaker 4/2025 |
 | Operator Penggerak Mula I | Tidak ada kandidat Pusattraining langsung; regulasi + outline eksternal | Audit regulasi selesai; cakupan mencakup motor bakar dan turbin, bukan hanya genset |
-| Operator Penggerak Mula II | Belum ditemukan padanan yang dapat dipastikan | Jangan samakan otomatis dengan operator genset |
+| Operator Penggerak Mula II | Tidak ada kandidat Pusattraining langsung; regulasi + outline eksternal | Audit regulasi selesai; cakupan mencakup motor bakar dan turbin, bukan hanya genset |
 | Operator PTP I | `operator-mesin-produksi-perkakas-kelas-1.md` | Kandidat belum terverifikasi; pastikan PTP dan ruang lingkup program identik |
 | Operator PTP II | `operator-mesin-produksi-perkakas-kelas-2.md` | Kandidat belum terverifikasi; pastikan PTP dan ruang lingkup program identik |
 | Petugas Damkar Kelas A | `damkar-kelas-a.md` | Kandidat kuat; audit isi |
