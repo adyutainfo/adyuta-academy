@@ -14,6 +14,13 @@
     "test": "node --experimental-strip-types --test tests/training-block-contract.test.mjs tests/training-renderer-structure.test.mjs",
     "test:render": "node --test tests/training-rendered-html.test.mjs"
   },
+  "overrides": {
+    "astro": "7.4.0",
+    "@astrojs/compiler-binding": "0.5.2",
+    "vite": "8.3.4",
+    "rolldown": "1.2.14",
+    "@rolldown/binding-linux-x64-gnu": "1.2.14"
+  },
   "dependencies": {
     "@tailwindcss/vite": "4.3.3",
     "astro": "7.4.0",
