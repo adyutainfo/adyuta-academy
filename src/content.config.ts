@@ -64,24 +64,79 @@ const scheduleDate = z.string().refine(
 const contentBlocks = z.array(z.record(z.string(), z.unknown())).default([]);
 const openRecord = z.record(z.string(), z.unknown());
 
-const trainingBlock = (
-  type: string,
-  variants: [string, ...string[]],
-  headingField: 'title' | 'noticeTitle',
-) => z.object({
-  type: z.literal(type),
-  id: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/),
-  variant: z.enum(variants),
-  [headingField]: z.string().trim().min(1, 'Heading H2 block tidak boleh kosong.'),
+const nonEmptyBlockText = z.string().trim().min(1, 'Teks block tidak boleh kosong.');
+const sectionId = z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
+const eyebrow = nonEmptyBlockText.optional();
+const optionalDescription = nonEmptyBlockText.optional();
+
+const summaryItem = z.object({
+  label: nonEmptyBlockText,
+  value: nonEmptyBlockText,
+  detail: optionalDescription,
+}).passthrough();
+
+const contentItem = z.object({
+  title: nonEmptyBlockText,
+  description: optionalDescription,
+}).passthrough();
+
+const faqItem = z.object({
+  question: nonEmptyBlockText,
+  answer: nonEmptyBlockText,
 }).passthrough();
 
 const trainingBlocks = z.array(z.discriminatedUnion('type', [
-  trainingBlock('training-detail-intro', ['notice'], 'noticeTitle'),
-  trainingBlock('training-summary', ['cards'], 'title'),
-  trainingBlock('training-content-section', ['default', 'cards', 'numbered', 'two-column'], 'title'),
-  trainingBlock('training-faq', ['accordion'], 'title'),
-  trainingBlock('training-schedule-list', ['cards'], 'title'),
-  trainingBlock('training-cta', ['banner'], 'title'),
+  z.object({
+    type: z.literal('training-detail-intro'),
+    id: sectionId,
+    variant: z.enum(['notice']),
+    eyebrow,
+    noticeTitle: nonEmptyBlockText,
+    noticeDescription: nonEmptyBlockText,
+  }).passthrough(),
+  z.object({
+    type: z.literal('training-summary'),
+    id: sectionId,
+    variant: z.enum(['cards']),
+    eyebrow,
+    title: nonEmptyBlockText,
+    items: z.array(summaryItem).min(1),
+  }).passthrough(),
+  z.object({
+    type: z.literal('training-content-section'),
+    id: sectionId,
+    variant: z.enum(['default', 'cards', 'numbered', 'two-column']),
+    eyebrow,
+    title: nonEmptyBlockText,
+    description: optionalDescription,
+    items: z.array(contentItem).min(1),
+  }).passthrough(),
+  z.object({
+    type: z.literal('training-faq'),
+    id: sectionId,
+    variant: z.enum(['accordion']),
+    eyebrow,
+    title: nonEmptyBlockText,
+    description: optionalDescription,
+    items: z.array(faqItem).min(1),
+  }).passthrough(),
+  z.object({
+    type: z.literal('training-schedule-list'),
+    id: sectionId,
+    variant: z.enum(['cards']),
+    eyebrow,
+    title: nonEmptyBlockText,
+    emptyMessage: optionalDescription,
+  }).passthrough(),
+  z.object({
+    type: z.literal('training-cta'),
+    id: sectionId,
+    variant: z.enum(['banner']),
+    eyebrow,
+    title: nonEmptyBlockText,
+    description: optionalDescription,
+    actionLabel: optionalDescription,
+  }).passthrough(),
 ])).default([]);
 
 const pages = defineCollection({
