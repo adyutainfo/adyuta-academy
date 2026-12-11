@@ -403,3 +403,21 @@ Master memiliki 12 block, 12 component eksplisit, 12 ID unik, tujuan program dan
 **Verifikasi CI:** run awal `48760605076` pada commit test `a25f9ee` gagal pada Check and build karena block jadwal menggunakan type yang tidak ada di schema (`training-schedule`). Unit tests lulus; rendered HTML dan smoke test terlewati. Type diperbaiki menjadi `training-schedule-list` dengan properti empty-state sesuai master C, melalui commit `b8c3d1e1c529476ecfcc4c1566eb34a0f27c4825`. Test fixture juga ditambah pemeriksaan keunikan ID per halaman pada commit `20fa47fd48ca2299da2e43dc5e0f730cbcdc6f6f`. Workflow run `48760745367` (run #250) pada commit tersebut selesai dengan conclusion `success`: unit tests, Astro/TypeScript check + production build, rendered HTML tests, dan smoke test development server seluruhnya sukses. Fixture mencakup dua belas master dengan total **143 ID section** (11 + 11 × 12). Setiap ID diuji muncul tepat sekali, memiliki satu H2 non-kosong, tanpa nested section, dan class section sesuai fixture.
 
 **Batas verifikasi:** CI tidak membuktikan kesiapan angkatan, biaya, metode, lokasi, instruktur, administrasi kelas, status penunjukan PJK3, atau penerbitan sertifikat. Featured image masih menggunakan fallback generik dan memerlukan visual QA/penggantian aset relevan.
+
+
+## Pemeriksaan master ketiga belas — Petugas K3 Penyelamat Ruang Terbatas (Rescuer) (2026-12-11)
+
+**Commit master:** `9735c512e7225bd8ceb9f53fc30e6398813af727`  
+**Commit rendered HTML test:** `7d0433426a7fb6029a8cd90a2c32f527cd119b57`
+
+Kandidat Pusattraining `training-petugas-penyelamat-ruang-terbatas.md` diperiksa penuh. Peta topik kandidat dicocokkan dengan Permenaker 11/2023, Kepmenaker 233/2023, dan SKKNI KEP.326/MEN/XII/2011. Master menggunakan nomenklatur formal Petugas K3 Penyelamat Ruang Terbatas dan pemetaan KKNI Kualifikasi 6; tidak menyamakan rescuer dengan entrant, attendant, atau Teknisi K3 Ruang Terbatas.
+
+Permenaker 11/2023 Pasal 28 menetapkan tugas identifikasi potensi bahaya, pelaporan kondisi tidak aman, tanggung jawab kegiatan penyelamatan, bantuan pemeriksaan oleh Pengawas Ketenagakerjaan, serta kewenangan melakukan penyelamatan dan memberi rekomendasi tindakan. Pasal 17 memuat unsur minimum rencana tanggap darurat ruang terbatas. Pasal 19–22 mengatur personel, kompetensi, dan Lisensi K3. Kepmenaker 233/2023 memetakan jabatan Petugas Penyelamat/Rescuer Ruang Terbatas pada KKNI Kualifikasi 6 dan memuat aturan pengemasan 22 unit kompetensi.
+
+Klaim kandidat berupa durasi tiga hari, metode blended, pendidikan minimal SMU, pengalaman dua tahun, serta dokumen administrasi tidak diadopsi. Tidak ada durasi kelas Adyuta yang dikonfirmasi. Persyaratan usia minimal 18 tahun, surat sehat dokter, sertifikat kompetensi, dan pas foto adalah dokumen permohonan Lisensi K3 menurut Pasal 22, bukan persyaratan pendaftaran kelas. Master tidak menjanjikan penerbitan sertifikat kompetensi atau Lisensi K3 otomatis.
+
+Master terdiri dari 12 block dengan 12 component eksplisit dan 12 ID section unik; Tujuan Program dan Tujuan Pembelajaran dipisah; delapan kelompok materi dan lima FAQ disertakan. Jadwal dan informasi operasional Adyuta tetap berupa empty state/konfirmasi.
+
+**Verifikasi CI:** menunggu workflow pada commit rendered HTML test `7d04334`. Fixture diharapkan memperluas cakupan menjadi tiga belas master dengan **155 ID section** (11 + 12 × 12). Setiap ID diuji muncul tepat sekali, memiliki satu H2 non-kosong, tidak memiliki nested section, dan class sesuai fixture.
+
+**Batas verifikasi:** CI tidak mengonfirmasi kesiapan angkatan, biaya, durasi, metode, lokasi, instruktur, administrasi, penunjukan petugas, status penyelenggara, sertifikat kompetensi, atau penerbitan Lisensi K3. Featured image masih menggunakan fallback generik dan memerlukan visual QA/penggantian aset relevan.
