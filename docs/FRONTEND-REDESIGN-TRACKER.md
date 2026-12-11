@@ -269,4 +269,4 @@ Dokumen ini adalah catatan kendali tahapan pembangunan ulang frontend pada repos
 5. Jika pekerjaan harus diulang karena temuan review, buka kembali checklist terkait dan catat alasannya.
 6. Dokumen ini menjadi sumber status utama; ringkasan percakapan tidak menggantikan pembaruan tracker.
 
-| 2026-12-11 | Cakupan katalog & desain | Whitelist 22 master pelatihan Adyuta ditetapkan; standar penyajian mengikuti kelengkapan Pusattraining, sedangkan visualisasi frontend harus berbeda. | Menunggu commit |
+| 2026-12-11 | Cakupan katalog & desain | Whitelist 22 master pelatihan Adyuta ditetapkan; standar penyajian mengikuti kelengkapan Pusattraining, sedangkan visualisasi frontend harus berbeda. | `38b3551`, `d21f908`, `9c7f280` |
