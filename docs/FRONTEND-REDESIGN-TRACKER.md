@@ -538,4 +538,4 @@ Catatan progres: keputusan ini telah dimasukkan ke model konten dan dokumen arah
 - Jadwal, metode, lokasi, biaya, dan dokumen pendaftaran kelas Adyuta tidak diisi tanpa konfirmasi internal.
 - Rendered HTML test diperluas agar memeriksa halaman kelas II beserta 12 ID, satu H2 per section, tidak ada section bersarang, dan class variant.
 
-**Status:** master dibuat pada commit `45f22a5`; workflow konten dan workflow rendered HTML test masih menunggu hasil akhir. Jangan menandai master lolos sampai CI selesai.
+**Status:** master dibuat pada commit `45f22a5`; CI run `48732523832` sukses untuk unit tests, check/build, rendered HTML test, dan smoke test. Setelah test diperluas ke master keempat, run `48732538117` juga sukses. Halaman Operator Boiler Kelas II lolos pemeriksaan rendered HTML 12 ID, satu H2 per section, tanpa nested section, dan variant sesuai frontmatter.
