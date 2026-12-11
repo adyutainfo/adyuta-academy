@@ -552,3 +552,16 @@ Catatan progres: keputusan ini telah dimasukkan ke model konten dan dokumen arah
 - Rendered HTML test diperluas untuk menguji 12 section halaman ini.
 
 **Status:** master dibuat pada commit `6cb0256`; CI run `48732760801` sukses untuk unit tests, check/build, rendered HTML test, dan smoke test. Rendered HTML test diperluas pada commit `7142336`; run `48732777767` juga sukses. Halaman Operator Penggerak Mula I lolos pemeriksaan HTML untuk 12 ID, satu H2 per section, tanpa nested section, dan variant sesuai frontmatter.
+
+
+### Prioritas B — master keenam: Operator Penggerak Mula II (2026-12-11)
+
+- Audit regulasi mengacu pada Permenaker 38/2016; status JDIH BPK mencatat pencabutan sebagian oleh Permenaker 11/2026 pada pasal-pasal tertentu, sedangkan ketentuan operator Pasal 113–127 tidak termasuk daftar pasal yang dicabut sebagian.
+- Kewenangan kelas II adalah mengoperasikan penggerak mula sampai dengan 214,47 HP. Tabel E menetapkan satu operator kelas II untuk kapasitas sampai ambang tersebut; di atas ambang diperlukan kombinasi kelas II dan kelas I.
+- Persyaratan formal kelas II: SLTP/sederajat dan/atau pengalaman minimal tiga tahun membantu pengoperasian, sehat, usia minimal 21 tahun, dan Lisensi K3.
+- Master dibuat di `src/content/trainings/operator-penggerak-mula-ii.md` dengan ID internal 6, slug whitelist, 12 block ber-ID eksplisit, dan tujuan program/pembelajaran terpisah.
+- Kenaikan kelas II menjadi kelas I tidak otomatis; ketentuan mengharuskan pengalaman dua tahun terus-menerus dan lulus uji.
+- Tidak dicantumkan durasi resmi karena tidak ditemukan penetapan JP dalam Permenaker 38/2016. Jadwal, metode, lokasi, biaya, dan administrasi kelas Adyuta tetap perlu konfirmasi.
+- Rendered HTML test diperluas untuk memeriksa 12 section master kelas II.
+
+**Status:** master dibuat pada commit `a654489`; rendered HTML test diperluas pada commit `137ecad`. CI untuk kedua commit menunggu hasil.
