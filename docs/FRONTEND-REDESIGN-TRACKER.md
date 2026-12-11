@@ -665,3 +665,19 @@ Catatan progres: keputusan ini telah dimasukkan ke model konten dan dokumen arah
 - Jadwal, biaya, durasi, metode, lokasi, instruktur, dan administrasi kelas tetap perlu konfirmasi internal.
 
 **Status:** selesai. CI awal gagal karena slug master tidak sesuai whitelist; slug `slug`/`trainingSlug` dan fixture route telah diperbaiki. Workflow run `48761377363` (run #259) pada commit test `5ac7ce1` sukses: unit tests, Astro/TypeScript check + production build, rendered HTML tests, dan smoke test development server. Cakupan rendered HTML kini tiga belas master dengan **155 ID section**; setiap ID muncul tepat sekali, memiliki satu H2 non-kosong, tanpa nested section, dan class sesuai fixture.
+
+
+---
+
+### Prioritas C — master keempat belas: Supervisi Perancah (2026-12-11)
+
+- Kandidat `betracom/pusattraining/src/content/trainings/supervisi-k3-perancah.md` diperiksa penuh sebagai peta topik; jadwal, lima hari durasi, metode blended, batch, biaya, lokasi, platform, fasilitas, instruktur, dan administrasi penyedia tidak dipindahkan menjadi fakta Adyuta.
+- KEP.74/PPK/XII/2013 tentang Lisensi K3 Bidang Supervisi Perancah menjadi acuan khusus. TemanK3 Kemnaker mencatat status berlaku. Lampiran menetapkan persyaratan pembinaan: sehat, minimal SLTA dengan pengalaman minimal dua tahun di bidang perancah, dan telah mengikuti pembinaan Teknisi Perancah.
+- Lampiran KEP.74/2013 menetapkan pembinaan sekurang-kurangnya 50 jam; angka ini merupakan acuan keputusan, bukan durasi angkatan Adyuta. Lisensi K3 bidang ini berlaku tiga tahun dan dapat diperpanjang.
+- Kepmenaker 46/2022 (status JDIH: berlaku) menetapkan SKKNI Operasi Scaffolding dan mencabut Kepmenaker 214/2017. Unit F.43SCF00.016.3 mengatur pengawasan operasi, sedangkan F.43SCF00.017.2 mengatur pemeriksaan hasil pemasangan.
+- Permenaker 9/2016 Pasal 15 mengatur kewajiban memastikan pekerjaan pada ketinggian yang menggunakan perancah/tangga memenuhi persyaratan K3. PER.01/MEN/1980 dan UU 1/1970 menjadi acuan tambahan.
+- Master `src/content/trainings/supervisi-perancah.md` dibuat dengan slug whitelist `supervisi-perancah`, 12 block, 12 component eksplisit, 12 ID section unik, tujuan program dan tujuan pembelajaran terpisah, delapan kelompok materi, serta lima FAQ.
+- Jadwal, biaya, metode, lokasi, instruktur, batch, dan fakta operasional Adyuta tetap perlu konfirmasi internal.
+- Featured image masih menggunakan fallback generik; penggantian aset kontekstual dan visual QA tetap menjadi pekerjaan terpisah.
+
+**Status:** master dan fixture rendered HTML telah dibuat; menunggu CI pada commit fixture dan pemeriksaan akhir.
