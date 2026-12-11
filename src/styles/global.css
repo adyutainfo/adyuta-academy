@@ -9,7 +9,6 @@
   --color-white: #fff;
   --color-muted: #66757c;
   --color-line: #dce1de;
-  --font-sans: "Arial", "Helvetica Neue", sans-serif;
   --container: 1160px;
   --container-reading: 760px;
   --space-section: clamp(4rem, 7vw, 5.5rem);
