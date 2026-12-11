@@ -733,3 +733,70 @@ Tidak diadopsi: label operasional penyedia sebagai fakta hukum, metode blended, 
 - Jadwal, metode, lokasi, biaya, instruktur, batch, dan administrasi Adyuta tetap perlu konfirmasi internal.
 
 **Status:** riset regulasi dan audit kandidat selesai untuk penyusunan master ringkas.
+
+
+---
+
+## Petugas K3 Penyelamat Ruang Terbatas (Rescuer) — sumber dan pemetaan (2026-12-11)
+
+### Sumber hukum dan standar utama
+
+- Permenaker Nomor 11 Tahun 2023 tentang Keselamatan dan Kesehatan Kerja di Ruang Terbatas. JDIH Kemnaker: https://jdih.kemnaker.go.id/peraturan/detail/2412/peraturan-menteri-ketenagakerjaan-nomor-11-tahun-2023 — status JDIH: **Berlaku**.
+- Kepmenaker Nomor 233 Tahun 2023 tentang Penetapan Jenjang Kualifikasi Nasional Indonesia Bidang K3. JDIH Kemnaker: https://jdih.kemnaker.go.id/peraturan/detail/2408/keputusan-menteri-ketenagakerjaan-nomor-233-tahun-2023 — status JDIH: **Berlaku**.
+- Kepmenakertrans KEP.326/MEN/XII/2011 tentang SKKNI K3 Subbidang Bekerja di Ruang Terbatas. JDIH Kemnaker: https://jdih.kemnaker.go.id/peraturan/detail/872/keputusan-menakertrans-nomor-kep-326-men-xii-2011 — status JDIH: **Berlaku**.
+- Naskah KEP.326/MEN/XII/2011: https://jdih.kemnaker.go.id/asset/data_puu/SKKNI%202011-326.pdf
+- Naskah Kepmenaker 233/2023: https://jdih.kemnaker.go.id/asset/data_puu/KKNI_2023-233.pdf
+
+### Pemetaan peran dan kualifikasi
+
+Permenaker 11/2023 Pasal 1 angka 7 mendefinisikan Petugas K3 Penyelamat Ruang Terbatas sebagai pekerja/buruh yang ditunjuk pengurus untuk melakukan penyelamatan di ruang terbatas. Pasal 19 memasukkannya sebagai salah satu personel K3 ruang terbatas.
+
+Kepmenaker 233/2023 Lampiran subbidang Bekerja di Ruang Terbatas, Jenjang Kualifikasi 6, secara eksplisit memetakan kemungkinan jabatan **Petugas Penyelamat Ruang Terbatas / rescuer ruang terbatas**. Aturan pengemasan jenjang ini menyebut 22 unit kompetensi. Cakupan peran meliputi tindakan tanggap darurat, P3K, penetapan sistem tanggap darurat, fasilitas penyelamatan, pengelolaan sistem kerja selamat, pengukuran atmosfer berbahaya, dan penggunaan SCBA.
+
+KEP.326/MEN/XII/2011 adalah SKKNI untuk subbidang bekerja di ruang terbatas; antara lain memuat unit kompetensi memastikan penyediaan fasilitas penyelamatan. Gunakan Kepmenaker 233/2023 untuk pemetaan eksplisit jabatan rescuer pada KKNI level 6 dan Permenaker 11/2023 untuk tugas, kewenangan, kompetensi, serta lisensinya.
+
+### Tugas dan kewenangan — Permenaker 11/2023 Pasal 28
+
+Tugas Petugas K3 Penyelamat:
+- melaksanakan ketentuan peraturan/standar K3 ruang terbatas;
+- mengidentifikasi potensi bahaya ruang terbatas;
+- melaporkan kondisi pekerjaan yang tidak aman kepada atasan langsung;
+- bertanggung jawab atas kegiatan penyelamatan dan hasil pekerjaannya; dan
+- membantu Pengawas Ketenagakerjaan dalam pemeriksaan ruang terbatas.
+
+Kewenangan:
+- melakukan penyelamatan pekerja/buruh yang bekerja di ruang terbatas; dan
+- memberikan rekomendasi atas tindakan penyelamatan yang dilakukan.
+
+### Sistem tanggap darurat
+
+Pasal 17 Permenaker 11/2023 mengharuskan rencana tanggap darurat tertulis yang sekurang-kurangnya memuat identifikasi keadaan darurat, prosedur, daftar petugas P3K dan Petugas K3 Penyelamat, peralatan darurat, fasilitas P3K dan evakuasi, nomor kontak pihak terkait, serta denah dan jalur evakuasi korban ke fasilitas kesehatan. Rencana harus dijelaskan kepada pekerja, dilampirkan dalam Izin Masuk, dan dievaluasi sesuai kondisi.
+
+### Kompetensi dan Lisensi K3
+
+- Pasal 20: personel K3 harus memiliki kompetensi yang dibuktikan sertifikat kompetensi sesuai ketentuan dan SKKNI yang ditetapkan Menteri.
+- Pasal 21: jika SKKNI bagi personel tertentu belum ditetapkan, surat keterangan telah mengikuti pembinaan K3 yang diterbitkan Direktur Jenderal dapat digunakan sesuai ketentuan pasal tersebut.
+- Pasal 22: personel K3 wajib memiliki Lisensi K3. Persyaratan permohonan lisensi mencakup usia minimal 18 tahun, surat keterangan sehat untuk bekerja di ruang terbatas dari dokter, sertifikat kompetensi sesuai jenis/kualifikasi, dan pas foto 2x3 berlatar merah. Permohonan diajukan daring oleh pengusaha/pengurus/pejabat yang ditunjuk; lisensi berlaku lima tahun dan dapat diperpanjang.
+
+Persyaratan lisensi tersebut **bukan otomatis persyaratan pendaftaran kelas**. Jangan menjanjikan bahwa mengikuti kelas Adyuta otomatis menghasilkan sertifikat kompetensi atau Lisensi K3. Status skema sertifikasi, lembaga sertifikasi, pembinaan, dan proses lisensi harus diverifikasi terpisah.
+
+### Audit kandidat Pusattraining
+
+Kandidat yang diperiksa penuh: `betracom/pusattraining/src/content/trainings/training-petugas-penyelamat-ruang-terbatas.md`.
+
+Dipakai sebagai peta topik: regulasi dan dasar K3 ruang terbatas, izin kerja, rencana tanggap darurat, komunikasi, P3K, APD/SCBA, fasilitas penyelamatan, teknik evakuasi, dan evaluasi.
+
+Tidak diadopsi sebagai fakta Adyuta: klaim durasi tiga hari, metode blended (dua hari daring/satu hari luring), pendidikan minimal SMU, pengalaman kerja dua tahun, dokumen administrasi penyedia, lokasi, biaya, jadwal, fasilitas, dan instruktur. Riset regulasi tidak menemukan ketentuan durasi/JP khusus kelas Adyuta. Pasal 22 mengatur persyaratan permohonan Lisensi K3, bukan persyaratan pendaftaran kursus.
+
+Keputusan lama KEP.113/DJPPK/IX/2006 ditemukan sebagai pedoman teknis historis. Terminologi dan persyaratan lama tidak dipindahkan ke master sebagai ketentuan hukum terkini tanpa verifikasi terhadap Permenaker 11/2023 dan KKNI 233/2023.
+
+### Keputusan konten master Adyuta
+
+- Pertahankan nama whitelist “Petugas K3 Penyelamat Ruang Terbatas (Rescuer)”.
+- Gunakan nomenklatur formal Permenaker 11/2023 dan pemetaan KKNI level 6.
+- Bedakan rescuer dari entrant/attendant dan Teknisi K3 Ruang Terbatas.
+- Susun 12 section dengan ID dan component eksplisit; pisahkan Tujuan Program dan Tujuan Pembelajaran.
+- Materi berfokus pada bahaya, rencana tanggap darurat, komunikasi, fasilitas penyelamatan, APD/SCBA, P3K, evakuasi, dan evaluasi latihan.
+- Jangan cantumkan durasi, metode, pendidikan/pengalaman minimal, biaya, jadwal, lokasi, atau klaim sertifikasi Adyuta sebelum ada verifikasi internal.
+
+**Status:** riset regulasi dan audit kandidat selesai untuk penyusunan master konten.
