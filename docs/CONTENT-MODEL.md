@@ -71,4 +71,4 @@ Sebelum setiap jenis block dirender:
 
 ## 7. Batas verifikasi saat ini
 
-File schema, direktori collection, loader, dan helper validasi relasi sudah dibuat. `npm install`, `npm run check`, dan `npm run build` lulus melalui GitHub Actions pada commit `ea65ac4` saat collection masih kosong. Validasi seluruh record dan pengujian relasi terhadap data migrasi belum dijalankan. Jangan menganggap model data sudah lulus QA sampai pemeriksaan tersebut berhasil.
+File schema, direktori collection, loader, dan helper validasi relasi sudah dibuat. `npm install`, `npm run check`, dan `npm run build` lulus melalui GitHub Actions pada commit `0371303` saat collection masih kosong. Validasi seluruh record dan pengujian relasi terhadap data migrasi belum dijalankan. Jangan menganggap model data sudah lulus QA sampai pemeriksaan tersebut berhasil.
