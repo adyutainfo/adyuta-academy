@@ -196,3 +196,18 @@ Implementasi kontrak section kini telah melewati pemeriksaan HTML hasil build pa
 CI terakhir yang diverifikasi: commit `b40edb3d7a17c42956e81a41a4b2dd2c27be4d65`, run `48710895446`, sukses pada unit test, type-check, production build, rendered HTML test, dan smoke test.
 
 Status: kontrak implementasi renderer siap digunakan untuk migrasi konten berikutnya. Visual QA responsif variant tetap bagian dari pekerjaan design system dan frontend.
+
+
+## 5A. Prioritas visualisasi informasi modern
+
+Arah visual Adyuta bukan sekadar tampilan corporate yang rapi. Produk ini harus mengutamakan **visualisasi informasi yang mutakhir, jelas, dan fungsional**. Karena konten training sengaja dijaga ringkas, kualitas pengalaman terutama dibangun melalui cara informasi diorganisasikan dan divisualisasikan.
+
+Prioritas:
+- Gunakan cards, grid, typographic hierarchy, whitespace, dan komposisi editorial untuk membuat informasi mudah dipindai.
+- Pilih visual yang sesuai konteks: ikon konsisten, ilustrasi, foto relevan, diagram, timeline, atau visual data jika memang memperjelas materi.
+- Gunakan komponen interaktif seperti accordion, filter, pencarian, dan anchor navigation secara terarah.
+- Tambahkan micro-interaction/animasi seperlunya; hormati `prefers-reduced-motion` dan jangan mengorbankan performa.
+- Pastikan seluruh visual tetap responsif, aksesibel, cepat, dan terbaca pada mobile, tablet, serta desktop.
+- Setiap visual harus memiliki fungsi informasi atau navigasi; hindari dekorasi tanpa tujuan, grafik dari data rekaan, dan aset yang memberi kesan dokumentasi kegiatan Adyuta padahal bukan.
+
+**Prinsip keputusan:** utamakan visualisasi yang membantu pengguna memahami, membandingkan, dan mengambil tindakan; bukan memperbanyak teks atau efek visual. Kualitas visual/responsif harus diperiksa pada browser/viewport nyata sebelum komponen dinyatakan selesai.
