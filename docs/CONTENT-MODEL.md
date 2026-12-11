@@ -200,3 +200,8 @@ Aturan:
 - Default presentasi tidak berarti field variant boleh dihilangkan; nilai default harus ditulis di frontmatter agar pilihan tampilan dapat ditinjau melalui data.
 
 Implementasi awal matriks ini diterapkan pada master Calon Ahli K3 Listrik. Variant konten `cards`, `numbered`, dan `two-column` sudah disiapkan di renderer; perlu fixture HTML dan pemeriksaan visual sebelum dinyatakan terverifikasi.
+
+
+### Verifikasi implementasi variant
+
+CI pada commit `22e3133` berhasil menjalankan unit tests, Astro/TypeScript check, production build, dan smoke test dev server. Hasil ini memverifikasi kompatibilitas schema variant dan renderer pada commit tersebut. Perbaikan format pesan error validator setelah commit itu masih menunggu CI. Fixture HTML dan visual QA belum dilakukan.
