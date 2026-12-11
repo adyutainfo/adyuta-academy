@@ -1,0 +1,26 @@
+---
+import { organizationLinks } from '@/lib/organization';
+import type { TrainingBlock } from './sectionTypes';
+
+interface Props { block: TrainingBlock }
+const { block } = Astro.props;
+---
+
+<section id={block.id} class:list={['training-section', 'cta-section', `cta-section--${block.variant}`]}>
+  <div>
+    {block.eyebrow && <span class="eyebrow">{block.eyebrow}</span>}
+    <h2>{block.title}</h2>
+    {block.description && <p>{block.description}</p>}
+  </div>
+  <a class="button button-primary" href={organizationLinks.whatsapp} target="_blank" rel="noreferrer">
+    {block.actionLabel || 'Konsultasikan program'} ↗
+  </a>
+</section>
+
+<style>
+  .cta-section { display: flex; align-items: center; justify-content: space-between; gap: 25px; padding: 30px; color: white; background: var(--color-deep); }
+  .cta-section .eyebrow { color: #ff9b6d; }
+  .cta-section h2 { margin: 8px 0; font-size: 1.5rem; }
+  .cta-section p { max-width: 680px; margin: 0; color: #c0cccb; }
+  @media (max-width: 650px) { .cta-section { align-items: flex-start; flex-direction: column; } }
+</style>

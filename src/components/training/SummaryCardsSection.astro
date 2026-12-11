@@ -1,0 +1,30 @@
+---
+import type { TrainingBlock } from './sectionTypes';
+
+interface Props { block: TrainingBlock }
+const { block } = Astro.props;
+---
+
+<section id={block.id} class:list={['training-section', 'summary-section', `summary-section--${block.variant}`]}>
+  {block.eyebrow && <span class="eyebrow">{block.eyebrow}</span>}
+  <h2>{block.title}</h2>
+  <div class="summary-grid">
+    {block.items.map((item) => (
+      <article class="summary-card">
+        <span class="summary-card__label">{item.label}</span>
+        <strong>{item.value}</strong>
+        {item.detail && <p>{item.detail}</p>}
+      </article>
+    ))}
+  </div>
+</section>
+
+<style>
+  .summary-section h2 { margin: 12px 0 18px; font-size: clamp(1.65rem, 3vw, 2.2rem); line-height: 1.15; letter-spacing: -.04em; }
+  .summary-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .summary-card { min-height: 124px; padding: 20px; background: white; border: 1px solid var(--color-line); border-top: 3px solid var(--color-orange); }
+  .summary-card__label { display: block; color: var(--color-muted); font-size: .76rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+  .summary-card strong { display: block; margin-top: 7px; font-size: 1rem; }
+  .summary-card p { margin: 7px 0 0; color: var(--color-muted); font-size: .84rem; }
+  @media (max-width: 650px) { .summary-grid { grid-template-columns: 1fr; } }
+</style>
