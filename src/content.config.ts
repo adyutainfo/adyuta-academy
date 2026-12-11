@@ -67,19 +67,21 @@ const openRecord = z.record(z.string(), z.unknown());
 const trainingBlock = (
   type: string,
   variants: [string, ...string[]],
+  headingField: 'title' | 'noticeTitle',
 ) => z.object({
   type: z.literal(type),
   id: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/),
   variant: z.enum(variants),
+  [headingField]: z.string().trim().min(1, 'Heading H2 block tidak boleh kosong.'),
 }).passthrough();
 
 const trainingBlocks = z.array(z.discriminatedUnion('type', [
-  trainingBlock('training-detail-intro', ['notice']),
-  trainingBlock('training-summary', ['cards']),
-  trainingBlock('training-content-section', ['default', 'cards', 'numbered', 'two-column']),
-  trainingBlock('training-faq', ['accordion']),
-  trainingBlock('training-schedule-list', ['cards']),
-  trainingBlock('training-cta', ['banner']),
+  trainingBlock('training-detail-intro', ['notice'], 'noticeTitle'),
+  trainingBlock('training-summary', ['cards'], 'title'),
+  trainingBlock('training-content-section', ['default', 'cards', 'numbered', 'two-column'], 'title'),
+  trainingBlock('training-faq', ['accordion'], 'title'),
+  trainingBlock('training-schedule-list', ['cards'], 'title'),
+  trainingBlock('training-cta', ['banner'], 'title'),
 ])).default([]);
 
 const pages = defineCollection({
