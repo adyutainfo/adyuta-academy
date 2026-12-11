@@ -174,3 +174,29 @@ Temuan yang harus ditangani sebelum kontrak dinyatakan final:
 6. `training-content-section` saat ini selalu memakai grid untuk item; pilihan `default/cards/numbered/two-column` belum menjadi kontrak data yang dapat dipilih dan diuji.
 
 Status: **audit statis awal selesai, audit hasil HTML belum selesai**. Jangan mencentang kriteria HTML fixture, variant, atau kesesuaian aksesibilitas sebelum implementasi dan test render benar-benar tersedia.
+
+
+## 14. Kontrak variant block training
+
+Variant adalah pilihan presentasi yang eksplisit pada setiap block training. Variant tidak mengubah identitas block, jumlah section, atau aturan satu H2. Renderer tidak boleh menebak layout dari jumlah item, judul, atau isi teks.
+
+Matriks variant yang saat ini didukung:
+
+| Jenis block | Variant yang diizinkan | Fungsi |
+|---|---|---|
+| `training-detail-intro` | `notice` | Panel pengantar/peringatan. |
+| `training-summary` | `cards` | Ringkasan dalam kartu fakta. |
+| `training-content-section` | `default`, `cards`, `numbered`, `two-column` | Konten naratif, kartu, urutan bernomor, atau dua kolom. |
+| `training-faq` | `accordion` | Pertanyaan native disclosure menggunakan `details/summary`. |
+| `training-schedule-list` | `cards` | Daftar batch sebagai kartu jadwal. |
+| `training-cta` | `banner` | Ajakan konsultasi dalam banner. |
+
+Aturan:
+- Field `variant` wajib pada setiap block training.
+- Variant harus cocok dengan jenis block; kombinasi yang tidak terdaftar harus menggagalkan validasi.
+- `training-detail-intro` wajib memiliki `noticeTitle` sebagai H2; lima jenis lainnya wajib memiliki `title`.
+- Komponen anak tidak membuat section atau H2 baru kecuali kontrak komponen tersebut secara eksplisit menyatakannya.
+- Variant baru harus ditambahkan secara sinkron ke schema Astro, validator, renderer, test, dan dokumentasi.
+- Default presentasi tidak berarti field variant boleh dihilangkan; nilai default harus ditulis di frontmatter agar pilihan tampilan dapat ditinjau melalui data.
+
+Implementasi awal matriks ini diterapkan pada master Calon Ahli K3 Listrik. Variant konten `cards`, `numbered`, dan `two-column` sudah disiapkan di renderer; perlu fixture HTML dan pemeriksaan visual sebelum dinyatakan terverifikasi.
