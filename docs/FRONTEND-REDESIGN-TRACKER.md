@@ -311,3 +311,89 @@ Aturan wajib frontend/content model: **1 section dibentuk oleh 1 component secti
 - [ ] Audit dan sesuaikan implementasi renderer agar setiap component section yang menghasilkan `<section>` memiliki tepat satu H2; uji seluruh enam jenis block dengan fixture HTML.
 
 Detail kontrak dicatat pada [CONTENT-MODEL.md](./CONTENT-MODEL.md#12-kontrak-struktur-section-dan-component) dan [REQUIREMENTS-AND-DESIGN-DECISIONS.md](./REQUIREMENTS-AND-DESIGN-DECISIONS.md#6a-kontrak-section-dan-component).
+
+## Peta pekerjaan lanjutan dan urutan eksekusi
+
+Bagian ini merangkum prioritas kerja yang telah disepakati agar urutan pengerjaan dan alasan teknisnya tidak hilang saat pekerjaan dilanjutkan pada sesi berikutnya. Status pada tabel ringkasan tahap di atas tetap menjadi status kendali; bagian ini adalah urutan prioritas, bukan pernyataan bahwa pekerjaan telah selesai.
+
+### Prioritas A — Kunci arsitektur konten dan component
+
+**Prioritas berikutnya sebelum memperbanyak migrasi master.** Keputusan struktur section terbaru berdampak pada seluruh block training.
+
+- [ ] Audit komponen TrainingBlockRenderer.astro dan seluruh component yang dipanggilnya.
+- [ ] Pastikan aturan **1 section = 1 component section = tepat 1 H2** benar-benar dipenuhi pada HTML hasil render.
+- [ ] Audit keenam jenis block yang didukung: intro, summary, content section, FAQ, schedule list, dan CTA.
+- [ ] Tentukan kontrak variant untuk variasi tampilan section (misalnya default, cards, numbered, accordion, two-column).
+- [ ] Tentukan dan validasi struktur data yang diperlukan oleh setiap variant; jangan membiarkan variant mengubah identitas section atau menambah H2.
+- [ ] Buat fixture dan pengujian hasil HTML untuk keenam jenis block, termasuk jumlah H2, ID section, dan struktur semantik.
+- [ ] Bandingkan inventaris block/component Pusattraining dengan kemampuan renderer Adyuta; catat materi penting yang belum dapat direpresentasikan.
+
+**Kriteria selesai:** kontrak renderer stabil, setiap section memiliki satu component dan tepat satu H2, ID diteruskan dari frontmatter, variant tervalidasi, serta seluruh fixture dan test lulus.
+
+### Prioritas B — Migrasi 22 master pelatihan
+
+- [x] Master pertama, Calon Ahli K3 Listrik, telah dibuat dan lulus workflow CI pada commit 43d76c5; QA visual dan verifikasi internal atas detail operasional tetap terbuka.
+- [ ] Audit, riset sumber resmi, susun, dan validasi 21 master lainnya satu per satu.
+- [ ] Pastikan seluruh master mematuhi whitelist 22 program, struktur informasi setara benchmark Pusattraining, kontrak block yang didukung, dan aturan ID section.
+- [ ] Jangan mengisi durasi, persyaratan, biaya, lokasi, jadwal, sertifikasi, lisensi, kewenangan, atau klaim penyelenggaraan tanpa sumber yang sesuai dan verifikasi Adyuta.
+- [ ] Catat padanan sumber yang tidak langsung atau tidak tersedia; jangan memaksakan migrasi dari program yang hanya mirip namanya.
+- [ ] Periksa setiap master melalui validator, build, dan QA konten/render.
+
+**Kriteria selesai:** seluruh 22 program resmi mempunyai status konten yang jelas; master yang dinyatakan tersedia telah melalui riset, validasi, dan QA. Program yang belum memiliki data faktual tetap ditandai dalam persiapan, bukan diisi dengan asumsi.
+
+### Prioritas C — Selesaikan design system dan frontend
+
+- [ ] Finalisasi design tokens, tipografi, container, grid, spacing, breakpoint, dan aturan aset.
+- [ ] Selesaikan component dasar dan state interaksi: button, link, badge, card, form, focus, hover, active, disabled, dan error.
+- [ ] Selesaikan header, navigasi desktop/mobile, footer, serta responsive behavior.
+- [ ] Bangun dan QA homepage.
+- [ ] Selesaikan katalog 22 program, pencarian, filter, pagination/load-more bila diperlukan, dan empty state.
+- [ ] Selesaikan halaman detail training dengan renderer final dan variasi section.
+- [ ] Selesaikan indeks/detail jadwal hanya berdasarkan batch Adyuta yang terkonfirmasi.
+- [ ] Selesaikan halaman artikel, tentang, kontak, dan layanan yang termasuk ruang lingkup rilis.
+
+**Kriteria selesai:** halaman prioritas konsisten dengan identitas visual Adyuta, menggunakan data aktual, responsif, dan seluruh alur navigasi berfungsi.
+
+### Prioritas D — Data, SEO, aksesibilitas, dan kesiapan produksi
+
+- [ ] Jalankan validasi schema dan relasi pada seluruh data aktual, bukan hanya collection kosong.
+- [ ] Perkuat validasi kalender ISO, timezone IANA, status schedule terhadap tanggal, serta sumber data bila relevan.
+- [ ] Audit metadata title/description, canonical, Open Graph, sitemap, robots, dan structured data yang sesuai fakta.
+- [ ] Audit heading hierarchy, landmark semantik, label, alt text, kontras WCAG AA, focus-visible, dan keyboard navigation.
+- [ ] Audit ukuran aset, font, CSS, JavaScript, serta performa halaman.
+- [ ] Audit URL legacy dan siapkan pemetaan redirect berdasarkan inventaris yang terverifikasi.
+- [ ] Simpan lockfile dan pastikan dependency/build dapat direproduksi.
+- [ ] Jalankan test, type-check, production build, smoke test, route/link check, serta responsive QA.
+- [ ] Catat bug, perbaiki penghambat rilis, dan simpan commit/run CI yang benar-benar diuji.
+
+**Kriteria selesai:** data dan relasi tervalidasi, SEO dan aksesibilitas diperiksa, build produksi dan test lulus, serta tidak ada bug kritis pada alur utama.
+
+### Prioritas E — Review akhir dan penutupan
+
+- [ ] Review kualitas kode, konsistensi component, kelengkapan konten, dan kepatuhan pada seluruh keputusan desain.
+- [ ] Pastikan tidak ada placeholder atau data referensi yang tampil sebagai fakta Adyuta.
+- [ ] Pastikan seluruh route, CTA, kontak, jadwal, dan internal link benar.
+- [ ] Dokumentasikan risiko/batasan yang masih diterima.
+- [ ] Buat ringkasan perubahan dan keputusan akhir: siap rilis atau masih memerlukan pekerjaan.
+
+**Kriteria selesai:** seluruh kriteria rilis telah diperiksa dan status kesiapan dinyatakan secara eksplisit.
+
+### Urutan eksekusi yang disepakati
+
+1. Prioritas A — audit dan kunci renderer, kontrak section, H2, serta variant.
+2. Prioritas C — selesaikan fondasi design system yang diperlukan untuk merender variant dengan konsisten.
+3. Prioritas B — lanjutkan migrasi 21 master secara bertahap dengan renderer yang sudah stabil. Pekerjaan riset konten dapat berjalan paralel, tetapi implementasi frontmatter mengikuti kontrak final.
+4. Prioritas C — selesaikan homepage, katalog, jadwal, artikel, dan halaman institusi.
+5. Prioritas D — validasi data, SEO, aksesibilitas, performa, dan kesiapan produksi.
+6. Prioritas E — review akhir dan penutupan.
+
+Urutan ini sengaja menempatkan audit renderer sebelum migrasi massal: perubahan kontrak block setelah banyak konten dibuat akan menimbulkan revisi berulang dan risiko ketidakkonsistenan.
+
+### Status awal peta prioritas (2026-12-11)
+
+- Master training tersedia: **1 dari 22** (Calon Ahli K3 Listrik).
+- Audit renderer terhadap aturan satu section/satu component/satu H2: **belum diverifikasi**.
+- Kontrak dan implementasi variant: **belum ditetapkan/diimplementasikan**.
+- QA fixture HTML untuk enam jenis block: **belum selesai**.
+- Prioritas aktif berikutnya: **Prioritas A — audit dan penguatan renderer**.
+
