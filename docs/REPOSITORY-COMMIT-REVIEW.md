@@ -172,4 +172,6 @@ File `tests/training-rendered-html.test.mjs` kini memeriksa dua halaman hasil bu
 
 Untuk setiap ID yang diharapkan, test memeriksa section muncul tepat satu kali, memiliki tepat satu H2 yang tidak kosong, tidak mengandung section bersarang, dan class hasil render sesuai variant frontmatter. Test tetap dijalankan melalui script `npm run test:render` setelah production build.
 
-**Status R-04:** cakupan test sudah diperluas pada source. CI untuk commit `4a9213f` belum ditemukan saat pencatatan; status kelulusan runtime/hasil build masih menunggu workflow.
+**Riwayat CI dan koreksi:** commit awal perluasan test `98bb532` gagal pada langkah rendered HTML test karena escaping regex heading di source test tidak valid. Log run `48731916303` menunjukkan unit tests dan build lulus; kegagalan hanya pada parsing file test sebelum assertion dijalankan. Regex diperbaiki pada commit `4a9213f`. Workflow run `48731928144` untuk commit perbaikan tersebut berakhir `success`; unit tests, check/build, rendered HTML tests untuk kedua halaman, dan smoke test semuanya lulus.
+
+**Status R-04:** ditangani dan terverifikasi. Cakupan rendered HTML test kini mencakup 23 ID section dari dua master (11 Listrik dan 12 Umum), dengan pemeriksaan tepat satu H2 non-kosong, tidak ada section bersarang, serta class variant sesuai data frontmatter.
