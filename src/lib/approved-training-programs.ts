@@ -28,6 +28,7 @@ export const approvedTrainingPrograms = [
   { name: 'TKBT II', slug: 'tkbt-ii' },
   { name: 'TKPK I', slug: 'tkpk-i' },
   { name: 'TKPK II', slug: 'tkpk-ii' },
+  { name: 'Juru Ikat (Rigger)', slug: 'juru-ikat-rigger' },
 ] as const;
 
 export type ApprovedTrainingSlug = (typeof approvedTrainingPrograms)[number]['slug'];
