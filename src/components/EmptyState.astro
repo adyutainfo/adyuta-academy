@@ -1,0 +1,25 @@
+---
+interface Props {
+  eyebrow: string;
+  title: string;
+  description: string;
+  actionLabel?: string;
+  href?: string;
+}
+const { eyebrow, title, description, actionLabel, href } = Astro.props;
+---
+<div class="empty-state">
+  <span class="empty-mark" aria-hidden="true">Aa</span>
+  <p class="eyebrow">{eyebrow}</p>
+  <h2>{title}</h2>
+  <p class="empty-description">{description}</p>
+  {actionLabel && href && <a href={href} class="button button-outline">{actionLabel} <span aria-hidden="true">↗</span></a>}
+</div>
+<style>
+.empty-state { max-width: 680px; margin: 0 auto; padding: 55px 30px; text-align: center; border: 1px dashed #c7d0cc; background: #ffffff80; }
+.empty-mark { display: grid; place-items: center; width: 54px; height: 54px; margin: 0 auto 22px; color: var(--color-orange); background: #f8e4d9; font-weight: 900; font-size: 1.2rem; }
+.empty-state .eyebrow { justify-content: center; }
+.empty-state h2 { margin: 12px 0; font-size: 1.8rem; letter-spacing: -.04em; line-height: 1.15; }
+.empty-description { max-width: 470px; margin: 0 auto 24px; color: var(--color-muted); }
+@media(max-width:600px) { .empty-state { padding: 40px 20px; } }
+</style>
