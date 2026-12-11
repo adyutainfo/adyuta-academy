@@ -46,16 +46,16 @@ const programs = approvedTrainingPrograms
           </article>
         ))}
       </div>
-    ) : (
-      <div class="no-results" id="catalog-no-results" hidden><h2>Program tidak ditemukan</h2><p>Coba kata kunci atau nama program yang berbeda.</p></div>
     )}
+    <div class="no-results" id="catalog-no-results" hidden><h2>Program tidak ditemukan</h2><p>Coba kata kunci atau nama program yang berbeda.</p></div>
   </section>
 
   <script>
-    const searchInput = document.querySelector('#catalog-query');
-    const cards = Array.from(document.querySelectorAll('[data-program-card]'));
-    const count = document.querySelector('#catalog-visible-count');
-    const empty = document.querySelector('#catalog-no-results');
+    const searchInput = document.querySelector<HTMLInputElement>('#catalog-query');
+    const cards = Array.from(document.querySelectorAll<HTMLElement>('[data-program-card]'));
+    const count = document.querySelector<HTMLElement>('#catalog-visible-count');
+    const empty = document.querySelector<HTMLElement>('#catalog-no-results');
+    document.querySelector('form.catalog-search')?.addEventListener('submit', (event) => event.preventDefault());
     searchInput?.addEventListener('input', () => {
       const term = searchInput.value.trim().toLocaleLowerCase('id');
       let visible = 0;
@@ -71,6 +71,7 @@ const programs = approvedTrainingPrograms
 </SiteLayout>
 <style>
 .catalog-content { padding-block: 42px 100px; }
+[hidden] { display: none !important; }
 .catalog-search { max-width: 620px; margin-bottom: 20px; }
 .catalog-search label { display: block; margin-bottom: 8px; font-size: .8rem; font-weight: 800; }
 .catalog-search div { display: flex; background: white; border: 1px solid var(--color-line); }
