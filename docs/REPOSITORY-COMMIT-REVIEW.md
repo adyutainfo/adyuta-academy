@@ -239,3 +239,20 @@ Riset regulasi dicatat di `docs/APPROVED-TRAINING-SOURCE-MAPPING.md`. Master dib
 Rendered HTML test kini memeriksa enam master: Listrik (11 section), Umum (12), Boiler Kelas I (12), Boiler Kelas II (12), Penggerak Mula I (12), dan Penggerak Mula II (12), total **71 ID section**. Setiap ID diuji muncul tepat sekali, satu H2 non-kosong, tanpa section bersarang, dan class variant sesuai frontmatter.
 
 **Batas verifikasi:** CI tidak mengonfirmasi jadwal, biaya, metode, durasi angkatan, lokasi, instruktur, persyaratan administrasi kelas, atau kesiapan operasional Adyuta. Status regulasi perlu diperiksa kembali saat konten dipublikasikan.
+
+
+## Pemeriksaan master ketujuh — Operator PTP I (2026-12-11)
+
+**Commit konten awal:** `829485a290be8cdc83295a66441ece6368c62497`  
+**Commit koreksi copy:** `c70557ca0529f65760b8921bf0af4ab963a03a94`  
+**Commit rendered HTML test:** `89f800975c903194d31e51a0d912e270a463b3f3`
+
+Kandidat Pusattraining `operator-mesin-produksi-perkakas-kelas-1.md` diperiksa. Nomenklatur “Kelas 1 (Otomatis)” pada sumber tidak dianggap sebagai istilah hukum. Master Adyuta memetakan program Operator PTP I pada Operator Mesin Perkakas dan Produksi Kelas I; Pasal 125 Permenaker 38/2016 menetapkan kewenangan kelas I untuk mesin CNC. FAQ diperjelas agar tidak menyamakan semua mesin otomatis dengan CNC. Persyaratan formal dan administrasi kelas dibedakan; harga, metode, durasi, jadwal, dan lokasi sumber tidak diadopsi.
+
+**Verifikasi CI:**
+- Run `48733324572` pada commit test `89f8009`: success.
+- Run `48733384976` pada commit konten akhir `c70557c`: success untuk unit tests, check/build, rendered HTML tests, dan smoke test.
+
+Rendered HTML test kini memeriksa tujuh master: Listrik (11 section), Umum (12), Boiler Kelas I (12), Boiler Kelas II (12), Penggerak Mula I (12), Penggerak Mula II (12), dan PTP I (12), total **83 ID section**. Setiap ID diuji muncul tepat sekali, satu H2 non-kosong, tanpa section bersarang, dan class variant sesuai frontmatter.
+
+**Batas verifikasi:** CI tidak mengonfirmasi jadwal, biaya, metode, durasi angkatan, lokasi, instruktur, persyaratan administrasi kelas, atau kesiapan operasional Adyuta. Status regulasi perlu diperiksa kembali saat konten dipublikasikan.
