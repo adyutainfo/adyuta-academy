@@ -438,6 +438,6 @@ Kepmenaker 46/2022 menetapkan SKKNI Operasi Scaffolding dan mencabut Kepmenaker 
 
 Master terdiri dari 12 block dengan 12 component eksplisit dan 12 ID section unik; Tujuan Program dan Tujuan Pembelajaran dipisah; delapan kelompok materi dan lima FAQ disertakan. Persyaratan pembinaan dibedakan dari administrasi kelas. Master tidak menjanjikan penerbitan Lisensi K3 otomatis. Jadwal dan informasi operasional Adyuta tetap empty state/konfirmasi.
 
-**Verifikasi CI:** menunggu workflow run pada commit test `9546d6f`. Cakupan fixture setelah penambahan ini menjadi empat belas master dengan **167 ID section** (11 + 13 × 12). Setiap ID diuji muncul tepat sekali, memiliki satu H2 non-kosong, tanpa nested section, dan class sesuai fixture.
+**Verifikasi CI:** workflow run `48761991893` (run #265) pada commit test `9546d6f` selesai dengan conclusion `success`. Unit tests, Astro/TypeScript check + production build, rendered HTML tests, dan smoke test development server seluruhnya sukses. Cakupan fixture menjadi empat belas master dengan **167 ID section** (11 + 13 × 12). Setiap ID diuji muncul tepat sekali, memiliki satu H2 non-kosong, tanpa nested section, dan class sesuai fixture.
 
 **Batas verifikasi:** CI tidak mengonfirmasi status penunjukan PJK3, penerbitan Lisensi K3 untuk peserta, durasi aktual angkatan Adyuta, biaya, jadwal, metode, lokasi, instruktur, atau kesiapan operasional. Featured image masih menggunakan fallback generik dan memerlukan visual QA/penggantian aset relevan.
