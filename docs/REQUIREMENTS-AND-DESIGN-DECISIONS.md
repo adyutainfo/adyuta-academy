@@ -27,7 +27,9 @@ Antarmuka harus terasa tepercaya, lugas, modern, dan berorientasi pada keputusan
 - Layanan perusahaan dipisahkan dari program pelatihan.
 - Informasi yang belum tersedia tidak ditampilkan sebagai fakta. Hindari harga, durasi, persyaratan, sertifikasi, tanggal, lokasi, logo mitra, testimoni, statistik, dan klaim yang tidak memiliki sumber.
 - Data historis jadwal tidak boleh disajikan seolah-olah jadwal mendatang.
-- Identitas resmi pengelola adalah PT. Adyuta Buana Mandiri; kontak wajib diambil dari profil bersama pada src/lib/organization.ts.\n- Pusattraining adalah referensi wajib untuk kelengkapan dan hierarki penyajian master pelatihan, bukan sumber identitas atau data operasional Adyuta.\n- Jangan memigrasikan jadwal/batch historis lintas tahun Pusattraining sebagai jadwal Adyuta. Jadwal target hanya berasal dari informasi batch Adyuta yang baru dan terverifikasi.
+- Identitas resmi pengelola adalah PT. Adyuta Buana Mandiri; kontak wajib diambil dari profil bersama pada src/lib/organization.ts.
+- Pusattraining adalah referensi wajib untuk kelengkapan dan hierarki penyajian master pelatihan, bukan sumber identitas atau data operasional Adyuta.
+- Jangan memigrasikan jadwal/batch historis lintas tahun Pusattraining sebagai jadwal Adyuta. Jadwal target hanya berasal dari informasi batch Adyuta yang baru dan terverifikasi.
 
 ## 3. Peta halaman rilis awal
 
@@ -53,7 +55,8 @@ Kategori dan master training memakai namespace route bersama `/pelatihan/<slug>/
 - Search ditempatkan sebagai kontrol yang terlihat, bukan tersembunyi di footer.
 - Katalog menyediakan pencarian teks dan filter kategori bila data kategori tersedia.
 - Kartu program menampilkan informasi pembeda yang bersumber dari data; jangan menampilkan label kosong.
-- Detail program wajib mengikuti kelengkapan dan pola penyajian training Pusattraining: pengantar, ringkasan, tujuan, sasaran/persyaratan, kurikulum, informasi pendukung/FAQ, serta blok relevan lainnya. Jangan menyederhanakan menjadi judul dan satu paragraf.\n- Informasi yang tidak tersedia atau tidak terverifikasi untuk Adyuta tidak boleh ditampilkan sebagai fakta. CTA dan kontak harus menggunakan kanal resmi Adyuta. Jadwal terkait hanya ditampilkan jika batch Adyuta telah dikonfirmasi.
+- Detail program wajib mengikuti kelengkapan dan pola penyajian training Pusattraining: pengantar, ringkasan, tujuan, sasaran/persyaratan, kurikulum, informasi pendukung/FAQ, serta blok relevan lainnya. Jangan menyederhanakan menjadi judul dan satu paragraf.
+- Informasi yang tidak tersedia atau tidak terverifikasi untuk Adyuta tidak boleh ditampilkan sebagai fakta. CTA dan kontak harus menggunakan kanal resmi Adyuta. Jadwal terkait hanya ditampilkan jika batch Adyuta telah dikonfirmasi.
 - Jadwal menampilkan status dan tanggal dari data schedule, bukan tanggal yang diturunkan dari nama file.
 - Semua halaman menyediakan breadcrumb dan tautan internal yang masuk akal.
 - Mobile-first: navigasi ringkas, target sentuh memadai, filter mudah digunakan, tabel tidak memaksa overflow halaman.
