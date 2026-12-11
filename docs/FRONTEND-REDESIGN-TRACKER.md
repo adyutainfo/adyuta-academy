@@ -24,7 +24,7 @@ Dokumen ini adalah catatan kendali tahapan pembangunan ulang frontend pada repos
 | 2. Inventaris kebutuhan dan keputusan desain | [x] | Kebutuhan UX, route baseline, arah visual, dan batas implementasi dicatat. |
 | 3. Fondasi aplikasi Astro | [ ] | Konfigurasi dan halaman awal sudah dibuat; install, check, dan build belum dapat diverifikasi. |
 | 4. Migrasi model data dan materi | [ ] | Collection, schema, relasi, dan materi terintegrasi. |
-| 5. Design system dan komponen dasar | [ ] | Baseline warna, tipografi, layout, header, footer, dan tombol mulai diterapkan; QA aksesibilitas/responsive masih berjalan. |
+| 5. Design system dan komponen dasar | [ ] | Token awal, layout, navigasi, header/footer, PageHero, Breadcrumb, EmptyState, dan SectionHeading tersedia; QA masih berjalan. |
 | 6. Implementasi halaman utama dan katalog | [ ] | Homepage, katalog, kategori, dan pencarian/filter. |
 | 7. Implementasi detail pelatihan dan jadwal | [ ] | Detail program, daftar jadwal, kalender/arsip, dan detail batch. |
 | 8. Implementasi artikel dan halaman informasi | [ ] | Artikel, halaman statis, kontak, dan blok konten. |
@@ -199,7 +199,7 @@ Dokumen ini adalah catatan kendali tahapan pembangunan ulang frontend pada repos
 | Tanggal | Tahap | Perubahan status / hasil | Referensi commit |
 |---|---|---|---|
 | 2026-12-11 | 0 | Pemeriksaan akses dan kondisi awal repository target selesai. | `de1686b` |
-| 2026-12-11 | 1 | Audit awal dan audit struktur/schema utama selesai; audit isi setiap materi dan pemetaan file masih terbuka. | — |\n| 2026-12-11 | 2 | Kebutuhan UX, route baseline, arah visual baru, aksesibilitas, dan batas lingkup ditetapkan. | `d562794` |\n| 2026-12-11 | 3 | Scaffold Astro/Tailwind, layout, homepage, katalog awal, dan route informasi dibuat. Build belum diuji karena jaringan lingkungan tidak dapat mengakses GitHub. | `d843c7e`, `1d4c1b0` |\n| 2026-12-11 | 1 | Inventaris jumlah konten sumber, sampel frontmatter, dan risiko migrasi dicatat; audit isi per record masih terbuka. | `e3522e7`, `d0fa0ec` |
+| 2026-12-11 | 1 | Audit awal dan audit struktur/schema utama selesai; audit isi setiap materi dan pemetaan file masih terbuka. | — |\n| 2026-12-11 | 2 | Kebutuhan UX, route baseline, arah visual baru, aksesibilitas, dan batas lingkup ditetapkan. | `d562794` |\n| 2026-12-11 | 3 | Scaffold Astro/Tailwind, layout, homepage, katalog awal, dan route informasi dibuat. Build belum diuji karena jaringan lingkungan tidak dapat mengakses GitHub. | `d843c7e`, `1d4c1b0` |\n| 2026-12-11 | 1 | Inventaris jumlah konten sumber, sampel frontmatter, dan risiko migrasi dicatat; audit isi per record masih terbuka. | `e3522e7`, `d0fa0ec` |\n| 2026-12-11 | 5 | Komponen PageHero, Breadcrumb, EmptyState, dan SectionHeading dibuat serta mulai dipakai lintas route. | `74ff303`, `70609ca`, `e70ffd8`, `ccea453`, `89ff8e1` |
 | 2026-12-11 | Tracker | Dokumen tracking tahapan dibuat. | Diisi setelah commit tersedia. |
 
 ## Aturan pemeliharaan dokumen
