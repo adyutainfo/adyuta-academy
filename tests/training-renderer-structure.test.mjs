@@ -6,6 +6,7 @@ const renderer = await readFile(new URL('../src/components/TrainingBlockRenderer
 const sectionFiles = [
   'NoticeSection.astro',
   'SummaryCardsSection.astro',
+  'ObjectivePathSection.astro',
   'ContentSection.astro',
   'FaqAccordionSection.astro',
   'ScheduleCardsSection.astro',
@@ -30,12 +31,21 @@ test('empty-state fallback does not create a section or H2 outside a block', () 
   assert.doesNotMatch(fallback, /<section|<h2>/);
 });
 
-test('all six block render branches bind the section ID from block data', () => {
-  assert.equal((sections.join('\n').match(/id=\{block\.id\}/g) ?? []).length, 6);
-  assert.ok(renderer.includes("case 'training-detail-intro': return NoticeSection;"));
-  assert.ok(renderer.includes("case 'training-summary': return SummaryCardsSection;"));
-  assert.ok(renderer.includes("case 'training-content-section': return ContentSection;"));
-  assert.ok(renderer.includes("case 'training-faq': return FaqAccordionSection;"));
-  assert.ok(renderer.includes("case 'training-schedule-list': return ScheduleCardsSection;"));
-  assert.ok(renderer.includes("case 'training-cta': return CtaSection;"));
+test('semua block render component mengikat ID section dari data block', () => {
+  assert.equal((sections.join('\n').match(/id=\{block\.id\}/g) ?? []).length, 7);
+  for (const component of [
+    "'ocla-notice-panel': OclaNoticePanel",
+    "'ocla-metric-grid': OclaMetricGrid",
+    "'ocla-editorial-list': OclaEditorialList",
+    "'cerry-audience-grid': CerryAudienceGrid",
+    "'ocla-requirements-checklist': OclaRequirementsChecklist",
+    "'cerry-legal-references': CerryLegalReferences",
+    "'cerry-program-outcomes': CerryProgramOutcomes",
+    "'ocla-program-brief': OclaProgramBrief",
+    "'cerry-risk-grid': CerryRiskGrid",
+    "'ocla-objective-path': OclaObjectivePath",
+    "'cerry-accordion': CerryAccordion",
+    "'ocla-schedule-grid': OclaScheduleGrid",
+    "'cerry-contact-banner': CerryContactBanner",
+  ]) assert.ok(renderer.includes(component), `registry harus memiliki ${component}`);
 });

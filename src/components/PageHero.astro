@@ -3,19 +3,35 @@ interface Props {
   eyebrow: string;
   title: string;
   description: string;
+  definedTerm?: boolean;
+  featuredImage?: { src: string; alt: string };
 }
-const { eyebrow, title, description } = Astro.props;
+const { eyebrow, title, description, definedTerm = false, featuredImage } = Astro.props;
 ---
-<section class="page-hero">
+<section class="page-hero" {...(definedTerm ? { itemscope: true, itemtype: 'https://schema.org/DefinedTerm' } : {})}>
   <div class="container">
-    <span class="eyebrow">{eyebrow}</span>
-    <h1 class="section-title">{title}</h1>
-    <p class="lead">{description}</p>
+    <div class:list={['page-hero__grid', { 'page-hero__grid--with-image': featuredImage }]}>
+      <div>
+        <span class="eyebrow">{eyebrow}</span>
+        <h1 class="section-title" itemprop={definedTerm ? 'name' : undefined}>{title}</h1>
+        <p class="lead" itemprop={definedTerm ? 'description' : undefined}>{description}</p>
+      </div>
+      {featuredImage && (
+        <figure class="page-hero__image">
+          <img src={featuredImage.src} alt={featuredImage.alt} width="720" height="480" loading="eager" fetchpriority="high" />
+        </figure>
+      )}
+    </div>
   </div>
 </section>
 <style>
 .page-hero { padding: 76px 0 60px; background: #eeece5; }
+.page-hero__grid--with-image { display: grid; grid-template-columns: minmax(0, 1fr) minmax(280px, .55fr); gap: 54px; align-items: center; }
 .page-hero .section-title { margin-bottom: 12px; }
 .page-hero .lead { margin: 0; }
+.page-hero__image { position: relative; margin: 0; aspect-ratio: 3 / 2; overflow: hidden; background: var(--color-deep); }
+.page-hero__image::after { content: ''; position: absolute; inset: 14px; border: 1px solid rgb(255 255 255 / 42%); pointer-events: none; }
+.page-hero__image img { width: 100%; height: 100%; object-fit: cover; }
+@media(max-width:850px) { .page-hero__grid--with-image { grid-template-columns: 1fr; gap: 30px; } .page-hero__image { max-width: 620px; } }
 @media(max-width:700px) { .page-hero { padding: 58px 0 44px; } }
 </style>

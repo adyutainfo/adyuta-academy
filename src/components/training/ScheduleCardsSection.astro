@@ -22,12 +22,15 @@ const { block, schedules } = Astro.props;
 </section>
 
 <style>
+  .schedule-section { padding: 30px; background: #f7f1e9; border-block: 1px solid #e2d5c7; }
   .schedule-section h2 { margin: 12px 0 18px; font-size: clamp(1.65rem, 3vw, 2.2rem); line-height: 1.15; letter-spacing: -.04em; }
-  .schedule-list { display: grid; gap: 12px; }
-  .schedule-card { position: relative; padding: 22px 24px 22px 28px; background: white; border: 1px solid var(--color-line); }
+  .schedule-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .schedule-card { position: relative; min-height: 140px; padding: 22px 24px 22px 28px; background: #fffdf9; border: 1px solid #dfd1c2; }
   .schedule-card::before { content: ''; position: absolute; inset: 0 auto 0 0; width: 4px; background: var(--color-orange); }
   .schedule-card h3 { margin: 7px 0 2px; font-size: 1.1rem; }
   .schedule-card p { margin: 0; color: var(--color-muted); font-size: .9rem; }
   .schedule-status { color: var(--color-orange); font-size: .68rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
-  .empty-schedule { padding: 22px; color: var(--color-muted); background: white; border: 1px dashed #c7d0cc; }
+  .empty-schedule { padding: 22px; color: var(--color-muted); background: #fffdf9; border: 1px dashed #c7b9a9; }
+  @media (max-width: 800px) { .schedule-list { grid-template-columns: 1fr; } }
+  @media (max-width: 650px) { .schedule-section { padding: 23px; } }
 </style>

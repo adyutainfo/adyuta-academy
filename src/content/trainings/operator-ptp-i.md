@@ -5,7 +5,10 @@ ulid: 01KCV100000000000000000007
 trainingSlug: operator-ptp-i
 slug: operator-ptp-i
 title: "Operator PTP I"
-description: "Pelatihan Operator PTP I difokuskan pada pengoperasian mesin perkakas dan produksi berbasis komputer kontrol numerik (CNC) secara aman. Materi membahas prinsip kerja mesin, sistem kendali, alat pengaman, pemeriksaan, serta pengendalian risiko. Program mengacu pada ketentuan K3 Pesawat Tenaga dan Produksi dalam Permenaker Nomor 38 Tahun 2016, khususnya kewenangan operator mesin perkakas dan produksi kelas I."
+description: "Operator PTP I adalah pelatihan yang berfokus pada pengoperasian mesin perkakas dan produksi berbasis komputer kontrol numerik (CNC) secara aman. Materi membahas prinsip kerja mesin, sistem kendali, alat pengaman, pemeriksaan, serta pengendalian risiko. Program mengacu pada ketentuan K3 Pesawat Tenaga dan Produksi dalam Permenaker Nomor 38 Tahun 2016, khususnya kewenangan operator mesin perkakas dan produksi kelas I."
+featuredImage:
+  src: "/images/hero/training-featured-fallback.webp"
+  alt: "Gambar utama program Operator PTP I"
 categoryIds: []
 pubDate: '2026-12-11T00:00:00+07:00'
 updatedDate: '2026-12-11T00:00:00+07:00'
@@ -36,6 +39,7 @@ blocks:
         value: "Jadwal, metode, durasi, lokasi, dan biaya perlu dikonfirmasi."
 
   - type: training-content-section
+    component: ocla-program-brief
     id: deskripsi-program
     variant: default
     eyebrow: "TENTANG PROGRAM"
@@ -46,6 +50,7 @@ blocks:
         description: "Kelas I pada kelompok mesin perkakas dan produksi berwenang mengoperasikan mesin CNC."
 
   - type: training-content-section
+    component: cerry-program-outcomes
     id: tujuan-program
     variant: cards
     eyebrow: "TUJUAN PROGRAM"
@@ -62,6 +67,7 @@ blocks:
         description: "Mendukung pencatatan, pelaporan, dan pengamanan saat perbaikan."
 
   - type: training-content-section
+    component: ocla-objective-path
     id: tujuan-pembelajaran
     variant: cards
     eyebrow: "HASIL PEMBELAJARAN"
@@ -74,6 +80,7 @@ blocks:
       - title: "Mengidentifikasi bahaya dan melaporkan kondisi mesin yang tidak aman."
 
   - type: training-content-section
+    component: cerry-audience-grid
     id: sasaran-peserta
     variant: default
     eyebrow: "SASARAN PESERTA"
@@ -108,6 +115,7 @@ blocks:
         description: "Penghentian sumber tenaga, penguncian dan penandaan, pelaporan gangguan, serta koordinasi pemeliharaan."
 
   - type: training-content-section
+    component: ocla-requirements-checklist
     id: persyaratan-peserta
     variant: default
     eyebrow: "KUALIFIKASI FORMAL"
@@ -124,6 +132,7 @@ blocks:
         description: "Persyaratan pendaftaran kelas Adyuta akan diinformasikan setelah skema dan angkatan dikonfirmasi."
 
   - type: training-content-section
+    component: cerry-legal-references
     id: dasar-hukum
     variant: default
     eyebrow: "REGULASI DAN ACUAN"

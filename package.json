@@ -11,6 +11,7 @@
     "check": "astro sync && tsc --noEmit",
     "build": "npm run check && astro build",
     "preview": "astro preview",
+    "images:style": "node scripts/image-styles.mjs",
     "test": "node --experimental-strip-types --test tests/training-block-contract.test.mjs tests/training-renderer-structure.test.mjs",
     "test:render": "node --test tests/training-rendered-html.test.mjs"
   },
@@ -27,6 +28,7 @@
     "tailwindcss": "4.3.3"
   },
   "devDependencies": {
-    "typescript": "^5.8.3"
+    "typescript": "^5.8.3",
+    "sharp": "^0.35.4"
   }
 }

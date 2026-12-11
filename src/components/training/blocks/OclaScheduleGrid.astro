@@ -1,0 +1,7 @@
+---
+import ScheduleCardsSection from '../ScheduleCardsSection.astro';
+import type { ScheduleItem, TrainingBlock } from '../sectionTypes';
+interface Props { block: TrainingBlock; schedules: ScheduleItem[] }
+const { block, schedules } = Astro.props;
+---
+<ScheduleCardsSection block={{ ...block, component: 'ocla-schedule-grid', variant: 'cards' }} schedules={schedules} />

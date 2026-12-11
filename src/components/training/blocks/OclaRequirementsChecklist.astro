@@ -1,0 +1,37 @@
+---
+import type { TrainingBlock } from '../sectionTypes';
+
+interface Props { block: TrainingBlock }
+const { block } = Astro.props;
+---
+
+<section id={block.id} class="training-section requirements-section">
+  {block.eyebrow && <span class="eyebrow">{block.eyebrow}</span>}
+  <h2>{block.title}</h2>
+  {block.description && <p class="requirements-section__description">{block.description}</p>}
+  <div class="requirements-list" role="list">
+    {block.items.map((item, index) => (
+      <article class="requirement-item" role="listitem">
+        <span class="requirement-item__check" aria-hidden="true">✓</span>
+        <div>
+          <span class="requirement-item__number">Tahap {String(index + 1).padStart(2, '0')}</span>
+          <h3>{item.title}</h3>
+          {item.description && <p>{item.description}</p>}
+        </div>
+      </article>
+    ))}
+  </div>
+</section>
+
+<style>
+  .requirements-section { padding: 34px; background: #f4f0e7; border-block: 1px solid #ddd4c5; }
+  .requirements-section h2 { max-width: 620px; margin: 12px 0 16px; color: var(--color-deep); font-size: clamp(1.8rem, 3.5vw, 2.7rem); line-height: 1.05; letter-spacing: -.055em; }
+  .requirements-section__description { max-width: 780px; margin: 0; color: var(--color-muted); }
+  .requirements-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; margin-top: 30px; background: #d5cbbd; border: 1px solid #d5cbbd; }
+  .requirement-item { display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 16px; min-height: 170px; padding: 24px; background: #fffdf9; }
+  .requirement-item__check { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; color: white; background: var(--color-deep); font-size: .85rem; font-weight: 800; }
+  .requirement-item__number { display: block; margin-bottom: 20px; color: #a47751; font-size: .68rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+  .requirement-item h3 { margin: 0 0 9px; color: var(--color-deep); font-size: 1.05rem; line-height: 1.2; }
+  .requirement-item p { margin: 0; color: var(--color-muted); font-size: .9rem; }
+  @media (max-width: 650px) { .requirements-section { padding: 23px; } .requirements-list { grid-template-columns: 1fr; margin-top: 24px; } .requirement-item { min-height: 0; padding: 21px; } }
+</style>

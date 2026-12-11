@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { collectTrainingBlockIssues, isValidTrainingBlockVariant } from '../src/lib/training-block-contract.ts';
+import { collectTrainingBlockIssues, isValidTrainingBlockComponent, isValidTrainingBlockVariant } from '../src/lib/training-block-contract.ts';
 
 const blocks = [
   { type: 'training-detail-intro', id: 'pengantar', variant: 'notice', noticeTitle: 'Pengantar program' },
@@ -45,10 +45,33 @@ test('requires an effective H2 title for every block', () => {
 
 test('validates variants against the block type', () => {
   assert.equal(isValidTrainingBlockVariant('training-content-section', 'numbered'), true);
+  assert.equal(isValidTrainingBlockVariant('training-content-section', 'risk-grid'), true);
+  assert.equal(isValidTrainingBlockVariant('training-content-section', 'learning-path'), true);
   assert.equal(isValidTrainingBlockVariant('training-content-section', 'accordion'), false);
   const invalid = training();
   invalid.blocks[2].variant = 'accordion';
   assert.ok(collectTrainingBlockIssues([invalid]).some((issue) => issue.includes('variant')));
+});
+
+test('validates frontmatter components against the block type', () => {
+  assert.equal(isValidTrainingBlockComponent('training-content-section', 'risk-grid'), true);
+  assert.equal(isValidTrainingBlockComponent('training-content-section', 'learning-path'), true);
+  assert.equal(isValidTrainingBlockComponent('training-content-section', 'compact-list'), true);
+  assert.equal(isValidTrainingBlockComponent('training-content-section', 'objective-path'), true);
+  assert.equal(isValidTrainingBlockComponent('training-content-section', 'cerry-audience-grid'), true);
+  assert.equal(isValidTrainingBlockComponent('training-content-section', 'ocla-requirements-checklist'), true);
+  assert.equal(isValidTrainingBlockComponent('training-content-section', 'cerry-legal-references'), true);
+  assert.equal(isValidTrainingBlockComponent('training-content-section', 'ocla-program-brief'), true);
+  assert.equal(isValidTrainingBlockComponent('training-content-section', 'cerry-program-outcomes'), true);
+  assert.equal(isValidTrainingBlockComponent('training-content-section', 'accordion'), false);
+
+  const selected = training();
+  selected.blocks[2].component = 'risk-grid';
+  assert.deepEqual(collectTrainingBlockIssues([selected]), []);
+
+  const invalid = training();
+  invalid.blocks[2].component = 'accordion';
+  assert.ok(collectTrainingBlockIssues([invalid]).some((issue) => issue.includes('component')));
 });
 
 test('rejects unsupported block types', () => {

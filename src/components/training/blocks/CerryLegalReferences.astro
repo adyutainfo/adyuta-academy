@@ -1,0 +1,44 @@
+---
+import type { TrainingBlock } from '../sectionTypes';
+
+interface Props { block: TrainingBlock }
+const { block } = Astro.props;
+---
+
+<section id={block.id} class="training-section legal-references-section">
+  <div class="legal-references-section__heading">
+    <div>
+      {block.eyebrow && <span class="eyebrow">{block.eyebrow}</span>}
+      <h2>{block.title}</h2>
+    </div>
+    {block.description && <p>{block.description}</p>}
+  </div>
+  <div class="legal-references" role="list">
+    {block.items.map((item, index) => (
+      <article class="legal-reference" role="listitem">
+        <span class="legal-reference__index" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
+        <div>
+          <h3>{item.title}</h3>
+          {item.description && <p>{item.description}</p>}
+        </div>
+        <span class="legal-reference__tag">RUJUKAN</span>
+      </article>
+    ))}
+  </div>
+</section>
+
+<style>
+  .legal-references-section { padding: 34px; color: white; background: var(--color-deep); }
+  .legal-references-section__heading { display: grid; grid-template-columns: minmax(260px, .85fr) minmax(0, 1fr); gap: 48px; align-items: end; padding-bottom: 28px; border-bottom: 1px solid #5c7177; }
+  .legal-references-section h2 { max-width: 470px; margin: 12px 0 0; font-size: clamp(1.8rem, 3.5vw, 2.7rem); line-height: 1.05; letter-spacing: -.055em; }
+  .legal-references-section__heading p { max-width: 650px; margin: 0; color: #c3d0d0; }
+  .legal-references { margin-top: 1px; border-bottom: 1px solid #5c7177; }
+  .legal-reference { display: grid; grid-template-columns: 62px minmax(0, 1fr) auto; gap: 20px; align-items: start; padding: 22px 0; border-bottom: 1px solid #5c7177; }
+  .legal-reference:last-child { border-bottom: 0; }
+  .legal-reference__index { color: #ff9b6d; font-size: 1.25rem; font-weight: 800; letter-spacing: -.06em; }
+  .legal-reference h3 { max-width: 700px; margin: 0 0 7px; font-size: 1.05rem; line-height: 1.25; }
+  .legal-reference p { max-width: 760px; margin: 0; color: #c3d0d0; font-size: .9rem; }
+  .legal-reference__tag { padding-top: 3px; color: #94afb1; font-size: .62rem; font-weight: 800; letter-spacing: .1em; }
+  @media (max-width: 850px) { .legal-references-section__heading { grid-template-columns: 1fr; gap: 18px; } }
+  @media (max-width: 650px) { .legal-references-section { padding: 23px; } .legal-reference { grid-template-columns: 42px minmax(0, 1fr); gap: 14px; } .legal-reference__tag { grid-column: 2; padding-top: 0; } }
+</style>

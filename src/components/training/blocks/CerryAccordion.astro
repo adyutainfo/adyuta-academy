@@ -1,0 +1,7 @@
+---
+import FaqAccordionSection from '../FaqAccordionSection.astro';
+import type { TrainingBlock } from '../sectionTypes';
+interface Props { block: TrainingBlock }
+const { block } = Astro.props;
+---
+<FaqAccordionSection block={{ ...block, component: 'cerry-accordion', variant: 'accordion' }} />

@@ -63,6 +63,10 @@ const scheduleDate = z.string().refine(
 
 const contentBlocks = z.array(z.record(z.string(), z.unknown())).default([]);
 const openRecord = z.record(z.string(), z.unknown());
+const featuredImage = z.object({
+  src: z.string().trim().min(1),
+  alt: z.string().trim().min(1),
+}).optional();
 
 const nonEmptyBlockText = z.string().trim().min(1, 'Teks block tidak boleh kosong.');
 const sectionId = z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
@@ -88,6 +92,7 @@ const faqItem = z.object({
 const trainingBlocks = z.array(z.discriminatedUnion('type', [
   z.object({
     type: z.literal('training-detail-intro'),
+    component: z.literal('ocla-notice-panel').optional(),
     id: sectionId,
     variant: z.enum(['notice']),
     eyebrow,
@@ -96,6 +101,7 @@ const trainingBlocks = z.array(z.discriminatedUnion('type', [
   }).passthrough(),
   z.object({
     type: z.literal('training-summary'),
+    component: z.literal('ocla-metric-grid').optional(),
     id: sectionId,
     variant: z.enum(['cards']),
     eyebrow,
@@ -104,8 +110,9 @@ const trainingBlocks = z.array(z.discriminatedUnion('type', [
   }).passthrough(),
   z.object({
     type: z.literal('training-content-section'),
+    component: z.enum(['ocla-editorial-list', 'cerry-card-grid', 'ocla-numbered-list', 'cerry-risk-grid', 'cerry-audience-grid', 'ocla-requirements-checklist', 'cerry-legal-references', 'cerry-program-outcomes', 'ocla-program-brief', 'ocla-objective-path', 'editorial-list', 'feature-grid', 'numbered-list', 'two-column', 'risk-grid', 'learning-path', 'compact-list', 'objective-path']).optional(),
     id: sectionId,
-    variant: z.enum(['default', 'cards', 'numbered', 'two-column']),
+    variant: z.enum(['default', 'cards', 'numbered', 'two-column', 'risk-grid', 'learning-path', 'compact-list']),
     eyebrow,
     title: nonEmptyBlockText,
     description: optionalDescription,
@@ -113,6 +120,7 @@ const trainingBlocks = z.array(z.discriminatedUnion('type', [
   }).passthrough(),
   z.object({
     type: z.literal('training-faq'),
+    component: z.literal('cerry-accordion').optional(),
     id: sectionId,
     variant: z.enum(['accordion']),
     eyebrow,
@@ -122,6 +130,7 @@ const trainingBlocks = z.array(z.discriminatedUnion('type', [
   }).passthrough(),
   z.object({
     type: z.literal('training-schedule-list'),
+    component: z.literal('ocla-schedule-grid').optional(),
     id: sectionId,
     variant: z.enum(['cards']),
     eyebrow,
@@ -130,6 +139,7 @@ const trainingBlocks = z.array(z.discriminatedUnion('type', [
   }).passthrough(),
   z.object({
     type: z.literal('training-cta'),
+    component: z.literal('cerry-contact-banner').optional(),
     id: sectionId,
     variant: z.enum(['banner']),
     eyebrow,
@@ -166,6 +176,7 @@ const trainings = defineCollection({
     description: z.string().min(1),
     categoryIds: z.array(z.number().int().positive()).default([]),
     ...editorial,
+    featuredImage,
     image: z.string().optional(),
     hero: openRecord.optional(),
     trainingId: z.number().int().positive().optional(),

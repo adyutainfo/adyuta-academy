@@ -1,0 +1,45 @@
+---
+import type { TrainingBlock } from '../sectionTypes';
+
+interface Props { block: TrainingBlock }
+const { block } = Astro.props;
+---
+
+<section id={block.id} class="training-section program-brief-section">
+  <div class="program-brief__rail" aria-hidden="true">BRIEF<br />PROGRAM</div>
+  <div class="program-brief__content">
+    {block.eyebrow && <span class="eyebrow">{block.eyebrow}</span>}
+    <h2>{block.title}</h2>
+    <div class="program-brief__body">
+      <p class="program-brief__description">{block.description}</p>
+      {block.items.length > 0 && (
+        <div class="program-brief__focus" role="list" aria-label="Fokus program">
+          {block.items.map((item, index) => (
+            <article class="program-focus" role="listitem">
+              <span class="program-focus__index" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
+              <div>
+                <h3>{item.title}</h3>
+                {item.description && <p>{item.description}</p>}
+              </div>
+            </article>
+          ))}
+        </div>
+      )}
+    </div>
+  </div>
+</section>
+
+<style>
+  .program-brief-section { display: grid; grid-template-columns: 74px minmax(0, 1fr); gap: 28px; padding: 38px 34px; background: white; border-block: 1px solid var(--color-line); }
+  .program-brief__rail { padding-top: 4px; color: var(--color-orange); font-size: .65rem; font-weight: 800; letter-spacing: .12em; line-height: 1.5; writing-mode: vertical-rl; transform: rotate(180deg); }
+  .program-brief__content { max-width: 1080px; }
+  .program-brief-section h2 { max-width: 720px; margin: 12px 0 24px; color: var(--color-deep); font-size: clamp(2rem, 4vw, 3.25rem); line-height: 1.02; letter-spacing: -.06em; }
+  .program-brief__body { display: grid; grid-template-columns: minmax(260px, .9fr) minmax(300px, 1.1fr); gap: 56px; align-items: start; padding-top: 24px; border-top: 1px solid var(--color-line); }
+  .program-brief__description { max-width: 560px; margin: 0; color: var(--color-muted); font-size: 1rem; line-height: 1.75; }
+  .program-brief__focus { display: grid; gap: 0; border-top: 2px solid var(--color-deep); }
+  .program-focus { display: grid; grid-template-columns: 42px minmax(0, 1fr); gap: 16px; padding: 18px 0; border-bottom: 1px solid var(--color-line); }
+  .program-focus__index { color: var(--color-orange); font-size: .9rem; font-weight: 800; letter-spacing: -.04em; }
+  .program-focus h3 { margin: 0 0 7px; color: var(--color-deep); font-size: 1.05rem; }
+  .program-focus p { margin: 0; color: var(--color-muted); font-size: .9rem; }
+  @media (max-width: 780px) { .program-brief-section { grid-template-columns: 1fr; gap: 18px; padding: 30px 23px; } .program-brief__rail { padding: 0; writing-mode: horizontal-tb; transform: none; } .program-brief__body { grid-template-columns: 1fr; gap: 30px; } }
+</style>

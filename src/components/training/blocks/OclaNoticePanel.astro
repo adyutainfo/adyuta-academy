@@ -1,0 +1,7 @@
+---
+import NoticeSection from '../NoticeSection.astro';
+import type { TrainingBlock } from '../sectionTypes';
+interface Props { block: TrainingBlock }
+const { block } = Astro.props;
+---
+<NoticeSection block={{ ...block, component: 'ocla-notice-panel', variant: 'notice' }} />

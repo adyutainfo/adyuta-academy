@@ -1,0 +1,7 @@
+---
+import ContentSection from '../ContentSection.astro';
+import type { TrainingBlock } from '../sectionTypes';
+interface Props { block: TrainingBlock }
+const { block } = Astro.props;
+---
+<ContentSection block={{ ...block, component: 'cerry-card-grid', variant: 'cards' }} />

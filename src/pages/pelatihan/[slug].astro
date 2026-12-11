@@ -5,6 +5,7 @@ import Breadcrumb from '@/components/Breadcrumb.astro';
 import EmptyState from '@/components/EmptyState.astro';
 import TrainingBlockRenderer from '@/components/TrainingBlockRenderer.astro';
 import { getValidatedContent } from '@/lib/content';
+import { resolveTrainingFeaturedImage, type FeaturedImage } from '@/lib/featured-image';
 
 type ProgramCard = { title: string; slug: string; description: string };
 type ScheduleCard = { title: string; dateLabel: string; status: string; isPast: boolean };
@@ -12,6 +13,7 @@ interface Props {
   kind: 'category' | 'training';
   title: string;
   description: string;
+  featuredImage?: FeaturedImage;
   slug: string;
   programs?: ProgramCard[];
   schedules?: ScheduleCard[];
@@ -48,6 +50,7 @@ export async function getStaticPaths() {
       kind: 'training' as const,
       title: data.title,
       description: data.description,
+      featuredImage: resolveTrainingFeaturedImage(data.title, data.featuredImage, data.image),
       slug: data.slug,
       blocks: data.blocks,
       schedules: publishedSchedules
@@ -64,11 +67,11 @@ export async function getStaticPaths() {
 
   return [...categoryPaths, ...trainingPaths];
 }
-const { kind, title, description, programs = [], schedules: upcomingSchedules = [], blocks = [] } = Astro.props;
+const { kind, title, description, featuredImage, programs = [], schedules: upcomingSchedules = [], blocks = [] } = Astro.props;
 ---
 <SiteLayout title={title + ' | Adyuta Academy'} description={description}>
   <Breadcrumb items={[{ label: 'Beranda', href: '/' }, { label: 'Pelatihan', href: '/pelatihan/' }, { label: title }]} />
-  <PageHero eyebrow={kind === 'category' ? 'Training category' : 'Training program'} title={title} description={description} />
+  <PageHero eyebrow={kind === 'category' ? 'Training category' : 'Training program'} title={title} description={description} definedTerm={kind === 'training'} featuredImage={kind === 'training' ? featuredImage : undefined} />
 
   {kind === 'category' ? (
     <section class="container detail-content">

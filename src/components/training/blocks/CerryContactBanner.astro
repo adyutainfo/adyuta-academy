@@ -1,0 +1,7 @@
+---
+import CtaSection from '../CtaSection.astro';
+import type { TrainingBlock } from '../sectionTypes';
+interface Props { block: TrainingBlock }
+const { block } = Astro.props;
+---
+<CtaSection block={{ ...block, component: 'cerry-contact-banner', variant: 'banner' }} />

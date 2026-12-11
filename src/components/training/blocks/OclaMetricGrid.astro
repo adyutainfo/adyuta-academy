@@ -1,0 +1,7 @@
+---
+import SummaryCardsSection from '../SummaryCardsSection.astro';
+import type { TrainingBlock } from '../sectionTypes';
+interface Props { block: TrainingBlock }
+const { block } = Astro.props;
+---
+<SummaryCardsSection block={{ ...block, component: 'ocla-metric-grid', variant: 'cards' }} />

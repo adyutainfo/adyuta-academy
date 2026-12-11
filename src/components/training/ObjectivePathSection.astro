@@ -1,0 +1,45 @@
+---
+import type { TrainingBlock } from './sectionTypes';
+
+interface Props { block: TrainingBlock }
+const { block } = Astro.props;
+---
+
+<section id={block.id} class="training-section objective-path-section">
+  <div class="objective-path-section__heading">
+    <div>
+      {block.eyebrow && <span class="eyebrow">{block.eyebrow}</span>}
+      <h2>{block.title}</h2>
+    </div>
+    {block.description && <p>{block.description}</p>}
+  </div>
+  <div class="objective-path" role="list">
+    {block.items.map((item) => (
+      <article class="objective-step" role="listitem">
+        <span class="objective-step__number" aria-hidden="true"></span>
+        <div class="objective-step__copy">
+          <h3>{item.title}</h3>
+          {item.description && <p>{item.description}</p>}
+        </div>
+      </article>
+    ))}
+  </div>
+</section>
+
+<style>
+  .objective-path-section { padding: 34px; background: #eeeae1; border-block: 1px solid #d8d0c3; }
+  .objective-path-section__heading { display: grid; grid-template-columns: minmax(260px, .85fr) minmax(0, 1fr); gap: 48px; align-items: end; padding-bottom: 26px; border-bottom: 1px solid #cfc6b8; }
+  .objective-path-section h2 { max-width: 470px; margin: 12px 0 0; font-size: clamp(1.8rem, 3.5vw, 2.7rem); line-height: 1.05; letter-spacing: -.055em; }
+  .objective-path-section__heading p { max-width: 650px; margin: 0; color: var(--color-muted); }
+  .objective-path { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; margin-top: 1px; background: #cfc6b8; border-bottom: 1px solid #cfc6b8; }
+  .objective-step { min-height: 180px; padding: 26px 28px 28px; background: #f7f5ef; }
+  .objective-step:nth-child(3n) { background: var(--color-deep); color: white; }
+  .objective-step:nth-child(3n) p { color: #cbd6d6; }
+  .objective-step__number { display: block; margin-bottom: 24px; color: var(--color-orange); font-size: 1.8rem; font-weight: 800; letter-spacing: -.08em; line-height: 1; }
+  .objective-step__number::before { counter-increment: objective-step; content: counter(objective-step, decimal-leading-zero); }
+  .objective-path { counter-reset: objective-step; }
+  .objective-step h3 { max-width: 290px; margin: 0 0 8px; font-size: 1.05rem; }
+  .objective-step p { max-width: 520px; margin: 0; color: var(--color-muted); font-size: .9rem; }
+  @media (max-width: 850px) { .objective-path-section__heading { grid-template-columns: 1fr; gap: 18px; } }
+  @media (max-width: 650px) { .objective-path-section { padding: 23px; } .objective-path { grid-template-columns: 1fr; } .objective-step { min-height: 0; padding: 22px; } }
+</style>

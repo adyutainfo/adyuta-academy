@@ -3,8 +3,24 @@ import ContentSection from './training/ContentSection.astro';
 import CtaSection from './training/CtaSection.astro';
 import FaqAccordionSection from './training/FaqAccordionSection.astro';
 import NoticeSection from './training/NoticeSection.astro';
+import ObjectivePathSection from './training/ObjectivePathSection.astro';
 import ScheduleCardsSection from './training/ScheduleCardsSection.astro';
 import SummaryCardsSection from './training/SummaryCardsSection.astro';
+import CerryAccordion from './training/blocks/CerryAccordion.astro';
+import CerryAudienceGrid from './training/blocks/CerryAudienceGrid.astro';
+import CerryCardGrid from './training/blocks/CerryCardGrid.astro';
+import CerryContactBanner from './training/blocks/CerryContactBanner.astro';
+import CerryLegalReferences from './training/blocks/CerryLegalReferences.astro';
+import CerryProgramOutcomes from './training/blocks/CerryProgramOutcomes.astro';
+import CerryRiskGrid from './training/blocks/CerryRiskGrid.astro';
+import OclaEditorialList from './training/blocks/OclaEditorialList.astro';
+import OclaMetricGrid from './training/blocks/OclaMetricGrid.astro';
+import OclaNoticePanel from './training/blocks/OclaNoticePanel.astro';
+import OclaNumberedList from './training/blocks/OclaNumberedList.astro';
+import OclaObjectivePath from './training/blocks/OclaObjectivePath.astro';
+import OclaProgramBrief from './training/blocks/OclaProgramBrief.astro';
+import OclaRequirementsChecklist from './training/blocks/OclaRequirementsChecklist.astro';
+import OclaScheduleGrid from './training/blocks/OclaScheduleGrid.astro';
 import type { ScheduleItem, TrainingBlock } from './training/sectionTypes';
 
 interface Props {
@@ -21,6 +37,7 @@ const recordItems = (value: unknown): Record<string, unknown>[] =>
 
 const rendered: TrainingBlock[] = blocks.map((block) => ({
   type: textValue(block.type),
+  component: textValue(block.component),
   id: textValue(block.id),
   eyebrow: textValue(block.eyebrow),
   title: textValue(block.title),
@@ -41,7 +58,40 @@ const rendered: TrainingBlock[] = blocks.map((block) => ({
   })),
 }));
 
-const componentFor = (block: TrainingBlock) => {
+const componentRegistry = {
+  'ocla-notice-panel': OclaNoticePanel,
+  'ocla-metric-grid': OclaMetricGrid,
+  'ocla-editorial-list': OclaEditorialList,
+  'cerry-card-grid': CerryCardGrid,
+  'ocla-numbered-list': OclaNumberedList,
+  'cerry-risk-grid': CerryRiskGrid,
+  'ocla-objective-path': OclaObjectivePath,
+  'cerry-accordion': CerryAccordion,
+  'cerry-audience-grid': CerryAudienceGrid,
+  'ocla-requirements-checklist': OclaRequirementsChecklist,
+  'cerry-legal-references': CerryLegalReferences,
+  'cerry-program-outcomes': CerryProgramOutcomes,
+  'ocla-program-brief': OclaProgramBrief,
+  'ocla-schedule-grid': OclaScheduleGrid,
+  'cerry-contact-banner': CerryContactBanner,
+  'editorial-list': ContentSection,
+  'feature-grid': ContentSection,
+  'numbered-list': ContentSection,
+  'two-column': ContentSection,
+  'risk-grid': ContentSection,
+  'learning-path': ObjectivePathSection,
+  'compact-list': ContentSection,
+  'objective-path': ObjectivePathSection,
+  'accordion': FaqAccordionSection,
+  'schedule-grid': ScheduleCardsSection,
+  'contact-banner': CtaSection,
+} as const;
+
+const legacyComponentFor = (block: TrainingBlock) => {
+  if (block.component && block.component in componentRegistry) {
+    return componentRegistry[block.component as keyof typeof componentRegistry];
+  }
+
   switch (block.type) {
     case 'training-detail-intro': return NoticeSection;
     case 'training-summary': return SummaryCardsSection;
@@ -56,7 +106,7 @@ const componentFor = (block: TrainingBlock) => {
 
 <div class="training-blocks">
   {rendered.map((block) => {
-    const Component = componentFor(block);
+    const Component = legacyComponentFor(block);
     if (!Component) return null;
     return block.type === 'training-schedule-list'
       ? <Component block={block} schedules={schedules} />

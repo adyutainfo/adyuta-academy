@@ -1,0 +1,38 @@
+---
+import type { TrainingBlock } from '../sectionTypes';
+
+interface Props { block: TrainingBlock }
+const { block } = Astro.props;
+---
+
+<section id={block.id} class="training-section program-outcomes-section">
+  <div class="program-outcomes__intro">
+    {block.eyebrow && <span class="eyebrow">{block.eyebrow}</span>}
+    <h2>{block.title}</h2>
+    {block.description && <p>{block.description}</p>}
+  </div>
+  <div class="program-outcomes" role="list">
+    {block.items.map((item, index) => (
+      <article class="program-outcome" role="listitem">
+        <span class="program-outcome__index" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
+        <h3>{item.title}</h3>
+        {item.description && <p>{item.description}</p>}
+        <span class="program-outcome__arrow" aria-hidden="true">↗</span>
+      </article>
+    ))}
+  </div>
+</section>
+
+<style>
+  .program-outcomes-section { display: grid; grid-template-columns: minmax(260px, .72fr) minmax(0, 1.28fr); gap: 54px; padding: 38px 34px; color: white; background: var(--color-deep); }
+  .program-outcomes-section h2 { max-width: 430px; margin: 12px 0 18px; font-size: clamp(1.9rem, 3.7vw, 2.9rem); line-height: 1.03; letter-spacing: -.06em; }
+  .program-outcomes__intro > p { max-width: 430px; margin: 0; color: #c3d0d0; }
+  .program-outcomes { border-top: 1px solid #5c7177; }
+  .program-outcome { display: grid; grid-template-columns: 48px minmax(180px, .8fr) minmax(0, 1fr) 24px; gap: 18px; align-items: start; padding: 20px 0; border-bottom: 1px solid #5c7177; }
+  .program-outcome__index { color: #ff9b6d; font-size: .9rem; font-weight: 800; }
+  .program-outcome h3 { margin: 0; font-size: 1rem; line-height: 1.25; }
+  .program-outcome p { margin: 0; color: #c3d0d0; font-size: .88rem; line-height: 1.55; }
+  .program-outcome__arrow { color: #ff9b6d; font-size: 1.2rem; line-height: 1; }
+  @media (max-width: 900px) { .program-outcomes-section { grid-template-columns: 1fr; gap: 28px; } }
+  @media (max-width: 650px) { .program-outcomes-section { padding: 25px 23px; } .program-outcome { grid-template-columns: 38px minmax(0, 1fr) 20px; gap: 12px; } .program-outcome p { grid-column: 2 / -1; } }
+</style>

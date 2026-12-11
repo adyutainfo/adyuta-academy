@@ -1,10 +1,19 @@
 const trainingBlockVariants = {
   'training-detail-intro': ['notice'],
   'training-summary': ['cards'],
-  'training-content-section': ['default', 'cards', 'numbered', 'two-column'],
+  'training-content-section': ['default', 'cards', 'numbered', 'two-column', 'risk-grid', 'learning-path', 'compact-list'],
   'training-faq': ['accordion'],
   'training-schedule-list': ['cards'],
   'training-cta': ['banner'],
+} as const;
+
+const trainingBlockComponents = {
+  'training-detail-intro': ['ocla-notice-panel'],
+  'training-summary': ['ocla-metric-grid'],
+  'training-content-section': ['ocla-editorial-list', 'cerry-card-grid', 'ocla-numbered-list', 'cerry-risk-grid', 'cerry-audience-grid', 'ocla-requirements-checklist', 'cerry-legal-references', 'cerry-program-outcomes', 'ocla-program-brief', 'ocla-objective-path', 'editorial-list', 'feature-grid', 'numbered-list', 'two-column', 'risk-grid', 'learning-path', 'compact-list', 'objective-path'],
+  'training-faq': ['cerry-accordion'],
+  'training-schedule-list': ['ocla-schedule-grid'],
+  'training-cta': ['cerry-contact-banner'],
 } as const;
 
 const requiredTrainingBlockTypes = Object.keys(trainingBlockVariants) as Array<keyof typeof trainingBlockVariants>;
@@ -19,6 +28,11 @@ export function isValidTrainingSectionId(value: unknown): value is string {
 export function isValidTrainingBlockVariant(type: string, variant: unknown): boolean {
   if (!(type in trainingBlockVariants) || typeof variant !== 'string') return false;
   return (trainingBlockVariants as Record<string, readonly string[]>)[type].includes(variant);
+}
+
+export function isValidTrainingBlockComponent(type: string, component: unknown): boolean {
+  if (!(type in trainingBlockComponents) || typeof component !== 'string') return false;
+  return (trainingBlockComponents as Record<string, readonly string[]>)[type].includes(component);
 }
 
 function effectiveHeading(block: TrainingBlock, type: string): string {
@@ -61,6 +75,10 @@ export function collectTrainingBlockIssues(trainings: TrainingMaster[]): string[
 
       if (!isValidTrainingBlockVariant(type, block.variant)) {
         issues.push(`Training ${training.trainingSlug}: variant "${String(block.variant ?? '')}" tidak valid untuk block "${type}". Pilihan: ${trainingBlockVariants[type as keyof typeof trainingBlockVariants].join(', ')}.`);
+      }
+
+      if (block.component !== undefined && !isValidTrainingBlockComponent(type, block.component)) {
+        issues.push(`Training ${training.trainingSlug}: component "${String(block.component ?? '')}" tidak valid untuk block "${type}". Pilihan: ${trainingBlockComponents[type as keyof typeof trainingBlockComponents].join(', ')}.`);
       }
     }
 

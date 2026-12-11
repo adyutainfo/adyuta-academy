@@ -5,7 +5,10 @@ ulid: 01KCV100000000000000000004
 trainingSlug: operator-boiler-kelas-ii
 slug: operator-boiler-kelas-ii
 title: "Operator Boiler Kelas II"
-description: "Pelatihan Operator Boiler Kelas II membahas dasar pengoperasian pesawat uap, pemeriksaan perlengkapan keselamatan, pemantauan kondisi boiler, serta pengendalian bahaya kerja. Materi mengacu pada pembinaan Operator Pesawat Uap kelas II dalam Permenaker Nomor 4 Tahun 2025. Kualifikasi operator, bukti kompetensi, dan Lisensi K3 harus dipenuhi melalui proses sesuai ketentuan yang berlaku."
+description: "Operator Boiler Kelas II adalah pelatihan yang membahas dasar pengoperasian pesawat uap, pemeriksaan perlengkapan keselamatan, pemantauan kondisi boiler, serta pengendalian bahaya kerja. Materi mengacu pada pembinaan Operator Pesawat Uap kelas II dalam Permenaker Nomor 4 Tahun 2025. Kualifikasi operator, bukti kompetensi, dan Lisensi K3 harus dipenuhi melalui proses sesuai ketentuan yang berlaku."
+featuredImage:
+  src: "/images/hero/training-featured-fallback.webp"
+  alt: "Gambar utama program Operator Boiler Kelas II"
 categoryIds: []
 pubDate: '2026-12-11T00:00:00+07:00'
 updatedDate: '2026-12-11T00:00:00+07:00'
@@ -36,6 +39,7 @@ blocks:
         value: "Jadwal, metode, lokasi, dan biaya perlu dikonfirmasi."
 
   - type: training-content-section
+    component: ocla-program-brief
     id: deskripsi-program
     variant: default
     eyebrow: "TENTANG PROGRAM"
@@ -46,6 +50,7 @@ blocks:
         description: "Pembinaan tidak menggantikan verifikasi kompetensi dan kewenangan formal operator."
 
   - type: training-content-section
+    component: cerry-program-outcomes
     id: tujuan-program
     variant: cards
     eyebrow: "TUJUAN PROGRAM"
@@ -62,6 +67,7 @@ blocks:
         description: "Mendukung dokumentasi parameter operasi dan pelaporan gangguan kepada penanggung jawab."
 
   - type: training-content-section
+    component: ocla-objective-path
     id: tujuan-pembelajaran
     variant: cards
     eyebrow: "HASIL PEMBELAJARAN"
@@ -74,6 +80,7 @@ blocks:
       - title: "Mengidentifikasi gangguan dan melaporkan kondisi tidak aman."
 
   - type: training-content-section
+    component: cerry-audience-grid
     id: sasaran-peserta
     variant: default
     eyebrow: "SASARAN PESERTA"
@@ -110,6 +117,7 @@ blocks:
         description: "Evaluasi pengetahuan dan praktik sesuai materi pembinaan resmi serta skema pelaksanaan yang berlaku."
 
   - type: training-content-section
+    component: ocla-requirements-checklist
     id: persyaratan-peserta
     variant: default
     eyebrow: "KUALIFIKASI FORMAL"
@@ -126,6 +134,7 @@ blocks:
         description: "Persyaratan pendaftaran kelas Adyuta, termasuk dokumen yang diminta, akan diinformasikan setelah skema dan angkatan dikonfirmasi."
 
   - type: training-content-section
+    component: cerry-legal-references
     id: dasar-hukum
     variant: default
     eyebrow: "REGULASI DAN ACUAN"

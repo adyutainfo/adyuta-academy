@@ -10,6 +10,7 @@ export interface TrainingItem {
 
 export interface TrainingBlock {
   type: string;
+  component?: string;
   id: string;
   eyebrow?: string;
   title?: string;

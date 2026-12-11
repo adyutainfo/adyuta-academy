@@ -5,13 +5,17 @@ ulid: 01KCV100000000000000000001
 trainingSlug: calon-ahli-k3-listrik
 slug: calon-ahli-k3-listrik
 title: "Calon Ahli K3 Listrik"
-description: "Program pembelajaran keselamatan dan kesehatan kerja bidang kelistrikan yang membahas pengenalan bahaya listrik, pengendalian risiko, persyaratan instalasi, pengawasan pekerjaan, serta pemeriksaan dan pemeliharaan sesuai ruang lingkup dan ketentuan yang berlaku."
+description: "Calon Ahli K3 Listrik adalah program pembelajaran keselamatan dan kesehatan kerja bidang kelistrikan yang membahas pengenalan bahaya listrik, pengendalian risiko, persyaratan instalasi, pengawasan pekerjaan, serta pemeriksaan dan pemeliharaan sesuai ruang lingkup dan ketentuan yang berlaku."
+featuredImage:
+  src: "/images/hero/training-featured-fallback.webp"
+  alt: "Gambar utama program Calon Ahli K3 Listrik"
 categoryIds: []
 pubDate: '2026-12-11T00:00:00+07:00'
 updatedDate: '2026-12-11T00:00:00+07:00'
 draft: false
 blocks:
   - type: training-detail-intro
+    component: ocla-notice-panel
     id: pengantar-program
     variant: notice
     eyebrow: "PROGRAM K3 KELISTRIKAN"
@@ -19,6 +23,7 @@ blocks:
     noticeDescription: "Mengikuti pelatihan tidak otomatis menjadikan peserta sebagai Ahli K3 bidang Listrik yang ditunjuk atau memberi kewenangan untuk melakukan pemeriksaan dan pengujian. Kualifikasi, evaluasi, sertifikasi, lisensi, serta penunjukan harus mengikuti persyaratan dan kewenangan pejabat yang berlaku."
 
   - type: training-summary
+    component: ocla-metric-grid
     id: ringkasan-program
     variant: cards
     eyebrow: "RINGKASAN PROGRAM"
@@ -39,8 +44,9 @@ blocks:
         detail: "Informasi durasi, kualifikasi peserta, dokumen, metode, dan evaluasi belum ditetapkan pada halaman ini."
 
   - type: training-content-section
+    component: cerry-risk-grid
     id: urgensi-k3-listrik
-    variant: default
+    variant: risk-grid
     eyebrow: "TENTANG PROGRAM"
     title: "Mengapa K3 listrik perlu dikelola secara sistematis?"
     description: "Energi listrik dapat menimbulkan sengatan, luka bakar, kebakaran, ledakan, dan cedera akibat busur api listrik. Risiko dapat muncul ketika instalasi direncanakan, dipasang, dioperasikan, diubah, diperiksa, diuji, atau dipelihara. Pengendalian yang efektif memerlukan pemahaman bahaya, kompetensi personel, kondisi peralatan yang sesuai, prosedur kerja, serta pemeriksaan yang dilakukan oleh pihak berwenang."
@@ -53,8 +59,9 @@ blocks:
         description: "Pengelolaan risiko membantu mengurangi kemungkinan kerusakan peralatan, kebakaran, penghentian operasi, dan kejadian yang berdampak pada kelangsungan proses kerja."
 
   - type: training-content-section
+    component: ocla-objective-path
     id: tujuan-pembelajaran
-    variant: default
+    variant: learning-path
     eyebrow: "TUJUAN PEMBELAJARAN"
     title: "Pengetahuan dan kompetensi yang dibahas"
     description: "Materi diarahkan untuk membangun pemahaman peserta dalam mengenali bahaya listrik dan mendukung penerapan pengendalian K3. Ruang lingkup kompetensi akhir harus disesuaikan dengan kurikulum resmi program yang diselenggarakan."
@@ -74,7 +81,8 @@ blocks:
 
   - type: training-content-section
     id: ruang-lingkup-materi
-    variant: default
+    component: ocla-numbered-list
+    variant: numbered
     eyebrow: "RUANG LINGKUP MATERI"
     title: "Pokok bahasan K3 bidang kelistrikan"
     description: "Pokok bahasan berikut merupakan kerangka materi teknis untuk pengembangan kurikulum. Urutan, kedalaman, porsi praktik, dan evaluasi perlu disahkan dalam silabus penyelenggaraan Adyuta."
@@ -99,8 +107,9 @@ blocks:
         description: "Pencatatan kejadian, pengumpulan informasi, analisis penyebab, pelaporan, dan pemantauan tindakan pencegahan."
 
   - type: training-content-section
+    component: cerry-audience-grid
     id: sasaran-peserta
-    variant: default
+    variant: cards
     eyebrow: "SASARAN PESERTA"
     title: "Pihak yang relevan mengikuti pembelajaran"
     description: "Program ini relevan bagi personel yang pekerjaannya berkaitan dengan keselamatan, pengawasan, atau pengelolaan instalasi dan pekerjaan kelistrikan. Kesesuaian peserta terhadap persyaratan formal suatu skema pembinaan atau penunjukan harus dinilai terpisah."
@@ -115,6 +124,7 @@ blocks:
         description: "Pihak yang terlibat dalam pengelolaan pekerjaan atau fasilitas yang menggunakan instalasi tenaga listrik."
 
   - type: training-content-section
+    component: ocla-requirements-checklist
     id: persyaratan-dan-administrasi
     variant: default
     eyebrow: "PERSYARATAN PESERTA"
@@ -129,6 +139,7 @@ blocks:
         description: "Keikutsertaan dalam pelatihan tidak dengan sendirinya membuktikan kelayakan untuk memperoleh sertifikat kompetensi, lisensi, atau penunjukan formal."
 
   - type: training-content-section
+    component: cerry-legal-references
     id: regulasi-dan-acuan
     variant: default
     eyebrow: "REGULASI DAN ACUAN"
@@ -145,6 +156,7 @@ blocks:
         description: "Standar Nasional Indonesia dan standar teknis lain yang relevan perlu dipilih sesuai jenis instalasi, tegangan, fungsi, serta ketentuan sektor ketenagalistrikan yang berlaku. Edisi standar harus diverifikasi sebelum dijadikan acuan pembelajaran."
 
   - type: training-faq
+    component: cerry-accordion
     id: pertanyaan-umum
     variant: accordion
     eyebrow: "PERTANYAAN UMUM"
@@ -165,6 +177,7 @@ blocks:
         answer: "Belum ada jadwal Adyuta yang dipublikasikan pada halaman ini. Tanggal, lokasi, metode, biaya, dan ketersediaan angkatan hanya akan ditampilkan setelah dikonfirmasi oleh PT. Adyuta Buana Mandiri."
 
   - type: training-schedule-list
+    component: ocla-schedule-grid
     id: jadwal-pelatihan
     variant: cards
     eyebrow: "JADWAL PELAKSANAAN"
@@ -172,6 +185,7 @@ blocks:
     emptyMessage: "Belum ada jadwal Adyuta yang dipublikasikan. Hubungi tim Adyuta Academy untuk menanyakan informasi pelaksanaan terbaru."
 
   - type: training-cta
+    component: cerry-contact-banner
     id: konsultasi-program
     variant: banner
     eyebrow: "KONSULTASI PROGRAM"

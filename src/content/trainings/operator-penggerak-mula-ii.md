@@ -5,7 +5,10 @@ ulid: 01KCV100000000000000000006
 trainingSlug: operator-penggerak-mula-ii
 slug: operator-penggerak-mula-ii
 title: "Operator Penggerak Mula II"
-description: "Pelatihan Operator Penggerak Mula II membahas prinsip dasar mesin penggerak, pemeriksaan alat pengaman, prosedur pengoperasian, dan pengendalian risiko pada pesawat tenaga dan produksi. Materi disusun dengan mengacu pada Permenaker Nomor 38 Tahun 2016, khususnya ketentuan operator penggerak mula kelas II. Kualifikasi, kewenangan, dan Lisensi K3 harus dipenuhi sesuai persyaratan yang berlaku."
+description: "Operator Penggerak Mula II adalah pelatihan yang membahas prinsip dasar mesin penggerak, pemeriksaan alat pengaman, prosedur pengoperasian, dan pengendalian risiko pada pesawat tenaga dan produksi. Materi disusun dengan mengacu pada Permenaker Nomor 38 Tahun 2016, khususnya ketentuan operator penggerak mula kelas II. Kualifikasi, kewenangan, dan Lisensi K3 harus dipenuhi sesuai persyaratan yang berlaku."
+featuredImage:
+  src: "/images/hero/training-featured-fallback.webp"
+  alt: "Gambar utama program Operator Penggerak Mula II"
 categoryIds: []
 pubDate: '2026-12-11T00:00:00+07:00'
 updatedDate: '2026-12-11T00:00:00+07:00'
@@ -36,6 +39,7 @@ blocks:
         value: "Jadwal, metode, durasi, lokasi, dan biaya perlu dikonfirmasi."
 
   - type: training-content-section
+    component: ocla-program-brief
     id: deskripsi-program
     variant: default
     eyebrow: "TENTANG PROGRAM"
@@ -46,6 +50,7 @@ blocks:
         description: "Kincir angin memiliki ketentuan operator tersendiri dan tidak termasuk klasifikasi kelas I/II."
 
   - type: training-content-section
+    component: cerry-program-outcomes
     id: tujuan-program
     variant: cards
     eyebrow: "TUJUAN PROGRAM"
@@ -62,6 +67,7 @@ blocks:
         description: "Mendukung kepatuhan terhadap prosedur, pengawasan, dan pelaporan operasi."
 
   - type: training-content-section
+    component: ocla-objective-path
     id: tujuan-pembelajaran
     variant: cards
     eyebrow: "HASIL PEMBELAJARAN"
@@ -74,6 +80,7 @@ blocks:
       - title: "Mengidentifikasi gangguan dan melaporkan kondisi peralatan yang tidak aman."
 
   - type: training-content-section
+    component: cerry-audience-grid
     id: sasaran-peserta
     variant: default
     eyebrow: "SASARAN PESERTA"
@@ -108,6 +115,7 @@ blocks:
         description: "Prinsip penghentian sumber tenaga, penguncian dan penandaan, serta koordinasi dengan personel pemeliharaan."
 
   - type: training-content-section
+    component: ocla-requirements-checklist
     id: persyaratan-peserta
     variant: default
     eyebrow: "KUALIFIKASI FORMAL"
@@ -124,6 +132,7 @@ blocks:
         description: "Persyaratan pendaftaran kelas Adyuta akan diinformasikan setelah skema dan angkatan dikonfirmasi."
 
   - type: training-content-section
+    component: cerry-legal-references
     id: dasar-hukum
     variant: default
     eyebrow: "REGULASI DAN ACUAN"
