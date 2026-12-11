@@ -385,3 +385,21 @@ Master memiliki `12` block, `12` pilihan component eksplisit, dan `12` ID unik; 
 **Verifikasi CI:** run `48760104238` sukses untuk unit tests, Astro/TypeScript check + production build, rendered HTML tests, dan smoke test development server. Rendered HTML test mencakup sebelas master dengan total **131 ID section**. Untuk halaman Damkar Kelas C, seluruh 12 ID diuji muncul tepat sekali, memiliki satu H2 non-kosong, tanpa nested section, dan class section sesuai fixture.
 
 **Batas verifikasi:** CI tidak mengonfirmasi kesiapan angkatan, biaya, metode, lokasi, instruktur, dokumen administrasi kelas, penunjukan anggota Regu, atau status penunjukan PJK3. Featured image masih menggunakan aset fallback generik dan memerlukan visual QA/penggantian gambar relevan.
+
+
+## Pemeriksaan master kedua belas — Petugas Damkar Kelas D (2026-12-11)
+
+**Commit master:** `bb4a70db31f4c31628d237867305f88152edf3be`  
+**Commit rendered HTML test:** `a25f9eeae908ef35ccce2cdbc13b41bea0993388`
+
+Kandidat Pusattraining `damkar-kelas-d.md` diperiksa penuh. Materi kandidat hanya dipakai sebagai peta topik dan diverifikasi terhadap Kepmenaker KEP.186/MEN/1999. Master memetakan Kelas D pada Petugas Peran Kebakaran (Pasal 5 huruf a dan Pasal 7) serta Paket D/Tingkat Dasar I pada Lampiran II. Lampiran III menyebut tingkat D sebagai Pemimpin Petugas Peran Kebakaran, sementara nomenklatur formal tugas dan syarat tetap mengikuti Pasal 7.
+
+Pasal 7 ayat (1) memuat tugas identifikasi/pelaporan bahaya, pemadaman tahap awal, pengarahan evakuasi, koordinasi dengan instansi terkait, dan pengamanan lokasi. Pasal 7 ayat (2) mensyaratkan sehat jasmani/rohani, pendidikan minimal SLTP, dan kursus teknis Dasar I. Tidak ada syarat usia pada pasal tersebut. Master tidak mengadopsi syarat SLTA/administrasi kandidat penyedia.
+
+Lampiran II menetapkan Paket D sebanyak **25 JP @45 menit**, terdiri dari norma K3 (4 JP), manajemen kebakaran (2 JP), teori api/pencegahan/pemadaman (4 JP), pengenalan proteksi pasif/aktif (4 JP), prosedur darurat (2 JP), praktik APAR/hidran (6 JP), dan evaluasi (3 JP). Angka ini dinyatakan sebagai kurikulum regulasi, bukan durasi kelas Adyuta. Pasal 13–14 dijelaskan dengan kehati-hatian terkait hak sertifikat dan penyelenggara PJK3 yang ditunjuk.
+
+Master memiliki 12 block, 12 component eksplisit, 12 ID unik, tujuan program dan tujuan pembelajaran terpisah, tujuh kelompok materi, serta lima FAQ. Deskripsi frontmatter dimulai dengan judul persis diikuti “adalah”. Jadwal, metode, lokasi, biaya, instruktur, batch, administrasi, dan fakta operasional Pusattraining tidak dimigrasikan.
+
+**Verifikasi CI:** menunggu workflow untuk commit rendered HTML test `a25f9ee`. Fixture memperluas rendered HTML test menjadi dua belas master dengan total **143 ID section** (11 + 11 × 12). Setiap ID diuji muncul tepat sekali, memiliki satu H2 non-kosong, tanpa nested section, dan class section sesuai fixture.
+
+**Batas verifikasi:** CI tidak membuktikan kesiapan angkatan, biaya, metode, lokasi, instruktur, administrasi kelas, status penunjukan PJK3, atau penerbitan sertifikat. Featured image masih menggunakan fallback generik dan memerlukan visual QA/penggantian aset relevan.
