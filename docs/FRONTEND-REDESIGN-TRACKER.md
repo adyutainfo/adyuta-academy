@@ -764,3 +764,21 @@ Catatan progres: keputusan ini telah dimasukkan ke model konten dan dokumen arah
 - Jadwal, durasi kalender, metode, biaya, lokasi, instruktur, dokumen administrasi, dan keluaran sertifikasi Adyuta tidak diklaim tanpa konfirmasi internal. Featured image masih fallback generik dan memerlukan aset TKBT I yang kontekstual serta visual QA.
 
 **Status:** selesai. Rendered HTML fixture diverifikasi pada commit `b185823`; workflow run `48768810563` (run #313) berakhir dengan conclusion `success`. Unit tests, Astro/TypeScript check + production build, rendered HTML tests, dan smoke test development server seluruhnya sukses. Fixture mencakup 19 master dengan **227 ID section** (12 + 18 × 12); setiap ID muncul tepat sekali, memiliki satu H2 non-kosong, tanpa nested section, dan class sesuai fixture.
+
+
+---
+
+### Prioritas C — master kedua puluh: TKBT II (2026-12-11)
+
+- Kandidat Pusattraining `src/content/trainings/training-tkbt-2.md` diperiksa penuh sebagai peta topik. Durasi tiga hari, blended/full offline, jam kelas, biaya, jadwal, lokasi, dan persyaratan administrasi sumber tidak dipindahkan menjadi fakta Adyuta.
+- Acuan utama: Permenaker 9/2016 (JDIH Kemnaker: berlaku), khususnya Pasal 35–37 serta Lampiran bagian B dan E. Pasal 37 menegaskan ruang lingkup TKBT II pada lantai kerja tetap/sementara, pergerakan horizontal/vertikal pada struktur bangunan, posisi/tempat kerja miring, pemindahan barang dengan katrol, dan upaya pertolongan dalam keadaan darurat.
+- TKBT II menggunakan metode pencegahan jatuh (*fall protection*), bukan akses tali (*rope access*) TKPK. Materi pertolongan darurat dibatasi sesuai lingkup TKBT II dan tidak diklaim sebagai sertifikasi penyelamatan teknis atau kewenangan TKPK.
+- Persyaratan kualifikasi Lampiran B: minimum pendidikan SD/sederajat, sehat jasmani dan rohani tanpa kekurangan fungsi tubuh yang dapat membahayakan saat bekerja di ketinggian, dan lulus evaluasi pembinaan TKBT II. Tidak ditambahkan prasyarat pengalaman atau lisensi TKBT I.
+- Kurikulum Lampiran E berjumlah **20 JP**: materi dasar 2 JP; tujuh materi inti dengan alokasi 1, 1, 1, 2, 4, 1, dan 1 JP; pertolongan darurat 2 JP; evaluasi teori 2 JP; evaluasi praktik 3 JP. Satu JP setara 45 menit; total ini bukan durasi kalender kelas Adyuta.
+- Kepmenaker 393/2020 (JDIH Kemnaker: berlaku) dicatat sebagai acuan kompetensi pendukung dan mencabut Kepmenakertrans KEP.325/MEN/XII/2011.
+- Master `src/content/trainings/tkbt-ii.md` dibuat dengan ID internal 20, slug whitelist `tkbt-ii`, 12 block, 12 component eksplisit, 12 ID section unik, serta tujuan program dan tujuan pembelajaran terpisah.
+- Fixture rendered HTML diperbarui untuk 20 master dan **239 ID section**. Pemeriksaan memastikan ID muncul tepat sekali, satu H2 non-kosong per section, tanpa nested section, dan class sesuai varian komponen.
+- Jadwal, durasi kalender, metode, biaya, lokasi, instruktur, administrasi angkatan, dan keluaran sertifikasi Adyuta tidak diklaim tanpa konfirmasi internal.
+- Featured image masih menggunakan fallback generik dan memerlukan aset TKBT II yang kontekstual serta visual QA.
+
+**Status:** master dan fixture telah dibuat. Menunggu hasil CI untuk menyatakan tahap selesai.
