@@ -22,6 +22,7 @@ const rendered = blocks.map((block) => ({
   id: textValue(block.id),
   eyebrow: textValue(block.eyebrow),
   title: textValue(block.title),
+  variant: textValue(block.variant),
   description: textValue(block.description),
   noticeTitle: textValue(block.noticeTitle),
   noticeDescription: textValue(block.noticeDescription),
@@ -41,13 +42,13 @@ const rendered = blocks.map((block) => ({
 <div class="training-blocks">
   {rendered.map((block) => (
     block.type === 'training-detail-intro' ? (
-      <section id={block.id} class="notice-block">
+      <section id={block.id} class:list={['notice-block', `notice-block--${block.variant}`]}>
         {block.eyebrow && <span class="eyebrow">{block.eyebrow}</span>}
         <h2>{block.noticeTitle}</h2>
         <p>{block.noticeDescription}</p>
       </section>
     ) : block.type === 'training-summary' ? (
-      <section id={block.id} class="content-section">
+      <section id={block.id} class:list={['content-section', `content-section--${block.variant}`]}>
         {block.eyebrow && <span class="eyebrow">{block.eyebrow}</span>}
         <h2>{block.title || 'Ringkasan program'}</h2>
         <div class="summary-grid">
@@ -61,14 +62,14 @@ const rendered = blocks.map((block) => ({
         </div>
       </section>
     ) : block.type === 'training-content-section' ? (
-      <section id={block.id} class="content-section">
+      <section id={block.id} class:list={['content-section', `content-section--${block.variant}`]}>
         {block.eyebrow && <span class="eyebrow">{block.eyebrow}</span>}
         <h2>{block.title}</h2>
         {block.description && <p class="section-description">{block.description}</p>}
-        {block.items.length > 0 && <div class="content-items">{block.items.map((item) => <article><h3>{item.title}</h3>{item.description && <p>{item.description}</p>}</article>)}</div>}
+        {block.items.length > 0 && <div class:list={['content-items', `content-items--${block.variant}`]}>{block.items.map((item) => <article><h3>{item.title}</h3>{item.description && <p>{item.description}</p>}</article>)}</div>}
       </section>
     ) : block.type === 'training-faq' ? (
-      <section id={block.id} class="content-section">
+      <section id={block.id} class:list={['content-section', `content-section--${block.variant}`]}>
         {block.eyebrow && <span class="eyebrow">{block.eyebrow}</span>}
         <h2>{block.title || 'Pertanyaan umum'}</h2>
         {block.description && <p class="section-description">{block.description}</p>}
@@ -79,7 +80,7 @@ const rendered = blocks.map((block) => ({
         </div>
       </section>
     ) : block.type === 'training-schedule-list' ? (
-      <section id={block.id} class="content-section schedule-section">
+      <section id={block.id} class:list={['content-section', 'schedule-section', `content-section--${block.variant}`]}>
         {block.eyebrow && <span class="eyebrow">{block.eyebrow}</span>}
         <h2>{block.title || 'Jadwal pelaksanaan'}</h2>
         {schedules.length > 0 ? (
@@ -95,7 +96,7 @@ const rendered = blocks.map((block) => ({
         ) : <p class="empty-schedule">{block.emptyMessage || 'Belum ada jadwal mendatang yang dapat ditampilkan.'}</p>}
       </section>
     ) : block.type === 'training-cta' ? (
-      <section id={block.id} class="cta-block">
+      <section id={block.id} class:list={['cta-block', `cta-block--${block.variant}`]}>
         {block.eyebrow && <span class="eyebrow">{block.eyebrow}</span>}
         <div><h2>{block.title || 'Konsultasikan kebutuhan pelatihan'}</h2>{block.description && <p>{block.description}</p>}</div>
         <a class="button button-primary" href={organizationLinks.whatsapp} target="_blank" rel="noreferrer">{block.actionLabel || 'Konsultasikan program'} ↗</a>
@@ -103,12 +104,12 @@ const rendered = blocks.map((block) => ({
     ) : null
   ))}
   {rendered.length === 0 && (
-    <section class="content-section">
+    <div class="training-empty-state">
       <span class="eyebrow">Informasi program</span>
       <h2>Tentang program ini</h2>
       <p class="section-description">Informasi lebih rinci akan ditampilkan setelah materi program diverifikasi.</p>
       {schedules.length > 0 && <div class="schedule-list">{schedules.map((schedule) => <article class="schedule-card"><span class="schedule-status">Terjadwal</span><h3>{schedule.title}</h3><p>{schedule.dateLabel}</p></article>)}</div>}
-    </section>
+    </div>
   )}
 </div>
 
@@ -124,7 +125,13 @@ const rendered = blocks.map((block) => ({
 .summary-item span { display: block; color: var(--color-muted); font-size: .76rem; font-weight: 700; }
 .summary-item strong { display: block; margin-top: 7px; font-size: 1rem; }
 .summary-item p { margin: 7px 0 0; color: var(--color-muted); font-size: .84rem; }
-.content-items { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 22px; }
+.content-items { display: grid; gap: 14px; margin-top: 22px; }
+.content-items--cards, .content-items--two-column { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.content-items--numbered { counter-reset: training-item; }
+.content-items--numbered article { counter-increment: training-item; position: relative; padding-left: 58px; }
+.content-items--numbered article::before { content: counter(training-item, decimal-leading-zero); position: absolute; left: 20px; top: 20px; color: var(--color-orange); font-weight: 800; }
+.content-section--default .content-items article { padding: 12px 0; border-bottom: 1px solid var(--color-line); }
+.content-section--default .content-items article:last-child { border-bottom: 0; }
 .content-items article { padding: 22px; background: white; border: 1px solid var(--color-line); }
 .content-items h3 { margin: 0 0 7px; font-size: 1.05rem; }
 .content-items p { margin: 0; color: var(--color-muted); font-size: .9rem; }
@@ -142,5 +149,5 @@ const rendered = blocks.map((block) => ({
 .cta-block .eyebrow { color: #ff9b6d; }
 .cta-block h2 { margin: 8px 0; font-size: 1.5rem; }
 .cta-block p { margin: 0; color: #c0cccb; }
-@media(max-width:650px) { .summary-grid, .content-items { grid-template-columns: 1fr; } .cta-block { align-items: flex-start; flex-direction: column; } .notice-block { padding: 23px; } }
+@media(max-width:650px) { .summary-grid, .content-items--cards, .content-items--two-column { grid-template-columns: 1fr; } .cta-block { align-items: flex-start; flex-direction: column; } .notice-block { padding: 23px; } }
 </style>
