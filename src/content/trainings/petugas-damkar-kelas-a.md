@@ -177,3 +177,4 @@ blocks:
     title: "Konsultasikan kebutuhan pembinaan Ahli K3 Kebakaran"
     description: "Diskusikan kebutuhan program, pemetaan kualifikasi, dan informasi penyelenggaraan yang telah dikonfirmasi bersama tim Adyuta Academy."
     actionLabel: "Konsultasi melalui WhatsApp"
+---
