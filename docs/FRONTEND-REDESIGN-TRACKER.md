@@ -651,3 +651,17 @@ Catatan progres: keputusan ini telah dimasukkan ke model konten dan dokumen arah
 - Batch, biaya, metode, lokasi, instruktur, dokumen administrasi, dan fakta operasional Pusattraining tidak dimigrasikan ke Adyuta.
 
 **Status:** selesai. Commit fixture `20fa47fd48ca2299da2e43dc5e0f730cbcdc6f6f`; workflow run `48760745367` (run #250) sukses. Unit tests, Astro/TypeScript check + production build, rendered HTML tests, dan smoke test development server seluruhnya sukses. Rendered HTML test kini mencakup dua belas master: Calon Ahli K3 Listrik (11 section) dan sebelas master lain (masing-masing 12 section), total **143 ID section**. Setiap ID diperiksa muncul tepat sekali, memiliki satu H2 non-kosong, tidak memiliki section bersarang, dan class render sesuai fixture. Run awal `48760605076` gagal karena tipe block jadwal salah (`training-schedule`); diperbaiki menjadi `training-schedule-list` sebelum run sukses.
+
+
+### Prioritas C — master ketiga belas: Petugas K3 Penyelamat Ruang Terbatas (Rescuer) (2026-12-11)
+
+- Kandidat `betracom/pusattraining/src/content/trainings/training-petugas-penyelamat-ruang-terbatas.md` diperiksa penuh; digunakan hanya sebagai peta topik, bukan sumber fakta operasional Adyuta.
+- Acuan utama: Permenaker 11/2023 (status JDIH: berlaku), Kepmenaker 233/2023 (status JDIH: berlaku), dan SKKNI KEP.326/MEN/XII/2011 (status JDIH: berlaku).
+- Permenaker 11/2023 Pasal 28 menetapkan tugas dan kewenangan Petugas K3 Penyelamat; Pasal 17 menetapkan isi minimum rencana tanggap darurat ruang terbatas; Pasal 19–22 mengatur personel, kompetensi, dan Lisensi K3.
+- Kepmenaker 233/2023 memetakan Petugas Penyelamat Ruang Terbatas / rescuer ruang terbatas pada KKNI Kualifikasi 6, dengan 22 unit kompetensi dalam aturan pengemasan.
+- Persyaratan permohonan Lisensi K3 (usia minimal 18 tahun, surat sehat dokter, sertifikat kompetensi, pas foto 2x3 latar merah) bukan otomatis persyaratan pendaftaran kelas. Jangan menjanjikan sertifikat kompetensi atau Lisensi K3 otomatis dari keikutsertaan kelas.
+- Klaim kandidat tentang pendidikan minimal SMU, pengalaman dua tahun, durasi tiga hari, dan metode blended tidak dipindahkan ke konten Adyuta karena tidak dikonfirmasi sebagai ketentuan regulasi maupun fakta operasional Adyuta.
+- Master `src/content/trainings/petugas-k3-penyelamat-ruang-terbatas-rescuer.md` dibuat dengan 12 section, ID dan component eksplisit, tujuan program/pembelajaran terpisah, delapan kelompok materi, serta lima FAQ.
+- Jadwal, biaya, durasi, metode, lokasi, instruktur, dan administrasi kelas tetap perlu konfirmasi internal.
+
+**Status:** master dan rendered HTML fixture telah dikomit; menunggu hasil CI.
