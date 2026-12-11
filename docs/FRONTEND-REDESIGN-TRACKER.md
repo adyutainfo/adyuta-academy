@@ -619,3 +619,6 @@ Catatan progres: keputusan ini telah dimasukkan ke model konten dan dokumen arah
 - Batch, biaya, metode, lokasi, instruktur, dan fakta operasional Pusattraining tidak dimigrasikan ke Adyuta.
 
 **Status:** riset selesai; menunggu CI dan rendered HTML test.
+
+
+**Verifikasi akhir CI — Petugas Damkar Kelas B:** workflow run `48759398232` pada commit `6a93f28` selesai dengan conclusion `success`. Unit tests, Astro/TypeScript check + production build, rendered HTML tests, dan smoke test development server semuanya sukses. Rendered HTML test kini mencakup sepuluh master: Calon Ahli K3 Listrik (11 section) dan sembilan master lain (masing-masing 12 section), total **119 ID section**. Setiap section diperiksa agar muncul tepat sekali, memiliki satu H2 non-kosong, tidak memiliki section bersarang, dan class render sesuai fixture.
