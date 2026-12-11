@@ -1,5 +1,6 @@
 ---
 import SiteLayout from '@/layouts/SiteLayout.astro';
+import SectionHeading from '@/components/SectionHeading.astro';
 ---
 <SiteLayout
   title="Adyuta Academy — Informasi dan Program Pelatihan Profesional"
@@ -43,7 +44,7 @@ import SiteLayout from '@/layouts/SiteLayout.astro';
 
   <section class="section explore-section">
     <div class="container">
-      <div class="section-heading"><div><span class="eyebrow">Explore the academy</span><h2 class="section-title">Mulai dari kebutuhan Anda.</h2></div><p>Telusuri informasi berdasarkan tujuan yang ingin Anda capai.</p></div>
+      <SectionHeading eyebrow="Explore the academy" title="Mulai dari kebutuhan Anda." description="Telusuri informasi berdasarkan tujuan yang ingin Anda capai." />
       <div class="explore-grid">
         <a class="explore-card" href="/pelatihan/"><span class="card-index">01 / PROGRAM</span><span class="card-icon">↗</span><h3>Program pelatihan</h3><p>Kenali cakupan dan informasi setiap program.</p><span class="card-action">Buka katalog <b>→</b></span></a>
         <a class="explore-card" href="/jadwal/"><span class="card-index">02 / SCHEDULE</span><span class="card-icon">◷</span><h3>Jadwal pelatihan</h3><p>Periksa informasi pelaksanaan yang tersedia.</p><span class="card-action">Lihat jadwal <b>→</b></span></a>
@@ -109,5 +110,5 @@ import SiteLayout from '@/layouts/SiteLayout.astro';
 .closing h2 { margin: 12px 0 5px; font-size: clamp(1.8rem, 3.5vw, 2.7rem); line-height: 1.1; letter-spacing: -.04em; }
 .closing p { margin: 0; color: #b6c3c4; }
 @media(max-width: 900px) { .hero-grid { grid-template-columns: 1fr .8fr; gap: 28px; } .hero-visual { min-height: 390px; } .intro-grid { gap: 45px; } }
-@media(max-width: 700px) { .hero-grid { grid-template-columns: 1fr; padding-top: 52px; } .hero-visual { min-height: 360px; } .hero-bottom .container { gap: 12px; flex-wrap: wrap; } .intro-grid, .section-heading { grid-template-columns: 1fr; display: grid; gap: 18px; } .explore-grid { grid-template-columns: 1fr; } .explore-card { min-height: 240px; } .closing-inner { align-items: flex-start; flex-direction: column; } }
+@media(max-width: 700px) { .hero-grid { grid-template-columns: 1fr; padding-top: 52px; } .hero-visual { min-height: 360px; } .hero-bottom .container { gap: 12px; flex-wrap: wrap; } .intro-grid { grid-template-columns: 1fr; display: grid; gap: 18px; } .explore-grid { grid-template-columns: 1fr; } .explore-card { min-height: 240px; } .closing-inner { align-items: flex-start; flex-direction: column; } }
 </style>
