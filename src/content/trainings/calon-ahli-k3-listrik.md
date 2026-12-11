@@ -13,12 +13,14 @@ draft: false
 blocks:
   - type: training-detail-intro
     id: pengantar-program
+    variant: notice
     eyebrow: "PROGRAM K3 KELISTRIKAN"
     noticeTitle: "Pelatihan, sertifikat, dan penunjukan Ahli K3 adalah tahapan yang berbeda"
     noticeDescription: "Mengikuti pelatihan tidak otomatis menjadikan peserta sebagai Ahli K3 bidang Listrik yang ditunjuk atau memberi kewenangan untuk melakukan pemeriksaan dan pengujian. Kualifikasi, evaluasi, sertifikasi, lisensi, serta penunjukan harus mengikuti persyaratan dan kewenangan pejabat yang berlaku."
 
   - type: training-summary
     id: ringkasan-program
+    variant: cards
     eyebrow: "RINGKASAN PROGRAM"
     title: "Gambaran umum pelatihan"
     items:
@@ -38,6 +40,7 @@ blocks:
 
   - type: training-content-section
     id: urgensi-k3-listrik
+    variant: default
     eyebrow: "TENTANG PROGRAM"
     title: "Mengapa K3 listrik perlu dikelola secara sistematis?"
     description: "Energi listrik dapat menimbulkan sengatan, luka bakar, kebakaran, ledakan, dan cedera akibat busur api listrik. Risiko dapat muncul ketika instalasi direncanakan, dipasang, dioperasikan, diubah, diperiksa, diuji, atau dipelihara. Pengendalian yang efektif memerlukan pemahaman bahaya, kompetensi personel, kondisi peralatan yang sesuai, prosedur kerja, serta pemeriksaan yang dilakukan oleh pihak berwenang."
@@ -51,6 +54,7 @@ blocks:
 
   - type: training-content-section
     id: tujuan-pembelajaran
+    variant: default
     eyebrow: "TUJUAN PEMBELAJARAN"
     title: "Pengetahuan dan kompetensi yang dibahas"
     description: "Materi diarahkan untuk membangun pemahaman peserta dalam mengenali bahaya listrik dan mendukung penerapan pengendalian K3. Ruang lingkup kompetensi akhir harus disesuaikan dengan kurikulum resmi program yang diselenggarakan."
@@ -70,6 +74,7 @@ blocks:
 
   - type: training-content-section
     id: ruang-lingkup-materi
+    variant: default
     eyebrow: "RUANG LINGKUP MATERI"
     title: "Pokok bahasan K3 bidang kelistrikan"
     description: "Pokok bahasan berikut merupakan kerangka materi teknis untuk pengembangan kurikulum. Urutan, kedalaman, porsi praktik, dan evaluasi perlu disahkan dalam silabus penyelenggaraan Adyuta."
@@ -95,6 +100,7 @@ blocks:
 
   - type: training-content-section
     id: sasaran-peserta
+    variant: default
     eyebrow: "SASARAN PESERTA"
     title: "Pihak yang relevan mengikuti pembelajaran"
     description: "Program ini relevan bagi personel yang pekerjaannya berkaitan dengan keselamatan, pengawasan, atau pengelolaan instalasi dan pekerjaan kelistrikan. Kesesuaian peserta terhadap persyaratan formal suatu skema pembinaan atau penunjukan harus dinilai terpisah."
@@ -110,6 +116,7 @@ blocks:
 
   - type: training-content-section
     id: persyaratan-dan-administrasi
+    variant: default
     eyebrow: "PERSYARATAN PESERTA"
     title: "Persyaratan dan dokumen"
     description: "Persyaratan pendidikan, pengalaman kerja, jabatan, kesehatan, dan dokumen administrasi belum dicantumkan sebagai angka atau daftar tetap karena harus dipastikan terhadap skema pembinaan, kurikulum, dan ketentuan resmi yang digunakan untuk angkatan Adyuta."
@@ -123,6 +130,7 @@ blocks:
 
   - type: training-content-section
     id: regulasi-dan-acuan
+    variant: default
     eyebrow: "REGULASI DAN ACUAN"
     title: "Kerangka peraturan yang perlu diperhatikan"
     description: "Peraturan Menteri Ketenagakerjaan Nomor 12 Tahun 2015 mengatur K3 listrik di tempat kerja dan telah diubah dengan Permenaker Nomor 33 Tahun 2015. Database peraturan BPK mencatat sebagian ketentuan Permenaker 12/2015 dan 33/2015 dicabut oleh Permenaker Nomor 11 Tahun 2026, khususnya ketentuan tertentu mengenai definisi/pihak pengawas. Karena itu, penerapan pasal dan kewenangan harus diperiksa pada naskah konsolidasi dan ketentuan terbaru sebelum materi digunakan."
@@ -138,6 +146,7 @@ blocks:
 
   - type: training-faq
     id: pertanyaan-umum
+    variant: accordion
     eyebrow: "PERTANYAAN UMUM"
     title: "Pertanyaan tentang Calon Ahli K3 Listrik"
     description: "Jawaban berikut menjelaskan ruang lingkup umum. Detail penyelenggaraan dan keluaran program harus dikonfirmasi berdasarkan dokumen resmi angkatan Adyuta."
@@ -157,12 +166,14 @@ blocks:
 
   - type: training-schedule-list
     id: jadwal-pelatihan
+    variant: cards
     eyebrow: "JADWAL PELAKSANAAN"
     title: "Jadwal Calon Ahli K3 Listrik"
     emptyMessage: "Belum ada jadwal Adyuta yang dipublikasikan. Hubungi tim Adyuta Academy untuk menanyakan informasi pelaksanaan terbaru."
 
   - type: training-cta
     id: konsultasi-program
+    variant: banner
     eyebrow: "KONSULTASI PROGRAM"
     title: "Tanyakan kebutuhan pelatihan K3 Listrik"
     description: "Sampaikan kebutuhan perusahaan, latar belakang calon peserta, dan informasi yang ingin dipastikan. Tim Adyuta Academy dapat membantu memberikan informasi penyelenggaraan yang telah dikonfirmasi."
