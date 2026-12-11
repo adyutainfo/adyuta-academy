@@ -33,7 +33,7 @@ Field tersebut tidak boleh dipertukarkan. Judul atau slug yang berubah tidak bol
 - Service adalah entitas tersendiri dan tidak menjadi training.
 - Satu training dapat mempunyai banyak schedule.
 
-Pemeriksaan lintas collection untuk keunikan ID/ULID/slug dan validitas relasi belum diimplementasikan. Pekerjaan itu wajib selesai sebelum migrasi data massal.
+Helper pemeriksaan lintas collection tersedia pada `src/lib/content-relations.ts` dan loader `src/lib/content.ts`. Pemeriksaan ini mencakup keunikan ID/ULID, slug kategori dan training, trainingSlug, scheduleId, serta relasi kategori/schedule/article. Validasi tersebut belum dijalankan pada data aktual karena collection target masih kosong; test otomatis dan verifikasi runtime tetap wajib sebelum migrasi massal.
 
 ## 4. Tanggal dan lifecycle schedule
 
@@ -71,4 +71,4 @@ Sebelum setiap jenis block dirender:
 
 ## 7. Batas verifikasi saat ini
 
-File schema dan direktori collection sudah dibuat. `npm run check`, `npm run build`, validasi seluruh record, dan pengujian relasi belum dijalankan. Jangan menganggap model data sudah lulus QA sampai pemeriksaan tersebut berhasil.
+File schema, direktori collection, loader, dan helper validasi relasi sudah dibuat. `npm run check`, `npm run build`, validasi seluruh record, dan pengujian relasi belum dijalankan. Jangan menganggap model data sudah lulus QA sampai pemeriksaan tersebut berhasil.
