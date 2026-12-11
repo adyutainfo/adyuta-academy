@@ -1,0 +1,212 @@
+# Adyuta Academy — Frontend Redesign Tracker
+
+Dokumen ini adalah catatan kendali tahapan pembangunan ulang frontend pada repository `adyutainfo/adyuta-academy`.
+
+## Tujuan dan batas pekerjaan
+
+- **Repository implementasi:** `adyutainfo/adyuta-academy`.
+- **Repository sumber materi dan acuan:** `betracom/pusattraining`.
+- **Tujuan:** membangun aplikasi dan pengalaman frontend baru di Adyuta Academy dengan memanfaatkan materi, kontrak data, dan pembelajaran arsitektur dari repository sumber.
+- **Prinsip:** materi dan fakta pelatihan tidak boleh dikarang; identitas serta relasi data harus dipertahankan; implementasi visual dan kode aplikasi berada di repository target.
+
+## Arti status
+
+- [x] Selesai dan sudah diverifikasi.
+- [ ] Belum dikerjakan atau belum diverifikasi.
+- Status hanya boleh diubah menjadi selesai setelah hasil tahap diperiksa. Jika ada pekerjaan parsial, catat pada bagian catatan tahap tanpa mencentang kotaknya.
+
+## Ringkasan progres
+
+| Tahap | Status | Hasil utama |
+|---|---|---|
+| 0. Pemeriksaan repository dan akses | [x] | Repository target ditemukan, branch utama dan akses diperiksa. |
+| 1. Audit sumber dan kontrak materi | [x] | Struktur dasar, package, konfigurasi Astro, dan dokumen arsitektur sumber dibaca. |
+| 2. Inventaris kebutuhan dan keputusan desain | [ ] | Lingkup halaman, pola visual, dan keputusan desain final. |
+| 3. Fondasi aplikasi Astro | [ ] | Aplikasi dapat di-install, dijalankan, diperiksa, dan dibangun. |
+| 4. Migrasi model data dan materi | [ ] | Collection, schema, relasi, dan materi terintegrasi. |
+| 5. Design system dan komponen dasar | [ ] | Token, tipografi, layout, navigasi, tombol, dan komponen bersama. |
+| 6. Implementasi halaman utama dan katalog | [ ] | Homepage, katalog, kategori, dan pencarian/filter. |
+| 7. Implementasi detail pelatihan dan jadwal | [ ] | Detail program, daftar jadwal, kalender/arsip, dan detail batch. |
+| 8. Implementasi artikel dan halaman informasi | [ ] | Artikel, halaman statis, kontak, dan blok konten. |
+| 9. SEO, aksesibilitas, dan optimasi | [ ] | Metadata, structured data, sitemap, aksesibilitas, dan performa. |
+| 10. QA dan validasi produksi | [ ] | Pemeriksaan konten, tautan, responsive, test, dan production build. |
+| 11. Review akhir dan penutupan | [ ] | Audit hasil akhir, catatan risiko, dan status siap rilis. |
+
+---
+
+## Rincian tahapan
+
+### 0. Pemeriksaan repository dan akses — [x] SELESAI
+
+- [x] Memastikan repository target `adyutainfo/adyuta-academy` dapat diakses.
+- [x] Memastikan branch default adalah `main`.
+- [x] Memeriksa izin akses repository untuk membaca dan menulis.
+- [x] Memeriksa commit awal dan isi root repository.
+- [x] Memastikan repository target masih berupa repository awal, belum memiliki scaffold aplikasi Astro.
+- [x] Memastikan belum ada perubahan kode aplikasi yang dilakukan sebelum audit.
+
+**Hasil pemeriksaan:** branch `main` saat audit hanya memiliki commit `de1686b` (`Initial commit`). Root berisi `.gitignore`, `LICENSE`, dan `README.md`; folder aplikasi dan folder `docs/` belum tersedia.
+
+### 1. Audit sumber dan kontrak materi — [x] SELESAI
+
+- [x] Memeriksa struktur root repository `betracom/pusattraining`.
+- [x] Membaca `package.json` dan `astro.config.mjs`.
+- [x] Membaca `AGENTS.md` untuk aturan kerja repository sumber.
+- [x] Membaca `docs/DESIGN-SYSTEM-REFERENCE.md`.
+- [x] Membaca `docs/CONTENT-DRIVEN-PAGE-ARCHITECTURE.md`.
+- [x] Membaca `docs/COMPONENT-BLOCK-INVENTORY.md`.
+- [ ] Audit lanjutan seluruh schema collection, konten, route, komponen, dan script sebelum migrasi dimulai.
+- [ ] Memetakan setiap file/materi yang akan dipindahkan dan memeriksa dependensinya.
+
+**Temuan awal yang sudah diketahui:**
+
+- Repository sumber menggunakan Astro, TypeScript, dan Tailwind CSS.
+- Pendekatan konten adalah content-driven dengan Markdown/frontmatter dan Astro Content Collections.
+- Entitas utama mencakup pages, articles, trainings, dan schedules.
+- Relasi program pelatihan dan jadwal/batch harus dipertahankan; satu program dapat memiliki beberapa jadwal.
+- Identitas `id`, `ulid`, `slug`, serta `scheduleId` memiliki fungsi berbeda dan tidak boleh dipertukarkan.
+- Arah desain sumber: corporate training directory, profesional, mudah dipindai, deep slate dan warm amber.
+- Inventaris komponen sumber masih menyatakan beberapa bagian scaffold, integrasi route, dan QA perlu diselesaikan. Karena itu, audit lanjutan tetap diperlukan sebelum memutuskan apa yang dipakai atau dibangun ulang.
+
+### 2. Inventaris kebutuhan dan keputusan desain — [ ]
+
+- [ ] Inventarisasi halaman dan route yang wajib tersedia pada rilis pertama.
+- [ ] Tentukan prioritas pengalaman pengguna: menemukan program, memahami detail, melihat jadwal, dan menghubungi/daftar.
+- [ ] Tetapkan sitemap dan struktur navigasi.
+- [ ] Tetapkan arah visual final untuk Adyuta Academy; jangan menganggap identitas visual repository sumber harus disalin.
+- [ ] Tetapkan palet warna, tipografi, grid, spacing, radius, shadow, dan aturan gambar.
+- [ ] Tetapkan aturan responsive untuk mobile, tablet, dan desktop.
+- [ ] Catat keputusan desain dan alasan perubahan dari referensi.
+
+**Kriteria selesai:** ruang lingkup halaman dan keputusan desain cukup jelas untuk diterapkan secara konsisten.
+
+### 3. Fondasi aplikasi Astro — [ ]
+
+- [ ] Siapkan `package.json`, lockfile, versi Node, dan scripts.
+- [ ] Siapkan konfigurasi Astro dan TypeScript.
+- [ ] Integrasikan Tailwind CSS sesuai versi yang dipilih.
+- [ ] Siapkan struktur direktori `src/`, `public/`, dan `docs/`.
+- [ ] Siapkan entry stylesheet dan reset/base styles.
+- [ ] Siapkan layout dasar dan halaman sementara.
+- [ ] Pastikan perintah install, dev, check, dan build berjalan.
+- [ ] Dokumentasikan cara menjalankan proyek.
+
+**Kriteria selesai:** aplikasi Astro dapat dijalankan secara lokal dan production build berhasil.
+
+### 4. Migrasi model data dan materi — [ ]
+
+- [ ] Audit schema aktual dari setiap collection sumber.
+- [ ] Tentukan schema final di repository target tanpa mengubah makna kontrak secara sepihak.
+- [ ] Siapkan Astro Content Collections untuk pages, articles, trainings, dan schedules sesuai kebutuhan.
+- [ ] Migrasikan materi dan frontmatter dengan menjaga fakta, identitas, slug, tanggal, serta relasi.
+- [ ] Validasi keunikan identitas dan seluruh referensi relasi.
+- [ ] Catat konten yang tidak lengkap, ambigu, atau memerlukan verifikasi; jangan mengisi dengan asumsi.
+- [ ] Pastikan pemisahan master training dan schedule/batch tetap konsisten.
+- [ ] Buat pemeriksaan otomatis untuk data wajib dan relasi.
+
+**Kriteria selesai:** seluruh materi yang disepakati termuat, tervalidasi, dan dapat diakses melalui model konten.
+
+### 5. Design system dan komponen dasar — [ ]
+
+- [ ] Buat design tokens dan global styles.
+- [ ] Implementasikan tipografi, container, grid, dan breakpoint.
+- [ ] Implementasikan header, navigasi desktop/mobile, dan footer.
+- [ ] Implementasikan button, link, badge, breadcrumb, card, section heading, dan form field.
+- [ ] Implementasikan state focus, hover, active, disabled, dan error.
+- [ ] Pastikan komponen menggunakan semantic HTML dan dapat diakses dengan keyboard.
+- [ ] Dokumentasikan komponen dan aturan penggunaannya.
+
+**Kriteria selesai:** komponen dasar konsisten, responsive, dan siap dipakai lintas halaman.
+
+### 6. Halaman utama dan katalog — [ ]
+
+- [ ] Bangun homepage dengan hero dan jalur pencarian program yang jelas.
+- [ ] Tampilkan kategori dan program unggulan dari data aktual.
+- [ ] Tampilkan jadwal terdekat dari collection schedules.
+- [ ] Bangun katalog seluruh program.
+- [ ] Implementasikan pencarian dan filter yang relevan.
+- [ ] Implementasikan empty state dan pagination/load-more bila dibutuhkan.
+- [ ] Pastikan semua tautan menuju route yang benar.
+
+**Kriteria selesai:** pengunjung dapat menemukan program dari homepage maupun katalog.
+
+### 7. Detail pelatihan dan jadwal — [ ]
+
+- [ ] Bangun halaman detail training berbasis data.
+- [ ] Tampilkan ringkasan, sasaran, persyaratan, materi/silabus, metode, dan informasi relevan yang tersedia.
+- [ ] Tampilkan jadwal terkait berdasarkan relasi yang benar.
+- [ ] Bangun indeks jadwal dan filter jadwal.
+- [ ] Bangun arsip jadwal bulanan bila diperlukan oleh kontrak URL/data.
+- [ ] Bangun detail schedule/batch bila menjadi bagian arsitektur final.
+- [ ] Bedakan status jadwal dan CTA sesuai data sumber.
+- [ ] Pastikan tidak ada fakta operasional yang disalin secara keliru dari master training ke batch atau sebaliknya.
+
+**Kriteria selesai:** alur dari program ke jadwal spesifik berfungsi dan relasi datanya benar.
+
+### 8. Artikel dan halaman informasi — [ ]
+
+- [ ] Bangun halaman daftar artikel dan kartu artikel.
+- [ ] Bangun detail artikel dengan struktur heading yang benar.
+- [ ] Bangun halaman informasi seperti tentang, kontak, dan halaman layanan yang memang dibutuhkan.
+- [ ] Implementasikan blok konten yang diperlukan dan sesuai schema.
+- [ ] Pastikan artikel editorial tidak tercampur dengan materi promosi/brosur.
+- [ ] Pastikan CTA dan informasi kontak menggunakan data yang terverifikasi.
+
+**Kriteria selesai:** seluruh halaman editorial dan informasi prioritas dapat diakses dan dirender dengan benar.
+
+### 9. SEO, aksesibilitas, dan optimasi — [ ]
+
+- [ ] Terapkan title, description, canonical, Open Graph, dan metadata sosial.
+- [ ] Implementasikan structured data/JSON-LD yang sesuai dengan jenis halaman dan fakta yang tersedia.
+- [ ] Konfigurasikan sitemap dan robots.
+- [ ] Periksa heading hierarchy dan landmark semantik.
+- [ ] Periksa label form, alt text, kontras, focus-visible, dan keyboard navigation.
+- [ ] Periksa ukuran gambar, font, CSS, dan JavaScript.
+- [ ] Pastikan halaman penting memiliki internal linking yang memadai.
+
+**Kriteria selesai:** metadata valid, pengalaman aksesibel, dan tidak ada masalah optimasi utama yang belum ditangani.
+
+### 10. QA dan validasi produksi — [ ]
+
+- [ ] Jalankan pemeriksaan TypeScript dan validasi konten.
+- [ ] Jalankan seluruh test yang relevan.
+- [ ] Jalankan production build.
+- [ ] Periksa route, tautan internal, redirect, dan halaman 404.
+- [ ] Periksa tampilan pada viewport mobile, tablet, dan desktop.
+- [ ] Periksa navigasi, pencarian, filter, dan interaksi keyboard.
+- [ ] Periksa halaman dengan data kosong, panjang, atau tidak lengkap.
+- [ ] Catat bug dan selesaikan bug penghambat rilis.
+- [ ] Simpan hasil pemeriksaan dan commit yang diuji.
+
+**Kriteria selesai:** build dan test lulus; tidak ada bug kritis pada alur utama.
+
+### 11. Review akhir dan penutupan — [ ]
+
+- [ ] Review struktur kode, konsistensi komponen, dan kualitas konten.
+- [ ] Pastikan tidak ada data contoh/placeholder yang tampil sebagai fakta produksi.
+- [ ] Pastikan semua halaman prioritas dan tautan utama berfungsi.
+- [ ] Periksa kembali kesesuaian dengan kontrak data sumber.
+- [ ] Dokumentasikan batasan yang masih tersisa dan risiko yang diterima.
+- [ ] Buat ringkasan perubahan dan rekomendasi rilis.
+- [ ] Nyatakan status akhir: siap rilis atau masih memerlukan pekerjaan.
+
+**Kriteria selesai:** hasil akhir telah direview dan status rilis dinyatakan secara eksplisit.
+
+---
+
+## Log perubahan progres
+
+| Tanggal | Tahap | Perubahan status / hasil | Referensi commit |
+|---|---|---|---|
+| 2026-12-11 | 0 | Pemeriksaan akses dan kondisi awal repository target selesai. | `de1686b` |
+| 2026-12-11 | 1 | Audit awal package, konfigurasi, aturan kerja, design reference, arsitektur konten, dan inventaris komponen sumber selesai. | — |
+| 2026-12-11 | Tracker | Dokumen tracking tahapan dibuat. | Diisi setelah commit tersedia. |
+
+## Aturan pemeliharaan dokumen
+
+1. Perbarui checklist setiap kali suatu pekerjaan benar-benar selesai dan telah diverifikasi.
+2. Jangan mencentang tahap hanya karena file sudah dibuat; gunakan kriteria selesai pada tahap tersebut.
+3. Catat perubahan status, hasil penting, tanggal, dan commit terkait pada **Log perubahan progres**.
+4. Jika keputusan arsitektur atau lingkup berubah, dokumentasikan alasan dan dampaknya sebelum melanjutkan implementasi terkait.
+5. Jika pekerjaan harus diulang karena temuan review, buka kembali checklist terkait dan catat alasannya.
+6. Dokumen ini menjadi sumber status utama; ringkasan percakapan tidak menggantikan pembaruan tracker.
