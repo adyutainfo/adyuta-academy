@@ -51,3 +51,31 @@ Dokumen ini memisahkan tiga hal: program yang disetujui Adyuta, berkas yang tamp
 ## Batasan
 
 Audit ini hanya memeriksa keberadaan dan identitas awal berkas kandidat pada repository referensi. Audit ini belum membuktikan akurasi teknis, kepatuhan regulasi terkini, kesetaraan kurikulum, kelayakan sertifikasi, atau persetujuan penggunaan materi.
+
+
+## Audit isi kandidat pertama: Ahli K3 Listrik
+
+Berkas `ahli-k3-listrik.md` diperiksa penuh pada 11 Desember 2026. Temuan struktur:
+
+- Memiliki keenam jenis block inti: `training-detail-intro`, `training-summary`, `training-content-section`, `training-faq`, `training-schedule-list`, dan `training-cta`.
+- Isi membahas pengantar dan perbedaan pelatihan/sertifikat/penunjukan, ringkasan, urgensi, kompetensi, materi, sasaran peserta, persyaratan, regulasi, FAQ, jadwal, dan CTA.
+- Block intro dan CTA pada sumber tidak memiliki `id`; seluruh block Adyuta yang menghasilkan section kini diberi ID string eksplisit.
+- Ringkasan sumber memuat klaim durasi sekitar 120 JP dan persyaratan D3/S1 plus pengalaman dua tahun. Angka/syarat tersebut tidak dipindahkan menjadi ketentuan Adyuta karena belum diverifikasi sebagai syarat resmi program dan angkatan Adyuta.
+- Klaim metode, jadwal, biaya, batch, dan promosi penyelenggara sumber tidak dipindahkan.
+- Materi Adyuta disusun ulang dengan uraian teknis yang bersifat pengantar, tanpa menyatakan bahwa peserta otomatis memperoleh penunjukan atau kewenangan pemeriksaan/pengujian.
+
+### Catatan verifikasi regulasi
+
+Rujukan utama yang diperiksa:
+- Permenaker Nomor 12 Tahun 2015 tentang K3 Listrik di Tempat Kerja; JDIH Kemnaker mencantumkan ruang lingkup pembinaan, pengawasan, pemeriksaan dan pengujian instalasi/perlengkapan/peralatan listrik.
+- Permenaker Nomor 33 Tahun 2015 mengubah Pasal 10 Permenaker 12/2015.
+- Database Peraturan BPK mencatat sebagian ketentuan Permenaker 12/2015 dan 33/2015 dicabut oleh Permenaker Nomor 11 Tahun 2026, antara lain Pasal 1 angka 13 dan Pasal 10 ayat (1) pada Permenaker 12/2015. Materi tidak boleh mengutip kewenangan lama tanpa memeriksa ketentuan terbaru.
+- Referensi lama KEP-75/MEN/2002/PUIL 2000 pada halaman sumber tidak digunakan sebagai acuan terkini; statusnya dicatat telah dicabut oleh Permenaker 12/2015 pada database BPK.
+
+Sumber resmi:
+- https://jdih.kemnaker.go.id/peraturan/detail/610/peraturan-menteri-nomor-12-tahun-2015
+- https://jdih.kemnaker.go.id/peraturan/baca_digital/3070
+- https://peraturan.bpk.go.id/Details/145984/permenaker-no-12-tahun-2015
+- https://peraturan.bpk.go.id/Details/146032/permenaker-no-33-tahun-2015
+
+Status: materi awal Adyuta sudah dibuat, tetapi silabus, persyaratan peserta, durasi, metode, evaluasi, sertifikasi, dan kelayakan penyelenggaraan masih memerlukan konfirmasi internal sebelum dinyatakan sebagai penawaran final.
