@@ -98,7 +98,7 @@ const rendered = blocks.map((block) => ({
       <section id={block.id} class="cta-block">
         {block.eyebrow && <span class="eyebrow">{block.eyebrow}</span>}
         <div><h2>{block.title || 'Konsultasikan kebutuhan pelatihan'}</h2>{block.description && <p>{block.description}</p>}</div>
-        <a class="button button-primary" href={organizationLinks.whatsapp} target="_blank" rel="noreferrer">Konsultasikan program ↗</a>
+        <a class="button button-primary" href={organizationLinks.whatsapp} target="_blank" rel="noreferrer">{block.actionLabel || 'Konsultasikan program'} ↗</a>
       </section>
     ) : null
   ))}
