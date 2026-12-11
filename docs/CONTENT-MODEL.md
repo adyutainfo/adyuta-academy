@@ -1,0 +1,74 @@
+# Model Konten — Adyuta Academy
+
+**Status:** schema dasar tersedia; validasi runtime dan migrasi record belum selesai.
+
+## 1. Koleksi
+
+| Collection | Folder | Peran |
+|---|---|---|
+| `pages` | `src/content/pages/` | Halaman institusional dan landing kategori |
+| `trainings` | `src/content/trainings/` | Master program pelatihan |
+| `schedules` | `src/content/schedules/` | Batch pelaksanaan yang merujuk master training |
+| `articles` | `src/content/articles/` | Artikel editorial dan brosur |
+| `services` | `src/content/services/` | Layanan non-pelatihan |
+
+Schema Astro Content Collections berada di `src/content.config.ts` dan memakai Content Layer `glob` loader.
+
+## 2. Identitas
+
+- `id`: integer positif untuk relasi internal.
+- `ulid`: ULID 26 karakter.
+- `slug`: identitas URL.
+- `trainingSlug`: identitas relasi master training yang digunakan schedule.
+- `scheduleId`: identitas unik satu batch.
+- `publisherId`: identitas penyelenggara/penerbit schedule.
+
+Field tersebut tidak boleh dipertukarkan. Judul atau slug yang berubah tidak boleh otomatis membuat identitas record baru.
+
+## 3. Relasi
+
+- Training menyimpan `categoryIds` untuk relasi ke ID page kategori.
+- Schedule merujuk satu training melalui `trainingSlug`.
+- Article dapat menyimpan `trainingId` atau `serviceId` jika relasi memang ada.
+- Service adalah entitas tersendiri dan tidak menjadi training.
+- Satu training dapat mempunyai banyak schedule.
+
+Pemeriksaan lintas collection untuk keunikan ID/ULID/slug dan validitas relasi belum diimplementasikan. Pekerjaan itu wajib selesai sebelum migrasi data massal.
+
+## 4. Tanggal dan lifecycle schedule
+
+Schedule menyimpan:
+- `startDate` dan `endDate`: tanggal pelaksanaan.
+- `dateLabel`: label tanggal untuk tampilan.
+- `timezone`: zona waktu.
+- `pubDate` dan `updatedDate`: tanggal editorial.
+- `status`: scheduled, ongoing, completed, postponed, atau cancelled.
+
+Schema memeriksa urutan tanggal dan urutan tanggal editorial. Validasi kalender ISO 8601, timezone IANA, status terhadap tanggal aktual, dan sumber data harus diperkuat pada tahap validator/QA.
+
+Status dari sumber tidak boleh langsung dipakai untuk menyimpulkan jadwal masih akan datang. Rekonsiliasi tanggal dan status diperlukan pada migrasi.
+
+## 5. Blok konten
+
+Untuk menjaga kompatibilitas awal dengan konten sumber, `blocks`, `hero`, `sections`, dan object tambahan dipertahankan sebagai record fleksibel. Ini adalah schema transisi, bukan kontrak renderer final.
+
+Sebelum setiap jenis block dirender:
+1. definisikan bentuk data yang didukung;
+2. validasi properti wajib dan tipe;
+3. buat komponen renderer khusus;
+4. sediakan fallback aman untuk data yang tidak dikenal;
+5. pastikan konten tidak mengandung klaim atau tautan yang tidak diverifikasi.
+
+## 6. Kebijakan migrasi
+
+- Jangan mengimpor semua file sumber secara otomatis.
+- Pertahankan identitas sumber hanya setelah memastikan tidak terjadi benturan dengan ID target.
+- Jangan mewariskan brand, kontak, harga, lokasi, staf, CTA, atau klaim milik BETRACOM/Pusattraining ke Adyuta Academy tanpa verifikasi.
+- Schedule hanya dimigrasikan bila publisher, tanggal, status, venue, delivery, CTA, dan relasi program valid untuk target.
+- Draft tidak ditampilkan pada halaman publik.
+- Artikel dan brosur memiliki tujuan serta template yang berbeda.
+- Data kosong tidak boleh diisi dengan placeholder yang menyerupai fakta.
+
+## 7. Batas verifikasi saat ini
+
+File schema dan direktori collection sudah dibuat. `npm run check`, `npm run build`, validasi seluruh record, dan pengujian relasi belum dijalankan. Jangan menganggap model data sudah lulus QA sampai pemeriksaan tersebut berhasil.
