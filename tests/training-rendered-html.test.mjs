@@ -260,3 +260,10 @@ for (const page of pages) {
     }
   });
 }
+
+test('rendered HTML fixtures use unique section IDs for every training page', () => {
+  for (const page of pages) {
+    const ids = page.sections.map(([id]) => id);
+    assert.equal(new Set(ids).size, ids.length, page.name + ': fixture tidak boleh mengulang section ID');
+  }
+});
