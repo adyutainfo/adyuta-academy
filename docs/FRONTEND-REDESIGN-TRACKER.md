@@ -449,3 +449,8 @@ Cakupan implementasi:
 **CI terverifikasi:** commit `b40edb3d7a17c42956e81a41a4b2dd2c27be4d65`, workflow run `48710895446` — sukses. Unit test, Astro/TypeScript check, production build, rendered HTML test, dan smoke test development server seluruhnya lulus.
 
 Batas cakupan: verifikasi visual responsif setiap variant masih termasuk QA design system pada Prioritas C. Prioritas B kini dapat dimulai. Sebelum menulis master Calon Ahli K3 Umum, baca dan ikuti `docs/SAMPLE-CONTENT-TRAINING-AHLI-K3-UMUM.md`.
+
+
+### Prasyarat konten berikutnya — sample Calon Ahli K3 Umum
+
+Pada pemeriksaan 2026-12-11, file `docs/SAMPLE-CONTENT-TRAINING-AHLI-K3-UMUM.md` belum ditemukan pada branch `main` (direktori `docs/`) maupun pada file Project/Library yang tersedia. Karena file tersebut diminta sebagai acuan sebelum penulisan konten, penyusunan master Calon Ahli K3 Umum ditahan sampai file tersedia atau lokasi/branch yang benar diberikan.
