@@ -23,7 +23,7 @@ Dokumen ini memisahkan tiga hal: program yang disetujui Adyuta, berkas yang tamp
 | Supervisi Perancah | `supervisi-k3-perancah.md` | Kandidat kuat; audit isi dan nomenklatur |
 | Teknisi K3 Deteksi Gas Ruang Terbatas | Belum ditemukan padanan langsung | Jangan anggap materi CSE umum setara dengan kompetensi deteksi gas |
 | Teknisi K3 Listrik | `teknisi-k3-listrik.md` | Kandidat kuat; audit isi |
-| Teknisi K3 Ruang Terbatas (CSE) | `training-k3-bahaya-confined-space.md` | Kandidat belum terverifikasi; periksa apakah benar program teknisi/CSE |
+| Teknisi K3 Ruang Terbatas (CSE) | `training-k3-bahaya-confined-space.md` | Audit isi selesai; padanan sesuai Teknisi K3 Ruang Terbatas menurut Permenaker 11/2023, dengan batas kewenangan personel dibedakan |
 | Teknisi Perancah | `teknisi-k3-perancah.md` | Kandidat kuat; audit isi dan nomenklatur |
 | TKBT I | Belum ditemukan berkas tingkat I yang cocok | Jangan turunkan atau menyalin isi TKBT II sebagai TKBT I |
 | TKBT II | `training-tkbt-2.md` | Kandidat kuat; audit isi |
@@ -931,3 +931,30 @@ Tidak diadopsi sebagai fakta Adyuta: klaim durasi lima hari, metode blended, jad
 - Featured image masih fallback generik; perlu aset visual pekerjaan teknisi listrik yang relevan dan QA visual.
 
 **Status riset dan verifikasi:** selesai. Workflow run `48764303200` (run #281) pada commit master yang telah diperbaiki berstatus `success`, termasuk check/build dan rendered HTML tests.
+
+
+---
+
+## Audit isi kandidat: Teknisi K3 Ruang Terbatas (CSE) (2026-12-11)
+
+**Kandidat Pusattraining:** `betracom/pusattraining/src/content/trainings/training-k3-bahaya-confined-space.md`, diperiksa penuh. Berkas berjudul “Teknisi K3 Ruang Terbatas” dan memuat pokok bahasan regulasi, identifikasi bahaya, penilaian risiko, izin masuk, pengujian atmosfer, isolasi energi, ventilasi, APD, komunikasi, dan prosedur kerja aman. Data promosi, gambar eksternal, jadwal/batch, durasi, metode blended, biaya, lokasi, instruktur, kontak, dan administrasi penyedia tidak dipindahkan menjadi fakta Adyuta.
+
+### Temuan regulasi dan batas kewenangan
+
+- **Permenaker 11/2023 tentang K3 di Ruang Terbatas** berstatus berlaku pada JDIH Kemnaker dan JDIH BPK, dengan catatan pencabutan sebagian oleh Permenaker 11/2026 pada ketentuan tertentu terkait pengawasan. Pasal 1 angka 5 mendefinisikan Teknisi K3 Ruang Terbatas sebagai pekerja/buruh yang ditunjuk Pengurus untuk melaksanakan pekerjaan di ruang terbatas.
+- **Pasal 19–20** mengatur tiga personel K3: Teknisi K3 Ruang Terbatas, Teknisi Deteksi Gas Ruang Terbatas, dan Petugas K3 Penyelamat Ruang Terbatas. Kompetensi personel harus dibuktikan dengan sertifikat kompetensi sesuai ketentuan dan SKKNI yang ditetapkan Menteri.
+- **Pasal 22** mensyaratkan Lisensi K3 bagi personel pada Pasal 19. Permohonan diajukan oleh Pengusaha/Pengurus atau pejabat yang ditunjuk, dengan dokumen termasuk usia minimal 18 tahun, surat keterangan sehat untuk bekerja di ruang terbatas, sertifikat kompetensi sesuai jenis/kualifikasi, dan pas foto 2x3 berlatar merah. Persyaratan ini adalah persyaratan permohonan lisensi, bukan otomatis persyaratan pendaftaran kelas. Lisensi diterbitkan oleh Direktur Jenderal setelah verifikasi dan berlaku lima tahun.
+- **Pasal 26** menetapkan tugas teknisi: melaksanakan ketentuan K3/standar, mengidentifikasi potensi bahaya, melaporkan kondisi tidak aman, bertanggung jawab atas pekerjaan, dan membantu pemeriksaan oleh Pengawas Ketenagakerjaan. Kewenangannya meliputi pemasangan, perakitan, pemeliharaan, perawatan, perbaikan, dan/atau pemeriksaan rangkaian/instalasi/perlengkapan/peralatan/komponen di ruang terbatas, serta tindakan korektif atau rekomendasi penghentian pekerjaan bila ditemukan potensi bahaya keadaan darurat.
+- **Batas personel harus tegas:** Pasal 27 memberi kewenangan pengukuran Gas Atmosfer Berbahaya dan rekomendasi hasil pengukuran kepada Teknisi Deteksi Gas Ruang Terbatas. Pasal 28 memberi kewenangan penyelamatan kepada Petugas K3 Penyelamat Ruang Terbatas. Pasal 7–8 mengatur Izin Masuk diberikan Penanggung Jawab Area setelah pemeriksaan kesesuaian syarat K3 oleh Ahli K3. Teknisi CSE tidak boleh dipresentasikan sebagai otomatis berwenang menerbitkan izin, melakukan pengujian gas, atau menjadi rescuer.
+- **KEP.326/MEN/XII/2011** menetapkan SKKNI Bekerja di Ruang Terbatas dan berstatus berlaku pada JDIH Kemnaker. SKKNI membedakan Teknisi Ruang Terbatas (TRT), Ahli Muda, Ahli Madya, dan Ahli Utama. Kualifikasi teknisi berfokus pada penerapan K3 saat pekerjaan di ruang terbatas. Paket unit TRT meliputi regulasi, kontribusi JSA, APD, LOTO, ventilasi, penilaian perubahan kondisi, komunikasi, kontribusi izin kerja, pekerjaan sesuai prosedur, APAR, P3K, dan tanggap darurat.
+- SKKNI 326/2011 mencantumkan pengalaman kerja sebagai operator teknik minimal tiga tahun serta persyaratan kesehatan yang ditentukan sebagai syarat keahlian Teknisi Ruang Terbatas. Jangan mengubahnya menjadi persyaratan administrasi universal setiap kelas; penerapan untuk skema sertifikasi/penerimaan peserta harus dikonfirmasi dengan LSP dan instansi terkait.
+- Permenaker 11/2023 Pasal 12 mengatur pengujian atmosfer sebelum dan selama pekerjaan menggunakan alat terkalibrasi dan metode sesuai standar teknis. Konten CSE membahas pemahaman dan koordinasi pengujian, bukan memberikan kewenangan pengukuran yang secara khusus diatur untuk Teknisi Deteksi Gas.
+
+### Keputusan konten Adyuta
+
+- Pertahankan nama whitelist **Teknisi K3 Ruang Terbatas (CSE)** dan slug `teknisi-k3-ruang-terbatas-cse`.
+- Master dibuat dengan 12 block, 12 component eksplisit, dan 12 ID section unik; Tujuan Program dan Tujuan Pembelajaran dipisah.
+- Materi menekankan identifikasi bahaya, JSA, izin masuk sebagai proses yang harus dipahami/didukung teknisi, LOTO, ventilasi, koordinasi pengujian atmosfer, komunikasi, APD, pelaksanaan pekerjaan teknis, perubahan kondisi, tindakan korektif, dan pelaporan.
+- Materi membedakan kewenangan teknisi dari Teknisi Deteksi Gas, Petugas K3 Penyelamat, Ahli K3, dan Penanggung Jawab Area. Tidak menjanjikan sertifikat kompetensi atau Lisensi K3 otomatis.
+- Tidak mengadopsi klaim sumber mengenai durasi, metode blended, jadwal, batch, biaya, lokasi, instruktur, maupun administrasi. Detail operasional kelas Adyuta tetap menunggu konfirmasi internal.
+- Featured image masih memakai fallback generik; perlu aset visual teknisi CSE yang relevan dan QA visual.
