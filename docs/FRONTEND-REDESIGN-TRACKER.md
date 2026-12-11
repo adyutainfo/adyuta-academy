@@ -397,3 +397,19 @@ Urutan ini sengaja menempatkan audit renderer sebelum migrasi massal: perubahan 
 - QA fixture HTML untuk enam jenis block: **belum selesai**.
 - Prioritas aktif berikutnya: **Prioritas A — audit dan penguatan renderer**.
 
+
+
+### Catatan hasil audit awal TrainingBlockRenderer (2026-12-11)
+
+Audit statis pada branch `main` mencakup `TrainingBlockRenderer.astro`, `training-block-contract.ts`, `src/content.config.ts`, dan test yang ada.
+
+**Hasil positif:** keenam cabang block normal masing-masing merender satu `<section>` dan satu `<h2>`. Pada intro, heading diambil dari `noticeTitle`; pada content section, item memakai H3; FAQ memakai `summary` native; schedule dan summary memakai heading turunan pada kartu bila diperlukan.
+
+**Temuan terbuka:**
+- Fallback saat `blocks` kosong masih membuat `<section>` tanpa ID yang berasal dari frontmatter. Ganti dengan empty state non-section atau hapus fallback tersebut.
+- Schema `blocks` masih berupa record fleksibel dan belum memvalidasi struktur enam block.
+- Validator belum memastikan judul utama yang efektif tersedia untuk H2.
+- Belum ada kontrak atau implementasi `variant` pada data block.
+- Test yang ada hanya menguji ID; belum menguji HTML hasil render, jumlah section/H2, atribut ID, dan heading hierarchy.
+
+**Status Prioritas A:** audit statis awal selesai; belum memenuhi kriteria selesai. Checklist renderer, variant, dan fixture HTML tetap terbuka. Jangan mulai migrasi massal dengan menganggap renderer sudah final.
