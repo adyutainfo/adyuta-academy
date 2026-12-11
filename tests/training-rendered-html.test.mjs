@@ -470,6 +470,6 @@ test('rendered HTML fixtures use unique section IDs for every training page', ()
 });
 
 test('rendered HTML fixtures cover 23 training pages and 275 section IDs', () => {
-  assert.equal(pages.length, 22);
-  assert.equal(pages.reduce((total, page) => total + page.sections.length, 0), 263);
+  assert.equal(pages.length, 23);
+  assert.equal(pages.reduce((total, page) => total + page.sections.length, 0), 275);
 });
