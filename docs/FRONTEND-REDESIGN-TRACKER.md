@@ -102,7 +102,7 @@ Dokumen ini adalah catatan kendali tahapan pembangunan ulang frontend pada repos
 - [ ] Validasi keunikan identitas dan seluruh referensi relasi.
 - [ ] Catat konten yang tidak lengkap, ambigu, atau memerlukan verifikasi; jangan mengisi dengan asumsi.
 - [ ] Pastikan pemisahan master training dan schedule/batch tetap konsisten.
-- [ ] Buat pemeriksaan otomatis untuk data wajib dan relasi.
+- [x] Buat pemeriksaan otomatis dasar untuk identitas dan relasi wajib; perlu test serta penyesuaian setelah data dimigrasikan.
 
 **Dokumen model:** [CONTENT-MODEL.md](./CONTENT-MODEL.md).\n\n**Kriteria selesai:** seluruh materi yang disepakati termuat, tervalidasi, dan dapat diakses melalui model konten.
 
@@ -199,7 +199,7 @@ Dokumen ini adalah catatan kendali tahapan pembangunan ulang frontend pada repos
 | Tanggal | Tahap | Perubahan status / hasil | Referensi commit |
 |---|---|---|---|
 | 2026-12-11 | 0 | Pemeriksaan akses dan kondisi awal repository target selesai. | `de1686b` |
-| 2026-12-11 | 1 | Audit awal dan audit struktur/schema utama selesai; audit isi setiap materi dan pemetaan file masih terbuka. | — |\n| 2026-12-11 | 2 | Kebutuhan UX, route baseline, arah visual baru, aksesibilitas, dan batas lingkup ditetapkan. | `d562794` |\n| 2026-12-11 | 3 | Scaffold Astro/Tailwind, layout, homepage, katalog awal, dan route informasi dibuat. Build belum diuji karena jaringan lingkungan tidak dapat mengakses GitHub. | `d843c7e`, `1d4c1b0` |\n| 2026-12-11 | 1 | Inventaris jumlah konten sumber, sampel frontmatter, dan risiko migrasi dicatat; audit isi per record masih terbuka. | `e3522e7`, `d0fa0ec` |\n| 2026-12-11 | 5 | Komponen PageHero, Breadcrumb, EmptyState, dan SectionHeading dibuat serta mulai dipakai lintas route. | `74ff303`, `70609ca`, `e70ffd8`, `ccea453`, `89ff8e1` |\n| 2026-12-11 | 4 | Schema awal Content Collections untuk lima entitas dibuat; validasi dan migrasi data menunggu tahap berikutnya. | `486554d`, `536b672`, `313b23a` |
+| 2026-12-11 | 1 | Audit awal dan audit struktur/schema utama selesai; audit isi setiap materi dan pemetaan file masih terbuka. | — |\n| 2026-12-11 | 2 | Kebutuhan UX, route baseline, arah visual baru, aksesibilitas, dan batas lingkup ditetapkan. | `d562794` |\n| 2026-12-11 | 3 | Scaffold Astro/Tailwind, layout, homepage, katalog awal, dan route informasi dibuat. Build belum diuji karena jaringan lingkungan tidak dapat mengakses GitHub. | `d843c7e`, `1d4c1b0` |\n| 2026-12-11 | 1 | Inventaris jumlah konten sumber, sampel frontmatter, dan risiko migrasi dicatat; audit isi per record masih terbuka. | `e3522e7`, `d0fa0ec` |\n| 2026-12-11 | 5 | Komponen PageHero, Breadcrumb, EmptyState, dan SectionHeading dibuat serta mulai dipakai lintas route. | `74ff303`, `70609ca`, `e70ffd8`, `ccea453`, `89ff8e1` |\n| 2026-12-11 | 4 | Schema awal lima collection, validasi tanggal/timezone, dan helper pemeriksaan identitas/relasi dibuat. Runtime check dan migrasi data masih menunggu. | `486554d`, `536b672`, `bfa56bc`, `83391a8`, `512b1cf`, `313b23a` |
 | 2026-12-11 | Tracker | Dokumen tracking tahapan dibuat. | Diisi setelah commit tersedia. |
 
 ## Aturan pemeliharaan dokumen
