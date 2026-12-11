@@ -5,7 +5,7 @@ ulid: 01KCV160000000000000000016
 trainingSlug: teknisi-k3-listrik
 slug: teknisi-k3-listrik
 title: "Teknisi K3 Listrik"
-description: "Program pembinaan Teknisi K3 Listrik membahas penerapan keselamatan pada pemasangan dan pemeliharaan instalasi, perlengkapan, serta peralatan listrik. Pembelajaran mencakup identifikasi bahaya, pengendalian energi, prosedur kerja aman, penggunaan APD dan alat kerja, pemahaman instalasi, pembumian, ruang khusus, serta respons awal kecelakaan listrik."
+description: "Teknisi K3 Listrik adalah tenaga teknis yang memiliki keterampilan K3 listrik untuk mendukung pemasangan dan pemeliharaan instalasi, perlengkapan, serta peralatan listrik secara aman. Pembelajaran mencakup identifikasi bahaya, pengendalian energi, prosedur kerja aman, penggunaan APD dan alat kerja, pemahaman instalasi, pembumian, ruang khusus, serta respons awal kecelakaan listrik."
 featuredImage:
   src: "/images/hero/training-featured-fallback.webp"
   alt: "Teknisi melakukan pekerjaan instalasi listrik dengan prosedur keselamatan dan perlindungan yang sesuai"
