@@ -320,13 +320,13 @@ Bagian ini merangkum prioritas kerja yang telah disepakati agar urutan pengerjaa
 
 **Prioritas berikutnya sebelum memperbanyak migrasi master.** Keputusan struktur section terbaru berdampak pada seluruh block training.
 
-- [ ] Audit komponen TrainingBlockRenderer.astro dan seluruh component yang dipanggilnya.
-- [ ] Pastikan aturan **1 section = 1 component section = tepat 1 H2** benar-benar dipenuhi pada HTML hasil render.
-- [ ] Audit keenam jenis block yang didukung: intro, summary, content section, FAQ, schedule list, dan CTA.
-- [ ] Tentukan kontrak variant untuk variasi tampilan section (misalnya default, cards, numbered, accordion, two-column).
-- [ ] Tentukan dan validasi struktur data yang diperlukan oleh setiap variant; jangan membiarkan variant mengubah identitas section atau menambah H2.
-- [ ] Buat fixture dan pengujian hasil HTML untuk keenam jenis block, termasuk jumlah H2, ID section, dan struktur semantik.
-- [ ] Bandingkan inventaris block/component Pusattraining dengan kemampuan renderer Adyuta; catat materi penting yang belum dapat direpresentasikan.
+- [x] Audit TrainingBlockRenderer.astro; keenam jalur block normal telah diperiksa.
+- [x] Pastikan aturan **1 section = 1 component section = tepat 1 H2** melalui HTML hasil build.
+- [x] Audit keenam jenis block: intro, summary, content section, FAQ, schedule list, dan CTA.
+- [x] Tetapkan kontrak variant eksplisit dan validasi variant sesuai jenis block.
+- [x] Validasi struktur data setiap block melalui discriminated union schema, termasuk heading, item summary/content/FAQ, dan properti khusus block.
+- [x] Buat pengujian HTML hasil build untuk ID, jumlah H2, section bersarang, dan class variant.
+- [x] Bandingkan inventaris block/component Pusattraining dengan kemampuan renderer Adyuta; inventaris dan gap dicatat pada dokumen pemetaan sumber.
 
 **Kriteria selesai:** kontrak renderer stabil, setiap section memiliki satu component dan tepat satu H2, ID diteruskan dari frontmatter, variant tervalidasi, serta seluruh fixture dan test lulus.
 
@@ -432,3 +432,20 @@ Validator kini memeriksa variant sesuai type dan memastikan heading H2 efektif t
 
 
 **Verifikasi CI tahap implementasi variant:** workflow untuk commit `22e3133` berhasil (unit tests, Astro/TypeScript check, production build, dan smoke test dev server). Workflow tersebut mencakup schema variant, renderer dengan empty-state non-section, serta test kontrak yang telah diperbarui. Setelah itu ada perbaikan kecil format pesan error pada commit `1d7f107`; CI untuk commit tersebut masih perlu dipantau. Verifikasi ini tidak mencakup fixture HTML/render assertion atau visual QA.
+
+
+### Penutupan Prioritas A — verifikasi renderer (2026-12-11)
+
+**Prioritas A selesai untuk implementasi renderer dan master yang saat ini tersedia.** Kontrak enam jenis block, ID frontmatter, heading H2, variant, dan struktur data telah diterapkan dan diuji.
+
+Cakupan implementasi:
+- Schema Astro menggunakan discriminated union untuk enam jenis block. Setiap jenis memiliki variant, heading, dan bentuk item yang relevan.
+- Validator memeriksa enam jenis block wajib, ID unik kebab-case, heading efektif, serta variant yang sah.
+- Empty state tanpa block menggunakan `div`, bukan section tanpa ID.
+- Renderer memiliki satu section root dan satu H2 untuk setiap jenis block.
+- Test hasil build memeriksa 11 ID block pada halaman Calon Ahli K3 Listrik, satu H2 per section, tidak ada section bersarang, dan class variant sesuai frontmatter.
+- Seluruh satu master training yang tersedia saat ini tervalidasi. Validasi untuk master baru akan berjalan saat masing-masing ditambahkan.
+
+**CI terverifikasi:** commit `b40edb3d7a17c42956e81a41a4b2dd2c27be4d65`, workflow run `48710895446` — sukses. Unit test, Astro/TypeScript check, production build, rendered HTML test, dan smoke test development server seluruhnya lulus.
+
+Batas cakupan: verifikasi visual responsif setiap variant masih termasuk QA design system pada Prioritas C. Prioritas B kini dapat dimulai. Sebelum menulis master Calon Ahli K3 Umum, baca dan ikuti `docs/SAMPLE-CONTENT-TRAINING-AHLI-K3-UMUM.md`.
