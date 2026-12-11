@@ -591,3 +591,16 @@ Catatan progres: keputusan ini telah dimasukkan ke model konten dan dokumen arah
 - Rendered HTML test diperluas untuk memeriksa 12 section halaman ini.
 
 **Status:** master dibuat pada commit `c08a852`, FAQ diringkas pada `cfae145`, dan rendered HTML test diperluas pada `52af09d`. CI run `48733572212` pada commit konten dan run `48733587613` pada commit test sama-sama sukses. Halaman Operator PTP II lolos pemeriksaan HTML 12 ID, satu H2 per section, tanpa nested section, dan variant sesuai frontmatter.
+
+
+### Prioritas B — master kesembilan: Petugas Damkar Kelas A (2026-12-11)
+
+- Kandidat `betracom/pusattraining/src/content/trainings/damkar-kelas-a.md` diperiksa penuh; digunakan sebagai peta topik, bukan sumber harga, batch, jadwal, metode, lokasi, kontak, atau klaim operasional penyelenggara.
+- Rujukan utama adalah Kepmenaker KEP.186/MEN/1999 tentang Unit Penanggulangan Kebakaran di Tempat Kerja; JDIH Kemnaker mencatat statusnya berlaku.
+- Pemetaan nomenklatur: Lampiran III memetakan tingkat A sebagai Ahli K3 Spesialis Penanggulangan Kebakaran; Lampiran II menyebut Paket A sebagai Tingkat Ahli Madya. Kelas A bukan sekadar tingkat teknik pemadaman.
+- Pasal 10 mensyaratkan sehat jasmani/rohani, pendidikan minimal D3 teknik, masa kerja minimal lima tahun pada perusahaan yang bersangkutan, kursus Dasar I, Dasar II, Ahli K3 Pratama, dan Ahli Madya, serta surat penunjukan dari Menteri/pejabat yang ditunjuk.
+- Lampiran II menetapkan kurikulum Paket A sebanyak 60 JP @45 menit. Angka tersebut merupakan acuan regulasi, bukan durasi kelas Adyuta yang belum dikonfirmasi.
+- Master `src/content/trainings/petugas-damkar-kelas-a.md` disusun dengan 12 section, ID eksplisit, component visual eksplisit, tujuan program dan tujuan pembelajaran terpisah, tujuh kelompok materi, serta lima FAQ.
+- Jadwal, metode, lokasi, biaya, dan persyaratan administrasi Adyuta tidak diisi tanpa konfirmasi internal.
+
+**Status:** master disiapkan; menunggu CI dan rendered HTML test pada commit yang mencakup file master serta perluasan test.
