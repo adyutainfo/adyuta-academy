@@ -13,11 +13,19 @@ type TrainingMaster = {
   blocks?: TrainingBlock[];
 };
 
+const sectionIdPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+
+export function isValidTrainingSectionId(value: unknown): value is string {
+  return typeof value === 'string' && sectionIdPattern.test(value);
+}
+
 export function collectTrainingBlockIssues(trainings: TrainingMaster[]): string[] {
   const issues: string[] = [];
   for (const training of trainings) {
     const blocks = training.blocks ?? [];
     const present = new Set<string>();
+    const seenIds = new Set<string>();
+
     for (const [index, block] of blocks.entries()) {
       const type = typeof block.type === 'string' ? block.type : '';
       if (!type) {
@@ -27,6 +35,15 @@ export function collectTrainingBlockIssues(trainings: TrainingMaster[]): string[
       present.add(type);
       if (!requiredTrainingBlockTypes.includes(type as (typeof requiredTrainingBlockTypes)[number])) {
         issues.push(`Training ${training.trainingSlug}: block type "${type}" belum didukung renderer.`);
+        continue;
+      }
+
+      if (!isValidTrainingSectionId(block.id)) {
+        issues.push(`Training ${training.trainingSlug}: block ke-${index + 1} (type "${type}") wajib memiliki id string non-kosong berformat kebab-case.`);
+      } else if (seenIds.has(block.id)) {
+        issues.push(`Training ${training.trainingSlug}: ID block "${block.id}" digunakan lebih dari sekali.`);
+      } else {
+        seenIds.add(block.id);
       }
     }
 
