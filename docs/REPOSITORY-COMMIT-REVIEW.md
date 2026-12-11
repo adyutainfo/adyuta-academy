@@ -585,4 +585,4 @@ Master src/content/trainings/tkpk-ii.md dibuat setelah pemeriksaan commit terbar
 
 Konten menegaskan empat kewenangan TKPK II pada Pasal 38 huruf b dan membedakannya dari kewenangan TKPK III untuk menyusun perencanaan sistem keselamatan serta memeriksa angkur untuk keperluan internal. Master berisi 12 block/section dengan ID unik, Tujuan Program dan Tujuan Pembelajaran terpisah, jadwal empty state, serta tanpa klaim operasional Adyuta yang belum dikonfirmasi.
 
-Fixture rendered HTML diperluas ke 22 master dan 263 ID section. **CI fixture dan master menunggu hasil workflow** saat catatan ini ditambahkan. Featured image masih fallback generik; QA visual global dan penggantian aset belum ditutup.
+Fixture rendered HTML diperluas ke 22 master dan 263 ID section. **CI terverifikasi:** run `48771369193` pada commit master `dc71655` dan run `48771445975` pada commit fixture `9e4f471` berakhir dengan conclusion `success`. Unit tests, Astro/TypeScript check + production build, rendered HTML tests, dan smoke test development server seluruhnya lulus. Featured image masih fallback generik; QA visual global dan penggantian aset belum ditutup.
