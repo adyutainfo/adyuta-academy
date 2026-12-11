@@ -73,13 +73,13 @@ const schedules = defineCollection({
     venue: openRecord.optional(),
     completion: openRecord.optional(),
     sites: z.record(z.string(), openRecord).optional(),
-  }).refine((data) => Date.parse(data.endDate) >= Date.parse(data.startDate), {
+  }).passthrough().refine((data) => Date.parse(data.endDate) >= Date.parse(data.startDate), {
     message: 'Tanggal akhir schedule tidak boleh lebih awal dari tanggal mulai.',
     path: ['endDate'],
   }).refine((data) => Date.parse(data.updatedDate) >= Date.parse(data.pubDate), {
     message: 'updatedDate tidak boleh lebih awal dari pubDate.',
     path: ['updatedDate'],
-  }).passthrough(),
+  }),
 });
 
 const articles = defineCollection({
