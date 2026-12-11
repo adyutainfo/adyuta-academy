@@ -607,3 +607,15 @@ Catatan progres: keputusan ini telah dimasukkan ke model konten dan dokumen arah
 
 
 **Verifikasi akhir CI — Petugas Damkar Kelas A:** workflow run `48758071821` pada commit `f769d32` selesai dengan conclusion `success`. Unit tests, Astro/TypeScript check + production build, rendered HTML tests, dan smoke test development server semuanya sukses. Rendered HTML test kini mencakup sembilan master: Listrik (11 section) dan delapan master lain termasuk Damkar A (masing-masing 12 section), total **107 ID section**. Setiap section diuji muncul tepat sekali, memiliki satu H2 non-kosong, tidak memiliki section bersarang, dan class render sesuai daftar fixture test. Kesalahan frontmatter delimiter yang ditemukan pada CI pertama sudah diperbaiki sebelum run sukses ini.
+
+
+### Prioritas B — master kesepuluh: Petugas Damkar Kelas B (2026-12-11)
+
+- Kandidat `betracom/pusattraining/src/content/trainings/damkar-kelas-b.md` diperiksa penuh; istilah “Ketua Regu” pada kandidat dikoreksi karena tidak sesuai pemetaan resmi tingkat B.
+- Kepmenaker KEP.186/MEN/1999 Pasal 9 mengatur Koordinator Unit Penanggulangan Kebakaran; Lampiran III memetakan tingkat B ke Koordinator Unit, sedangkan Lampiran II menamai Paket B sebagai Tingkat Ahli Pratama.
+- Syarat formal Pasal 9: sehat jasmani/rohani, minimal SLTA, masa kerja minimal lima tahun pada perusahaan yang bersangkutan, serta telah mengikuti kursus Dasar I (Paket D), Dasar II (Paket C), dan Ahli K3 Pratama (Paket B). Pasal 9 tidak menyebut batas usia khusus.
+- Lampiran II menetapkan Paket B 60 JP @45 menit. Ini acuan kurikulum regulasi, bukan durasi angkatan Adyuta.
+- Master `src/content/trainings/petugas-damkar-kelas-b.md` disiapkan dengan 12 section, ID dan component eksplisit, definisi sesuai kontrak baru, tujuan program/pembelajaran terpisah, materi berbasis Lampiran II, dan lima FAQ.
+- Batch, biaya, metode, lokasi, instruktur, dan fakta operasional Pusattraining tidak dimigrasikan ke Adyuta.
+
+**Status:** riset selesai; menunggu CI dan rendered HTML test.
