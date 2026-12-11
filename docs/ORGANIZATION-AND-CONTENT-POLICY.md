@@ -142,3 +142,6 @@ Aturan yang harus diterapkan:
 - ID dipertahankan ketika judul atau isi block berubah agar deep link dan navigasi anchor tetap stabil.
 
 Ketentuan ini merupakan ekstensi skema Adyuta, bukan perubahan yang harus dilakukan pada repository sumber Pusattraining.
+
+
+Implementasi teknis ketentuan ID section berada pada `src/lib/training-block-contract.ts` (validasi) dan `src/components/TrainingBlockRenderer.astro` (pemetaan HTML). Setiap perubahan tipe block baru yang menghasilkan `<section>` wajib menambahkan validasi ID dan meneruskan ID tersebut dari frontmatter.
