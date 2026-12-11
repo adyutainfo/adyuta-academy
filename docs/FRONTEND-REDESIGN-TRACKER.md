@@ -454,3 +454,25 @@ Batas cakupan: verifikasi visual responsif setiap variant masih termasuk QA desi
 ### Prasyarat konten berikutnya — sample Calon Ahli K3 Umum
 
 Pada pemeriksaan 2026-12-11, file `docs/SAMPLE-CONTENT-TRAINING-AHLI-K3-UMUM.md` belum ditemukan pada branch `main` (direktori `docs/`) maupun pada file Project/Library yang tersedia. Karena file tersebut diminta sebagai acuan sebelum penulisan konten, penyusunan master Calon Ahli K3 Umum ditahan sampai file tersedia atau lokasi/branch yang benar diberikan.
+
+
+### Lanjutan Prioritas C — fondasi design system (2026-12-11)
+
+Audit implementasi awal dilakukan pada `global.css`, `SiteLayout.astro`, `SiteHeader.astro`, `SiteFooter.astro`, `PageHero.astro`, `SectionHeading.astro`, `TrainingBlockRenderer.astro`, dan homepage.
+
+**Temuan audit:**
+- Token global awal sudah menetapkan palet, container, dan beberapa gaya dasar, tetapi belum menyediakan token bersama untuk lebar baca, jarak section, radius, shadow, dan warna focus.
+- Form control belum diseragamkan pada reset dasar.
+- Fondasi focus-visible dan reduced-motion sudah tersedia; dipertahankan.
+- Header mobile menggunakan elemen native `details/summary`; footer dan homepage sudah memiliki breakpoint dasar.
+- QA visual pada viewport nyata belum dapat dinyatakan selesai hanya dari inspeksi source.
+
+**Perubahan yang diterapkan:**
+- Menambahkan token `--container-reading`, `--space-section`, skala radius, shadow kartu, dan warna focus.
+- Menetapkan font stack sistem dengan Inter sebagai pilihan jika tersedia (tanpa mengunduh font eksternal).
+- Menambahkan baseline text wrapping, reset form controls, target scroll anchor, utility `reading-width` dan `visually-hidden`, serta state disabled/active tombol.
+- Memperbaiki selector disabled agar menargetkan kontrol secara langsung.
+
+**Commit:** `73a97fa9f17117869f86dd3613158420e2eb37ce` dan koreksi selector `6f6e74eb4664d2898d83b98b79a74e1a95076af6`.
+
+**Status:** pekerjaan ini merupakan fondasi awal, bukan penutupan Prioritas C. Masih perlu CI setelah perubahan, pemeriksaan visual/responsif, dan audit konsistensi pemakaian token pada seluruh komponen/halaman.
