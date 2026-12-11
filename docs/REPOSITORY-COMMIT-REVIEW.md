@@ -175,3 +175,19 @@ Untuk setiap ID yang diharapkan, test memeriksa section muncul tepat satu kali, 
 **Riwayat CI dan koreksi:** commit awal perluasan test `98bb532` gagal pada langkah rendered HTML test karena escaping regex heading di source test tidak valid. Log run `48731916303` menunjukkan unit tests dan build lulus; kegagalan hanya pada parsing file test sebelum assertion dijalankan. Regex diperbaiki pada commit `4a9213f`. Workflow run `48731928144` untuk commit perbaikan tersebut berakhir `success`; unit tests, check/build, rendered HTML tests untuk kedua halaman, dan smoke test semuanya lulus.
 
 **Status R-04:** ditangani dan terverifikasi. Cakupan rendered HTML test kini mencakup 23 ID section dari dua master (11 Listrik dan 12 Umum), dengan pemeriksaan tepat satu H2 non-kosong, tidak ada section bersarang, serta class variant sesuai data frontmatter.
+
+
+## Pemeriksaan master ketiga — Operator Boiler Kelas I (2026-12-11)
+
+**Commit konten:** `66f18326803dd11f89a68273bc7afa416160fb94`  
+**Commit rendered HTML test:** `de4a3c94b5ca5e13def962bb7bcea9d49200450e`
+
+Riset sumber dan regulasi dicatat pada `docs/APPROVED-TRAINING-SOURCE-MAPPING.md`. Master `src/content/trainings/operator-boiler-kelas-i.md` disusun dengan mengacu pada Permenaker 4/2025 dan Lampiran II (60 JP untuk pembinaan kelas I). Konten memisahkan tujuan program dan tujuan pembelajaran, membatasi materi menjadi tujuh kelompok, membedakan persyaratan formal operator dari administrasi kelas, serta tidak mengadopsi harga/jadwal/metode/lokasi penyelenggara sumber.
+
+**Verifikasi CI:**
+- Run `48732279785` pada commit `66f1832`: success untuk unit tests, check/build, rendered HTML tests, dan smoke test.
+- Run `48732354763` pada commit `de4a3c9`: success setelah rendered HTML test diperluas agar mencakup halaman Operator Boiler Kelas I.
+
+Rendered HTML test kini memeriksa tiga master (Listrik 11 section, Umum 12 section, Boiler Kelas I 12 section), total 35 ID section. Setiap ID diuji muncul tepat sekali, satu H2 non-kosong, tidak ada section bersarang, dan class variant sesuai frontmatter.
+
+**Catatan batas verifikasi:** kelulusan build/test tidak mengonfirmasi jadwal, biaya, metode, lokasi, instruktur, persyaratan administrasi kelas, status SKKNI terbaru, atau kesiapan operasional Adyuta. Semua itu tetap memerlukan verifikasi internal sebelum dipublikasikan sebagai fakta.
