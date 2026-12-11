@@ -205,3 +205,19 @@ Implementasi awal matriks ini diterapkan pada master Calon Ahli K3 Listrik. Vari
 ### Verifikasi implementasi variant
 
 CI pada commit `22e3133` berhasil menjalankan unit tests, Astro/TypeScript check, production build, dan smoke test dev server. Hasil ini memverifikasi kompatibilitas schema variant dan renderer pada commit tersebut. Perbaikan format pesan error validator setelah commit itu masih menunggu CI. Fixture HTML dan visual QA belum dilakukan.
+
+
+## 15. Verifikasi akhir kontrak renderer (2026-12-11)
+
+Catatan audit awal pada Bagian 13 merupakan baseline sebelum implementasi dan telah diperbarui oleh hasil di bawah ini.
+
+- Schema training kini memakai `z.discriminatedUnion('type', ...)` untuk enam jenis block.
+- Setiap jenis block memiliki field `id`, `variant`, heading non-kosong, dan struktur data yang relevan. Summary memvalidasi label/value; content section memvalidasi title item; FAQ memvalidasi question/answer.
+- Intro menggunakan `noticeTitle` sebagai H2 dan wajib memiliki `noticeDescription`. Lima block lain menggunakan `title`.
+- Validator memeriksa keberadaan enam jenis block, ID unik kebab-case, heading efektif, dan variant yang sesuai.
+- Empty state ketika tidak ada block adalah `div[role=status]`, bukan section tambahan.
+- Test HTML hasil build pada `tests/training-rendered-html.test.mjs` memeriksa 11 ID dari master yang tersedia, tepat satu H2 per section, tidak ada section bersarang, serta class variant yang diterapkan.
+
+**CI terverifikasi:** commit `b40edb3d7a17c42956e81a41a4b2dd2c27be4d65`, run `48710895446`, seluruh job sukses: unit tests, check/build, rendered HTML tests, dan smoke test.
+
+Dengan demikian, kontrak renderer telah stabil untuk memulai migrasi master berikutnya. Setiap master baru tetap harus lulus schema, validator, build, dan QA HTML. QA visual/responsif variant masih harus diselesaikan pada tahap design system/frontend.
