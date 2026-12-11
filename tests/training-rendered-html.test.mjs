@@ -60,10 +60,10 @@ for (const page of pages) {
       const matches = sectionMatches(html, id);
       assert.equal(matches.length, 1, 'section #' + id + ' harus muncul tepat satu kali');
       const section = matches[0][1];
-      const headings = [...section.matchAll(/<h2\\b[^>]*>([\\s\\S]*?)<\\/h2>/g)];
+      const headings = [...section.matchAll(/<h2\b[^>]*>([\s\S]*?)<\/h2>/g)];
       assert.equal(headings.length, 1, 'section #' + id + ' harus memiliki tepat satu H2');
       assert.ok(headings[0][1].replace(/<[^>]+>/g, '').trim(), 'H2 section #' + id + ' tidak boleh kosong');
-      assert.doesNotMatch(section, /<section\\b/i, 'section #' + id + ' tidak boleh memiliki section anak');
+      assert.doesNotMatch(section, /<section\b/i, 'section #' + id + ' tidak boleh memiliki section anak');
     }
   });
 
@@ -72,7 +72,7 @@ for (const page of pages) {
     for (const [id, className] of page.sections) {
       const matches = sectionMatches(html, id);
       assert.equal(matches.length, 1, 'section #' + id + ' harus muncul tepat satu kali');
-      const openingTag = html.slice(0, matches[0].index + matches[0][0].indexOf('>') + 1).match(/<section\\b[^>]*>$/)?.[0];
+      const openingTag = html.slice(0, matches[0].index + matches[0][0].indexOf('>') + 1).match(/<section\b[^>]*>$/)?.[0];
       assert.ok(openingTag, 'opening section #' + id + ' harus ditemukan');
       assert.match(openingTag, new RegExp('class="[^"]*' + className + '[^"]*"'));
     }
