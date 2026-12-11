@@ -480,4 +480,4 @@ Master dibuat dengan 12 block, 12 component eksplisit, 12 ID section unik, tujua
 
 Jadwal, durasi, biaya, metode, lokasi, instruktur, dan administrasi Adyuta tidak dikarang. Featured image masih fallback generik dan perlu aset visual kontekstual.
 
-**Status:** master dan fixture rendered HTML disiapkan; menunggu CI, check/build, dan hasil render.
+**Status:** CI awal run #276 gagal pada kontrak deskripsi (harus diawali tepat `Teknisi K3 Listrik adalah ...`). Deskripsi telah diperbaiki pada commit `642a1619bfc48118b640f99005b21940515aa5ef`. Run #277/#279 menguji snapshot sebelum perbaikan dan tidak dapat dianggap sebagai verifikasi versi terbaru. Menunggu CI baru.
