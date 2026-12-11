@@ -525,4 +525,4 @@ Catatan progres: keputusan ini telah dimasukkan ke model konten dan dokumen arah
 - Master dibuat pada `src/content/trainings/operator-boiler-kelas-i.md` dengan ID internal 3, slug whitelist, 12 block ber-ID eksplisit, variant tervalidasi, serta section tujuan program dan tujuan pembelajaran terpisah.
 - Jadwal, metode, lokasi, biaya, dan dokumen pendaftaran kelas Adyuta tidak diisi tanpa konfirmasi internal.
 
-**Status:** master dibuat pada commit `66f1832`; CI run `48732279785` masih berjalan saat catatan ini dibuat. Belum dinyatakan lolos sampai workflow selesai dan hasilnya diperiksa.
+**Status:** master dibuat pada commit `66f1832`; CI run `48732279785` sukses (unit tests, check/build, rendered HTML test, dan smoke test). Setelah itu rendered HTML test diperluas untuk master ketiga pada commit `de4a3c9`; run `48732354763` juga sukses. Master ini telah lolos validasi schema/build dan pemeriksaan HTML hasil build.
