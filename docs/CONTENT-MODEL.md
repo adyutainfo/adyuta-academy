@@ -119,3 +119,8 @@ Ketentuan implementasi:
 - Validator frontmatter harus menolak ID yang hilang, bukan string, kosong, atau duplikat dalam satu master.
 - ID statis seperti `jadwal-pelatihan` tidak boleh ditanam permanen di renderer; ID section berasal dari data block.
 - Saat migrasi materi dari Pusattraining, tambahkan ID block ini karena field tersebut memang merupakan ekstensi skema Adyuta dan belum tersedia pada frontmatter sumber.
+
+
+## 11. Validasi dan render ID section
+
+Kontrak pada `src/lib/training-block-contract.ts` memvalidasi `id` untuk keenam block yang dirender menjadi section. Nilai harus berupa string dengan pola `kebab-case` huruf kecil/angka (contoh `tujuan-pelatihan`), tidak boleh kosong, dan tidak boleh duplikat dalam satu master. `TrainingBlockRenderer.astro` meneruskan `block.id` langsung ke atribut HTML `id`; class CSS tetap ditentukan berdasarkan tipe block. Tidak ada ID section khusus yang boleh di-hard-code pada renderer. Pemeriksaan ini dijalankan melalui `getValidatedContent()` saat route statis mengumpulkan konten.
