@@ -124,3 +124,28 @@ Ketentuan implementasi:
 ## 11. Validasi dan render ID section
 
 Kontrak pada `src/lib/training-block-contract.ts` memvalidasi `id` untuk keenam block yang dirender menjadi section. Nilai harus berupa string dengan pola `kebab-case` huruf kecil/angka (contoh `tujuan-pelatihan`), tidak boleh kosong, dan tidak boleh duplikat dalam satu master. `TrainingBlockRenderer.astro` meneruskan `block.id` langsung ke atribut HTML `id`; class CSS tetap ditentukan berdasarkan tipe block. Tidak ada ID section khusus yang boleh di-hard-code pada renderer. Pemeriksaan ini dijalankan melalui `getValidatedContent()` saat route statis mengumpulkan konten.
+
+## 12. Kontrak struktur section dan component
+
+Setiap block yang menghasilkan elemen HTML `<section>` wajib mengikuti aturan **satu section dibentuk oleh satu component section dan memiliki tepat satu heading utama `<h2>`**.
+
+Ketentuan:
+- Satu section merepresentasikan satu unit/topik informasi yang mandiri dan memiliki satu ID unik.
+- Satu component section bertanggung jawab merender satu elemen `<section>` beserta satu `<h2>` sebagai judul utamanya.
+- Dalam satu section tidak boleh ada lebih dari satu `<h2>` sebagai heading utama. Subbagian di dalamnya menggunakan hierarki heading di bawahnya (`<h3>`, `<h4>`) sesuai struktur.
+- Component anak seperti card, badge, list item, accordion item, icon, dan elemen dekoratif bukan section mandiri dan tidak otomatis membuat `<section>` atau `<h2>` baru.
+- Variasi tampilan (misalnya `default`, `cards`, `numbered`, `accordion`, atau `two-column`) adalah variasi presentasi dari component section; variasi tersebut tidak mengubah ID, tidak menggandakan section, dan tidak menambah H2.
+- Pemilihan variasi tampilan harus berasal dari data/config block yang tervalidasi, bukan dari tebakan renderer.
+- Jika satu topik memerlukan beberapa judul utama H2 yang berbeda, pecah menjadi beberapa section/component dengan ID masing-masing.
+- Setiap section tetap wajib memetakan `block.id` langsung ke atribut HTML `id` sesuai kontrak pada Bagian 10–11.
+
+Pola konseptual:
+
+```html
+<section id="ruang-lingkup-materi" class="training-section">
+  <h2>Ruang Lingkup Materi</h2>
+  <!-- component anak / isi section -->
+</section>
+```
+
+Aturan ini menjadi kontrak semantik, aksesibilitas, content model, dan implementasi renderer untuk seluruh block Adyuta yang menghasilkan `<section>`.
