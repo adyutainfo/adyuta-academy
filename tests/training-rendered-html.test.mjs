@@ -311,6 +311,26 @@ const pages = [
       ['konsultasi-program', 'cta-section--banner'],
     ],
   },
+
+  {
+    name: 'Teknisi Perancah',
+    path: '../dist/pelatihan/teknisi-perancah/index.html',
+    sections: [
+      ['pengantar-program', 'notice-section--notice'],
+      ['ringkasan-program', 'summary-section--cards'],
+      ['deskripsi-program', 'program-brief-section'],
+      ['tujuan-program', 'program-outcomes-section'],
+      ['tujuan-pembelajaran', 'objective-path-section'],
+      ['sasaran-peserta', 'audience-grid-section'],
+      ['materi-pelatihan', 'content-section--numbered'],
+      ['persyaratan-peserta', 'requirements-section'],
+      ['dasar-hukum', 'legal-references-section'],
+      ['faq-pelatihan', 'faq-section--accordion'],
+      ['jadwal-pelatihan', 'schedule-section--cards'],
+      ['konsultasi-program', 'cta-section--banner'],
+    ],
+  },
+
 ];
 
 function sectionMatches(html, id) {
@@ -359,7 +379,7 @@ test('rendered HTML fixtures use unique section IDs for every training page', ()
   }
 });
 
-test('rendered HTML fixtures cover 17 training pages and 203 section IDs', () => {
-  assert.equal(pages.length, 17);
-  assert.equal(pages.reduce((total, page) => total + page.sections.length, 0), 203);
+test('rendered HTML fixtures cover 18 training pages and 215 section IDs', () => {
+  assert.equal(pages.length, 18);
+  assert.equal(pages.reduce((total, page) => total + page.sections.length, 0), 215);
 });
