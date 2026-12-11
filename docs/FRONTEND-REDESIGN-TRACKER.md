@@ -711,4 +711,4 @@ Catatan progres: keputusan ini telah dimasukkan ke model konten dan dokumen arah
 - Tidak menetapkan pengalaman dua tahun sebagai syarat hukum universal atau menjanjikan Lisensi K3 otomatis. Tidak mengasumsikan teknisi berwenang melakukan semua pemeriksaan/pengujian formal.
 - Jadwal, biaya, durasi, metode, lokasi, instruktur, administrasi, dan batch Adyuta tidak diisi tanpa konfirmasi. Featured image masih fallback generik dan memerlukan aset kontekstual.
 
-**Status:** konten dan fixture rendered HTML disiapkan; CI, check/build, dan hasil render masih harus diverifikasi.
+**Status:** master dan fixture telah dibuat. CI awal run #276 menemukan kontrak deskripsi: description wajib diawali tepat dengan `Teknisi K3 Listrik adalah ...`; kalimat sudah diperbaiki pada commit `642a161`. Run #277 dan #279 berasal dari snapshot sebelum perbaikan sehingga hasil gagal tersebut tidak memverifikasi versi yang sudah diperbaiki. Menunggu CI baru pada commit setelah perbaikan.
