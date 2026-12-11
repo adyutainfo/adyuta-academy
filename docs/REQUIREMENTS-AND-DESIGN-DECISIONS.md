@@ -31,6 +31,10 @@ Antarmuka harus terasa tepercaya, lugas, modern, dan berorientasi pada keputusan
 - Pusattraining adalah referensi wajib untuk kelengkapan dan hierarki penyajian master pelatihan, bukan sumber identitas atau data operasional Adyuta.
 - Jangan memigrasikan jadwal/batch historis lintas tahun Pusattraining sebagai jadwal Adyuta. Jadwal target hanya berasal dari informasi batch Adyuta yang baru dan terverifikasi.
 
+## 2A. Cakupan katalog master pelatihan
+
+Katalog target dibatasi tepat pada 22 program yang ditetapkan dalam [FRONTEND-REDESIGN-TRACKER.md](./FRONTEND-REDESIGN-TRACKER.md#cakupan-katalog-resmi-adyuta-academy) dan [ORGANIZATION-AND-CONTENT-POLICY.md](./ORGANIZATION-AND-CONTENT-POLICY.md). Jangan menambahkan program lain dari repository Pusattraining. Pusattraining hanya menjadi benchmark kelengkapan dan struktur penyajian informasi. Visualisasi frontend Adyuta harus berbeda dan dibangun mandiri.
+
 ## 3. Peta halaman rilis awal
 
 | Halaman | Route kanonis | Tujuan |
