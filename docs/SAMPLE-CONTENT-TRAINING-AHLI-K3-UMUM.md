@@ -85,6 +85,17 @@ blocks:
         description: "Membuka peluang kerja yang lebih luas di berbagai sektor industri seperti konstruksi, manufaktur, migas, pertambangan, hingga perkantoran."
 
   - type: training-content-section
+    id: tujuan-pembelajaran
+    eyebrow: HASIL PEMBELAJARAN
+    title: Tujuan Pembelajaran
+    description: "Setelah mengikuti pembelajaran, peserta diharapkan mampu:"
+    items:
+      - title: Menjelaskan prinsip dan ketentuan dasar K3.
+      - title: Mengidentifikasi bahaya serta menilai risiko pekerjaan.
+      - title: Menentukan langkah pengendalian risiko yang sesuai.
+      - title: Mendukung penerapan, inspeksi, dan evaluasi program K3.
+
+  - type: training-content-section
     id: sasaran-peserta
     eyebrow: SASARAN PESERTA
     title: Siapa yang perlu mengikuti program ini?
