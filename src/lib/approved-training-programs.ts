@@ -29,6 +29,11 @@ export const approvedTrainingPrograms = [
   { name: 'TKPK I', slug: 'tkpk-i' },
   { name: 'TKPK II', slug: 'tkpk-ii' },
   { name: 'Juru Ikat (Rigger)', slug: 'juru-ikat-rigger' },
+  { name: 'Operator Alat Berat', slug: 'operator-alat-berat' },
+  { name: 'Operator Crane Kelas I', slug: 'operator-crane-kelas-i' },
+  { name: 'Operator Crane Kelas II', slug: 'operator-crane-kelas-ii' },
+  { name: 'Operator Crane Kelas III', slug: 'operator-crane-kelas-iii' },
+  { name: 'Operator Forklift Kelas II', slug: 'operator-forklift-kelas-ii' },
 ] as const;
 
 export type ApprovedTrainingSlug = (typeof approvedTrainingPrograms)[number]['slug'];
