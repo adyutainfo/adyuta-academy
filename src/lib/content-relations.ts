@@ -106,13 +106,22 @@ export function collectContentRelationIssues(data: ContentRelations): string[] {
     }
   }
 
+  const articleSlugs = new Set<string>();
   for (const article of data.articles) {
+    if (article.slug && articleSlugs.has(article.slug)) issues.push(`Slug artikel ${article.slug} duplikat.`);
+    if (article.slug) articleSlugs.add(article.slug);
     if (article.trainingId !== undefined && !trainingIds.has(article.trainingId)) {
       issues.push(`Article ${article.slug ?? article.id} merujuk trainingId ${article.trainingId} yang tidak ditemukan.`);
     }
     if (article.serviceId !== undefined && !serviceIds.has(article.serviceId)) {
       issues.push(`Article ${article.slug ?? article.id} merujuk serviceId ${article.serviceId} yang tidak ditemukan.`);
     }
+  }
+
+  const serviceSlugs = new Set<string>();
+  for (const service of data.services) {
+    if (serviceSlugs.has(service.serviceSlug)) issues.push(`serviceSlug ${service.serviceSlug} duplikat.`);
+    serviceSlugs.add(service.serviceSlug);
   }
 
   return issues;
