@@ -281,10 +281,13 @@ Dokumen ini adalah catatan kendali tahapan pembangunan ulang frontend pada repos
 
 ### Ketentuan tambahan: ID pada block konten
 
-- [ ] Tambahkan field `id` bertipe string pada setiap block frontmatter yang dirender menjadi `<section>`. Field ini merupakan ekstensi skema Adyuta karena tidak tersedia pada frontmatter Pusattraining.
-- [ ] Petakan `block.id` langsung menjadi atribut HTML `<section id="..." class="...">`; class tetap mengikuti jenis block.
-- [ ] Wajibkan ID non-kosong, unik dalam satu master, stabil, dan menggunakan format `kebab-case`.
-- [ ] Hilangkan ID section yang di-hard-code di renderer (termasuk ID jadwal); seluruh ID berasal dari block data.
-- [ ] Tambahkan validasi schema/runtime dan uji hasil HTML untuk semua jenis block.
+- [x] Tetapkan field `id` bertipe string pada setiap block frontmatter yang dirender menjadi `<section>`. Field ini merupakan ekstensi skema Adyuta karena tidak tersedia pada frontmatter Pusattraining.
+- [x] Petakan `block.id` langsung menjadi atribut HTML `<section id="..." class="...">`; class tetap mengikuti jenis block.
+- [x] Wajibkan ID non-kosong, unik dalam satu master, stabil, dan menggunakan format `kebab-case`.
+- [x] Hilangkan ID section yang di-hard-code di renderer (termasuk ID jadwal); seluruh ID berasal dari block data.
+- [x] Tambahkan validasi runtime untuk semua jenis block. [ ] Uji hasil HTML untuk semua jenis block dengan fixture konten.
 
 Contoh: `id: tujuan-pelatihan` pada frontmatter menghasilkan `<section id="tujuan-pelatihan" class="content-section">`.
+
+
+| 2026-12-11 | 7 / kontrak block | Validator kini mewajibkan ID section bertipe string, pola kebab-case, dan unik per master; renderer meneruskan ID dari frontmatter untuk intro, summary, content section, FAQ, schedule list, dan CTA. Pengujian render HTML dengan fixture masih perlu dilakukan. | `e73a653`, `eeddda8`, `2b03fd9` |
