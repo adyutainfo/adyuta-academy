@@ -36,7 +36,7 @@ Antarmuka harus terasa tepercaya, lugas, modern, dan berorientasi pada keputusan
 | Beranda | `/` | Memperkenalkan portal dan mengarahkan ke pencarian/katalog |
 | Katalog pelatihan | `/pelatihan/` | Menelusuri semua program |
 | Detail pelatihan | `/pelatihan/<slug>/` | Memahami satu program dan jadwal terkait |
-| Kategori | `/kategori/<slug>/` | Menjelajahi rumpun/topik pelatihan |
+| Kategori | `/pelatihan/<category-slug>/` | Menjelajahi rumpun/topik pelatihan |
 | Indeks jadwal | `/jadwal/` | Melihat jadwal yang relevan dan arsip |
 | Detail jadwal | `/jadwal/<slug>/` | Memeriksa satu batch secara spesifik |
 | Artikel | `/artikel/` dan `/artikel/<slug>/` | Konten editorial dan edukasi |
@@ -44,7 +44,7 @@ Antarmuka harus terasa tepercaya, lugas, modern, dan berorientasi pada keputusan
 | Tentang | `/tentang-kami/` | Informasi institusi |
 | Kontak | `/kontak/` | Kanal komunikasi resmi |
 
-Route final harus diperiksa terhadap inventaris URL legacy sebelum rilis. Struktur di atas adalah baseline baru, bukan izin untuk menghapus atau mengalihkan URL lama tanpa pemetaan.
+Kategori dan master training memakai namespace route bersama `/pelatihan/<slug>/`, dibedakan melalui `pageType` pada pages dan collection trainings. Karena itu slug kategori dan training wajib unik lintas kedua collection. Route final harus diperiksa terhadap inventaris URL legacy sebelum rilis. Struktur di atas adalah baseline baru, bukan izin untuk menghapus atau mengalihkan URL lama tanpa pemetaan.
 
 ## 4. Navigasi dan prioritas UX
 
