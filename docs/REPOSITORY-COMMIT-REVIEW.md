@@ -223,3 +223,19 @@ Riset regulasi dicatat di `docs/APPROVED-TRAINING-SOURCE-MAPPING.md`. Tidak dite
 Rendered HTML test kini memeriksa lima master: Listrik (11 section), Umum (12), Boiler Kelas I (12), Boiler Kelas II (12), dan Penggerak Mula I (12), total **59 ID section**. Setiap ID diuji muncul tepat sekali, satu H2 non-kosong, tanpa section bersarang, dan class variant sesuai frontmatter.
 
 **Batas verifikasi:** CI tidak mengonfirmasi jadwal, biaya, metode, durasi angkatan, lokasi, instruktur, persyaratan administrasi kelas, atau kesiapan operasional Adyuta. Status regulasi perlu diperiksa kembali saat konten dipublikasikan.
+
+
+## Pemeriksaan master keenam — Operator Penggerak Mula II (2026-12-11)
+
+**Commit konten:** `a65448950c3cb9c14cc0cd4ce26465cc464ccad0`  
+**Commit rendered HTML test:** `137ecada3e34ad46a62b8bb5e47b8fb1b4c4c3c0`
+
+Riset regulasi dicatat di `docs/APPROVED-TRAINING-SOURCE-MAPPING.md`. Master dibangun dengan Permenaker 38/2016 sebagai rujukan utama. Konten menjelaskan kewenangan kelas II sampai dengan 214,47 HP, persyaratan formal kelas II, kewajiban keselamatan, dan ketentuan peningkatan kelas II ke kelas I (pengalaman dua tahun terus-menerus serta lulus uji). Tidak dicantumkan durasi resmi yang tidak ditetapkan regulasi.
+
+**Verifikasi CI:**
+- Run `48732960965` pada commit `a654489`: success untuk unit tests, check/build, rendered HTML tests, dan smoke test.
+- Run `48732975916` pada commit `137ecad`: success setelah rendered HTML test diperluas untuk halaman Operator Penggerak Mula II.
+
+Rendered HTML test kini memeriksa enam master: Listrik (11 section), Umum (12), Boiler Kelas I (12), Boiler Kelas II (12), Penggerak Mula I (12), dan Penggerak Mula II (12), total **71 ID section**. Setiap ID diuji muncul tepat sekali, satu H2 non-kosong, tanpa section bersarang, dan class variant sesuai frontmatter.
+
+**Batas verifikasi:** CI tidak mengonfirmasi jadwal, biaya, metode, durasi angkatan, lokasi, instruktur, persyaratan administrasi kelas, atau kesiapan operasional Adyuta. Status regulasi perlu diperiksa kembali saat konten dipublikasikan.
