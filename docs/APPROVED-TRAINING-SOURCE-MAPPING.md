@@ -869,3 +869,38 @@ Tidak diadopsi sebagai fakta Adyuta: klaim durasi lima hari, metode blended, jad
 - Jadwal, biaya, metode, lokasi, instruktur, dan angkatan Adyuta tetap empty state sampai dikonfirmasi.
 
 **Status:** riset regulasi dan audit kandidat selesai untuk penyusunan master.
+
+
+## Audit program ke-15 — Teknisi K3 Deteksi Gas Ruang Terbatas (2026-12-11)
+
+**Kandidat Pusattraining:** belum ditemukan padanan langsung. Materi CSE umum tidak boleh dianggap setara dengan kompetensi Teknisi Deteksi Gas. Materi disusun dari regulasi dan standar kompetensi resmi; sumber penyedia lain hanya boleh menjadi pembanding topik, bukan dasar klaim operasional.
+
+### Rujukan dan pemetaan kompetensi
+
+- **Permenaker 11/2023** adalah acuan utama. Pasal 1 angka 6 mendefinisikan Teknisi Deteksi Gas sebagai pekerja/buruh yang ditunjuk Pengurus untuk melakukan pengukuran dan pemantauan gas atmosfer berbahaya di ruang terbatas.
+- **Pasal 12** mewajibkan pengujian sebelum pekerjaan dan selama pekerjaan; alat uji harus terkalibrasi sesuai standar teknis dan metode pengujian harus mengikuti standar teknis.
+- **Pasal 19–21** mengatur personel dan pembuktian kompetensi. Pasal 20 mensyaratkan sertifikat kompetensi sesuai ketentuan; Pasal 21 mengatur mekanisme surat keterangan pembinaan apabila SKKNI untuk personel tertentu belum ditetapkan. Jangan mengubahnya menjadi persyaratan administrasi kelas tanpa konfirmasi.
+- **Pasal 27** menetapkan tugas identifikasi bahaya, pelaporan kondisi tidak aman, pertanggungjawaban pekerjaan, serta kewenangan pengukuran atmosfer berbahaya dan pemberian rekomendasi.
+- **Lampiran Permenaker 11/2023** memuat Formulir Bebas Gas Berbahaya. Formulir diterbitkan berdasarkan pengujian oleh Teknisi Deteksi Gas yang memiliki Lisensi K3, memuat identitas ruang/alat/kalibrasi dan hasil O2, BRDM, H2S, serta CO, dan masa berlakunya tidak lebih dari delapan jam sejak diterbitkan.
+- **Kepmenaker 130/2018** menetapkan SKKNI Authorized Gas Tester untuk sektor jasa penunjang migas. Gunakan sebagai referensi kompetensi sektoral, bukan menyatakan seluruh Teknisi Deteksi Gas lintas industri otomatis berada pada skema AGT.
+- **Kepmenaker 118/2024** memuat unit B.06KKK00.009.3 “Mengoperasikan Alat Uji Gas di Industri Migas”: menentukan alat, mengoperasikan, mencatat, melaporkan, dan mendokumentasikan hasil. Acuan ini spesifik industri migas.
+- **SKKNI KEP.326/MEN/XII/2011** menyediakan referensi kompetensi ruang terbatas, termasuk pengawasan pengetesan gas atmosfer dan pemeriksaan penggunaan gas detector.
+
+### Batas teknis penyusunan materi
+
+- Bahas oksigen, gas/uap mudah terbakar, dan kontaminan beracun berdasarkan identifikasi bahaya serta proses di lokasi; jangan menganggap empat sensor standar selalu cukup.
+- Ajarkan pemeriksaan fisik, baterai, sensor, selang/probe, status kalibrasi, dan pemeriksaan respons/bump test sesuai petunjuk produsen. Bump test bukan pengganti kalibrasi.
+- Ajarkan pengambilan sampel dari luar ruang dan beberapa kedalaman/lokasi yang relevan; pertimbangkan waktu respons selang dan stratifikasi atmosfer.
+- Urutan pengujian oksigen, gas mudah terbakar, lalu gas beracun dapat diajarkan sebagai praktik rujukan OSHA 1910.146, dengan penjelasan bahwa ketentuan Indonesia dan prosedur teknis yang berlaku tetap menjadi dasar.
+- Jangan menampilkan satu angka batas aman universal untuk semua gas. Kriteria harus ditetapkan berdasarkan regulasi, NAB, standar teknis, jenis gas, sektor, dan prosedur perusahaan.
+- Formulir bebas gas berbahaya tidak boleh digambarkan berlaku seharian; lampiran Permenaker menetapkan masa berlaku paling lama delapan jam.
+- Keikutsertaan kelas tidak otomatis menjamin sertifikat kompetensi, surat keterangan pembinaan, Lisensi K3, atau penunjukan personel.
+
+### Keputusan konten Adyuta
+
+- Pertahankan nama whitelist **Teknisi K3 Deteksi Gas Ruang Terbatas** dan slug `teknisi-k3-deteksi-gas-ruang-terbatas`.
+- Master disusun dengan 12 section dan 12 component eksplisit; tujuan program dan tujuan pembelajaran dipisah; materi teknis berbasis Pasal 12/27, lampiran formulir, dan standar kompetensi terkait.
+- Jadwal, biaya, durasi, metode, lokasi, instruktur, dokumen administrasi, dan detail batch Adyuta tetap menunggu konfirmasi internal.
+- Featured image masih memakai fallback generik; perlu aset visual deteksi gas ruang terbatas dan QA visual tersendiri.
+
+**Status riset:** selesai untuk penyusunan master; status verifikasi build dan rendered HTML masih menunggu CI.
