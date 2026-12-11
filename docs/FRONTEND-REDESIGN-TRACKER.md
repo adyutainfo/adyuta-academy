@@ -42,7 +42,7 @@ Keenam program berikut tersedia sebagai master di repository `../adyutainfo`, te
 
 | Status | Program | Target master Academy |
 |---|---|---|
-| [ ] | Juru Ikat (Rigger) | `juru-ikat-rigger.md` |
+| [x] | Juru Ikat (Rigger) | `juru-ikat-rigger.md` |
 | [ ] | Operator Alat Berat | `operator-alat-berat.md` |
 | [ ] | Operator Crane Kelas I | `operator-crane-kelas-i.md` |
 | [ ] | Operator Crane Kelas II | `operator-crane-kelas-ii.md` |
@@ -845,3 +845,6 @@ Catatan progres: keputusan ini telah dimasukkan ke model konten dan dokumen arah
 - [ ] Program belum masuk whitelist katalog 22 program; perlu keputusan terpisah untuk ekspansi katalog.
 
 **Catatan:** 30 JP adalah durasi pembinaan menurut Lampiran Permenaker 8/2020 (dapat disesuaikan), bukan durasi kalender kelas Adyuta. Persyaratan Pasal 157 adalah persyaratan penunjukan Juru Ikat, bukan otomatis administrasi pendaftaran pelatihan.
+
+
+**Verifikasi akhir tahap 23/28:** master Juru Ikat telah masuk whitelist sebagai program ke-23 setelah audit sumber dan persetujuan tahap ini. Workflow run `48773402320` pada commit `2c55f5c` sukses: unit tests, Astro/TypeScript check + production build, rendered HTML tests, dan smoke test development server. Fixture kini mencakup 23 halaman training dan 275 ID section. Penggantian featured image fallback dan visual QA masih menjadi pekerjaan lanjutan.
