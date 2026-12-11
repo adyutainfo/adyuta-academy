@@ -273,3 +273,48 @@ Kandidat Pusattraining `operator-mesin-produksi-perkakas-kelas-2.md` diperiksa. 
 Rendered HTML test kini memeriksa delapan master: Listrik (11 section), Umum (12), Boiler Kelas I (12), Boiler Kelas II (12), Penggerak Mula I (12), Penggerak Mula II (12), PTP I (12), dan PTP II (12), total **95 ID section**. Setiap ID diuji muncul tepat sekali, satu H2 non-kosong, tanpa section bersarang, dan class variant sesuai frontmatter.
 
 **Batas verifikasi:** CI tidak mengonfirmasi jadwal, biaya, metode, durasi angkatan, lokasi, instruktur, persyaratan administrasi kelas, atau kesiapan operasional Adyuta. Status regulasi perlu diperiksa kembali saat konten dipublikasikan.
+
+
+## Pemeriksaan commit terbaru — content-driven training visuals dan featured images (2026-12-11)
+
+**Commit:** `41b539929bedcbbcebcb218a57405399cbb02bca`  
+**Judul:** `feat: add content-driven training visuals and featured images`  
+**CI:** run `48757502912`, conclusion `success`.
+
+### Cakupan perubahan
+
+Commit ini memperluas fondasi presentasi halaman training:
+- Menambahkan registry komponen section dengan pilihan visual eksplisit melalui properti `component` pada frontmatter, termasuk varian Ocla dan Cerry untuk notice, metric grid, editorial list, numbered list, risk grid, audience grid, requirements, legal references, program outcomes, program brief, objective path, FAQ, schedule, dan CTA.
+- Menambahkan `ObjectivePathSection` dan sejumlah komponen presentasi khusus.
+- Memperbarui `TrainingBlockRenderer` untuk memilih komponen melalui registry, sambil mempertahankan fallback kompatibilitas berdasarkan tipe block lama.
+- Menambahkan `featuredImage` pada schema training dan resolver fallback; `PageHero` dapat menampilkan gambar utama dan metadata `schema.org/DefinedTerm` pada halaman training.
+- Menambahkan aset fallback `public/images/hero/training-featured-fallback.webp`.
+- Menambahkan utilitas `scripts/image-styles.mjs` dan dependency `sharp` untuk menghasilkan turunan WebP dengan preset `card-icon`, `card-thumb`, `hero`, `social`, dan `avatar`.
+- Memperbarui delapan master training yang sudah ada untuk menetapkan component visual pada block dan mengisi featured image fallback.
+- Memperbarui tes kontrak, struktur renderer, dan rendered HTML agar mencerminkan komponen serta class visual baru.
+
+### Hasil pemeriksaan
+
+- Workflow `Build and check` selesai sukses. Seluruh langkah unit tests, Astro/TypeScript check + build, rendered HTML tests, dan smoke test development server sukses.
+- Registry renderer secara eksplisit memetakan komponen-komponen visual; komponen section yang diperiksa tetap menerima `block.id` sebagai ID elemen `<section>` dan masing-masing menghasilkan heading H2.
+- Kontrak ID section dan pemisahan satu section per komponen tetap menjadi fondasi yang harus dipertahankan saat membuat master berikutnya.
+- Featured image kini didukung pada schema dan hero. Namun delapan master yang disentuh memakai satu aset fallback generik; ini belum dapat dianggap sebagai visual featured image yang unik/relevan untuk masing-masing program. Penggantian dengan gambar faktual dan teks alternatif spesifik tetap menjadi pekerjaan visual QA.
+- Utilitas gambar memakai `sharp` dan menyediakan preset output. Commit ini belum dengan sendirinya membuktikan semua aset telah dikonversi atau pipeline gambar telah dipakai pada konten nyata.
+
+### Temuan tindak lanjut
+
+#### R-10 — Pemilihan component masih opsional pada schema dan validator
+**Prioritas: sedang — perlu diselaraskan dengan kontrak konten sebelum migrasi lebih jauh**
+
+Pada `src/content.config.ts`, properti `component` masih `.optional()` untuk setiap tipe block. `src/lib/training-block-contract.ts` juga hanya memvalidasi component ketika properti tersebut tersedia. Jika tidak diisi, `TrainingBlockRenderer` masih memilih komponen melalui fallback `switch` berdasarkan `block.type`.
+
+Perilaku fallback menjaga kompatibilitas master lama, tetapi belum menegakkan ketentuan baru bahwa pemilihan komponen section ditentukan secara eksplisit oleh data konten. Untuk master baru, tetapkan `component` secara eksplisit pada setiap block; pertimbangkan validasi wajib atau kebijakan migrasi yang jelas setelah seluruh master lama diperbarui. Jangan menghapus fallback kompatibilitas sebelum semua data lama dimigrasikan dan diuji.
+
+#### R-11 — Featured image semua master masih memakai aset fallback generik
+**Prioritas: sedang — pekerjaan visual QA**
+
+Delapan master yang diperbarui menetapkan `featuredImage.src` ke `/images/hero/training-featured-fallback.webp`. Ini memenuhi jalur render dan fallback teknis, tetapi belum memberikan representasi visual yang kontekstual untuk masing-masing program. Siapkan gambar yang relevan, terverifikasi, konsisten, dan memiliki alt text deskriptif sebelum menganggap featured image selesai.
+
+### Status
+
+Commit `41b5399` lulus CI dan memperluas kemampuan renderer serta image pipeline. Tidak ada perubahan kode aplikasi yang dilakukan dalam review ini. Temuan R-10 dan R-11 dicatat untuk tindak lanjut; visual QA pada viewport nyata dan audit aksesibilitas/performa tetap diperlukan.
