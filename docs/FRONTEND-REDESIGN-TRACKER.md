@@ -551,4 +551,4 @@ Catatan progres: keputusan ini telah dimasukkan ke model konten dan dokumen arah
 - Tidak dicantumkan durasi pembinaan karena tidak ditemukan durasi resmi dalam Permenaker 38/2016. Jadwal, metode, lokasi, biaya, dan persyaratan pendaftaran Adyuta perlu konfirmasi internal.
 - Rendered HTML test diperluas untuk menguji 12 section halaman ini.
 
-**Status:** master dibuat pada commit `6cb0256`; rendered HTML test diperluas pada commit `7142336`. CI untuk kedua commit masih menunggu hasil.
+**Status:** master dibuat pada commit `6cb0256`; CI run `48732760801` sukses untuk unit tests, check/build, rendered HTML test, dan smoke test. Rendered HTML test diperluas pada commit `7142336`; run `48732777767` juga sukses. Halaman Operator Penggerak Mula I lolos pemeriksaan HTML untuk 12 ID, satu H2 per section, tanpa nested section, dan variant sesuai frontmatter.
