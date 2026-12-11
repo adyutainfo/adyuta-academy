@@ -140,3 +140,21 @@ Semua run di atas menyelesaikan job `build` dengan conclusion `success`. Workflo
 - Master Calon Ahli K3 Umum belum boleh ditandai final karena masih terlalu panjang dan belum tercakup oleh rendered HTML test.
 - Prioritas tindak lanjut: **R-01, R-02, R-03, R-04**, kemudian koreksi dokumentasi R-05 sampai R-07.
 - Review ini tidak mengubah kode aplikasi atau menutup checklist tahap pada tracker utama.
+
+
+## Tindak lanjut review — revisi master Calon Ahli K3 Umum (2026-12-11)
+
+**Commit konten:** `902a5c29cc5a367b730aa07a57d740c796ca6b5e`
+
+Temuan R-03 ditindaklanjuti dengan penyuntingan `src/content/trainings/calon-ahli-k3-umum.md`:
+- Copy dipadatkan dan pengulangan pada deskripsi dihapus.
+- Tujuan Program dan Tujuan Pembelajaran kini menjadi dua section berbeda; masing-masing berisi empat butir.
+- Materi diringkas menjadi tujuh kelompok.
+- FAQ diringkas menjadi empat pertanyaan.
+- Persyaratan dibuat ringkas dan tetap membedakan kelayakan pembinaan dari persyaratan penunjukan formal.
+- Intro kini dimulai dengan nama program, sambil mempertahankan catatan bahwa pelatihan tidak otomatis memberikan penunjukan.
+- Jumlah block menjadi 12 karena ada pemisahan tujuan program dan hasil pembelajaran; seluruh block memiliki ID, variant, dan heading sesuai kontrak.
+
+Pedoman Bagian 16 `docs/CONTENT-MODEL.md` juga diperjelas: ringkasan 3–5 fakta, tujuan program 3–5 butir, dan tujuan pembelajaran 3–5 hasil belajar. Tracker serta audit sumber diperbarui agar tidak lagi menyamakan kedua jenis tujuan.
+
+**Status temuan:** R-03 dan R-06 telah ditangani pada level konten. R-05 dikoreksi secara substansi (jumlah 12 kini sesuai), tetapi entri tracker dan pengujian render masih perlu diperiksa ulang. R-04 tetap terbuka: rendered HTML test belum mencakup halaman Calon Ahli K3 Umum. Belum ada klaim bahwa CI untuk commit konten ini telah lulus.
