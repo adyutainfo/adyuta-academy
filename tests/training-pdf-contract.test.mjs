@@ -36,6 +36,7 @@ test('builds the public URL from the canonical filename', () => {
   assert.equal(trainingPdfUrl('petugas-k3-penyelamat-ruang-terbatas'), '/downloads/pelatihan/2027/pelatihan-petugas-k3-penyelamat-ruang-terbatas-rescuer.pdf');
   assert.equal(trainingPdfUrl('supervisi-perancah'), '/downloads/pelatihan/2027/pelatihan-supervisi-perancah.pdf');
   assert.equal(trainingPdfUrl('teknisi-k3-deteksi-gas-ruang-terbatas'), '/downloads/pelatihan/2027/pelatihan-teknisi-k3-deteksi-gas-ruang-terbatas.pdf');
+  assert.equal(trainingPdfUrl('teknisi-k3-listrik'), '/downloads/pelatihan/2027/pelatihan-teknisi-k3-listrik.pdf');
 });
 
 test('print template exposes the WhatsApp number as a clickable link', () => {
