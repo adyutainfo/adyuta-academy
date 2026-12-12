@@ -104,3 +104,4 @@ blocks:
         answer: "Pasal 162 ayat (2) menetapkan lima tahun dan dapat diperpanjang untuk jangka waktu yang sama."
       - quest: "Apakah lisensi Operator crane sama dengan lisensi rigger?"
         answer: "Tidak. Operator dan Juru Ikat (rigger) merupakan kategori personel yang berbeda dan masing-masing memiliki kewenangan tersendiri."
+---
