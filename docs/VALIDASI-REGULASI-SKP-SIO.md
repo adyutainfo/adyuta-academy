@@ -54,8 +54,11 @@
 ### Pesawat Uap
 
 - Permenaker 4 Tahun 2025 tentang Operator Pesawat Uap berstatus berlaku dan mencabut PER.01/MEN/1988.
-- Naskah final mengatur kualifikasi, tugas, kewenangan, sertifikasi kompetensi, dan lisensi K3. Detail pasal perpanjangan perlu dibaca langsung dari naskah final; berkas rancangan tidak boleh dipakai sebagai dasar persyaratan final.
-- Setiap konsultasi operator boiler/pesawat uap harus menggunakan nomenklatur dan persyaratan menurut aturan 2025.
+- Pasal 7–8 menetapkan operator pesawat uap kelas I dan II beserta kualifikasi dasarnya.
+- Pasal 10 menetapkan lisensi K3 kelas I/II berlaku 5 tahun dan dapat diperpanjang untuk masa yang sama. Permohonan dilakukan oleh pemakai secara daring kepada Direktur Jenderal paling lambat 30 hari sebelum masa berlaku habis.
+- Dokumen Pasal 10 ayat (2): surat permohonan, lisensi lama, surat keterangan bekerja di perusahaan yang sama (kecuali pemakai perorangan khusus keperluan rumah tangga), surat sehat dokter, KTP, sertifikat kompetensi kerja sesuai jenis/kualifikasi, dan pasfoto latar merah.
+- Pasal 12: lisensi berlaku selama operator bekerja di perusahaan yang mengajukan. Bila pindah sebelum berakhir, perubahan lisensi diajukan tempat kerja baru dan dilampiri surat keterangan pindah kerja dari perusahaan sebelumnya.
+- Jangan gunakan PER.01/MEN/1988 atau daftar berkas dari situs kompetitor sebagai dasar utama.
 
 ### Pesawat Tenaga dan Produksi (PTP)
 
@@ -96,7 +99,7 @@ Untuk PTP, elevator/eskalator, dan teknisi bejana tekanan/tangki timbun sudah di
 | Operator/teknisi elevator dan eskalator | Permenaker 6/2017 Pasal 59–61 | Konsultasi perpanjangan dapat dijelaskan dengan masa berlaku 5 tahun dan tenggat 30 hari | Mencampur kategori ini dengan PAA atau PTP |
 | Teknisi bejana tekanan/tangki timbun | Permenaker 37/2016 Pasal 61–64 | Hanya konsultasi untuk kategori teknisi sesuai nomenklatur aturan | Menjualnya sebagai perpanjangan SIO operator tanpa dasar |
 | Personel K3 listrik | Permenaker 12/2015 jo. 33/2015 | Konsultasi K3 listrik setelah jenis peran/dokumen diidentifikasi | Mengiklankan perpanjangan SIO operator listrik generik tanpa sumber yang tepat |
-| Operator pesawat uap/boiler | Permenaker 4/2025 | Konsultasi kasus per kasus setelah identifikasi dokumen | Menggunakan syarat PER.01/1988 atau menyamakan proses dengan PAA |
+| Operator pesawat uap/boiler | Permenaker 4/2025 Pasal 7–12 | Boleh menjelaskan lisensi kelas I/II 5 tahun, perpanjangan H-30, dokumen Pasal 10(2), dan perubahan lisensi saat pindah perusahaan | Menggunakan syarat PER.01/1988 atau menyamakan proses dengan PAA |
 | Operator rumpun lain | Peraturan bidang masing-masing belum ditelaah lengkap dalam audit ini | Belum menjadi item katalog spesifik | Menyatakan layanan tersedia atau mengutip syarat tanpa sumber |
 
 ## 5. Rekomendasi perubahan pada halaman layanan
@@ -124,5 +127,5 @@ Hal-hal berikut tidak dapat dipastikan dari peraturan publik dan harus diputuska
 - Pemeriksaan dilakukan pada 13 Desember 2026 melalui halaman JDIH Kemnaker dan portal TemanK3 yang tersedia saat akses.
 - User Guide TemanK3 versi 2.1 adalah dokumen lama; dipakai untuk memahami alur aplikasi, bukan menetapkan persyaratan mutakhir.
 - Gambar SOP perpanjangan SKP Ahli K3 Umum tersedia pada portal, tetapi detail berkas dan biaya pada gambar perlu diverifikasi melalui tampilan resolusi penuh/konfirmasi instansi sebelum dikutip sebagai angka atau checklist final.
-- Audit ini telah menemukan pasal perpanjangan untuk PAA, PTP, elevator/eskalator, dan teknisi bejana tekanan/tangki timbun. Operator pesawat uap perlu pemeriksaan naskah final lebih lanjut; listrik belum cukup untuk dipasarkan sebagai layanan perpanjangan SIO.
+- Audit ini telah menemukan pasal perpanjangan untuk PAA, PTP, elevator/eskalator, teknisi bejana tekanan/tangki timbun, dan operator pesawat uap. Listrik belum cukup untuk dipasarkan sebagai layanan perpanjangan SIO generik.
 - Bila ditemukan perubahan peraturan/fitur portal, konten harus diperbarui sebelum dipakai sebagai petunjuk administrasi.
