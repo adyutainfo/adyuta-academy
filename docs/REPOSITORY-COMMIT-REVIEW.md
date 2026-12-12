@@ -946,3 +946,31 @@ Tidak ditemukan dampak teknis langsung dari diff yang hanya menghapus satu item 
 - [ ] QA visual manual tidak dilakukan karena halaman masih draft.
 
 **Kesimpulan:** draft valid secara struktur dan aman tetap non-publik. Koreksi URL referensi dilakukan; tidak ada perubahan pada cakupan bisnis, tarif, atau status aktivasi PAA.
+
+
+---
+
+## Riset dan draft internal perpanjangan Operator Pesawat Uap (2026-12-13)
+
+**File baru:** `src/content/services/perpanjangan-sio-pesawat-uap.md`  
+**Commit konten:** `8e5d5cdd0c407d21b1d9275a1f4ebec06e361a5a`  
+**Workflow:** run #587 — `in_progress` saat catatan dibuat.
+
+### Hasil pemeriksaan konten
+
+- Draft menggunakan `draft: true`, tanpa field harga, dan tidak ditampilkan oleh static route layanan.
+- Tipe block (`article-intro`, `article-facts`, `article-checklist`, `article-process`, `article-notice`, `article-faq`) tersedia di registry renderer.
+- Konten mengikuti Permenaker 4 Tahun 2025: lisensi kelas I/II berlaku 5 tahun; perpanjangan diajukan oleh pemakai secara daring paling lambat 30 hari sebelum berakhir; dokumen perpanjangan dirangkum dari Pasal 10 ayat (2); perubahan lisensi karena pindah kerja dibedakan menurut Pasal 12.
+- Tidak menganggap PJK3 otomatis menjadi pemohon. Tidak menyamakan prosedur Pesawat Uap dengan PAA.
+- Tidak menetapkan tarif atau nominal PNBP karena mekanisme operasional dan biaya kategori ini belum diverifikasi.
+
+### Status
+
+- [x] Regulasi utama diperiksa pada JDIH Kemnaker.
+- [x] Draft internal dibuat dan tidak dipublikasikan.
+- [x] Referensi resmi JDIH dan TemanK3 dicantumkan.
+- [ ] Workflow #587 selesai.
+- [ ] Mekanisme portal, hak akses PJK3, dan peran operasional Adyuta dikonfirmasi.
+- [ ] QA visual manual belum dilakukan.
+
+**Kesimpulan:** draft layak dipertahankan sebagai konten internal sementara. Belum ada dasar untuk mengaktifkan penawaran publik atau menampilkan harga.
