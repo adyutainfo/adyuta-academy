@@ -6,7 +6,7 @@ const { block } = Astro.props as { block: ArticleBlock };
   {block.title && <h2>{block.title}</h2>}
   {block.description && <p class="description">{block.description}</p>}
   <div class="facts-grid">
-    {block.items?.map((item) => <div class="fact"><span>{item.label || item.title}</span><strong>{item.value || item.description}</strong>{item.detail && <small>{item.detail}</small>}</div>)}
+    {block.items?.map((item) => <div class="fact"><span>{item.label || item.title}</span><p class="value-text">{item.value || item.description}</p>{item.detail && <small>{item.detail}</small>}</div>)}
   </div>
 </section>
 <style>
@@ -16,7 +16,7 @@ const { block } = Astro.props as { block: ArticleBlock };
   .facts-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 22px; border-top: 1px solid var(--color-line); border-left: 1px solid var(--color-line); }
   .fact { display: grid; gap: 7px; padding: 18px; border-right: 1px solid var(--color-line); border-bottom: 1px solid var(--color-line); background: #fffaf5; }
   .fact span { color: var(--color-orange); font-size: .72rem; font-weight: 850; letter-spacing: .1em; text-transform: uppercase; }
-  .fact strong { line-height: 1.35; }
+  .value-text { margin: 0; font-size: 1rem; font-weight: 650; line-height: 1.45; color: var(--color-ink); }
   .fact small { color: var(--color-muted); line-height: 1.5; }
   @media(max-width:560px) { .facts-grid { grid-template-columns: 1fr; } }
 </style>

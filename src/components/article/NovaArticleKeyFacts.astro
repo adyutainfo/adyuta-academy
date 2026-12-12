@@ -9,7 +9,7 @@ const { block } = Astro.props as { block: ArticleBlock };
     {block.items?.map((item) => (
       <div class="fact">
         <span class="label">{item.label || item.title}</span>
-        <strong>{item.value || item.description}</strong>
+        <p class="value-text">{item.value || item.description}</p>
         {item.detail && <small>{item.detail}</small>}
       </div>
     ))}
@@ -24,7 +24,7 @@ const { block } = Astro.props as { block: ArticleBlock };
   .fact:nth-child(even) { border-right: 0; }
   .fact:last-child, .fact:nth-last-child(2):nth-child(odd) { border-bottom: 0; }
   .label { display: block; margin-bottom: 8px; color: #7a5a2a; font-size: .72rem; font-weight: 850; letter-spacing: .1em; text-transform: uppercase; }
-  strong { display: block; color: var(--color-ink); line-height: 1.35; }
+  .value-text { margin: 0; font-size: 1rem; font-weight: 650; color: var(--color-ink); line-height: 1.45; }
   small { display: block; margin-top: 8px; color: var(--color-muted); line-height: 1.5; }
   @media(max-width:700px) { .nova-facts__grid { grid-template-columns: 1fr; } .fact { border-right: 0; } .fact:nth-last-child(2):nth-child(odd) { border-bottom: 1px solid #d8d5cc; } }
 </style>

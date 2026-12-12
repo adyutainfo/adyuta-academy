@@ -11,7 +11,7 @@ const { block } = Astro.props as { block: ArticleBlock };
         <span class="num">{String(index + 1).padStart(2, '0')}</span>
         <div>
           <span class="label">{item.label || item.title}</span>
-          <strong>{item.value || item.description}</strong>
+          <p class="value-text">{item.value || item.description}</p>
           {item.detail && <small>{item.detail}</small>}
         </div>
       </li>
@@ -27,6 +27,6 @@ const { block } = Astro.props as { block: ArticleBlock };
   .item:last-child { border-bottom: 0; }
   .num { color: var(--color-orange); font-size: 1.1rem; font-weight: 900; }
   .label { display: block; color: var(--color-muted); font-size: .72rem; font-weight: 850; letter-spacing: .1em; text-transform: uppercase; margin-bottom: 5px; }
-  strong { display: block; color: var(--color-ink); line-height: 1.35; }
+  .value-text { margin: 0; font-size: 1rem; font-weight: 650; color: var(--color-ink); line-height: 1.45; }
   small { display: block; margin-top: 6px; color: var(--color-muted); line-height: 1.5; }
 </style>
