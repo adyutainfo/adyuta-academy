@@ -25,7 +25,7 @@ const formatRupiah = (amount: number) => new Intl.NumberFormat('id-ID', {
   <div class="service-pricing__details">
     {pricing.includes?.length ? (
       <div>
-        <h3>Termasuk dalam jasa pendampingan</h3>
+        <h3>Termasuk dalam tarif layanan</h3>
         <ul>{pricing.includes.map((item) => <li>{item}</li>)}</ul>
       </div>
     ) : null}
