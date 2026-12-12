@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { trainingPdfFileName, trainingPdfUrl, trainingWhatsappUrl } from '../src/lib/training-pdf.ts';
+import { trainingPageAnchorLabel, trainingPagePath, trainingPageUrl, trainingPdfFileName, trainingPdfUrl, trainingWhatsappUrl } from '../src/lib/training-pdf.ts';
 
 test('builds the canonical filename from a training slug', () => {
   assert.equal(trainingPdfFileName('calon-ahli-k3-listrik'), 'pelatihan-calon-ahli-k3-listrik.pdf');
@@ -29,4 +29,11 @@ test('builds a training-specific WhatsApp message URL', () => {
     trainingWhatsappUrl('Calon Ahli K3 Listrik'),
     'https://wa.me/6285883583090?text=Halo%20Adyuta%20Academy%2C%20saya%20ingin%20mendapatkan%20informasi%20tentang%20Pelatihan%20Calon%20Ahli%20K3%20Listrik.%20Mohon%20informasi%20jadwal%2C%20persyaratan%2C%20dan%20pendaftaran.',
   );
+});
+
+test('builds the canonical training page URL', () => {
+  assert.equal(trainingPagePath('calon-ahli-k3-listrik'), '/pelatihan/calon-ahli-k3-listrik/');
+  assert.equal(trainingPageUrl('calon-ahli-k3-listrik'), 'https://www.adyuta-academi.id/pelatihan/calon-ahli-k3-listrik/');
+  assert.equal(trainingPageAnchorLabel('Calon Ahli K3 Listrik'), 'Kunjungi Halaman Pelatihan Calon Ahli K3 Listrik');
+  assert.equal(trainingPageAnchorLabel('Pelatihan Calon Ahli K3 Listrik'), 'Kunjungi Halaman Pelatihan Calon Ahli K3 Listrik');
 });

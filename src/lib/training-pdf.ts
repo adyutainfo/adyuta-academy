@@ -1,6 +1,7 @@
 import { organizationLinks } from './organization.ts';
 
 const PDF_DIRECTORY = '/downloads/pelatihan';
+const SITE_ORIGIN = 'https://www.adyuta-academi.id';
 
 function normalizedTrainingSlug(slug: string) {
   return slug.trim().toLowerCase().replace(/^pelatihan-+/, '');
@@ -12,6 +13,20 @@ export function trainingPdfFileName(slug: string) {
 
 export function trainingPdfUrl(slug: string) {
   return `${PDF_DIRECTORY}/${trainingPdfFileName(slug)}`;
+}
+
+export function trainingPageUrl(slug: string) {
+  return `${SITE_ORIGIN}${trainingPagePath(slug)}`;
+}
+
+export function trainingPagePath(slug: string) {
+  return `/pelatihan/${slug.trim().toLowerCase()}/`;
+}
+
+export function trainingPageAnchorLabel(title: string) {
+  const cleanTitle = title.trim();
+  const trainingLabel = /^pelatihan\b/i.test(cleanTitle) ? cleanTitle : `Pelatihan ${cleanTitle}`;
+  return `Kunjungi Halaman ${trainingLabel}`;
 }
 
 export function trainingWhatsappUrl(title: string) {
