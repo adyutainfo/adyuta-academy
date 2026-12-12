@@ -99,3 +99,4 @@ blocks:
     id: "prinsip-layanan-skp"
     quote: "Dokumen pendukung harus mencerminkan data dan kegiatan yang benar-benar terjadi; proses resmi tetap menjadi dasar setiap keputusan."
     attribution: "Prinsip layanan Adyuta Academy"
+---
