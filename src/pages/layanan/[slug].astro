@@ -4,6 +4,7 @@ import PageHero from '@/components/PageHero.astro';
 import Breadcrumb from '@/components/Breadcrumb.astro';
 import ServiceBlockRenderer from '@/components/service/ServiceBlockRenderer.astro';
 import ServiceContactCta from '@/components/service/ServiceContactCta.astro';
+import ServicePricingPanel from '@/components/service/ServicePricingPanel.astro';
 import { getValidatedContent } from '@/lib/content';
 
 export async function getStaticPaths() {
@@ -36,6 +37,7 @@ const references = Array.isArray(service.references)
   <Breadcrumb items={[{ label: 'Beranda', href: '/' }, { label: 'Layanan', href: '/layanan/' }, { label: service.title }]} />
   <PageHero eyebrow={heroEyebrow} title={heroTitle} description={heroDescription} />
   <section class="container service-content">
+    {service.pricing && <ServicePricingPanel pricing={service.pricing} />}
     <ServiceBlockRenderer blocks={service.blocks} />
     {references.length > 0 && (
       <aside class="service-references" aria-labelledby="service-references-title">
