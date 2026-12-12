@@ -38,7 +38,7 @@ PEOPLE AND STORY: Show a believable real training moment, not a posed stock-phot
 
 PHOTOGRAPHY: Authentic Indonesian training environment, premium documentary-corporate photography, natural expressions, realistic skin and hands, believable daylight, balanced composition, subtle navy and safety-orange accents. PPE and procedures must be technically appropriate and safe.
 
-OUTPUT: One image, 16:9 landscape, minimum 1920x1080, suitable as website hero. Export WEBP, quality 90–95. No watermark, collage, or split panel. Do not invent a logo. Banner text must match exactly; if text rendering is unreliable, leave a clean blank banner for later typesetting.
+OUTPUT: One image, 16:9 landscape, minimum 1920x1080, suitable as website hero. Export WEBP, quality 90–95. No watermark, collage, or split panel. Choose 1 provided logo. Banner text must match exactly; if text rendering is unreliable, leave a clean blank banner for later typesetting.
 ```
 
 ---
@@ -59,7 +59,7 @@ PEOPLE AND STORY: Show a believable real training moment, not a posed stock-phot
 
 PHOTOGRAPHY: Authentic Indonesian training environment, premium documentary-corporate photography, natural expressions, realistic skin and hands, believable daylight, balanced composition, subtle navy and safety-orange accents. PPE and procedures must be technically appropriate and safe.
 
-OUTPUT: One image, 16:9 landscape, minimum 1920x1080, suitable as website hero. Export WEBP, quality 90–95. No watermark, collage, or split panel. Do not invent a logo. Banner text must match exactly; if text rendering is unreliable, leave a clean blank banner for later typesetting.
+OUTPUT: One image, 16:9 landscape, minimum 1920x1080, suitable as website hero. Export WEBP, quality 90–95. No watermark, collage, or split panel. Choose 1 provided logo. Banner text must match exactly; if text rendering is unreliable, leave a clean blank banner for later typesetting.
 ```
 
 ---
@@ -80,7 +80,7 @@ PEOPLE AND STORY: Show a believable real training moment, not a posed stock-phot
 
 PHOTOGRAPHY: Authentic Indonesian training environment, premium documentary-corporate photography, natural expressions, realistic skin and hands, believable daylight, balanced composition, subtle navy and safety-orange accents. PPE and procedures must be technically appropriate and safe.
 
-OUTPUT: One image, 16:9 landscape, minimum 1920x1080, suitable as website hero. Export WEBP, quality 90–95. No watermark, collage, or split panel. Do not invent a logo. Banner text must match exactly; if text rendering is unreliable, leave a clean blank banner for later typesetting.
+OUTPUT: One image, 16:9 landscape, minimum 1920x1080, suitable as website hero. Export WEBP, quality 90–95. No watermark, collage, or split panel. Choose 1 provided logo. Banner text must match exactly; if text rendering is unreliable, leave a clean blank banner for later typesetting.
 ```
 
 ---
@@ -101,7 +101,7 @@ PEOPLE AND STORY: Show a believable real training moment, not a posed stock-phot
 
 PHOTOGRAPHY: Authentic Indonesian training environment, premium documentary-corporate photography, natural expressions, realistic skin and hands, believable daylight, balanced composition, subtle navy and safety-orange accents. PPE and procedures must be technically appropriate and safe.
 
-OUTPUT: One image, 16:9 landscape, minimum 1920x1080, suitable as website hero. Export WEBP, quality 90–95. No watermark, collage, or split panel. Do not invent a logo. Banner text must match exactly; if text rendering is unreliable, leave a clean blank banner for later typesetting.
+OUTPUT: One image, 16:9 landscape, minimum 1920x1080, suitable as website hero. Export WEBP, quality 90–95. No watermark, collage, or split panel. Choose 1 provided logo. Banner text must match exactly; if text rendering is unreliable, leave a clean blank banner for later typesetting.
 ```
 
 ---
@@ -122,7 +122,7 @@ PEOPLE AND STORY: Show a believable real training moment, not a posed stock-phot
 
 PHOTOGRAPHY: Authentic Indonesian training environment, premium documentary-corporate photography, natural expressions, realistic skin and hands, believable daylight, balanced composition, subtle navy and safety-orange accents. PPE and procedures must be technically appropriate and safe.
 
-OUTPUT: One image, 16:9 landscape, minimum 1920x1080, suitable as website hero. Export WEBP, quality 90–95. No watermark, collage, or split panel. Do not invent a logo. Banner text must match exactly; if text rendering is unreliable, leave a clean blank banner for later typesetting.
+OUTPUT: One image, 16:9 landscape, minimum 1920x1080, suitable as website hero. Export WEBP, quality 90–95. No watermark, collage, or split panel. Choose 1 provided logo. Banner text must match exactly; if text rendering is unreliable, leave a clean blank banner for later typesetting.
 ```
 
 ---
@@ -143,7 +143,7 @@ PEOPLE AND STORY: Show a believable real training moment, not a posed stock-phot
 
 PHOTOGRAPHY: Authentic Indonesian training environment, premium documentary-corporate photography, natural expressions, realistic skin and hands, believable daylight, balanced composition, subtle navy and safety-orange accents. PPE and procedures must be technically appropriate and safe.
 
-OUTPUT: One image, 16:9 landscape, minimum 1920x1080, suitable as website hero. Export WEBP, quality 90–95. No watermark, collage, or split panel. Do not invent a logo. Banner text must match exactly; if text rendering is unreliable, leave a clean blank banner for later typesetting.
+OUTPUT: One image, 16:9 landscape, minimum 1920x1080, suitable as website hero. Export WEBP, quality 90–95. No watermark, collage, or split panel. Choose 1 provided logo. Banner text must match exactly; if text rendering is unreliable, leave a clean blank banner for later typesetting.
 ```
 
 ---
@@ -164,7 +164,7 @@ PEOPLE AND STORY: Show a believable real training moment, not a posed stock-phot
 
 PHOTOGRAPHY: Authentic Indonesian training environment, premium documentary-corporate photography, natural expressions, realistic skin and hands, believable daylight, balanced composition, subtle navy and safety-orange accents. PPE and procedures must be technically appropriate and safe.
 
-OUTPUT: One image, 16:9 landscape, minimum 1920x1080, suitable as website hero. Export WEBP, quality 90–95. No watermark, collage, or split panel. Do not invent a logo. Banner text must match exactly; if text rendering is unreliable, leave a clean blank banner for later typesetting.
+OUTPUT: One image, 16:9 landscape, minimum 1920x1080, suitable as website hero. Export WEBP, quality 90–95. No watermark, collage, or split panel. Choose 1 provided logo. Banner text must match exactly; if text rendering is unreliable, leave a clean blank banner for later typesetting.
 ```
 
 ---
@@ -185,7 +185,7 @@ PEOPLE AND STORY: Show a believable real training moment, not a posed stock-phot
 
 PHOTOGRAPHY: Authentic Indonesian training environment, premium documentary-corporate photography, natural expressions, realistic skin and hands, believable daylight, balanced composition, subtle navy and safety-orange accents. PPE and procedures must be technically appropriate and safe.
 
-OUTPUT: One image, 16:9 landscape, minimum 1920x1080, suitable as website hero. Export WEBP, quality 90–95. No watermark, collage, or split panel. Do not invent a logo. Banner text must match exactly; if text rendering is unreliable, leave a clean blank banner for later typesetting.
+OUTPUT: One image, 16:9 landscape, minimum 1920x1080, suitable as website hero. Export WEBP, quality 90–95. No watermark, collage, or split panel. Choose 1 provided logo. Banner text must match exactly; if text rendering is unreliable, leave a clean blank banner for later typesetting.
 ```
 
 ---
@@ -206,7 +206,7 @@ PEOPLE AND STORY: Show a believable real training moment, not a posed stock-phot
 
 PHOTOGRAPHY: Authentic Indonesian training environment, premium documentary-corporate photography, natural expressions, realistic skin and hands, believable daylight, balanced composition, subtle navy and safety-orange accents. PPE and procedures must be technically appropriate and safe.
 
-OUTPUT: One image, 16:9 landscape, minimum 1920x1080, suitable as website hero. Export WEBP, quality 90–95. No watermark, collage, or split panel. Do not invent a logo. Banner text must match exactly; if text rendering is unreliable, leave a clean blank banner for later typesetting.
+OUTPUT: One image, 16:9 landscape, minimum 1920x1080, suitable as website hero. Export WEBP, quality 90–95. No watermark, collage, or split panel. Choose 1 provided logo. Banner text must match exactly; if text rendering is unreliable, leave a clean blank banner for later typesetting.
 ```
 
 ---
