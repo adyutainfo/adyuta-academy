@@ -7,8 +7,8 @@ slug: operator-ptp-ii
 title: "Operator PTP II"
 description: "Operator PTP II adalah pelatihan yang berfokus pada pengoperasian mesin perkakas dan produksi konvensional secara aman. Materi membahas jenis dan prinsip kerja mesin, sistem kendali, alat pengaman, pemeriksaan, serta pengendalian risiko. Program mengacu pada ketentuan K3 Pesawat Tenaga dan Produksi dalam Permenaker Nomor 38 Tahun 2016, khususnya kewenangan operator mesin perkakas dan produksi kelas II."
 featuredImage:
-  src: "/images/hero/training-featured-fallback.webp"
-  alt: "Gambar utama program Operator PTP II"
+  src: "/images/hero/14-operator-ptp-ii-staff.webp"
+  alt: "Pelatihan Operator PTP II adalah pembelajaran pengoperasian mesin perkakas dan produksi konvensional secara aman"
 categoryIds: []
 pubDate: '2026-12-11T00:00:00+07:00'
 updatedDate: '2026-12-11T00:00:00+07:00'
