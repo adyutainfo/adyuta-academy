@@ -652,3 +652,80 @@ Rendered HTML fixture telah ditambahkan. Workflow run `48773402320` pada commit 
 Quality gate otomatis ini memeriksa kontrak data dan konsistensi registry. Pemeriksaan visual responsivitas setiap varian tetap memerlukan QA hasil render pada viewport desktop dan mobile; test statis tidak dianggap sebagai pengganti pemeriksaan visual.
 
 **Status:** implementasi berada pada branch perbaikan. GitHub Actions run #365 pada commit `1ce26b406f3dfa2faa5cdcbf8a46f5b0baf80167` berakhir `success`. Unit tests, Astro/TypeScript check + production build, rendered HTML tests, dan development-server smoke test seluruhnya lulus. QA visual responsivitas setiap varian tetap terbuka dan belum diklaim selesai.
+
+
+---
+
+## Review lanjutan — PDF pelatihan 2027, katalog gabungan, dan penyempurnaan UI (2026-12-13)
+
+**Branch:** `main`  
+**HEAD saat review:** `971504f43f85b8036c12bd24d92d2a8a52a09c6d`  
+**Rentang perubahan utama:** 12–13 Desember 2026, setelah review sebelumnya.
+
+### Cakupan perubahan
+
+- 28 commit penambahan PDF individual pelatihan edisi 2027, dari Calon Ahli K3 Umum/Juru Ikat hingga TKPK II.
+- Perubahan template PDF: pemetaan materi melalui fallback `ruang-lingkup-materi` → `materi-pelatihan`, versioning folder berdasarkan tahun, serta penambahan jadwal ringkas dari collection `schedules`.
+- Penambahan sampul katalog, daftar isi 28 program, dan generator katalog gabungan 30 halaman dengan anotasi tautan internal.
+- Penghapusan PDF katalog gabungan yang berukuran besar dari repository dan penambahan aturan ignore untuk output tersebut.
+- Perbaikan tampilan hero homepage, posisi navigasi bawah hero, alt text hero pelatihan, prompt visual staf, dan markup komponen artikel `LumaArticleKeyFacts`.
+
+### Hasil pemeriksaan
+
+| Area | Hasil |
+|---|---|
+| PDF individual 2027 | Pola nama file, folder tahun, slug, dan penambahan asset konsisten. Commit PDF terakhir yang diperiksa adalah `8f86b22`; workflow run #450 (`49011633949`) berakhir `success`. |
+| Template PDF | Fallback materi memperbaiki dukungan master yang memakai ID `materi-pelatihan`. Jadwal diambil dari collection `schedules` dan difilter ke tahun 2027. |
+| Link PDF | Helper membentuk URL berdasarkan slug dan tahun; halaman pelatihan memakai whitelist slug. Test menambahkan pemeriksaan URL Damkar A. |
+| Katalog 2027 | Daftar isi berisi 28 entri dan generator menyusun sampul + daftar isi + 28 PDF pelatihan, lalu membuat 28 anotasi link internal. |
+| Daftar isi | Bug class CSS pada versi awal sudah diperbaiki di commit `971504f`: class container dan nomor halaman dipisahkan menjadi `toc-sheet` dan `toc-page-number`. |
+| LumaArticleKeyFacts | Markup nilai fakta kini memakai container terpisah dan paragraf nilai yang valid; breakpoint mobile juga merapikan alignment detail. |
+| Homepage hero | Footer hitam dipulihkan dan diberi stacking context agar tetap berada di atas overlay gambar. |
+
+### Temuan baru
+
+#### R-10 — PDF katalog gabungan tidak ikut dalam source repository/deployment
+**Prioritas: tinggi jika katalog gabungan dimaksudkan sebagai file unduhan publik.**
+
+Commit `e995142` menghapus `public/downloads/pelatihan/2027/katalog-pelatihan-2027.pdf`. Commit `693c23f` kemudian menambahkan path yang sama ke `.gitignore` dengan keterangan bahwa file tersebut dihasilkan secara lokal dan berukuran besar. Sementara itu, `docs/PELATIHAN-PDF-PLAN.md` menyatakan katalog gabungan sudah tersedia pada path publik tersebut.
+
+Generator `scripts/generate-training-catalog.mjs` memang dapat membangun ulang file dari 30 sumber halaman PDF, tetapi file hasilnya tidak terlacak Git dan tidak terlihat ada bukti pada workflow build bahwa generator dijalankan sebelum deployment. Karena itu, checkout bersih/deployment yang hanya mengambil isi repository tidak akan membawa katalog gabungan tersebut.
+
+**Tindak lanjut:** putuskan secara eksplisit apakah katalog gabungan merupakan asset publik produksi atau hanya artefak lokal. Jika publik, sediakan proses generate yang dijalankan sebelum deploy atau mekanisme distribusi asset yang memang terhubung ke deployment. Jika lokal saja, koreksi `PELATIHAN-PDF-PLAN.md` agar tidak menyatakan file sudah tersedia sebagai asset publik. Jangan mengandalkan file lokal yang di-ignore.
+
+#### R-11 — Kontrak katalog belum mengikat daftar isi dan daftar file PDF ke satu sumber data
+**Prioritas: sedang.**
+
+`src/lib/training-catalog.ts` menyimpan daftar 28 slug dan judul, sedangkan `scripts/generate-training-catalog.mjs` memiliki daftar nama 30 PDF terpisah yang ditulis manual. Test katalog memeriksa keberadaan pola/fragmen kode dan jumlah deklarasi row, tetapi belum membuktikan bahwa:
+- slug dan judul tetap berpasangan untuk seluruh 28 program;
+- urutan 28 file individual identik dengan urutan daftar isi;
+- semua 28 file sumber benar-benar tersedia;
+- output final memiliki tepat 30 halaman A4 dan 28 tujuan link internal yang valid.
+
+Daftar saat ini terlihat sejajar, tetapi dua daftar terpisah mudah mengalami drift ketika katalog diperbarui.
+
+**Tindak lanjut:** turunkan daftar file PDF dari satu manifest katalog atau tambahkan validator yang membandingkan manifest, file fisik, jumlah halaman, ukuran A4, dan jumlah/tujuan anotasi internal. Pemeriksaan statis berbasis regex saja belum cukup untuk memverifikasi artefak PDF final.
+
+### Catatan koreksi yang sudah ditutup
+
+- Versi awal halaman daftar isi menggunakan class `toc-page` untuk elemen nomor halaman sekaligus container lembar. CSS ukuran A4/padding pada class tersebut berpotensi ikut diterapkan ke setiap nomor halaman. Commit `971504f` mengganti nama class container menjadi `toc-sheet` dan class nomor menjadi `toc-page-number`; koreksi ini tepat.
+- Commit `1050198` menambahkan fallback materi sehingga template PDF tidak kosong untuk master yang memakai block `materi-pelatihan`.
+- Commit `e058d9d` memindahkan asset PDF ke folder per tahun, sehingga pola asset mendukung edisi berikutnya tanpa mengganti nama file.
+- Commit `1378294` memperbaiki struktur markup dan keterbacaan komponen key facts tanpa temuan blocker dari diff.
+
+### Status CI
+
+- Commit PDF Petugas Damkar Kelas A `8f86b22`: workflow run #450 (`49011633949`) — `success`.
+- HEAD review `971504f`: workflow run #468 (`49024760452`) — `success`.
+- Status deployment Vercel pada HEAD `971504f`: `success`.
+
+Kelulusan CI membuktikan workflow build/check yang dijalankan berhasil, tetapi tidak dengan sendirinya membuktikan katalog gabungan tersedia pada deployment, atau bahwa setiap file PDF individual telah diperiksa secara visual dan diverifikasi metadata A4/halaman/link-nya.
+
+### Kesimpulan
+
+- Batch PDF individual edisi 2027 telah ditambahkan secara bertahap; pola path dan helper tahun konsisten.
+- Generator katalog gabungan dan daftar isi interaktif sudah tersedia di source.
+- Perbaikan daftar isi pada HEAD terbaru menutup kesalahan class CSS versi awal.
+- **R-10 perlu diputuskan sebelum katalog gabungan dipromosikan sebagai unduhan publik.**
+- **R-11 perlu ditangani agar daftar isi, file sumber, dan tautan internal tidak menyimpang saat katalog berubah.**
+- Tidak ada perubahan kode aplikasi yang dilakukan dalam review ini; hanya dokumen review ini yang diperbarui.
