@@ -883,6 +883,6 @@ Perubahan aritmetisnya masing-masing menambahkan Rp350.000 terhadap tarif yang s
 - [x] PNBP dinyatakan termasuk dalam tarif standar publik.
 - [x] FAQ dan uraian penawaran kedua halaman diselaraskan.
 - [x] Matriks internal diperbarui untuk menghapus rumusan lama yang bertentangan.
-- [ ] Jalankan/konfirmasi CI setelah seluruh commit sinkronisasi masuk ke branch utama.
+- [x] CI untuk perubahan kode sinkronisasi lulus: run #571 (SKP), #572 (SIO), dan #573 (komponen harga). Run #574 juga lulus untuk pembaruan matriks; pembaruan dokumentasi lanjutan tidak mengubah kode aplikasi.
 
 **Catatan batas:** PNBP yang dimaksud adalah pungutan resmi yang memang berlaku untuk proses standar terkait. Jangan mengarang pungutan jika tidak ada, jangan menagih ulang komponen PNBP yang telah termasuk, dan tetap jelaskan pajak/biaya eksternal lain hanya jika benar-benar berlaku.
