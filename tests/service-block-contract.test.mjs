@@ -39,9 +39,9 @@ test('validates structured facts, checklist, and FAQ items', () => {
     { type: 'article-checklist', id: 'checklist', title: 'Dokumen', items: [{ title: 'Identitas' }] },
     { type: 'article-faq', id: 'faq', title: 'FAQ', items: [{ question: 'Pertanyaan?' }] },
   ]));
-  assert.ok(issues.some((issue) => issue.includes('label/title wajib diisi') || issue.includes('label/title')));
-  assert.ok(issues.some((issue) => issue.includes('title wajib diisi') && issue.includes('item ke-1')));
-  assert.ok(issues.some((issue) => issue.includes('question/title wajib diisi') || issue.includes('question/title')));
+  assert.ok(issues.some((issue) => issue.includes('value/description wajib diisi')));
+  assert.ok(issues.some((issue) => issue.includes('description wajib diisi')));
+  assert.ok(issues.some((issue) => issue.includes('answer/description wajib diisi')));
 });
 
 test('assertion reports invalid service blocks', () => {
