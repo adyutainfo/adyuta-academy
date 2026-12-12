@@ -125,14 +125,15 @@ Bagian ini adalah catatan keputusan final agar pekerjaan dapat dilanjutkan tanpa
 - Preview dan tombol unduh pada halaman pelatihan terkait.
 - Logo, nomor WhatsApp, judul, ringkasan, tujuan/kompetensi, peserta atau persyaratan, materi utama, dan kontak.
 - Validasi ukuran kertas, jumlah halaman, keberadaan teks penting, dan keberadaan asset.
+- Halaman sampul depan katalog gabungan 2027 sudah dibuat sebagai route cetak A4 dan asset PDF terpisah untuk digabungkan pada tahap final.
 
 ### Bukan scope batch pertama
 
-- PDF katalog gabungan 28 pelatihan.
+- PDF katalog gabungan 28 pelatihan (sampul sudah tersedia; penggabungan final tetap tahap berikutnya).
 - Sampul depan dan sampul belakang katalog gabungan.
 - Daftar isi katalog gabungan.
 
-Asset sampul `adyuta-academy-catalog-cover.webp` tetap dipelihara karena akan dipakai pada tahap katalog gabungan atau section katalog di homepage. Pekerjaan katalog gabungan dibuat sebagai tahap terpisah setelah PDF individual stabil.
+Asset sampul `adyuta-academy-catalog-cover.webp` dipakai oleh route `/cetak/katalog-pelatihan-2027/` dan output `public/downloads/pelatihan/2027/katalog-pelatihan-2027-sampul-depan.pdf`. Sampul sudah divalidasi A4 satu halaman, menggunakan logo, nomor WhatsApp yang dapat diklik, dan identitas edisi 2027. Pekerjaan penggabungan katalog, daftar isi, dan sampul belakang tetap dibuat sebagai tahap terpisah setelah PDF individual stabil.
 
 ## Target file and responsibilities
 

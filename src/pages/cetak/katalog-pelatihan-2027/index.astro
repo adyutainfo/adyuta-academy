@@ -1,0 +1,48 @@
+---
+import { organization, organizationLinks } from '@/lib/organization';
+---
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Katalog Pelatihan 2027 | Adyuta Academy</title>
+  </head>
+  <body>
+    <main class="cover-page">
+      <img class="cover-image" src="/images/hero/adyuta-academy-catalog-cover.webp" alt="Tim Adyuta Academy di lingkungan kerja dan pelatihan keselamatan" />
+      <div class="cover-wash" aria-hidden="true"></div>
+      <div class="cover-content">
+        <header class="cover-header">
+          <div class="brand"><img src={organization.logoMark} alt="" width="54" height="54" /><div><strong>{organization.academyName}</strong><span>{organization.legalName}</span></div></div>
+          <span class="edition">EDISI 2027</span>
+        </header>
+        <section class="cover-title">
+          <span class="eyebrow">KATALOG PROGRAM KOMPETENSI</span>
+          <h1>Pelatihan K3<br /><em>dan Kompetensi Kerja</em></h1>
+          <p>28 program pelatihan untuk membangun kompetensi profesional, keselamatan kerja, dan kesiapan operasional.</p>
+        </section>
+        <footer class="cover-footer">
+          <div><span>INFORMASI PENDAFTARAN</span><a href={`${organizationLinks.whatsapp}?text=${encodeURIComponent('Halo Adyuta Academy, saya ingin mendapatkan katalog pelatihan 2027.')}`} target="_blank" rel="noreferrer">{organization.whatsappDisplay}</a></div>
+          <div class="cover-meta"><span>{organization.email}</span><span>{organization.address}</span></div>
+        </footer>
+      </div>
+    </main>
+  </body>
+</html>
+
+<style>
+@page { size: A4 portrait; margin: 0; }
+:root { color: #fff; font-family: Arial, Helvetica, sans-serif; }
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 100%; min-height: 100%; }
+body { background: #14232d; }
+.cover-page { position: relative; width: 210mm; min-height: 297mm; margin: 0 auto; overflow: hidden; background: #14232d; }
+.cover-image { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; }
+.cover-wash { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20,35,45,.78) 0%, rgba(20,35,45,.2) 43%, rgba(20,35,45,.93) 100%); }
+.cover-content { position: relative; z-index: 1; display: flex; flex-direction: column; justify-content: space-between; min-height: 297mm; padding: 15mm 15mm 13mm; }
+.cover-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 12mm; }.brand { display: flex; align-items: center; gap: 11px; }.brand img { width: 54px; height: 54px; padding: 5px; background: rgba(255,255,255,.94); }.brand strong, .brand span { display: block; }.brand strong { font-size: 14px; letter-spacing: .1em; text-transform: uppercase; }.brand span { margin-top: 4px; color: #d7e0e0; font-size: 8px; }.edition { padding: 3mm 0; color: #ffb17f; font-size: 9px; font-weight: 800; letter-spacing: .16em; }
+.cover-title { max-width: 145mm; margin-top: 55mm; }.eyebrow, .cover-footer span { color: #ffb17f; font-size: 9px; font-weight: 800; letter-spacing: .16em; }.cover-title h1 { margin: 5mm 0 5mm; font-size: 42px; line-height: 1.02; letter-spacing: -.055em; }.cover-title h1 em { color: #ffb17f; font-style: normal; }.cover-title p { max-width: 112mm; margin: 0; color: #eef3f1; font-size: 12px; line-height: 1.55; }
+.cover-footer { display: flex; align-items: end; justify-content: space-between; gap: 12mm; padding-top: 6mm; border-top: 1px solid rgba(255,255,255,.45); }.cover-footer a { display: block; margin-top: 2mm; color: #fff; font-size: 16px; font-weight: 800; text-decoration: none; }.cover-meta { display: flex; flex-direction: column; align-items: flex-end; gap: 2mm; max-width: 75mm; color: #d7e0e0; font-size: 8px; line-height: 1.35; text-align: right; }.cover-meta span:first-child { color: #d7e0e0; font-size: 8px; font-weight: 400; letter-spacing: 0; }
+@media print { body { background: #14232d; }.cover-page { margin: 0; } }
+</style>
