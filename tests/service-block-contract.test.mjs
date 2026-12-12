@@ -44,6 +44,12 @@ test('validates structured facts, checklist, and FAQ items', () => {
   assert.ok(issues.some((issue) => issue.includes('answer/description wajib diisi')));
 });
 
-test('accepts quote callouts without an H2 title', () => {\n  assert.deepEqual(collectServiceBlockIssues(service([\n    { type: 'article-quote', id: 'prinsip-layanan', quote: 'Prinsip layanan yang jelas.' },\n  ])), []);\n});\n\ntest('assertion reports invalid service blocks', () => {
+test('accepts quote callouts without an H2 title', () => {
+  assert.deepEqual(collectServiceBlockIssues(service([
+    { type: 'article-quote', id: 'prinsip-layanan', quote: 'Prinsip layanan yang jelas.' },
+  ])), []);
+});
+
+test('assertion reports invalid service blocks', () => {
   assert.throws(() => assertServiceBlockContract(service([{ type: 'unknown' }])), /Kontrak block layanan gagal/);
 });
