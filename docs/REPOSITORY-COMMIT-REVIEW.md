@@ -1059,3 +1059,24 @@ Tidak ditemukan dampak teknis langsung dari diff yang hanya menghapus satu item 
 - [ ] QA visual manual belum dilakukan.
 
 **Kesimpulan:** draft layak disimpan sebagai materi internal non-publik. Tidak ada dasar yang cukup untuk mengaktifkan layanan atau menampilkan tarif sebelum verifikasi operasional.
+
+
+---
+
+## Riset terpisah Operator K3 Bejana Tekanan dan Tangki Timbun (2026-12-13)
+
+**Status implementasi:** tidak dibuat file layanan karena dasar perpanjangan Operator belum terverifikasi.
+
+### Hasil pemeriksaan
+
+- Permenaker 37/2016 Pasal 59 ayat (1) menyebut pengangkutan Bejana Tekanan dan Tangki Timbun dilakukan oleh Operator K3.
+- Pasal 59 ayat (4) mewajibkan Operator memiliki kompetensi dan kewenangan sesuai ketentuan peraturan perundang-undangan.
+- Pasal 60–64 mengatur Teknisi K3 dan Lisensi K3 Teknisi, termasuk masa berlaku lima tahun dan mekanisme perpanjangan. Tidak ada dasar untuk menganggap ketentuan ini berlaku juga bagi Operator.
+- Belum ditemukan ketentuan spesifik yang menetapkan nomenklatur lisensi Operator, lembaga penerbit, masa berlaku, dokumen, pihak pengaju, atau tenggat perpanjangan untuk kategori Operator Bejana Tekanan dan Tangki Timbun.
+- Tidak dibuat draft layanan, tidak ditetapkan harga/PNBP, dan tidak ada perubahan pada katalog publik.
+
+### Rekomendasi
+
+Sebelum membuat halaman layanan, minta identifikasi dokumen aktual yang dimaksud pelanggan dan konfirmasi dasar kompetensi/kewenangan Operator kepada otoritas terkait. Jika aktivitas pengangkutan menggunakan alat tertentu (misalnya forklift atau crane), periksa lisensi operator alat tersebut secara terpisah. Jangan menamainya sebagai perpanjangan lisensi Operator Bejana Tekanan tanpa dasar.
+
+**Kesimpulan:** riset regulasi awal selesai; kategori belum lolos gerbang aktivasi dan tidak dibuatkan halaman layanan.
