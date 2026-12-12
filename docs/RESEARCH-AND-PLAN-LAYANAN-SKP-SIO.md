@@ -3,7 +3,7 @@
 - **Proyek:** Adyuta Academy
 - **Repository:** `adyutainfo/adyuta-academy`
 - **Tanggal pencatatan:** 2026-12-13
-- **Status:** Riset awal terdokumentasi; verifikasi sumber, validasi regulasi, dan implementasi belum selesai
+- **Status:** Riset kompetitor dan implementasi awal selesai; model operasional sementara telah disusun, menunggu keputusan pemilik usaha
 - **Halaman sasaran:** `/layanan/`
 - **Prioritas bisnis:** Perpanjangan SKP Tenaga Ahli K3 dan SIO Operator K3
 
@@ -224,13 +224,16 @@ Status awal semua tahap: belum dikerjakan, kecuali riset awal yang dicatat di do
 
 ### Tahap 3 — Definisi produk dan model layanan Adyuta Academy
 - [ ] Putuskan layanan yang benar-benar akan ditawarkan.
-- [ ] Tentukan apakah layanan hanya konsultasi/pemeriksaan dokumen atau juga pendampingan proses.
+- [x] Susun rekomendasi model konservatif: konsultasi dan identifikasi informasi non-sensitif saja pada tahap awal.
+- [ ] Setujui apakah layanan hanya konsultasi/pemeriksaan informasi awal atau juga pendampingan proses.
 - [ ] Tentukan partner/instansi berwenang jika ada proses yang membutuhkan pihak lain; jangan mengklaim kemitraan sebelum terbukti.
 - [ ] Tentukan wilayah layanan dan kanal penanganan.
 - [ ] Susun model biaya dan komponen biaya.
 - [ ] Tentukan SLA internal yang realistis, bukan jaminan waktu penerbitan.
-- [ ] Susun SOP penerimaan, pemeriksaan, persetujuan, pembaruan status, dan penutupan layanan.
-- **Kriteria selesai:** setiap produk punya cakupan, batas layanan, persyaratan, harga/aturan penawaran, penanggung jawab, dan alur yang disetujui.
+- [x] Susun draf SOP penerimaan konsultasi, klasifikasi kebutuhan, penjelasan hasil, dan penutupan.
+- [x] Susun aturan kontak awal tanpa pengumpulan dokumen sensitif serta batas klaim publik.
+- [ ] Setujui jam operasional, penanggung jawab, kanal resmi, biaya konsultasi, kanal aman dokumen, mitra, wilayah, dan SLA internal.
+- **Kriteria selesai:** setiap produk punya cakupan, batas layanan, persyaratan, harga/aturan penawaran, penanggung jawab, dan alur yang disetujui pemilik usaha.
 
 ### Tahap 4 — Arsitektur konten dan data
 - [x] Audit struktur konten Astro yang sedang digunakan; koleksi `services` ternyata sudah tersedia.
@@ -249,8 +252,9 @@ Status awal semua tahap: belum dikerjakan, kecuali riset awal yang dicatat di do
 - [x] Tulis landing page perpanjangan SIO Operator (draf awal; validasi nomenklatur per jenis/kelas masih terbuka).
 - [ ] Tulis persyaratan hanya berdasarkan sumber resmi dan SOP aktual.
 - [ ] Tulis FAQ berdasarkan pertanyaan pelanggan yang nyata/umum.
-- [ ] Tulis catatan legal dan privasi.
-- [ ] Tinjau bahasa, kejelasan manfaat, dan klaim komersial.
+- [x] Tulis catatan batas kewenangan dan privasi pada dua landing page.
+- [x] Tinjau bahasa layanan agar tidak mengesankan Adyuta Academy sebagai penerbit atau pengaju permohonan.
+- [ ] Tinjau final bahasa, manfaat, dan klaim komersial bersama pemilik usaha.
 - **Kriteria selesai:** konten siap tayang, tidak ada placeholder, klaim tanpa sumber, atau janji hasil yang tidak dapat dipenuhi.
 
 ### Tahap 6 — Implementasi UI Astro
@@ -287,6 +291,7 @@ Status awal semua tahap: belum dikerjakan, kecuali riset awal yang dicatat di do
 | 2026-12-13 | Tahap 4–7 | Audit kontrak komponen, dua konten layanan, direktori `/layanan/`, route dinamis, renderer reuse komponen artikel, CTA WhatsApp, kontrak block layanan, dan QA CI. GitHub Actions run #501 lulus: unit tests, `npm run check`, build, rendered HTML tests, dan smoke test. | Implementasi awal dan CI selesai; visual QA manual dan validasi regulasi masih terbuka | Rentang commit dimulai `86e0c0c`; QA lulus pada `c437616` |
 | 2026-12-13 | Tahap 1 dan implementasi referensi | Telaah JDIH Kemnaker dan TemanK3: PER-02/MEN/1992 dan SOP SKP Ahli K3 Umum; Permenaker 8/2020 (PAA: lisensi operator 5 tahun, SKP Ahli K3 PAA 3 tahun, tenggat 30 hari); Permenaker 38/2016 (PTP: lisensi 5 tahun); Permenaker 6/2017 (elevator/eskalator: 5 tahun); Permenaker 37/2016 (teknisi bejana tekanan/tangki timbun: 5 tahun); Permenaker 4/2025 (operator pesawat uap: lisensi kelas I/II 5 tahun, perpanjangan H-30, dokumen, mutasi); Permenaker 12/2015 jo. 33/2015 (listrik). Dibuat matriks per kategori, konten SIO ditambah FAQ PAA dan boiler, konten SKP dipersempit ke Ahli K3 Umum, dan rujukan resmi termasuk PDF final Permenaker 4/2025 ditampilkan di halaman detail layanan. GitHub Actions run #512 lulus seluruh tahap sebelum tambahan FAQ boiler; setelah tambahan FAQ boiler dan PDF regulasi resmi, run #518 juga lulus unit tests, check/build, rendered HTML tests, dan smoke test. | Validasi awal beberapa rumpun selesai; SOP/berkas portal terbaru, Ahli K3 spesialis, listrik sebagai layanan spesifik, dan konfirmasi operasional masih terbuka | `ef9212d`, `685747c`, `31de3f9`, `1978e7c`, `2800283`, `fd37085`, `c6fafe5`, `938d09e`, `07ac50a`, `8516182`, `8e74573` |
 | 2026-12-13 | Tahap 2 | Verifikasi ulang sepuluh situs benchmark: seluruh halaman layanan ditemukan/terakses. Dicatat penawaran, checklist yang dipublikasikan, harga/estimasi yang terlihat, perbedaan produk, dan klaim kompetitor yang tidak boleh diperlakukan sebagai aturan resmi. Ditemukan pula kekeliruan rujukan boiler pada salah satu situs kompetitor. | Tahap 2 selesai; mystery check harga/komponen biaya dan validasi legalitas penyedia belum dilakukan | `b81e685`, `fa8ef10` |
+| 2026-12-13 | Tahap 3 dan 5 | Disusun usulan model operasional awal yang membatasi layanan publik pada konsultasi dan identifikasi informasi non-sensitif sampai mitra/akses, kanal aman, dan kewenangan proses lanjutan dikonfirmasi. Dua halaman layanan diberi pemberitahuan privasi, batas pengajuan, dan CTA konsultasi awal; direktori `/layanan/` diselaraskan agar tidak mengesankan layanan pengajuan sudah tersedia. | Draf operasional dan konten telah diperbarui; keputusan pemilik usaha tentang biaya, kanal, jam operasional, wilayah, mitra, dan SLA masih diperlukan | `cbd475c`, `5248a2d`, `acdddf7`, `112f49e`, `f6a44b9`, `8b30c01` |
 
 ## 11. Aturan pembaruan dokumen
 
@@ -300,6 +305,6 @@ Status awal semua tahap: belum dikerjakan, kecuali riset awal yang dicatat di do
 
 ## 12. Titik mulai saat pekerjaan dilanjutkan
 
-**Langkah berikutnya yang paling tepat:** masuk ke Tahap 3 — tetapkan produk yang benar-benar akan dijual, batas pendampingan, mitra/akses resmi yang tersedia, wilayah layanan, struktur harga, dan SOP internal. Sebelum keputusan tersebut disetujui, jangan memperluas daftar layanan atau menampilkan harga. Secara paralel, konfirmasi SOP TemanK3 terbaru untuk SKP Ahli K3 Umum/PAA serta selesaikan pemeriksaan kategori Ahli K3 spesialis dan listrik bila memang akan dijual.
+**Langkah berikutnya yang paling tepat:** minta persetujuan pemilik usaha atas draf `docs/OPERASIONAL-AWAL-LAYANAN-SKP-SIO.md`, khususnya biaya konsultasi, jam operasional, penanggung jawab, wilayah layanan, kanal aman dokumen, SLA, dan apakah ada mitra/akses resmi. Setelah keputusan itu, baru tetapkan apakah konten perlu diperluas menjadi pendampingan pengajuan. Secara paralel, konfirmasi SOP TemanK3 terbaru untuk SKP Ahli K3 Umum/PAA serta selesaikan pemeriksaan kategori Ahli K3 spesialis dan listrik hanya jika benar-benar akan dijual.
 
 Jangan langsung mengimplementasikan semua jenis layanan dari daftar awal. Daftar tersebut adalah hipotesis katalog yang perlu disaring berdasarkan regulasi, kewenangan, kemampuan operasional, dan kebutuhan pasar.
