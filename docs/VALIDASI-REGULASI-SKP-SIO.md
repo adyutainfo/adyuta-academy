@@ -24,6 +24,17 @@
 | [JDIH Kemnaker — Permenaker 12 Tahun 2015 tentang K3 Listrik](https://jdih.kemnaker.go.id/peraturan/detail/610/peraturan-menteri-nomor-12-tahun-2015) dan [Permenaker 33 Tahun 2015](https://jdih.kemnaker.go.id/peraturan/detail/1156/) | Kedua halaman JDIH berstatus **berlaku**; Permenaker 33/2015 mengubah ketentuan pemeriksaan/pengujian pada Permenaker 12/2015. | Belum cukup dasar untuk menawarkan satu produk generik perpanjangan “SIO operator listrik”. |
 | [TemanK3 — Peraturan dan dokumen K3](https://temank3.kemnaker.go.id/page/perundangan) | Portal mengelompokkan referensi per rumpun, termasuk PAA, pesawat tenaga dan produksi, pesawat uap, bejana tekanan, elevator/eskalator, listrik, dan bidang lain. | Katalog SIO harus dikembangkan per rumpun dan diverifikasi satu per satu. |
 
+## 1A. Pemeriksaan ulang portal Personel TemanK3
+
+- **Halaman yang diperiksa:** [TemanK3 — Personel](https://temank3.kemnaker.go.id/page/personel)
+- **Temuan pada 13 Desember 2026:** halaman publik menampilkan akses **Buat Akun Personel Mandiri** dan **Login Personel Mandiri — Permohonan Perpanjangan Lisensi/SKP Personel K3**.
+- **Makna untuk pelanggan:** terdapat kanal mandiri resmi bagi personel. Pemegang dokumen sebaiknya menggunakan akun sendiri dan mengikuti instruksi yang tampil pada portal.
+- **Batas informasi:** tampilan halaman publik tidak dengan sendirinya membuktikan bahwa seluruh jenis lisensi/SKP, seluruh status dokumen, atau seluruh kasus kedaluwarsa dapat diproses dengan alur yang sama. Kelayakan dan daftar dokumen tetap harus diperiksa menurut kategori serta petunjuk setelah login.
+- **Panduan User Guide TemanK3 versi 2.1** yang ditemukan berasal dari beberapa tahun sebelumnya. Gunakan hanya untuk memahami konsep umum; jangan menjadikannya sumber tunggal untuk label menu, tangkapan layar, atau daftar dokumen terbaru.
+- **Keamanan akun:** jangan meminta atau menerima kata sandi, OTP, atau mengambil alih akun personel. Jika pelanggan membutuhkan konsultasi, cukup gunakan informasi non-sensitif pada kontak awal.
+
+Implikasi konten: kedua halaman layanan menambahkan tautan ke halaman Personel TemanK3 dan FAQ bahwa pelanggan dapat mengajukan secara mandiri. Adyuta Academy tetap diposisikan sebagai penyedia konsultasi awal, bukan operator akun atau pihak yang mengajukan permohonan.
+
 ## 2. Temuan SKP Ahli K3
 
 ### Yang dapat dinyatakan
