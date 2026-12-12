@@ -7,12 +7,14 @@ import ArticleProcessSteps from '@/components/article/ArticleProcessSteps.astro'
 import ArticleLegalNotice from '@/components/article/ArticleLegalNotice.astro';
 import ArticleFaqAccordion from '@/components/article/ArticleFaqAccordion.astro';
 import ArticleQuoteCallout from '@/components/article/ArticleQuoteCallout.astro';
+import type { ArticleBlock } from '@/components/article/article-types';
 
 interface Props {
   blocks?: Record<string, unknown>[];
 }
 
-const { blocks = [] } = Astro.props;
+const { blocks: rawBlocks = [] } = Astro.props;
+const blocks = rawBlocks as ArticleBlock[];
 const componentRegistry = {
   'article-intro': ArticleIntroPanel,
   'base-article-definition': ArticleDefinitionBlock,
