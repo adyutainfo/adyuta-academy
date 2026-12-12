@@ -268,13 +268,13 @@ Pemeriksaan ulang dilakukan terhadap halaman JDIH Permenaker 8 Tahun 2020, halam
 - [x] Status JDIH dan naskah Permenaker 38/2016 diperiksa.
 - [x] Kategori personel dan rumpun peralatan dipetakan dari Pasal 4 dan Pasal 110–119.
 - [x] Masa berlaku, pihak pengaju, dokumen, dan tenggat perpanjangan diekstrak dari Pasal 120–123.
-- [x] Draft internal dibuat dengan `draft: true`, tanpa harga, dan tidak masuk katalog publik.
-- [ ] Konfirmasi hak akses aktual, SOP portal PTP, dan peran pendampingan PJK3.
+- [x] Halaman informasi publik dibuat dengan `draft: false`, tanpa harga, dan membuka konsultasi awal gratis.
+- [ ] Konfirmasi hak akses aktual, SOP portal PTP, dan peran pendampingan PJK3 sebelum menerima kasus pendampingan.
 - [ ] Konfirmasi kategori/kelas yang dapat ditangani Adyuta serta petugas operasional.
 - [ ] Konfirmasi kanal dokumen aman dan komponen biaya resmi sebelum penawaran.
-- [ ] CI draft selesai dan QA teknis/visual manual dilakukan.
+- [ ] CI untuk halaman publik selesai dan QA teknis/visual manual dilakukan.
 
-**Kesimpulan:** regulasi cukup untuk menyiapkan materi edukasi dan draft internal. Layanan PTP belum boleh diaktifkan untuk pemesanan publik sebelum ruang lingkup dan mekanisme pendampingan Adyuta dikonfirmasi.
+**Kesimpulan:** halaman PTP telah tersedia untuk informasi publik dan konsultasi awal gratis. Hal ini bukan aktivasi otomatis seluruh layanan pendampingan; ruang lingkup, kategori/kelas, akses, SOP, dan kesiapan operasional harus dikonfirmasi sebelum menerima kasus.
 
 
 ## 10. Validasi rumpun Lisensi K3 Elevator dan Eskalator (13 Desember 2026)
@@ -315,13 +315,13 @@ Pemeriksaan ulang dilakukan terhadap halaman JDIH Permenaker 8 Tahun 2020, halam
 - [x] Status regulasi JDIH dan naskah resmi diperiksa.
 - [x] Kategori teknisi/operator dan ruang lingkup elevator/eskalator ditelaah.
 - [x] Masa berlaku, pihak pengaju, dokumen, tenggat, dan keterikatan perusahaan ditelaah dari Pasal 59–62.
-- [x] Draft internal dibuat dengan `draft: true`, tanpa harga, dan tidak masuk katalog publik.
-- [ ] Konfirmasi hak akses PJK3 dan SOP perpanjangan khusus kategori ini.
+- [x] Halaman informasi publik dibuat dengan `draft: false`, tanpa harga, dan membuka konsultasi awal gratis.
+- [ ] Konfirmasi hak akses PJK3 dan SOP perpanjangan khusus kategori ini sebelum menerima kasus pendampingan.
 - [ ] Konfirmasi cakupan bidang PJK3 Adyuta, kategori yang dapat ditangani, petugas, dan kanal dokumen aman.
 - [ ] Konfirmasi tarif jasa dan komponen biaya resmi sebelum penawaran.
 - [ ] CI selesai dan QA visual manual dilakukan.
 
-**Kesimpulan:** regulasi cukup untuk menyiapkan materi edukasi dan draft internal. Layanan belum boleh diaktifkan untuk pemesanan publik sebelum hak akses, SOP, cakupan, dan kesiapan operasional dikonfirmasi.
+**Kesimpulan:** halaman Elevator dan Eskalator telah tersedia untuk informasi publik dan konsultasi awal gratis. Ketersediaan halaman tidak berarti setiap kasus dapat langsung didampingi; hak akses, SOP, cakupan PJK3, dan kesiapan operasional tetap harus dikonfirmasi terlebih dahulu.
 
 
 ## 11. Validasi Lisensi K3 Teknisi Bejana Tekanan dan Tangki Timbun (13 Desember 2026)
@@ -341,7 +341,7 @@ Pemeriksaan ulang dilakukan terhadap halaman JDIH Permenaker 8 Tahun 2020, halam
 1. **Pasal 59 ayat (1):** pengangkutan Bejana Tekanan dan Tangki Timbun dilakukan oleh Operator K3.
 2. **Pasal 59 ayat (2):** pemasangan, pemeliharaan, perbaikan, modifikasi, dan pengisian dilakukan oleh Teknisi K3 bidang Bejana Tekanan dan Tangki Timbun.
 3. **Pasal 59 ayat (3):** pekerjaan pengelasan pada pembuatan, pemasangan, pemeliharaan, perbaikan, atau modifikasi dilakukan juru las.
-4. Draft layanan ini secara sengaja hanya untuk **Teknisi K3**. Jangan memasukkan Operator K3, juru las, atau Ahli K3 sebagai sinonim kategori lisensi ini.
+4. Halaman informasi layanan ini secara sengaja hanya untuk **Teknisi K3**. Jangan memasukkan Operator K3, juru las, atau Ahli K3 sebagai sinonim kategori lisensi ini.
 
 ### Persyaratan dan perpanjangan teknisi
 
@@ -365,13 +365,13 @@ Pemeriksaan ulang dilakukan terhadap halaman JDIH Permenaker 8 Tahun 2020, halam
 - [x] JDIH Kemnaker dan TemanK3 diperiksa untuk regulasi bidang.
 - [x] Catatan pencabutan sebagian oleh Permenaker 11/2026 diperiksa silang dengan basis data peraturan BPK.
 - [x] Pasal 59–64 tentang kategori teknisi, kualifikasi, dokumen, masa berlaku, pengaju, tenggat, dan hubungan kerja dipetakan.
-- [x] Draft internal dibuat dengan `draft: true`, tanpa harga, dan tidak masuk katalog publik.
-- [ ] Verifikasi apakah Adyuta memiliki ruang lingkup/registrasi PJK3 yang relevan untuk Bejana Tekanan dan Tangki Timbun.
+- [x] Halaman informasi publik dibuat dengan `draft: false`, tanpa harga, dan membuka konsultasi awal gratis.
+- [ ] Verifikasi apakah Adyuta memiliki ruang lingkup/registrasi PJK3 yang relevan untuk Bejana Tekanan dan Tangki Timbun sebelum menerima kasus pendampingan.
 - [ ] Konfirmasi hak akses, SOP perpanjangan dan pembagian peran Pengusaha/Pengurus dengan PJK3.
 - [ ] Konfirmasi tarif jasa, PNBP, pajak, dan biaya eksternal yang berlaku.
 - [ ] CI selesai dan QA visual manual dilakukan.
 
-**Kesimpulan:** Pasal 59–64 Permenaker 37/2016 menjadi dasar yang dapat digunakan untuk materi internal perpanjangan lisensi Teknisi K3. Namun kategori ini tidak boleh diaktifkan sebagai layanan publik sebelum ruang lingkup PJK3 Adyuta, hak akses, SOP, dan kesiapan operasional diverifikasi.
+**Kesimpulan:** Pasal 59–64 Permenaker 37/2016 menjadi dasar informasi publik untuk perpanjangan lisensi Teknisi K3. Halaman membuka konsultasi awal gratis, tetapi pendampingan kasus hanya dapat ditawarkan setelah ruang lingkup PJK3 Adyuta, hak akses, SOP, dan kesiapan operasional diverifikasi.
 
 
 ## 12. Validasi Operator K3 Bejana Tekanan dan Tangki Timbun (13 Desember 2026)
