@@ -31,6 +31,9 @@ references:
   - title: "Naskah final Permenaker 4 Tahun 2025 — Operator Pesawat Uap"
     url: "https://jdih.kemnaker.go.id/asset/data_puu/2025pmnaker004.pdf"
     note: "Pasal 10–12 mengatur masa berlaku 5 tahun, perpanjangan paling lambat 30 hari sebelum berakhir, dokumen, dan perubahan lisensi saat pindah perusahaan."
+  - title: "TemanK3 — Portal Personel K3"
+    url: "https://temank3.kemnaker.go.id/page/personel"
+    note: "Halaman resmi menyediakan akses pembuatan akun personel mandiri dan permohonan perpanjangan Lisensi/SKP Personel K3."
   - title: "TemanK3 — Flow Chart Layanan K3"
     url: "https://temank3.kemnaker.go.id/page/flowchart"
     note: "Portal resmi untuk melihat SOP layanan dan kanal administrasi personel K3."
@@ -109,6 +112,8 @@ blocks:
     items:
       - question: "Jenis operator apa saja yang dapat dikonsultasikan?"
         answer: "Sampaikan jenis alat dan kelas yang tercantum pada dokumen. Jenis seperti forklift, crane, boiler, dan peralatan lain harus diidentifikasi berdasarkan nomenklatur serta rumpun regulasinya. Contohnya, PAA mengacu pada Permenaker 8 Tahun 2020, sedangkan operator pesawat uap diatur dalam Permenaker 4 Tahun 2025. Kami tidak menganggap semua jenis alat memiliki persyaratan yang sama."
+      - question: "Apakah saya dapat mengajukan perpanjangan lisensi sendiri?"
+        answer: "Portal TemanK3 pada halaman Personel menyediakan akses pembuatan akun personel mandiri dan permohonan perpanjangan Lisensi/SKP Personel K3. Gunakan akun milik pemegang dokumen sendiri dan ikuti petunjuk portal yang tampil. Jangan membagikan kata sandi atau OTP kepada pihak lain. Adyuta Academy dapat membantu menjelaskan informasi awal, tetapi tidak perlu mengambil alih akun atau mengajukan permohonan atas nama Anda."
       - question: "Apakah SIO yang sudah kedaluwarsa masih dapat diproses?"
         answer: "Status kedaluwarsa perlu diperiksa terlebih dahulu. Mekanisme setelah masa berlaku berakhir dapat berbeda dari perpanjangan sebelum kedaluwarsa dan harus dikonfirmasi kepada pihak berwenang."
       - question: "Apakah sertifikat pelatihan sama dengan SIO?"
