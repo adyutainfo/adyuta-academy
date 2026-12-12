@@ -52,8 +52,9 @@ Bagian ini adalah catatan keputusan final agar pekerjaan dapat dilanjutkan tanpa
 
 ### Urutan kerja dan status implementasi
 
-- PDF 01 `pelatihan-calon-ahli-k3-listrik.pdf` dan PDF 02 `pelatihan-calon-ahli-k3-umum.pdf` untuk tahun 2027 sudah dibuat, diverifikasi A4 satu halaman, dipasang dengan anchor halaman pelatihan dan link WhatsApp, lalu dipush.
+- PDF 01 `pelatihan-calon-ahli-k3-listrik.pdf`, PDF 02 `pelatihan-calon-ahli-k3-umum.pdf`, dan PDF 03 `pelatihan-juru-ikat-rigger.pdf` untuk tahun 2027 sudah dibuat, diverifikasi A4 satu halaman, dipasang dengan anchor halaman pelatihan dan link WhatsApp, lalu dipush.
 - PDF 02 memakai URL `/downloads/pelatihan/2027/pelatihan-calon-ahli-k3-umum.pdf` dan memuat ringkasan jadwal 12 angkatan tahun 2027.
+- PDF 03 memakai URL `/downloads/pelatihan/2027/pelatihan-juru-ikat-rigger.pdf` dan memakai block `materi-pelatihan` melalui fallback template.
 - Build produksi terakhir menghasilkan 403 halaman statis tanpa error build. Peringatan tentang collection `pages` dan `services` kosong adalah kondisi repo yang sudah ada dan bukan kegagalan PDF.
 - Test kontrak PDF mencakup nama file, URL publik, URL halaman produksi, label anchor, dan pesan WhatsApp spesifik.
 - Commit implementasi terkait saat ini:
