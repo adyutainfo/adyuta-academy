@@ -237,3 +237,23 @@ Harga kompetitor adalah informasi komersial yang dipublikasikan penyedia masing-
 - Betracom — https://pusattrainingk3.com/perpanjangan-ahli-k3-umum/
 - SIO Forklift Training Indonesia — https://www.sioforklift.com/cara-pendaftaran/
 - PT Bina Prima Indonesia — https://binaprima.co.id/perpanjangan-sio/
+
+
+## 12. Keputusan pemilik usaha dan implementasi tarif publik
+
+**Status keputusan: DISETUJUI pemilik usaha pada 13 Desember 2026.**
+
+Tarif jasa pendampingan yang disahkan:
+- SKP Ahli K3 Umum: **Rp2.300.000 per orang**.
+- SKP Ahli K3 spesialis/PAA: **Rp2.800.000 per orang**, tetapi belum ditampilkan sebagai produk publik tersendiri sebelum SOP, nomenklatur, dan akses kategori tersebut diverifikasi.
+- Lisensi operator/teknisi/rigger standar: **Rp1.900.000 per orang**.
+- Kasus kompleks: mulai **Rp2.200.000**, berdasarkan pemeriksaan dan penawaran tertulis.
+
+Implementasi publik awal:
+- Halaman layanan SKP Ahli K3 Umum menampilkan Rp2.300.000.
+- Halaman layanan Lisensi K3/SIO Operator menampilkan Rp1.900.000 sebagai tarif standar untuk kategori yang dapat ditangani setelah verifikasi dokumen dan cakupan.
+- Harga tidak menyatakan biaya resmi pemerintah/PNBP termasuk. Pajak dan biaya eksternal yang berlaku dijelaskan terpisah.
+- Konsultasi awal gratis oleh Rita pukul 09.00–17.00 WIB.
+- Tidak ada jaminan persetujuan atau penerbitan.
+
+Komitmen harga: Adyuta tidak melakukan perang harga dan tidak menurunkan harga satuan di bawah tarif standar yang disetujui tanpa evaluasi biaya serta persetujuan pemilik usaha.
