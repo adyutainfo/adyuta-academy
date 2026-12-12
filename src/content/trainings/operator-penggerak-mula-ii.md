@@ -7,8 +7,8 @@ slug: operator-penggerak-mula-ii
 title: "Operator Penggerak Mula II"
 description: "Operator Penggerak Mula II adalah pelatihan yang membahas prinsip dasar mesin penggerak, pemeriksaan alat pengaman, prosedur pengoperasian, dan pengendalian risiko pada pesawat tenaga dan produksi. Materi disusun dengan mengacu pada Permenaker Nomor 38 Tahun 2016, khususnya ketentuan operator penggerak mula kelas II. Kualifikasi, kewenangan, dan Lisensi K3 harus dipenuhi sesuai persyaratan yang berlaku."
 featuredImage:
-  src: "/images/hero/training-featured-fallback.webp"
-  alt: "Gambar utama program Operator Penggerak Mula II"
+  src: "/images/hero/12-operator-penggerak-mula-ii-staff.webp"
+  alt: "Pelatihan Operator Penggerak Mula II adalah pembelajaran pemeriksaan mesin penggerak, indikator, pelumasan, pendinginan, dan pengendalian risiko"
 categoryIds: []
 pubDate: '2026-12-11T00:00:00+07:00'
 updatedDate: '2026-12-11T00:00:00+07:00'
