@@ -200,16 +200,16 @@ One single image, 16:9 landscape, minimum 1920x1080, high detail, suitable as a 
 ## 07/28 — Operator Crane Kelas I
 
 **Nama aset:** `hero-operator-crane-kelas-i.webp`  
-**Staf tetap yang ditampilkan:** Bambang dan Galih (2 staf)
+**Staf tetap yang ditampilkan:** Amel, Bambang, dan Galih (3 staf)
 
 ```text
 Create one premium photorealistic 16:9 landscape hero photograph for the Adyuta Academy training program “Operator Crane Kelas I”.
 
 STRICT STAFF IDENTITY REFERENCES:
-Use the supplied canonical reference image(s) for exactly these recurring Adyuta Academy staff members: Bambang dan Galih (2 staf). Reproduce each referenced staff member as the same individual, preserving exact facial identity, face geometry, skin tone, hairstyle, and apparent age. Do not substitute, merge, swap, or redesign their faces. The requested staff are permanent Adyuta Academy staff; they are not the instructor or trainees.
+Use the supplied canonical reference image(s) for exactly these recurring Adyuta Academy staff members: Amel, Bambang, dan Galih (3 staf). Reproduce each referenced staff member as the same individual, preserving exact facial identity, face geometry, skin tone, hairstyle, and apparent age. Do not substitute, merge, swap, or redesign their faces. The requested staff are permanent Adyuta Academy staff; they are not the instructor or trainees.
 
 TRAINING SCENE:
-Training yard pengoperasian crane skala industri, mobile crane besar terlihat utuh di area terbuka. Instruktur lapangan memberikan toolbox briefing kepada peserta di luar radius operasi; operator berada di kabin dalam kondisi latihan terkendali. Bambang dan Galih hadir bersama sebagai staf operasional, memakai APD lapangan yang sesuai. Tampilkan outrigger terpasang benar dan area dibarikade, tanpa orang di bawah beban.
+Training yard pengoperasian crane skala industri, mobile crane besar terlihat utuh di area terbuka. Instruktur lapangan memberikan toolbox briefing kepada peserta di luar radius operasi; operator berada di kabin dalam kondisi latihan terkendali. Amel, Bambang, dan Galih hadir bertiga sebagai staf Adyuta Academy; Bambang dan Galih mendampingi sisi operasional, sementara Amel mengamati briefing dari zona aman. Ketiganya memakai APD lapangan yang sesuai. Tampilkan outrigger terpasang benar dan area dibarikade, tanpa orang di bawah beban.
 
 PEOPLE AND STORY:
 Show a believable real training moment rather than a posed stock-photo group. The instructor and trainees are variable non-staff adults with distinct, natural Indonesian appearances; they may be different people in every training image. The recurring staff identities must remain exactly consistent with their supplied references. Make the requested staff count and combination correct, with faces visible and recognizable. Do not add unrequested recurring staff.
@@ -278,13 +278,13 @@ One single image, 16:9 landscape, minimum 1920x1080, high detail, suitable as a 
 ## 10/28 — Operator Forklift Kelas II
 
 **Nama aset:** `hero-operator-forklift-kelas-ii.webp`  
-**Staf tetap yang ditampilkan:** Amel, Rita, Bambang, dan Galih (2 staf)
+**Staf tetap yang ditampilkan:** Amel, Rita, Bambang, dan Galih (4 staf)
 
 ```text
 Create one premium photorealistic 16:9 landscape hero photograph for the Adyuta Academy training program “Operator Forklift Kelas II”.
 
 STRICT STAFF IDENTITY REFERENCES:
-Use the supplied canonical reference image(s) for exactly these recurring Adyuta Academy staff members: Amel, Rita, Bambang, dan Galih (2 staf). Reproduce each referenced staff member as the same individual, preserving exact facial identity, face geometry, skin tone, hairstyle, and apparent age. Do not substitute, merge, swap, or redesign their faces. The requested staff are permanent Adyuta Academy staff; they are not the instructor or trainees.
+Use the supplied canonical reference image(s) for exactly these recurring Adyuta Academy staff members: Amel, Rita, Bambang, dan Galih (4 staf). Reproduce each referenced staff member as the same individual, preserving exact facial identity, face geometry, skin tone, hairstyle, and apparent age. Do not substitute, merge, swap, or redesign their faces. The requested staff are permanent Adyuta Academy staff; they are not the instructor or trainees.
 
 TRAINING SCENE:
 Area praktik forklift di gudang pelatihan yang terang dan tertata, rak pallet, marka jalur pejalan kaki, dan forklift berhenti di zona latihan. Instruktur memberi arahan kepada peserta dengan jarak aman; seorang peserta duduk di kursi operator saat forklift dalam kondisi berhenti. Amel, Rita, Bambang, dan Galih berdiri di dekat banner “PELATIHAN OPERATOR FORKLIFT KELAS II” di sisi area, tidak menghalangi jalur. Tampilkan aturan pemisahan pejalan kaki dan kendaraan.
