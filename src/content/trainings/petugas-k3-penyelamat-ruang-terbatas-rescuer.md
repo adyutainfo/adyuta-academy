@@ -7,8 +7,8 @@ slug: petugas-k3-penyelamat-ruang-terbatas
 title: "Petugas K3 Penyelamat Ruang Terbatas (Rescuer)"
 description: "Petugas K3 Penyelamat Ruang Terbatas (Rescuer) adalah program pembinaan kompetensi untuk personel yang ditunjuk melakukan penyelamatan pekerja dalam keadaan darurat di ruang terbatas. Pembelajaran berfokus pada identifikasi bahaya, rencana tanggap darurat, fasilitas penyelamatan, komunikasi, pertolongan pertama, penggunaan SCBA, dan teknik evakuasi sesuai prosedur."
 featuredImage:
-  src: "/images/hero/training-featured-fallback.webp"
-  alt: "Ilustrasi pembinaan Petugas K3 Penyelamat Ruang Terbatas"
+  src: "/images/hero/19-petugas-k3-penyelamat-ruang-terbatas-rescuer-staff.webp"
+  alt: "Pelatihan Petugas K3 Penyelamat Ruang Terbatas (Rescuer) adalah pembelajaran rencana penyelamatan, penggunaan harness, tripod, winch, lifeline, dan pemantauan gas"
 categoryIds: []
 pubDate: '2026-12-11T00:00:00+07:00'
 updatedDate: '2026-12-11T00:00:00+07:00'
