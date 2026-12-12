@@ -227,3 +227,51 @@ Pemeriksaan ulang dilakukan terhadap halaman JDIH Permenaker 8 Tahun 2020, halam
 - [ ] CI untuk commit draft dan QA teknis selesai; QA visual manual belum dilakukan.
 
 **Kesimpulan:** dasar regulasi perpanjangan sudah cukup untuk menyusun konten edukasi dan draft internal, tetapi belum cukup untuk mengaktifkan layanan publik. Pertahankan draft sebagai non-publik sampai mekanisme pengajuan dan ruang lingkup operasional Adyuta dikonfirmasi.
+
+
+## 9. Validasi rumpun Lisensi K3 Pesawat Tenaga dan Produksi (PTP) (13 Desember 2026)
+
+### Sumber dan status regulasi
+
+- **Permenaker 38 Tahun 2016 tentang K3 Pesawat Tenaga dan Produksi** pada JDIH Kemnaker berstatus **berlaku** pada saat pemeriksaan.
+- Halaman JDIH: https://jdih.kemnaker.go.id/peraturan/detail/1430/peraturan-menteri-ketenagakerjaan-nomor-38-tahun-2016
+- Naskah resmi: https://jdih.kemnaker.go.id/asset/data_puu/permen_38_2016.pdf
+- Permenaker 38/2016 mencabut PER.04/MEN/1985 dan ketentuan terdahulu yang disebut pada Pasal 145.
+- Permenaker 11 Tahun 2026 tentang Tata Cara Pengawasan Ketenagakerjaan juga ditemukan berstatus berlaku. Pemeriksaan awal terhadap materi yang tersedia tidak menunjukkan perubahan terhadap Pasal 120–123 Permenaker 38/2016; tetap lakukan pengecekan JDIH bila ada perubahan regulasi berikutnya.
+
+### Ruang lingkup dan kategori
+
+1. **Pasal 4 ayat (2):** Pesawat Tenaga dan Produksi meliputi penggerak mula, mesin perkakas dan produksi, transmisi tenaga mekanik, dan tanur (furnace).
+2. **Pasal 110–111:** pekerjaan pemasangan/perakitan, pemeliharaan, perbaikan, perubahan/modifikasi dilakukan oleh teknisi K3 PTP; pengoperasian dilakukan operator K3 PTP. Operator mencakup operator penggerak mula, operator mesin perkakas dan produksi, serta operator tanur.
+3. **Pasal 113–119:** klasifikasi operator dan persyaratan berbeda menurut jenis mesin dan kelas. Penggerak mula dan mesin perkakas/produksi memiliki kelas I dan II; tanur memiliki kelas I/II dengan pengecualian klasifikasi untuk reheating furnace, kiln, dan oven. Teknisi memiliki persyaratan tersendiri pada Pasal 112.
+4. Jangan menggeneralisasi nama mesin, kelas, kewenangan, atau pengalaman. Nomenklatur pada lisensi dan sertifikat kompetensi harus dicocokkan dengan pasal terkait.
+
+### Ketentuan penerbitan dan perpanjangan
+
+- **Pasal 120 ayat (1):** permohonan awal diajukan Pengusaha atau Pengurus kepada Direktur Jenderal dengan fotokopi ijazah terakhir; surat keterangan pengalaman kerja membantu operator/teknisi PTP yang diterbitkan perusahaan; surat keterangan sehat dokter; fotokopi KTP; fotokopi sertifikat kompetensi; dan pas foto berwarna 2x3 (2 lembar) serta 4x6 (2 lembar).
+- **Pasal 121 ayat (1):** lisensi K3 berlaku 5 tahun dan dapat diperpanjang untuk jangka waktu yang sama.
+- **Pasal 121 ayat (2):** permohonan perpanjangan diajukan Pengusaha dan/atau Pengurus kepada Direktur Jenderal, dengan melampirkan persyaratan Pasal 120 ayat (1) dan lisensi K3 asli.
+- **Pasal 121 ayat (3):** permohonan diajukan paling lambat 30 hari sebelum masa berlaku lisensi berakhir.
+- **Pasal 122:** lisensi hanya berlaku selama operator atau teknisi PTP yang bersangkutan bekerja di perusahaan yang mengajukan permohonan.
+- **Pasal 123:** jika sertifikat kompetensi sebagaimana dimaksud Pasal 120 ayat (1) huruf e belum dapat dilaksanakan, dapat digunakan surat keterangan telah mengikuti pembinaan K3 yang diterbitkan Direktur Jenderal.
+
+### Alur resmi dan batas bukti publik
+
+- TemanK3 menyediakan Flow Chart Layanan K3 dan portal Personel. Flow Chart publik yang diperiksa belum cukup untuk memastikan SOP perpanjangan PTP yang spesifik.
+- User Guide TemanK3 versi 2.1 merupakan panduan lama. Panduan tersebut menunjukkan contoh perpanjangan mandiri dan alur permohonan PJK3 untuk kategori tertentu, tetapi tidak membuktikan hak akses atau SOP PTP yang berlaku saat ini.
+- Karena Permenaker secara eksplisit menempatkan Pengusaha dan/atau Pengurus sebagai pihak pengaju, materi layanan tidak boleh menyatakan PJK3 otomatis menjadi pemohon. Peran pendampingan PJK3 dan hak akses aktual perlu dikonfirmasi secara operasional.
+- Pemeriksaan ini belum memastikan tarif PNBP khusus perpanjangan PTP. Jangan menambahkan angka atau menyatakan komponen PNBP termasuk/terpisah tanpa dasar tarif resmi yang sesuai.
+- Tarif SIO Operator umum Rp2.250.000 tidak otomatis berlaku untuk PTP sebelum kategori, ruang lingkup, biaya, dan mekanisme layanan disetujui.
+
+### Status aktivasi
+
+- [x] Status JDIH dan naskah Permenaker 38/2016 diperiksa.
+- [x] Kategori personel dan rumpun peralatan dipetakan dari Pasal 4 dan Pasal 110–119.
+- [x] Masa berlaku, pihak pengaju, dokumen, dan tenggat perpanjangan diekstrak dari Pasal 120–123.
+- [x] Draft internal dibuat dengan `draft: true`, tanpa harga, dan tidak masuk katalog publik.
+- [ ] Konfirmasi hak akses aktual, SOP portal PTP, dan peran pendampingan PJK3.
+- [ ] Konfirmasi kategori/kelas yang dapat ditangani Adyuta serta petugas operasional.
+- [ ] Konfirmasi kanal dokumen aman dan komponen biaya resmi sebelum penawaran.
+- [ ] CI draft selesai dan QA teknis/visual manual dilakukan.
+
+**Kesimpulan:** regulasi cukup untuk menyiapkan materi edukasi dan draft internal. Layanan PTP belum boleh diaktifkan untuk pemesanan publik sebelum ruang lingkup dan mekanisme pendampingan Adyuta dikonfirmasi.
