@@ -28,7 +28,8 @@ Bagian ini adalah catatan keputusan final agar pekerjaan dapat dilanjutkan tanpa
 - Nama file harus mengikuti pola `pelatihan-<slug>.pdf`, misalnya `pelatihan-calon-ahli-k3-listrik.pdf`.
 - Slug memakai slug record pelatihan yang sudah ada; tidak membuat variasi slug baru.
 - Jika judul sudah diawali “Pelatihan”, awalan tidak boleh digandakan.
-- Asset publik berada di `public/downloads/pelatihan/` dan URL unduhnya berbentuk relatif terhadap situs, misalnya `/downloads/pelatihan/pelatihan-calon-ahli-k3-listrik.pdf`.
+- Asset publik berada di `public/downloads/pelatihan/<tahun>/` dan URL unduhnya berbentuk relatif terhadap situs, misalnya `/downloads/pelatihan/2027/pelatihan-calon-ahli-k3-listrik.pdf`.
+- Tahun ditempatkan pada folder, bukan suffix nama file, sehingga asset tahun berikutnya dapat ditambahkan tanpa mengganti pola nama pelatihan.
 
 ### Anchor halaman pelatihan di dalam PDF
 
@@ -80,7 +81,7 @@ Bagian ini adalah catatan keputusan final agar pekerjaan dapat dilanjutkan tanpa
 - Jika judul mengandung tanda baca atau singkatan, gunakan bentuk slug yang sudah dipakai record pelatihan; jangan membuat variasi nama file yang tidak stabil.
 - Contoh: `pelatihan-calon-ahli-k3-listrik.pdf`, `pelatihan-operator-boiler-kelas-i.pdf`, `pelatihan-tkpk-ii.pdf`.
 - Jika judul editorial sudah diawali kata “Pelatihan”, jangan menggandakan kata tersebut pada nama file.
-- Asset PDF disimpan di `public/downloads/pelatihan/` agar dapat dilayani langsung oleh situs static.
+- Asset PDF disimpan di `public/downloads/pelatihan/<tahun>/` agar setiap tahun dapat memiliki asset sendiri dan dilayani langsung oleh situs static.
 - Halaman pelatihan harus menyediakan preview PDF portrait dan tombol unduh PDF yang merujuk asset yang sama.
 - Preview harus memiliki fallback link untuk browser yang tidak mendukung embedded PDF, terutama perangkat mobile.
 - Commit harus dibuat per pelatihan setelah PDF, preview, validasi, dan build untuk pelatihan tersebut selesai.
@@ -114,7 +115,7 @@ Asset sampul `adyuta-academy-catalog-cover.webp` tetap dipelihara karena akan di
 - Create: `scripts/generate-training-pdf.mjs` — render halaman cetak menggunakan Chromium/Playwright, memaksa format A4 portrait, dan menulis satu file PDF.
 - Create: `tests/training-pdf-contract.test.mjs` — pengujian kontrak nama file, pemetaan slug, dan markup/link preview.
 - Modify: `src/pages/pelatihan/[slug]/index.astro` — sisipkan `TrainingPdfSection` pada posisi yang konsisten setelah informasi utama dan sebelum CTA akhir.
-- Create per batch: `public/downloads/pelatihan/pelatihan-<title>.pdf` — output final satu pelatihan.
+- Create per batch: `public/downloads/pelatihan/<tahun>/pelatihan-<title>.pdf` — output final satu pelatihan untuk satu tahun.
 - Do not modify: file upload lama yang tidak terkait dan file hasil build `dist/` sebagai source.
 
 ## PDF page contract
@@ -127,6 +128,7 @@ Setiap halaman PDF harus memiliki komposisi tetap:
 4. Ringkasan: blok pertama menjelaskan apa pelatihan tersebut dan dimulai dengan judul record.
 5. Informasi inti: tujuan/kompetensi, peserta atau persyaratan, serta materi atau cakupan utama.
 6. Footer: nomor WhatsApp, email atau kontak yang tersedia dari `src/lib/organization.ts`, dan nomor halaman bila diperlukan.
+7. Jadwal ringkas: tahun jadwal dan rentang tanggal pelaksanaan dari collection `schedules`, ditampilkan dalam grid padat agar tidak mengganggu komposisi satu halaman.
 
 Aturan layout:
 
@@ -136,6 +138,7 @@ Aturan layout:
 - Jangan membiarkan satu blok heading terpisah dari isi utamanya.
 - Hero image menggunakan ukuran terbatas; hindari background image penuh yang mengurangi keterbacaan dan boros tinta.
 - Semua isi harus muat satu halaman. Jika record terlalu panjang, gunakan ringkasan terstruktur dan item utama yang sudah ada di data; jangan mengecilkan font sampai tidak terbaca.
+- Jadwal pada PDF hanya menampilkan tahun dan rentang tanggal singkat. Detail lengkap tetap tersedia pada halaman jadwal situs.
 
 ## Web preview contract
 
@@ -237,10 +240,11 @@ Gunakan urutan ini dan commit satu per satu:
 
 **Files:**
 - Create: `scripts/generate-training-pdf.mjs` if not already created in the reusable setup.
-- Create: `public/downloads/pelatihan/pelatihan-calon-ahli-k3-listrik.pdf`
+- Create: `public/downloads/pelatihan/2027/pelatihan-calon-ahli-k3-listrik.pdf`
 - Modify: the 01 training page only.
 
 - [ ] Render the 01 print route with Chromium/Playwright using A4 portrait settings.
+- [ ] Sertakan jadwal ringkas tahun aktif dari collection `schedules` dan pastikan output tetap satu halaman.
 - [ ] Inspect PDF metadata and confirm one page, A4 dimensions, non-empty text, logo, WhatsApp number, title, and image.
 - [ ] Confirm the related page preview and download button resolve to the same public file.
 - [ ] Run `git diff --check`, `npm run check`, `npm test`, and `npm run build`.

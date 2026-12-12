@@ -1,7 +1,7 @@
 ---
 import { getValidatedContent } from '@/lib/content';
 import { organization } from '@/lib/organization';
-import { trainingPageAnchorLabel, trainingPageUrl, trainingWhatsappUrl } from '@/lib/training-pdf';
+import { TRAINING_PDF_YEAR, trainingPageAnchorLabel, trainingPageUrl, trainingWhatsappUrl } from '@/lib/training-pdf';
 
 type PdfItem = { label?: string; value?: string; title?: string; description?: string };
 type PdfBlock = { type?: string; id?: string; title?: string; description?: string; items?: PdfItem[] };
@@ -13,15 +13,25 @@ type Training = {
   blocks: PdfBlock[];
   draft: boolean;
 };
+type PdfSchedule = { dateLabel: string; startDate: string };
 
 export async function getStaticPaths() {
-  const { trainings } = await getValidatedContent();
+  const { trainings, schedules } = await getValidatedContent();
   return trainings
     .filter(({ data }) => !data.draft)
-    .map(({ data }) => ({ params: { slug: data.slug }, props: { training: data as Training } }));
+    .map(({ data }) => ({
+      params: { slug: data.slug },
+      props: {
+        training: data as Training,
+        schedules: schedules
+          .filter(({ data: schedule }) => schedule.trainingSlug === data.trainingSlug && !schedule.draft && schedule.startDate.slice(0, 4) === String(TRAINING_PDF_YEAR))
+          .sort((a, b) => a.data.startDate.localeCompare(b.data.startDate))
+          .map(({ data: schedule }) => ({ dateLabel: schedule.dateLabel, startDate: schedule.startDate })),
+      },
+    }));
 }
 
-const { training } = Astro.props as { training: Training };
+const { training, schedules = [] } = Astro.props as { training: Training; schedules?: PdfSchedule[] };
 const findBlock = (id: string) => training.blocks.find((block) => block.id === id);
 const summary = findBlock('ringkasan-program');
 const objectives = findBlock('tujuan-pembelajaran');
@@ -34,6 +44,7 @@ const audienceItems = audience?.items?.slice(0, 3) ?? [];
 const trainingUrl = trainingPageUrl(training.slug);
 const trainingUrlLabel = trainingPageAnchorLabel(training.title);
 const whatsappUrl = trainingWhatsappUrl(training.title);
+const shortDateLabel = (label: string) => label.replace(/\s+\d{4}$/, '');
 ---
 <!doctype html>
 <html lang="id">
@@ -62,6 +73,8 @@ const whatsappUrl = trainingWhatsappUrl(training.title);
       <section class="summary-grid" aria-label="Ringkasan program">
         {summaryItems.map((item) => <div><span>{item.label}</span><strong>{item.value}</strong></div>)}
       </section>
+
+      {schedules.length > 0 && <section class="schedule-strip" aria-label={`Jadwal pelatihan ${TRAINING_PDF_YEAR}`}><div><span class="section-label">JADWAL {TRAINING_PDF_YEAR}</span><strong>{schedules.length} angkatan tersedia</strong></div><div class="schedule-list">{schedules.map((schedule) => <span>{shortDateLabel(schedule.dateLabel)}</span>)}</div></section>}
 
       <section class="content-grid">
         <div class="content-column">
@@ -99,6 +112,7 @@ body { margin: 0; background: #e8e9e5; }
 .contact { flex-direction: column; align-items: flex-end; gap: 4px; }.contact span, .eyebrow, .section-label { color: #d86b2c; font-size: 8px; font-weight: 800; letter-spacing: .12em; }.contact-link { color: #14232d; font-size: 11px; font-weight: 800; text-decoration: none; }
 .pdf-heading { align-items: end; justify-content: space-between; gap: 10mm; padding: 9mm 0 7mm; }.pdf-heading > div { flex: 1; }.pdf-heading h1 { max-width: 125mm; margin: 4mm 0 2mm; font-size: 28px; line-height: 1.02; letter-spacing: -.045em; }.training-link { display: inline-block; max-width: 125mm; overflow-wrap: anywhere; color: #d86b2c; font-size: 7.5px; font-weight: 700; text-decoration: underline; }.training-link span { text-decoration: none; }.lead { max-width: 128mm; margin: 3mm 0 0; color: #52646c; font-size: 10px; line-height: 1.5; }.featured-image { width: 52mm; height: 29mm; object-fit: cover; }
 .summary-grid { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid #d8dcd6; border-bottom: 1px solid #d8dcd6; }.summary-grid div { min-height: 22mm; padding: 4mm 3mm 3mm 0; border-right: 1px solid #d8dcd6; }.summary-grid div:not(:first-child) { padding-left: 3mm; }.summary-grid div:last-child { border-right: 0; }.summary-grid span { display: block; margin-bottom: 2mm; color: #718087; font-size: 8px; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; }.summary-grid strong { display: block; font-size: 9px; line-height: 1.35; }
+.schedule-strip { display: grid; grid-template-columns: 32mm 1fr; gap: 4mm; align-items: center; padding: 3mm 0; border-bottom: 1px solid #d8dcd6; }.schedule-strip > div:first-child strong { display: block; margin-top: 1mm; font-size: 8.5px; }.schedule-list { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.5mm 3mm; }.schedule-list span { color: #52646c; font-size: 7.3px; line-height: 1.2; }
 .content-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; padding: 7mm 0 5mm; }.content-column { min-width: 0; }.content-column--dark { padding: 5mm; color: #fff; background: #14232d; }.content-column h2 { margin: 2mm 0 2mm; font-size: 15px; line-height: 1.08; letter-spacing: -.035em; }.section-description { margin: 0 0 3mm; color: #65757b; font-size: 8px; line-height: 1.4; }.content-column--dark .section-description { color: #c4d0d0; }.content-column ol { display: grid; gap: 2.5mm; margin: 3mm 0 0; padding: 0; list-style: none; counter-reset: item; }.content-column li { display: grid; grid-template-columns: 5mm 1fr; gap: 2mm; counter-increment: item; }.content-column li::before { grid-column: 1; grid-row: 1 / span 2; content: counter(item, decimal-leading-zero); color: #d86b2c; font-size: 9px; font-weight: 800; }.content-column li strong, .content-column li span { display: block; grid-column: 2; }.content-column li strong { font-size: 8.5px; line-height: 1.2; }.content-column li span { margin-top: 1mm; color: #64757b; font-size: 7.3px; line-height: 1.3; }.content-column--dark li span { color: #c4d0d0; }
 .audience { padding: 4mm 0 5mm; border-top: 1px solid #d8dcd6; }.audience > div { gap: 5mm; margin-top: 3mm; }.audience p { flex: 1; margin: 0; padding-right: 4mm; border-right: 1px solid #d8dcd6; color: #64757b; font-size: 7.5px; line-height: 1.35; }.audience p:last-child { border-right: 0; }.audience p strong { display: block; margin-bottom: 1mm; color: #14232d; font-size: 8.5px; }
 .pdf-footer { align-items: end; justify-content: space-between; gap: 8mm; padding-top: 5mm; border-top: 2px solid #14232d; color: #64757b; font-size: 7px; line-height: 1.35; }.pdf-footer strong, .pdf-footer span { display: block; }.pdf-footer strong { margin-bottom: 1mm; color: #14232d; font-size: 8.5px; }.pdf-footer a { color: inherit; text-decoration: underline; }.pdf-footer > span { max-width: 70mm; text-align: right; }

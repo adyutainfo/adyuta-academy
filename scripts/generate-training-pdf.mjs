@@ -1,7 +1,7 @@
 import fs from 'node:fs/promises';
 import { chromium } from 'playwright';
 
-const [, , slug = 'calon-ahli-k3-listrik', outputPath = `public/downloads/pelatihan/pelatihan-${slug}.pdf`] = process.argv;
+const [, , slug = 'calon-ahli-k3-listrik', outputPath = `public/downloads/pelatihan/2027/pelatihan-${slug}.pdf`] = process.argv;
 const baseUrl = process.env.PDF_BASE_URL || 'http://127.0.0.1:4321';
 const browser = await chromium.launch({
   headless: true,
