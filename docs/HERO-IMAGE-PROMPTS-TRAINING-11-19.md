@@ -22,13 +22,13 @@ identity drift, different face, face swap, merged faces, wrong staff identity, i
 ---
 
 
-## 11/28 — Operator Penggerak Mula Kelas I
+## 11/28 — Operator Penggerak Mula I
 
 **Nama aset:** `hero-operator-penggerak-mula-i.webp`  
 **Staf:** Bambang dan Amel
 
 ```text
-Create one premium photorealistic 16:9 landscape hero photograph for the Adyuta Academy training program "Operator Penggerak Mula Kelas I".
+Create one premium photorealistic 16:9 landscape hero photograph for the Adyuta Academy training program "Operator Penggerak Mula I".
 
 STRICT STAFF IDENTITY REFERENCES: Use the supplied canonical reference images for exactly these recurring Adyuta Academy staff members: Bambang dan Amel. Reproduce each as the same individual, preserving exact facial identity, face geometry, skin tone, hairstyle, and apparent age. Never substitute, merge, swap, or redesign their faces. These are permanent staff, not instructors or trainees.
 
@@ -43,13 +43,13 @@ OUTPUT: One image, 16:9 landscape, minimum 1920x1080, suitable as website hero. 
 
 ---
 
-## 12/28 — Operator Penggerak Mula Kelas II
+## 12/28 — Operator Penggerak Mula II
 
 **Nama aset:** `hero-operator-penggerak-mula-ii.webp`  
 **Staf:** Rita, Bambang, dan Galih
 
 ```text
-Create one premium photorealistic 16:9 landscape hero photograph for the Adyuta Academy training program "Operator Penggerak Mula Kelas II".
+Create one premium photorealistic 16:9 landscape hero photograph for the Adyuta Academy training program "Operator Penggerak Mula II".
 
 STRICT STAFF IDENTITY REFERENCES: Use the supplied canonical reference images for exactly these recurring Adyuta Academy staff members: Rita, Bambang, dan Galih. Reproduce each as the same individual, preserving exact facial identity, face geometry, skin tone, hairstyle, and apparent age. Never substitute, merge, swap, or redesign their faces. These are permanent staff, not instructors or trainees.
 
@@ -64,13 +64,13 @@ OUTPUT: One image, 16:9 landscape, minimum 1920x1080, suitable as website hero. 
 
 ---
 
-## 13/28 — Operator PTP Kelas I
+## 13/28 — Operator PTP I
 
 **Nama aset:** `hero-operator-ptp-i.webp`  
 **Staf:** Rita dan Amel
 
 ```text
-Create one premium photorealistic 16:9 landscape hero photograph for the Adyuta Academy training program "Operator PTP Kelas I".
+Create one premium photorealistic 16:9 landscape hero photograph for the Adyuta Academy training program "Operator PTP I".
 
 STRICT STAFF IDENTITY REFERENCES: Use the supplied canonical reference images for exactly these recurring Adyuta Academy staff members: Rita dan Amel. Reproduce each as the same individual, preserving exact facial identity, face geometry, skin tone, hairstyle, and apparent age. Never substitute, merge, swap, or redesign their faces. These are permanent staff, not instructors or trainees.
 
@@ -85,13 +85,13 @@ OUTPUT: One image, 16:9 landscape, minimum 1920x1080, suitable as website hero. 
 
 ---
 
-## 14/28 — Operator PTP Kelas II
+## 14/28 — Operator PTP II
 
 **Nama aset:** `hero-operator-ptp-ii.webp`  
 **Staf:** Rita, Bambang, dan Galih
 
 ```text
-Create one premium photorealistic 16:9 landscape hero photograph for the Adyuta Academy training program "Operator PTP Kelas II".
+Create one premium photorealistic 16:9 landscape hero photograph for the Adyuta Academy training program "Operator PTP II".
 
 STRICT STAFF IDENTITY REFERENCES: Use the supplied canonical reference images for exactly these recurring Adyuta Academy staff members: Rita, Bambang, dan Galih. Reproduce each as the same individual, preserving exact facial identity, face geometry, skin tone, hairstyle, and apparent age. Never substitute, merge, swap, or redesign their faces. These are permanent staff, not instructors or trainees.
 
