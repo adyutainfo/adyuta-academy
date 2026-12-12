@@ -1,40 +1,40 @@
-export const TRAINING_CATALOG_SLUGS = [
-  'calon-ahli-k3-listrik',
-  'calon-ahli-k3-umum',
-  'juru-ikat-rigger',
-  'operator-alat-berat',
-  'operator-boiler-kelas-i',
-  'operator-boiler-kelas-ii',
-  'operator-crane-kelas-i',
-  'operator-crane-kelas-ii',
-  'operator-crane-kelas-iii',
-  'operator-forklift-kelas-ii',
-  'operator-penggerak-mula-i',
-  'operator-penggerak-mula-ii',
-  'operator-ptp-i',
-  'operator-ptp-ii',
-  'petugas-damkar-kelas-a',
-  'petugas-damkar-kelas-b',
-  'petugas-damkar-kelas-c',
-  'petugas-damkar-kelas-d',
-  'petugas-k3-penyelamat-ruang-terbatas',
-  'supervisi-perancah',
-  'teknisi-k3-deteksi-gas-ruang-terbatas',
-  'teknisi-k3-listrik',
-  'teknisi-k3-ruang-terbatas-cse',
-  'teknisi-perancah',
-  'tkbt-i',
-  'tkbt-ii',
-  'tkpk-i',
-  'tkpk-ii',
-] as const;
+import type manifest2027 from '../data/training-catalogs/2027.json';
 
-export const TRAINING_CATALOG_TITLES = [
-  'Calon Ahli K3 Listrik', 'Calon Ahli K3 Umum', 'Juru Ikat (Rigger)', 'Operator Alat Berat',
-  'Operator Boiler Kelas I', 'Operator Boiler Kelas II', 'Operator Crane Kelas I', 'Operator Crane Kelas II',
-  'Operator Crane Kelas III', 'Operator Forklift Kelas II', 'Operator Penggerak Mula I', 'Operator Penggerak Mula II',
-  'Operator PTP I', 'Operator PTP II', 'Petugas Damkar Kelas A', 'Petugas Damkar Kelas B',
-  'Petugas Damkar Kelas C', 'Petugas Damkar Kelas D', 'Petugas K3 Penyelamat Ruang Terbatas (Rescuer)', 'Supervisi Perancah',
-  'Teknisi K3 Deteksi Gas Ruang Terbatas', 'Teknisi K3 Listrik', 'Teknisi K3 Ruang Terbatas (CSE)', 'Teknisi Perancah',
-  'TKBT I', 'TKBT II', 'TKPK I', 'TKPK II',
-] as const;
+export type TrainingCatalogProgram = {
+  order: number;
+  slug: string;
+  title: string;
+  pdf: string;
+};
+
+export type TrainingCatalogManifest = {
+  year: number;
+  title: string;
+  cover: string;
+  toc: string;
+  programs: TrainingCatalogProgram[];
+};
+
+const catalogModules = import.meta.glob('../data/training-catalogs/*.json', {
+  eager: true,
+  import: 'default',
+}) as Record<string, TrainingCatalogManifest>;
+
+export function getTrainingCatalog(year = 2027): TrainingCatalogManifest {
+  const key = `../data/training-catalogs/${year}.json`;
+  const catalog = catalogModules[key];
+  if (!catalog) throw new Error(`Manifest katalog pelatihan edisi ${year} tidak ditemukan: ${key}`);
+  return catalog;
+}
+
+export function getTrainingCatalogYears(): number[] {
+  return Object.keys(catalogModules)
+    .map((key) => Number(key.match(/\/(\d+)\.json$/)?.[1]))
+    .filter(Number.isInteger)
+    .sort((a, b) => a - b);
+}
+
+// Alias kompatibilitas untuk pemakaian lama; data tetap berasal dari manifest.
+const catalog2027 = getTrainingCatalog(2027);
+export const TRAINING_CATALOG_SLUGS = catalog2027.programs.map(({ slug }) => slug);
+export const TRAINING_CATALOG_TITLES = catalog2027.programs.map(({ title }) => title);
