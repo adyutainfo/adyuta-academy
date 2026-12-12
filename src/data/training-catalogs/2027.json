@@ -1,0 +1,176 @@
+{
+  "year": 2027,
+  "title": "Katalog Pelatihan Adyuta Academy 2027",
+  "cover": "katalog-pelatihan-2027-sampul-depan.pdf",
+  "toc": "katalog-pelatihan-2027-daftar-isi.pdf",
+  "programs": [
+    {
+      "order": 1,
+      "slug": "calon-ahli-k3-listrik",
+      "title": "Calon Ahli K3 Listrik",
+      "pdf": "pelatihan-calon-ahli-k3-listrik.pdf"
+    },
+    {
+      "order": 2,
+      "slug": "calon-ahli-k3-umum",
+      "title": "Calon Ahli K3 Umum",
+      "pdf": "pelatihan-calon-ahli-k3-umum.pdf"
+    },
+    {
+      "order": 3,
+      "slug": "juru-ikat-rigger",
+      "title": "Juru Ikat (Rigger)",
+      "pdf": "pelatihan-juru-ikat-rigger.pdf"
+    },
+    {
+      "order": 4,
+      "slug": "operator-alat-berat",
+      "title": "Operator Alat Berat",
+      "pdf": "pelatihan-operator-alat-berat.pdf"
+    },
+    {
+      "order": 5,
+      "slug": "operator-boiler-kelas-i",
+      "title": "Operator Boiler Kelas I",
+      "pdf": "pelatihan-operator-boiler-kelas-i.pdf"
+    },
+    {
+      "order": 6,
+      "slug": "operator-boiler-kelas-ii",
+      "title": "Operator Boiler Kelas II",
+      "pdf": "pelatihan-operator-boiler-kelas-ii.pdf"
+    },
+    {
+      "order": 7,
+      "slug": "operator-crane-kelas-i",
+      "title": "Operator Crane Kelas I",
+      "pdf": "pelatihan-operator-crane-kelas-i.pdf"
+    },
+    {
+      "order": 8,
+      "slug": "operator-crane-kelas-ii",
+      "title": "Operator Crane Kelas II",
+      "pdf": "pelatihan-operator-crane-kelas-ii.pdf"
+    },
+    {
+      "order": 9,
+      "slug": "operator-crane-kelas-iii",
+      "title": "Operator Crane Kelas III",
+      "pdf": "pelatihan-operator-crane-kelas-iii.pdf"
+    },
+    {
+      "order": 10,
+      "slug": "operator-forklift-kelas-ii",
+      "title": "Operator Forklift Kelas II",
+      "pdf": "pelatihan-operator-forklift-kelas-ii.pdf"
+    },
+    {
+      "order": 11,
+      "slug": "operator-penggerak-mula-i",
+      "title": "Operator Penggerak Mula I",
+      "pdf": "pelatihan-operator-penggerak-mula-i.pdf"
+    },
+    {
+      "order": 12,
+      "slug": "operator-penggerak-mula-ii",
+      "title": "Operator Penggerak Mula II",
+      "pdf": "pelatihan-operator-penggerak-mula-ii.pdf"
+    },
+    {
+      "order": 13,
+      "slug": "operator-ptp-i",
+      "title": "Operator PTP I",
+      "pdf": "pelatihan-operator-ptp-i.pdf"
+    },
+    {
+      "order": 14,
+      "slug": "operator-ptp-ii",
+      "title": "Operator PTP II",
+      "pdf": "pelatihan-operator-ptp-ii.pdf"
+    },
+    {
+      "order": 15,
+      "slug": "petugas-damkar-kelas-a",
+      "title": "Petugas Damkar Kelas A",
+      "pdf": "pelatihan-petugas-damkar-kelas-a.pdf"
+    },
+    {
+      "order": 16,
+      "slug": "petugas-damkar-kelas-b",
+      "title": "Petugas Damkar Kelas B",
+      "pdf": "pelatihan-petugas-damkar-kelas-b.pdf"
+    },
+    {
+      "order": 17,
+      "slug": "petugas-damkar-kelas-c",
+      "title": "Petugas Damkar Kelas C",
+      "pdf": "pelatihan-petugas-damkar-kelas-c.pdf"
+    },
+    {
+      "order": 18,
+      "slug": "petugas-damkar-kelas-d",
+      "title": "Petugas Damkar Kelas D",
+      "pdf": "pelatihan-petugas-damkar-kelas-d.pdf"
+    },
+    {
+      "order": 19,
+      "slug": "petugas-k3-penyelamat-ruang-terbatas",
+      "title": "Petugas K3 Penyelamat Ruang Terbatas (Rescuer)",
+      "pdf": "pelatihan-petugas-k3-penyelamat-ruang-terbatas-rescuer.pdf"
+    },
+    {
+      "order": 20,
+      "slug": "supervisi-perancah",
+      "title": "Supervisi Perancah",
+      "pdf": "pelatihan-supervisi-perancah.pdf"
+    },
+    {
+      "order": 21,
+      "slug": "teknisi-k3-deteksi-gas-ruang-terbatas",
+      "title": "Teknisi K3 Deteksi Gas Ruang Terbatas",
+      "pdf": "pelatihan-teknisi-k3-deteksi-gas-ruang-terbatas.pdf"
+    },
+    {
+      "order": 22,
+      "slug": "teknisi-k3-listrik",
+      "title": "Teknisi K3 Listrik",
+      "pdf": "pelatihan-teknisi-k3-listrik.pdf"
+    },
+    {
+      "order": 23,
+      "slug": "teknisi-k3-ruang-terbatas-cse",
+      "title": "Teknisi K3 Ruang Terbatas (CSE)",
+      "pdf": "pelatihan-teknisi-k3-ruang-terbatas-cse.pdf"
+    },
+    {
+      "order": 24,
+      "slug": "teknisi-perancah",
+      "title": "Teknisi Perancah",
+      "pdf": "pelatihan-teknisi-perancah.pdf"
+    },
+    {
+      "order": 25,
+      "slug": "tkbt-i",
+      "title": "TKBT I",
+      "pdf": "pelatihan-tkbt-i.pdf"
+    },
+    {
+      "order": 26,
+      "slug": "tkbt-ii",
+      "title": "TKBT II",
+      "pdf": "pelatihan-tkbt-ii.pdf"
+    },
+    {
+      "order": 27,
+      "slug": "tkpk-i",
+      "title": "TKPK I",
+      "pdf": "pelatihan-tkpk-i.pdf"
+    },
+    {
+      "order": 28,
+      "slug": "tkpk-ii",
+      "title": "TKPK II",
+      "pdf": "pelatihan-tkpk-ii.pdf"
+    }
+  ]
+}
