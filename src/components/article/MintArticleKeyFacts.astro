@@ -1,0 +1,35 @@
+---
+import type { ArticleBlock } from './article-types';
+const { block } = Astro.props as { block: ArticleBlock };
+---
+<section class="mint-facts">
+  <div class="mint-facts__inner">
+    <header>
+      <span class="eyebrow">Ringkasan</span>
+      {block.title && <h2>{block.title}</h2>}
+      {block.description && <p class="description">{block.description}</p>}
+    </header>
+    <div class="mint-facts__cards">
+      {block.items?.map((item) => (
+        <div class="card">
+          <span class="label">{item.label || item.title}</span>
+          <strong>{item.value || item.description}</strong>
+          {item.detail && <p>{item.detail}</p>}
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+<style>
+  .mint-facts { padding: 36px 0; border-bottom: 1px solid var(--color-line); }
+  .mint-facts__inner { padding: 28px; background: #f4f8f8; border: 1px solid #d6e0e2; }
+  .eyebrow { color: #1f5f66; font-size: .7rem; font-weight: 850; letter-spacing: .1em; text-transform: uppercase; }
+  h2 { margin: 10px 0 10px; font-size: clamp(1.65rem, 3vw, 2.2rem); line-height: 1.1; letter-spacing: -.045em; }
+  .description { margin: 0; color: var(--color-muted); max-width: 60ch; }
+  .mint-facts__cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 22px; }
+  .card { padding: 18px; background: #fff; border: 1px solid #dce7e8; }
+  .label { display: block; margin-bottom: 8px; color: #1f5f66; font-size: .72rem; font-weight: 850; letter-spacing: .1em; text-transform: uppercase; }
+  strong { display: block; color: var(--color-ink); line-height: 1.35; }
+  .card p { margin: 8px 0 0; color: var(--color-muted); line-height: 1.6; font-size: .92rem; }
+  @media(max-width:700px) { .mint-facts__cards { grid-template-columns: 1fr; } .mint-facts__inner { padding: 22px; } }
+</style>

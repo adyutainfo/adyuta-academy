@@ -1,0 +1,32 @@
+---
+import type { ArticleBlock } from './article-types';
+const { block } = Astro.props as { block: ArticleBlock };
+---
+<section class="alfa-facts">
+  {block.title && <h2>{block.title}</h2>}
+  {block.description && <p class="description">{block.description}</p>}
+  <ol class="alfa-facts__list">
+    {block.items?.map((item, index) => (
+      <li class="item">
+        <span class="num">{String(index + 1).padStart(2, '0')}</span>
+        <div>
+          <span class="label">{item.label || item.title}</span>
+          <strong>{item.value || item.description}</strong>
+          {item.detail && <small>{item.detail}</small>}
+        </div>
+      </li>
+    ))}
+  </ol>
+</section>
+<style>
+  .alfa-facts { padding: 36px 0; border-bottom: 1px solid var(--color-line); }
+  h2 { margin: 0 0 10px; font-size: clamp(1.65rem, 3vw, 2.3rem); line-height: 1.1; letter-spacing: -.045em; }
+  .description { margin: 0; color: var(--color-muted); }
+  .alfa-facts__list { list-style: none; margin: 24px 0 0; padding: 0; display: grid; gap: 0; border: 1px solid var(--color-line); }
+  .item { display: grid; grid-template-columns: 60px 1fr; gap: 14px; padding: 18px; border-bottom: 1px solid var(--color-line); background: #fff; }
+  .item:last-child { border-bottom: 0; }
+  .num { color: var(--color-orange); font-size: 1.1rem; font-weight: 900; }
+  .label { display: block; color: var(--color-muted); font-size: .72rem; font-weight: 850; letter-spacing: .1em; text-transform: uppercase; margin-bottom: 5px; }
+  strong { display: block; color: var(--color-ink); line-height: 1.35; }
+  small { display: block; margin-top: 6px; color: var(--color-muted); line-height: 1.5; }
+</style>

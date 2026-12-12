@@ -1,0 +1,36 @@
+---
+import type { ArticleBlock } from './article-types';
+const { block } = Astro.props as { block: ArticleBlock };
+---
+<section class="gum-facts">
+  <div class="gum-facts__layout">
+    <header class="gum-facts__head">
+      {block.title && <h2>{block.title}</h2>}
+      {block.description && <p class="description">{block.description}</p>}
+    </header>
+    <div class="gum-facts__rows">
+      {block.items?.map((item) => (
+        <div class="row">
+          <div class="row__label"><span>{item.label || item.title}</span></div>
+          <div class="row__body">
+            <strong>{item.value || item.description}</strong>
+            {item.detail && <p>{item.detail}</p>}
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+<style>
+  .gum-facts { padding: 36px 0; border-bottom: 1px solid var(--color-line); }
+  .gum-facts__layout { display: grid; grid-template-columns: minmax(0, .4fr) minmax(0, .6fr); gap: 28px; align-items: start; }
+  h2 { margin: 0 0 10px; font-size: clamp(1.65rem, 3vw, 2.2rem); line-height: 1.1; letter-spacing: -.045em; }
+  .description { margin: 0; color: var(--color-muted); line-height: 1.7; }
+  .gum-facts__rows { border-top: 1px solid var(--color-line); }
+  .row { display: grid; grid-template-columns: minmax(120px, .35fr) minmax(0, 1fr); gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--color-line); }
+  .row__label span { color: var(--color-orange); font-size: .72rem; font-weight: 850; letter-spacing: .1em; text-transform: uppercase; }
+  strong { display: block; color: var(--color-ink); line-height: 1.35; }
+  .row__body p { margin: 6px 0 0; color: var(--color-muted); line-height: 1.6; font-size: .92rem; }
+  @media(max-width:800px) { .gum-facts__layout { grid-template-columns: 1fr; gap: 18px; } }
+  @media(max-width:560px) { .row { grid-template-columns: 1fr; gap: 6px; } }
+</style>

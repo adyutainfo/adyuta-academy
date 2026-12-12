@@ -19,6 +19,13 @@ import AltArticleFaqAccordion from './AltArticleFaqAccordion.astro';
 import AltArticleGlossary from './AltArticleGlossary.astro';
 import AltArticleIntroPanel from './AltArticleIntroPanel.astro';
 import AltArticleKeyFacts from './AltArticleKeyFacts.astro';
+import CerryArticleKeyFacts from './CerryArticleKeyFacts.astro';
+import GumArticleKeyFacts from './GumArticleKeyFacts.astro';
+import AlfaArticleKeyFacts from './AlfaArticleKeyFacts.astro';
+import MintArticleKeyFacts from './MintArticleKeyFacts.astro';
+import NovaArticleKeyFacts from './NovaArticleKeyFacts.astro';
+import LumaArticleKeyFacts from './LumaArticleKeyFacts.astro';
+import PikoArticleKeyFacts from './PikoArticleKeyFacts.astro';
 import AltArticleLegalNotice from './AltArticleLegalNotice.astro';
 import CerryArticleDefinition from './CerryArticleDefinition.astro';
 import GumArticleDefinition from './GumArticleDefinition.astro';
@@ -66,6 +73,13 @@ const componentRegistry = {
   'vera-article-definition': VeraArticleDefinition,
   'article-facts': ArticleKeyFacts,
   'alt-article-facts': AltArticleKeyFacts,
+  'cerry-article-facts': CerryArticleKeyFacts,
+  'gum-article-facts': GumArticleKeyFacts,
+  'alfa-article-facts': AlfaArticleKeyFacts,
+  'mint-article-facts': MintArticleKeyFacts,
+  'nova-article-facts': NovaArticleKeyFacts,
+  'luma-article-facts': LumaArticleKeyFacts,
+  'piko-article-facts': PikoArticleKeyFacts,
   'article-table': ArticleComparisonTable,
   'alt-article-table': AltArticleComparisonTable,
   'article-timeline': ArticleTimeline,
@@ -90,12 +104,23 @@ const componentRegistry = {
   'alt-article-training-cta': AltArticleTrainingCta,
   'article-section': ArticleKeyFacts,
   'alt-article-section': AltArticleKeyFacts,
+  'cerry-article-section': CerryArticleKeyFacts,
+  'gum-article-section': GumArticleKeyFacts,
+  'alfa-article-section': AlfaArticleKeyFacts,
+  'mint-article-section': MintArticleKeyFacts,
+  'nova-article-section': NovaArticleKeyFacts,
+  'luma-article-section': LumaArticleKeyFacts,
+  'piko-article-section': PikoArticleKeyFacts,
 } as const;
 ---
 
 <div class="article-blocks">
-  {blocks.map((block) => {
-    const Component = componentRegistry[block.type as keyof typeof componentRegistry] || ArticleDefinitionBlock;
+  {blocks.map((block, index) => {
+    const type = typeof block.type === 'string' ? block.type : '';
+    const Component = componentRegistry[type as keyof typeof componentRegistry];
+    if (!Component) {
+      throw new Error(`Article block type "${type}" tidak dikenal pada block ke-${index + 1}.`);
+    }
     return Component === ArticleTrainingCta || Component === AltArticleTrainingCta
       ? <Component block={block} training={relatedTraining} />
       : <Component block={block} />;

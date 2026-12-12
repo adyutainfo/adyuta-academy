@@ -1,0 +1,32 @@
+---
+import type { ArticleBlock } from './article-types';
+const { block } = Astro.props as { block: ArticleBlock };
+---
+<section class="piko-facts">
+  <header class="piko-facts__head">
+    {block.title && <h2>{block.title}</h2>}
+    {block.description && <p class="description">{block.description}</p>}
+  </header>
+  <div class="piko-facts__grid">
+    {block.items?.map((item, index) => (
+      <article class="card">
+        <span class="badge">{String(index + 1).padStart(2, '0')}</span>
+        <span class="label">{item.label || item.title}</span>
+        <strong>{item.value || item.description}</strong>
+        {item.detail && <p>{item.detail}</p>}
+      </article>
+    ))}
+  </div>
+</section>
+<style>
+  .piko-facts { padding: 36px 0; border-bottom: 1px solid var(--color-line); }
+  h2 { margin: 0 0 10px; font-size: clamp(1.65rem, 3vw, 2.3rem); line-height: 1.1; letter-spacing: -.045em; }
+  .description { margin: 0; color: var(--color-muted); }
+  .piko-facts__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 22px; }
+  .card { padding: 20px; border: 1px solid #d9dde3; background: #f7f9fc; }
+  .badge { display: inline-grid; place-items: center; width: 30px; height: 30px; margin-bottom: 12px; border-radius: 50%; background: #3f5f8a; color: #fff; font-size: .72rem; font-weight: 850; }
+  .label { display: block; margin-bottom: 6px; color: #3f5f8a; font-size: .72rem; font-weight: 850; letter-spacing: .1em; text-transform: uppercase; }
+  strong { display: block; color: var(--color-ink); line-height: 1.35; }
+  .card p { margin: 8px 0 0; color: var(--color-muted); line-height: 1.6; font-size: .92rem; }
+  @media(max-width:700px) { .piko-facts__grid { grid-template-columns: 1fr; } }
+</style>
