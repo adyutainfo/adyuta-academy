@@ -46,7 +46,7 @@ function validateItems(
 }
 
 function validateBlock(type: string, block: UnknownBlock, where: string, issues: string[]): void {
-  if (!isText(block.title)) issues.push(`${where}: title wajib diisi.`);
+  if (type !== 'article-quote' && !isText(block.title)) issues.push(`${where}: title wajib diisi.`);
 
   if (type === 'article-intro') {
     if (!Array.isArray(block.paragraphs) || block.paragraphs.length === 0 || !block.paragraphs.every(isText)) {
