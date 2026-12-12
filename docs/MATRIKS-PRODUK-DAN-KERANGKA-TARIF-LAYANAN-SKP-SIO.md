@@ -192,9 +192,9 @@ Sebelum suatu kategori ditampilkan sebagai layanan siap dipesan:
 
 Harga kompetitor adalah informasi komersial yang dipublikasikan penyedia masing-masing, bukan tarif resmi pemerintah. Cakupan paket, pajak, biaya eksternal, dan kondisi kasus tidak selalu setara; karena itu benchmark digunakan sebagai jangkar posisi harga, bukan perbandingan identik satu banding satu.
 
-### 11.2 Usulan tarif Adyuta Academy
+### 11.2 Usulan tarif awal Adyuta Academy (historis; bukan tarif publik final)
 
-| Kode | Kategori | Usulan jasa per orang | Dasar posisi |
+| Kode | Kategori | Usulan tarif awal per orang | Dasar posisi |
 |---|---|---:|---|
 | SKP-UMUM | Perpanjangan SKP Ahli K3 Umum | **Rp2.300.000** | Setara benchmark kelas atas Betracom; di atas harga BSAFE, Kiamori, dan 4Life |
 | SKP-SPESIALIS-PAA | SKP Ahli K3 spesialis/PAA | **Rp2.800.000** | Mengikuti benchmark Betracom untuk kelompok SKP spesialis/PAA; hanya setelah SOP dan akses diverifikasi |
@@ -210,7 +210,7 @@ Harga kompetitor adalah informasi komersial yang dipublikasikan penyedia masing-
 
 ### 11.3 Ketentuan komersial yang menyertai usulan tarif
 
-1. Tarif di atas adalah jasa pendampingan Adyuta Academy per orang untuk kasus standar dengan dokumen yang wajar dan lengkap.
+1. Tarif layanan publik SKP Ahli K3 Umum dan SIO Operator berlaku per orang untuk kasus standar dengan dokumen yang wajar dan lengkap; PNBP yang berlaku sudah termasuk di dalamnya.
 2. Untuk tarif publik standar SKP Ahli K3 Umum dan SIO Operator, biaya resmi pemerintah/PNBP yang berlaku sudah termasuk dalam tarif layanan. Jangan menagih ulang komponen tersebut. Pastikan nominal dan dasar pungutan sesuai ketentuan resmi kategori yang diproses.
 3. Pajak, ongkir, perjalanan, dan biaya eksternal yang benar-benar timbul ditampilkan terpisah sesuai kondisi dan status perpajakan usaha.
 4. Kasus khusus tidak otomatis mengikuti tarif standar; pelanggan harus menerima penawaran tertulis dan menyetujuinya sebelum pekerjaan dimulai.
