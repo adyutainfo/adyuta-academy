@@ -75,7 +75,7 @@ export async function getStaticPaths() {
   return [...categoryPaths, ...trainingPaths];
 }
 const { kind, title, description, featuredImage, slug, programs = [], schedules: upcomingSchedules = [], blocks = [] } = Astro.props;
-const trainingPdfAvailable = kind === 'training' && ['calon-ahli-k3-listrik', 'calon-ahli-k3-umum', 'juru-ikat-rigger', 'operator-alat-berat', 'operator-boiler-kelas-i', 'operator-boiler-kelas-ii', 'operator-crane-kelas-i', 'operator-crane-kelas-ii'].includes(slug);
+const trainingPdfAvailable = kind === 'training' && ['calon-ahli-k3-listrik', 'calon-ahli-k3-umum', 'juru-ikat-rigger', 'operator-alat-berat', 'operator-boiler-kelas-i', 'operator-boiler-kelas-ii', 'operator-crane-kelas-i', 'operator-crane-kelas-ii', 'operator-crane-kelas-iii'].includes(slug);
 ---
 <SiteLayout title={title + ' | Adyuta Academy'} description={description} serviceTitle={kind === 'training' ? title : undefined}>
   <Breadcrumb items={[{ label: 'Beranda', href: '/' }, { label: 'Pelatihan', href: '/pelatihan/' }, { label: title }]} />
