@@ -17,6 +17,7 @@ draft: false
 trainingId: 2
 blocks:
   - type: "article-intro"
+    id: "intro-calon-ahli-k3-umum"
     title: "Apa yang dimaksud calon Ahli K3 Umum?"
     paragraphs:
       - "Calon Ahli K3 Umum adalah peserta yang sedang mengikuti pembinaan dan proses sertifikasi kompetensi untuk mempersiapkan diri menjalankan peran Ahli Keselamatan dan Kesehatan Kerja umum. Fokusnya mencakup prinsip K3 lintas bidang, pengawasan, pengendalian risiko, dan penerapan program K3 di tempat kerja."
