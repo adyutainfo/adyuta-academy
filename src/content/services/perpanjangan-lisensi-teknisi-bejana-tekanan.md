@@ -10,9 +10,9 @@ pubDate: "2026-12-13T00:00:00Z"
 updatedDate: "2026-12-13T17:00:00+07:00"
 draft: false
 hero:
-  eyebrow: "Draft internal · Aktivasi menunggu verifikasi"
+  eyebrow: "Informasi layanan · Konsultasi awal gratis"
   title: "Konsultasi Perpanjangan Lisensi K3 Teknisi Bejana Tekanan dan Tangki Timbun"
-  description: "Halaman persiapan internal untuk konsultasi perpanjangan Lisensi K3 Teknisi Bejana Tekanan dan Tangki Timbun. Kualifikasi teknisi, hubungan kerja, hak akses, SOP, dan cakupan PJK3 harus diverifikasi sebelum layanan ditawarkan."
+  description: "Informasi awal perpanjangan Lisensi K3 Teknisi Bejana Tekanan dan Tangki Timbun. Konsultasi awal gratis; kualifikasi teknisi, hubungan kerja, hak akses, SOP, serta ruang lingkup PJK3 diperiksa sebelum kasus diterima."
   actionLabel: "Konsultasi awal"
   actionMessage: "Halo Adyuta Academy, saya ingin menanyakan informasi awal perpanjangan Lisensi K3 Teknisi Bejana Tekanan dan Tangki Timbun."
 references:
@@ -40,11 +40,11 @@ references:
 blocks:
   - type: "article-intro"
     id: "ringkasan-konsultasi-teknisi-bejana"
-    eyebrow: "Persiapan layanan Bejana Tekanan dan Tangki Timbun"
+    eyebrow: "Informasi layanan Bejana Tekanan dan Tangki Timbun"
     title: "Layanan ini khusus untuk Teknisi K3"
     paragraphs:
       - "Permenaker 37 Tahun 2016 membedakan personel yang bekerja pada Bejana Tekanan dan Tangki Timbun. Pengangkutan dilakukan oleh Operator K3, sedangkan pemasangan, pemeliharaan, perbaikan, modifikasi, dan pengisian dilakukan oleh Teknisi K3 bidang Bejana Tekanan dan Tangki Timbun. Halaman ini hanya membahas perpanjangan Lisensi K3 Teknisi, bukan lisensi Operator atau kewenangan juru las."
-      - "Permenaker 37 Tahun 2016 masih menjadi dasar untuk ketentuan personel dan lisensi teknisi pada Pasal 59–64. Sebagian pasal lain dalam peraturan tersebut dicabut oleh Permenaker 11 Tahun 2026, tetapi pencabutan yang tercatat tidak mencakup Pasal 59–64. Draft ini belum menjadi penawaran publik karena bidang PJK3, akses, SOP, dan kesiapan operasional Adyuta masih harus diverifikasi."
+      - "Permenaker 37 Tahun 2016 masih menjadi dasar untuk ketentuan personel dan lisensi teknisi pada Pasal 59–64. Sebagian pasal lain dalam peraturan tersebut dicabut oleh Permenaker 11 Tahun 2026, tetapi pencabutan yang tercatat tidak mencakup Pasal 59–64. Halaman ini merupakan informasi publik dan membuka konsultasi awal gratis. Sebelum pendampingan pada kasus tertentu ditawarkan, Adyuta akan memeriksa ruang lingkup PJK3 yang relevan, hak akses, SOP, dan kesiapan operasional."
   - type: "article-facts"
     id: "fakta-lisensi-teknisi-bejana"
     title: "Ketentuan utama perpanjangan"
@@ -87,7 +87,7 @@ blocks:
   - type: "article-process"
     id: "alur-verifikasi-teknisi-bejana"
     title: "Pemeriksaan sebelum layanan ditawarkan"
-    description: "Tahapan verifikasi konsultasi internal, bukan pengganti permohonan resmi yang diajukan Pengusaha atau Pengurus."
+    description: "Tahapan konsultasi awal untuk menilai apakah kasus dapat didampingi; bukan pengganti permohonan resmi yang diajukan Pengusaha atau Pengurus."
     items:
       - title: "Pastikan kategori lisensi"
         description: "Periksa bahwa dokumen yang akan diperpanjang adalah Lisensi K3 Teknisi Bejana Tekanan dan Tangki Timbun, bukan lisensi operator, juru las, atau Ahli K3."
@@ -103,8 +103,8 @@ blocks:
         description: "Jelaskan ruang lingkup bantuan, tarif jasa yang disetujui, serta PNBP, pajak, dan biaya eksternal yang benar-benar berlaku. Jangan mengasumsikan tarif kategori lain berlaku."
   - type: "article-notice"
     id: "batas-aktivasi-teknisi-bejana"
-    title: "Status layanan: belum diaktifkan untuk pemesanan publik"
-    text: "Halaman ini berstatus draft internal dan tidak ditampilkan dalam katalog publik. Permenaker menyebut Pengusaha atau Pengurus sebagai pihak pengaju. Pastikan kategori lisensi benar-benar Teknisi K3 Bejana Tekanan dan Tangki Timbun. Hak akses, SOP perpanjangan, bidang PJK3 yang relevan, dan kesiapan operasional Adyuta harus dikonfirmasi terlebih dahulu. Adyuta Academy bukan instansi penerbit dan tidak menjamin persetujuan maupun waktu terbit."
+    title: "Informasi layanan dan batas pendampingan"
+    text: "Halaman ini menyediakan informasi awal dan konsultasi gratis yang ditangani Rita pukul 09.00–17.00 WIB. Cakupan halaman ini khusus Teknisi K3, bukan Operator atau juru las. Sebelum pendampingan pada kasus tertentu ditawarkan, Adyuta memeriksa ruang lingkup PJK3 yang relevan, hak akses, SOP, dan kesiapan operasional. Permohonan resmi diajukan Pengusaha atau Pengurus. Adyuta Academy bukan instansi penerbit dan tidak menjamin persetujuan maupun waktu terbit."
   - type: "article-faq"
     id: "faq-internal-teknisi-bejana"
     title: "Pertanyaan regulasi"
@@ -123,6 +123,6 @@ blocks:
         answer: "Pasal 64 memperbolehkan surat keterangan telah mengikuti pembinaan K3 yang diterbitkan Direktur Jenderal sebagai alternatif, apabila sertifikat kompetensi sebagaimana Pasal 61 ayat (1) huruf e belum dapat dilaksanakan."
       - question: "Apakah lisensi tetap berlaku setelah pindah perusahaan?"
         answer: "Pasal 63 menyatakan lisensi hanya berlaku selama teknisi yang bersangkutan bekerja di perusahaan yang mengajukan permohonan. Kondisi pindah perusahaan perlu diperiksa tersendiri."
-      - question: "Apakah Adyuta sudah menerima permohonan perpanjangan kategori ini?"
-        answer: "Belum dinyatakan tersedia sebagai layanan publik. Bidang PJK3 yang relevan, hak akses, SOP, dan kesiapan operasional masih harus dikonfirmasi."
+      - question: "Bagaimana memulai konsultasi perpanjangan kategori ini?"
+        answer: "Hubungi Adyuta untuk konsultasi awal gratis. Rita menangani konsultasi pukul 09.00–17.00 WIB. Adyuta akan memeriksa apakah kategori teknisi ini termasuk ruang lingkup yang dapat didampingi, beserta hak akses dan SOP aktual, sebelum menyampaikan tindak lanjut."
 ---
