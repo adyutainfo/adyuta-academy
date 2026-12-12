@@ -15,6 +15,16 @@ hero:
   description: "Periksa status SKP Ahli K3 Umum, pahami alur resmi TemanK3, dan dapatkan konsultasi administrasi sebelum mengajukan permohonan kepada instansi berwenang."
   actionLabel: "Konsultasikan kebutuhan"
   actionMessage: "Halo Adyuta Academy, saya ingin konsultasi perpanjangan SKP Ahli K3 Umum."
+references:
+  - title: "Permenaker PER-02/MEN/1992 — Tata Cara Penunjukan Ahli K3"
+    url: "https://jdih.kemnaker.go.id/peraturan/detail/242/peraturan-menteri-tenaga-kerja-nomor-per-02-men-1992"
+    note: "Rujukan regulasi penunjukan, kewajiban, dan wewenang Ahli K3."
+  - title: "TemanK3 — Flow Chart Layanan K3"
+    url: "https://temank3.kemnaker.go.id/page/flowchart"
+    note: "Portal menampilkan SOP khusus perpanjangan Surat Keputusan Penunjukan Ahli K3 Umum."
+  - title: "TemanK3 — SOP Perpanjangan SKP Ahli K3 Umum"
+    url: "https://temank3.kemnaker.go.id/public/media/flowchart/241202021703.jpg"
+    note: "Bagan SOP penerbitan/perpanjangan SKP Ahli K3 Umum melalui aplikasi TemanK3."
 blocks:
   - type: "article-intro"
     id: "ringkasan-layanan-skp"
