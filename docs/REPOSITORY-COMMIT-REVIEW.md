@@ -1099,34 +1099,36 @@ Implikasi: tidak dibuat produk khusus “Operator Bejana Tekanan dan Tangki Timb
 **Pekerjaan lanjutan sebelum layanan dibuat:** verifikasi alat dan kelas/kualifikasi, nomenklatur dokumen aktual, SOP proses perpanjangan, ruang lingkup PJK3 dan akses Adyuta, serta tarif/komponen biaya. Tidak ada halaman layanan atau harga baru yang dibuat dalam commit ini.
 
 ---
-## Riset dan draft internal Operator Forklift dan Operator Crane (2026-12-13)
+## Halaman informasi layanan Operator Forklift dan Operator Crane (2026-12-13)
 
 **Dasar regulasi:** Permenaker 8 Tahun 2020 tentang K3 Pesawat Angkat dan Pesawat Angkut. JDIH Kemnaker mencantumkan status Berlaku. Regulasi mengalami pencabutan sebagian pada ketentuan yang tidak mencakup pasal klasifikasi dan perpanjangan lisensi Operator yang dipakai di sini.
 
-### Draft Operator forklift
+### Operator forklift/lifttruck
 
 **File:** src/content/services/perpanjangan-lisensi-operator-forklift.md  
-**Commit:** 78cf52db779cbc4a859d5e68657c0261aebfa23a
+**Riwayat pembuatan:** `78cf52db779cbc4a859d5e68657c0261aebfa23a`  
+**Status publik saat ini:** `draft: false`; halaman informasi dan konsultasi awal, tanpa harga.
 
-- draft: true, tanpa harga, tidak dipublikasikan.
 - Dasar kategori: Pasal 151 huruf a, Pasal 152–154; kelas II/I.
 - Perpanjangan: Pasal 162 ayat (2), (4), (5), masa berlaku 5 tahun, dokumen sesuai ayat (4), pengajuan oleh Pengusaha dan/atau Pengurus paling lambat 30 hari sebelum berakhir.
 - Keterikatan perusahaan: Pasal 163.
 
-### Draft Operator crane/keran angkat
+### Operator crane/keran angkat
 
 **File:** src/content/services/perpanjangan-lisensi-operator-crane.md  
-**Commit:** 91f8f69cdc5b7ed439b4c64fd6ae8228f5a9c7cf
+**Riwayat pembuatan:** `91f8f69cdc5b7ed439b4c64fd6ae8228f5a9c7cf`  
+**Status publik saat ini:** `draft: false`; halaman informasi dan konsultasi awal, tanpa harga.
 
-- draft: true, tanpa harga, tidak dipublikasikan.
 - Dasar kategori: Pasal 145 huruf b, Pasal 147–149; kelas III/II/I. Hydraulic drilling rig dan piling crane/mesin pancang memiliki ketentuan khusus dan tidak otomatis mengikuti klasifikasi umum.
 - Perpanjangan mengikuti Pasal 162 ayat (2), (4), (5), dan Pasal 163.
 - Rigger adalah kategori terpisah dan tidak dianggap tercakup pada lisensi Operator crane.
 
-### Ketentuan bersama dan gerbang aktivasi
+### Ketentuan bersama dan batas klaim layanan
 
 - Dokumen perpanjangan: Lisensi K3 asli, surat sehat kerja dari dokter, fotokopi KTP, sertifikat kompetensi sesuai jenis/kualifikasi, foto 2x3 (3 lembar) dan 4x6 (2 lembar).
 - Pihak pengaju adalah Pengusaha dan/atau Pengurus; lisensi berlaku selama personel bekerja di perusahaan pengaju.
-- Tidak ada harga/PNBP yang ditetapkan.
-- Hak akses dan ruang lingkup PJK3 Adyuta, SOP TemanK3 terkini, petugas, kanal dokumen aman, dan biaya masih harus diverifikasi.
-- Draft hanya layak sebagai materi internal sampai gerbang aktivasi dipenuhi.
+- Konsultasi awal gratis ditangani Rita pukul 09.00–17.00 WIB. Tidak ada harga/PNBP kategori ini yang ditetapkan.
+- Halaman publik menjelaskan regulasi dan membuka konsultasi awal. Publikasi halaman tidak berarti seluruh kategori sudah memiliki akses proses atau ruang lingkup PJK3 yang terkonfirmasi.
+- Untuk setiap kasus sebelum pendampingan diterima, verifikasi jenis/kelas alat, ruang lingkup PJK3 Adyuta, hak akses aktual, SOP TemanK3 terkini, petugas, kanal dokumen aman, biaya, dan pembagian peran Pengusaha/Pengurus.
+- Jangan menyatakan PJK3 sebagai pihak pengaju otomatis. Rigger adalah kategori personel terpisah.
+- Isi halaman diselaraskan agar tidak lagi menyebut “draft internal”, “belum diaktifkan”, atau klaim “belum ada penawaran publik” yang bertentangan dengan status publiknya.
