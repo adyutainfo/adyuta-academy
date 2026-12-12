@@ -229,8 +229,9 @@ Status awal semua tahap: belum dikerjakan, kecuali riset awal yang dicatat di do
 - **Kriteria selesai:** setiap produk punya cakupan, batas layanan, persyaratan, harga/aturan penawaran, penanggung jawab, dan alur yang disetujui.
 
 ### Tahap 4 — Arsitektur konten dan data
-- [ ] Audit struktur konten Astro yang sedang digunakan.
-- [ ] Tentukan model data layanan sesuai pola repository (frontmatter/schema/content collection yang berlaku).
+- [x] Audit struktur konten Astro yang sedang digunakan; koleksi `services` ternyata sudah tersedia.
+- [x] Tetapkan pemakaian `blocks` frontmatter dan reuse komponen artikel yang relevan melalui renderer layanan khusus.
+- [x] Gunakan model data layanan yang sudah tersedia (`serviceSlug`, `slug`, `hero`, `blocks`) tanpa membuat koleksi baru.
 - [ ] Definisikan kategori, slug, judul, deskripsi, target pengguna, dokumen, FAQ, CTA, status publikasi, dan referensi regulasi.
 - [ ] Rancang hubungan antara halaman indeks dan dua landing page.
 - [ ] Siapkan metadata SEO, canonical, Open Graph, breadcrumb, dan internal linking.
@@ -238,9 +239,10 @@ Status awal semua tahap: belum dikerjakan, kecuali riset awal yang dicatat di do
 - **Kriteria selesai:** struktur data tervalidasi oleh pola kode dan build/check proyek.
 
 ### Tahap 5 — Penulisan konten
-- [ ] Tulis halaman indeks `/layanan/`.
-- [ ] Tulis landing page perpanjangan SKP Ahli K3.
-- [ ] Tulis landing page perpanjangan SIO Operator.
+- [x] Tulis halaman indeks `/layanan/` sebagai direktori layanan awal.
+- [x] Siapkan draf konten landing page perpanjangan SKP Ahli K3 dan SIO Operator.
+- [x] Tulis landing page perpanjangan SKP Ahli K3 (draf awal; validasi regulasi/operasional masih terbuka).
+- [x] Tulis landing page perpanjangan SIO Operator (draf awal; validasi nomenklatur per jenis/kelas masih terbuka).
 - [ ] Tulis persyaratan hanya berdasarkan sumber resmi dan SOP aktual.
 - [ ] Tulis FAQ berdasarkan pertanyaan pelanggan yang nyata/umum.
 - [ ] Tulis catatan legal dan privasi.
@@ -248,9 +250,9 @@ Status awal semua tahap: belum dikerjakan, kecuali riset awal yang dicatat di do
 - **Kriteria selesai:** konten siap tayang, tidak ada placeholder, klaim tanpa sumber, atau janji hasil yang tidak dapat dipenuhi.
 
 ### Tahap 6 — Implementasi UI Astro
-- [ ] Implementasikan halaman indeks dengan visual yang konsisten dengan sistem desain Adyuta Academy.
-- [ ] Implementasikan dua landing page prioritas.
-- [ ] Buat kartu kategori/layanan dengan informasi ringkas dan CTA.
+- [x] Implementasikan halaman indeks dengan visual yang konsisten dengan sistem desain Adyuta Academy.
+- [x] Implementasikan dua landing page prioritas dari koleksi konten.
+- [x] Buat kartu layanan dengan informasi ringkas dan CTA WhatsApp kontekstual.
 - [ ] Buat checklist persyaratan yang mudah dipindai.
 - [ ] Buat FAQ yang aksesibel.
 - [ ] Buat CTA WhatsApp dengan pesan kontekstual.
@@ -273,7 +275,8 @@ Status awal semua tahap: belum dikerjakan, kecuali riset awal yang dicatat di do
 
 | Tanggal | Tahap | Aktivitas/hasil | Status | Commit |
 |---|---|---|---|---|
-| 2026-12-13 | Tahap 0 | Riset awal sepuluh situs, pemetaan produk, sampel harga, rekomendasi kategori dan struktur halaman dicatat dalam dokumen ini. | Sedang — verifikasi ulang belum dilakukan | Diisi setelah commit |
+| 2026-12-13 | Tahap 0 | Riset awal sepuluh situs, pemetaan produk, sampel harga, rekomendasi kategori dan struktur halaman dicatat dalam dokumen ini. | Sedang — verifikasi ulang belum dilakukan | `e91b1de` |
+| 2026-12-13 | Tahap 4–6 | Audit kontrak komponen, dua draf layanan, direktori `/layanan/`, route dinamis, renderer reuse komponen artikel, CTA WhatsApp, dan kontrak block layanan. | Implementasi awal selesai; menunggu validasi regulasi, cakupan bisnis, serta QA CI | Lihat commit berurutan pada riwayat repository; titik awal `86e0c0c` |
 
 ## 11. Aturan pembaruan dokumen
 
