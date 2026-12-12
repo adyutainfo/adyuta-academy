@@ -3,7 +3,7 @@
 - Tanggal penyusunan: 13 Desember 2026
 - Status: dokumen operasional internal, bukan daftar harga publik.
 - Konsultasi awal: gratis, ditangani Rita pukul 09.00–17.00 WIB.
-- Posisi layanan: Adyuta Academy menyatakan berstatus PJK3 Pembinaan dan memiliki akses proses pengajuan ke Kemnaker. Aktivasi setiap produk tetap mensyaratkan verifikasi ruang lingkup PJK3, akun/hak akses, SOP, dan regulasi kategori terkait.
+- Posisi layanan: Adyuta Academy menyatakan berstatus PJK3 Pembinaan. Ketersediaan akses proses pengajuan ke Kemnaker, ruang lingkup PJK3, akun/role, dan SOP harus diverifikasi secara aktual untuk setiap kategori; status PJK3 Pembinaan tidak dengan sendirinya membuktikan akses atau kewenangan pada seluruh layanan.
 
 ## 1. Prinsip penjualan
 
