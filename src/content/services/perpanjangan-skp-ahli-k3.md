@@ -9,16 +9,16 @@ description: "Konsultasi awal gratis dan pendampingan proses perpanjangan Surat 
 pubDate: "2026-12-13T00:00:00Z"
 updatedDate: "2026-12-13T13:00:00+07:00"
 pricing:
-  amount: 2300000
+  amount: 350000
   label: "Jasa pendampingan per orang"
   description: "Tarif layanan standar untuk pendampingan perpanjangan SKP Ahli K3 Umum."
   includes:
     - "Konsultasi awal gratis bersama Rita pukul 09.00–17.00 WIB."
+    - "Sudah termasuk biaya resmi pemerintah/PNBP."
     - "Pemeriksaan awal kategori dan status dokumen."
     - "Pendampingan administrasi dan pengajuan sesuai SOP serta akses resmi."
     - "Informasi perkembangan proses dan tindak lanjut administrasi."
   excludes:
-    - "Biaya resmi pemerintah/PNBP jika berlaku."
     - "Pajak yang berlaku dan biaya eksternal yang disetujui."
     - "Penanganan kasus khusus seperti dokumen kedaluwarsa, mutasi, atau koreksi data kompleks; dikenakan penawaran terpisah."
 draft: false
@@ -117,8 +117,6 @@ blocks:
         answer: "Sampaikan status dan tanggal berakhirnya dokumen saat konsultasi. Opsi administrasi setelah kedaluwarsa harus diperiksa berdasarkan ketentuan terbaru untuk dokumen tersebut; kami tidak dapat menjanjikan bahwa prosesnya sama dengan perpanjangan sebelum masa berlaku berakhir."
       - question: "Apakah laporan kegiatan Ahli K3 harus disiapkan?"
         answer: "Panduan TemanK3 versi 2.1 mencantumkan rekapitulasi laporan kegiatan bagi kategori tertentu, termasuk Ahli K3. Karena panduan tersebut merupakan versi lama, daftar dan format terbaru harus dikonfirmasi pada portal/instansi. Isi laporan wajib berdasarkan kegiatan nyata."
-      - question: "Apakah saya dapat mengajukan perpanjangan sendiri melalui TemanK3?"
-        answer: "Portal TemanK3 menyediakan akses personel mandiri. Jika ingin mengurus sendiri, gunakan akun pribadi dan jangan membagikan kata sandi atau OTP. Jika membutuhkan bantuan, Adyuta Academy sebagai PJK3 Pembinaan dapat mendampingi proses pengajuan sesuai cakupan akses resmi dan persyaratan yang berlaku."
       - question: "Berapa biaya dan berapa lama prosesnya?"
         answer: "Konsultasi awal gratis dan ditangani Rita pukul 09.00–17.00 WIB. Jika diperlukan pendampingan pengajuan, biaya jasa dan biaya resmi (jika ada) dijelaskan dalam penawaran tertulis sebelum proses dimulai. Waktu keputusan/penerbitan mengikuti instansi berwenang."
       - question: "Apakah Adyuta Academy menerbitkan SKP?"

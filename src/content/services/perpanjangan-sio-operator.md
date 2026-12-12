@@ -9,17 +9,17 @@ description: "Konsultasi awal gratis dan pendampingan proses perpanjangan lisens
 pubDate: "2026-12-13T00:00:00Z"
 updatedDate: "2026-12-13T13:00:00+07:00"
 pricing:
-  amount: 1900000
+  amount: 350000
   label: "Jasa pendampingan per orang"
   description: "Tarif standar untuk kategori lisensi operator/teknisi yang telah diverifikasi dapat ditangani. Nominal jasa sama untuk kategori yang tercantum; kelayakan tiap dokumen tetap diperiksa sebelum penawaran."
   includes:
     - "Konsultasi awal gratis bersama Rita pukul 09.00–17.00 WIB."
+    - "Sudah termasuk biaya resmi pemerintah/PNBP."
     - "Identifikasi jenis dokumen, rumpun alat, kelas, dan status masa berlaku."
     - "Kategori yang dapat dikonsultasikan: forklift, crane, alat berat, rigger, operator pesawat uap/boiler, operator PTP, serta elevator/eskalator. Teknisi bejana tekanan/tangki timbun diperiksa tersendiri."
     - "Pendampingan administrasi dan pengajuan sesuai SOP serta akses resmi."
     - "Informasi perkembangan proses dan tindak lanjut administrasi."
   excludes:
-    - "Biaya resmi pemerintah/PNBP jika berlaku."
     - "Pajak yang berlaku dan biaya eksternal yang disetujui."
     - "Kasus kedaluwarsa, mutasi, kehilangan dokumen, atau koreksi data kompleks; dikenakan penawaran terpisah."
 draft: false
