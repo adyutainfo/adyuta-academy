@@ -974,3 +974,30 @@ Tidak ditemukan dampak teknis langsung dari diff yang hanya menghapus satu item 
 - [ ] QA visual manual belum dilakukan.
 
 **Kesimpulan:** draft layak dipertahankan sebagai konten internal sementara. Belum ada dasar untuk mengaktifkan penawaran publik atau menampilkan harga.
+
+
+---
+
+## Riset dan draft internal perpanjangan Lisensi K3 PTP (2026-12-13)
+
+**File baru:** `src/content/services/perpanjangan-lisensi-ptp.md`  
+**Commit konten:** `3233c48d287b00665de9298db43376715ff69831`
+
+### Hasil pemeriksaan
+
+- Draft menggunakan `draft: true`, tanpa harga, dan tidak ditampilkan dalam katalog publik.
+- Tipe block yang digunakan tersedia di `ServiceBlockRenderer.astro`; schema collection service menerima struktur frontmatter yang digunakan.
+- Konten merujuk Permenaker 38 Tahun 2016 Pasal 4, 110–123, serta membedakan operator dan teknisi, rumpun mesin, klasifikasi, pihak pengaju, dokumen, tenggat, dan keterikatan lisensi pada perusahaan pengaju.
+- Pasal 121 menyatakan masa berlaku 5 tahun; perpanjangan diajukan Pengusaha dan/atau Pengurus paling lambat 30 hari sebelum berakhir, dengan persyaratan Pasal 120 ayat (1) dan lisensi asli.
+- Tidak ada tarif/PNBP yang diasumsikan. User Guide TemanK3 versi lama dicatat sebagai referensi historis, bukan bukti SOP/akses PTP saat ini.
+
+### Status
+
+- [x] Dasar regulasi diperiksa pada JDIH Kemnaker.
+- [x] Draft internal dibuat dan tidak dipublikasikan.
+- [x] Kewenangan pihak pengaju dan dokumen tidak digeneralisasi ke PAA atau Pesawat Uap.
+- [ ] Workflow CI untuk draft selesai.
+- [ ] Hak akses, SOP PTP, dan cakupan pendampingan Adyuta dikonfirmasi.
+- [ ] QA visual manual belum dilakukan.
+
+**Kesimpulan:** draft layak dipertahankan sebagai materi internal non-publik. Belum ada dasar untuk mengaktifkan layanan PTP atau menampilkan tarif.
