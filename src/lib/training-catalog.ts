@@ -1,5 +1,3 @@
-import type manifest2027 from '../data/training-catalogs/2027.json';
-
 export type TrainingCatalogProgram = {
   order: number;
   slug: string;
