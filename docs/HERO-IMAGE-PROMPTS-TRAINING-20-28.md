@@ -179,7 +179,7 @@ Create one premium photorealistic 16:9 landscape hero photograph for the Adyuta 
 
 STRICT STAFF IDENTITY REFERENCES: Use the supplied canonical reference images for exactly these recurring Adyuta Academy staff members: Amel, Rita, Bambang, dan Galih. Reproduce each as the same individual, preserving exact facial identity, face geometry, skin tone, hairstyle, and apparent age. Never substitute, merge, swap, or redesign their faces. These are permanent staff, not instructors or trainees.
 
-TRAINING SCENE: Pelatihan tenaga kerja pada ketinggian di fasilitas outdoor dengan platform kerja dan struktur latihan. Instruktur mengajarkan pemeriksaan APD dan prosedur akses aman kepada peserta di ground level. Amel, Rita, Bambang, dan Galih menjadi dua staf pendamping, berdiri di samping banner “PELATIHAN TKPK I” dan “ADYUTA ACADEMY”. Suasana terbuka, cerah, dokumenter.
+TRAINING SCENE: Pelatihan tenaga kerja pada ketinggian di fasilitas outdoor dengan platform kerja dan struktur latihan. Instruktur mengajarkan pemeriksaan APD dan prosedur akses aman kepada peserta di ground level. Keempat staf Amel, Rita, Bambang, dan Galih tampil bersama di samping banner “PELATIHAN TKPK I” dan “ADYUTA ACADEMY”. Suasana terbuka, cerah, dokumenter.
 
 PEOPLE AND STORY: Show a believable real training moment, not a posed stock-photo group. Instructor and trainees are variable non-staff adults with distinct natural Indonesian appearances and may change in every image. Keep requested staff identities exact and recognizable; show the requested combination only. Do not add unrequested recurring staff.
 
