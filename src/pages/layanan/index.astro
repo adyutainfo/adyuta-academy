@@ -9,12 +9,12 @@ const publishedServices = services
   .filter(({ data }) => !data.draft)
   .sort((a, b) => a.data.title.localeCompare(b.data.title, 'id'));
 ---
-<SiteLayout title="Layanan | Adyuta Academy" description="Konsultasi dan pendampingan administrasi K3 untuk kebutuhan SKP tenaga Ahli K3 dan SIO operator.">
+<SiteLayout title="Layanan | Adyuta Academy" description="Konsultasi awal dan identifikasi informasi administrasi K3 untuk kebutuhan SKP Ahli K3 Umum dan lisensi K3/SIO operator.">
   <Breadcrumb items={[{ label: 'Beranda', href: '/' }, { label: 'Layanan' }]} />
   <PageHero
     eyebrow="Konsultasi & pendampingan administrasi K3"
     title="Layanan pendukung kebutuhan administrasi K3"
-    description="Temukan informasi konsultasi perpanjangan SKP tenaga Ahli K3 dan SIO operator. Setiap kebutuhan diperiksa berdasarkan jenis dokumen, status, dan ketentuan pihak berwenang."
+    description="Temukan layanan konsultasi awal untuk kebutuhan SKP Ahli K3 Umum dan lisensi K3/SIO operator. Setiap kebutuhan diidentifikasi berdasarkan jenis dokumen, status, dan rujukan pihak berwenang."
     fullBleed
     featuredImage={{ src: '/images/hero/katalog-layanan-pelatihan-k3-adyuta-academy.webp', alt: 'Layanan konsultasi dan pendampingan administrasi K3 Adyuta Academy' }}
   />
@@ -22,7 +22,7 @@ const publishedServices = services
     <header class="section-heading">
       <span class="eyebrow">Direktori layanan</span>
       <h2>Pilih kebutuhan yang ingin dikonsultasikan.</h2>
-      <p>Mulai dari informasi dokumen yang Anda miliki. Ruang lingkup pendampingan, persyaratan, dan biaya akan dikonfirmasi sebelum layanan disepakati.</p>
+      <p>Mulai dari informasi dokumen yang Anda miliki. Informasi awal disampaikan berdasarkan data non-sensitif. Pengajuan kepada instansi, pemeriksaan berkas lengkap, dan layanan lanjutan belum termasuk dalam konsultasi awal.</p>
     </header>
     {publishedServices.length > 0 ? (
       <div class="service-grid">
@@ -43,7 +43,7 @@ const publishedServices = services
     )}
     <aside class="service-boundary">
       <strong>Catatan kewenangan</strong>
-      <p>Adyuta Academy menyediakan konsultasi dan pendampingan administrasi sesuai ruang lingkup yang disepakati. Persetujuan dan penerbitan dokumen tetap mengikuti instansi atau pihak resmi yang berwenang.</p>
+      <p>Pada tahap awal, Adyuta Academy menyediakan konsultasi dan identifikasi informasi non-sensitif. Adyuta Academy bukan instansi penerbit dan tidak mengajukan permohonan atas nama pelanggan. Persetujuan dan penerbitan dokumen tetap mengikuti pihak berwenang.</p>
     </aside>
   </section>
 </SiteLayout>
