@@ -6,6 +6,8 @@
 
 ## 1. Keputusan arsitektur
 
+**Checklist induk dan status kategori:** lihat Bagian 14 pada `docs/MATRIKS-PRODUK-DAN-KERANGKA-TARIF-LAYANAN-SKP-SIO.md`. Roadmap ini mengatur urutan halaman; matriks tersebut menjadi sumber status riset, kesiapan operasional, aktivasi, dan mutasi. Jangan membuat checklist kategori terpisah.
+
 Setiap rumpun perpanjangan yang benar-benar siap dilayani memiliki halaman detail tersendiri di bawah direktori `/layanan/`. Halaman dibuat sebagai entri content collection `services`, bukan file Astro hardcoded baru untuk setiap kategori.
 
 Pola implementasi:
