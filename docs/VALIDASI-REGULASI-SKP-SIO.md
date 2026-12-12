@@ -127,10 +127,10 @@ Untuk PTP, elevator/eskalator, dan teknisi bejana tekanan/tangki timbun sudah di
 
 Hal-hal berikut tidak dapat dipastikan dari peraturan publik dan harus diputuskan pemilik layanan:
 
-- Apakah Adyuta Academy memiliki akses/akun atau mekanisme pendampingan resmi yang diperbolehkan untuk membantu permohonan pelanggan?
-- Apakah layanan akan dibatasi pada pemeriksaan berkas dan konsultasi, atau juga membantu proses administrasi melalui akun milik personel/perusahaan dengan persetujuan yang sah?
+- Pemilik usaha telah mengonfirmasi akses pengajuan sebagai PJK3 Pembinaan. Bukti status/ruang lingkup PJK3, akun/hak akses, dan kategori permohonan yang dapat diproses perlu dicocokkan pada checklist aktivasi tiap produk.
+- Model layanan telah ditetapkan sebagai konsultasi awal gratis dan pendampingan proses pengajuan resmi setelah pelanggan menyetujui penawaran; mekanisme harus mengikuti pihak pengaju dan SOP tiap kategori.
 - Siapa yang menjadi pihak pengaju pada setiap jenis layanan: personel, perusahaan, atau PJK3?
-- Apakah ada mitra PJK3 yang ditunjuk dan dapat dibuktikan untuk layanan pembinaan/kompetensi bila diperlukan?
+- Tidak diperlukan asumsi mitra eksternal untuk menggantikan peran Adyuta sebagai PJK3 Pembinaan yang telah dikonfirmasi pemilik usaha; kebutuhan mitra tambahan untuk pembinaan/kompetensi tertentu tetap dinilai per kategori.
 - Bagaimana SOP perlindungan data identitas, nomor lisensi, dan dokumen kerja pelanggan?
 
 ## 7. Catatan metodologi dan keterbatasan
@@ -140,3 +140,18 @@ Hal-hal berikut tidak dapat dipastikan dari peraturan publik dan harus diputuska
 - Gambar SOP perpanjangan SKP Ahli K3 Umum tersedia pada portal, tetapi detail berkas dan biaya pada gambar perlu diverifikasi melalui tampilan resolusi penuh/konfirmasi instansi sebelum dikutip sebagai angka atau checklist final.
 - Audit ini telah menemukan pasal perpanjangan untuk PAA, PTP, elevator/eskalator, teknisi bejana tekanan/tangki timbun, dan operator pesawat uap. Listrik belum cukup untuk dipasarkan sebagai layanan perpanjangan SIO generik.
 - Bila ditemukan perubahan peraturan/fitur portal, konten harus diperbarui sebelum dipakai sebagai petunjuk administrasi.
+
+
+## 8. Penyesuaian setelah keputusan operasional pemilik usaha
+
+Pada 13 Desember 2026, pemilik usaha menetapkan konsultasi awal gratis, ditangani Rita pukul 09.00–17.00 WIB, dan mengonfirmasi Adyuta Academy sebagai PJK3 Pembinaan memiliki akses untuk proses pengajuan perpanjangan lisensi K3/SIO/SKP ke Kemnaker.
+
+Konsekuensi untuk katalog:
+- Model layanan bukan lagi konsultasi saja; layanan lanjutan dapat mencakup pendampingan administrasi dan pengajuan resmi.
+- Aktivasi produk tetap harus dilakukan per kategori. Pernyataan akses PJK3 tidak menghapus kebutuhan mencocokkan ruang lingkup, akun/hak akses, SOP terbaru, dan pihak pengaju menurut peraturan.
+- Matriks produk dan kerangka tarif internal tersedia di dokumen MATRIKS-PRODUK-DAN-KERANGKA-TARIF-LAYANAN-SKP-SIO.md.
+- Tarif Adyuta belum ditetapkan. Biaya resmi yang benar-benar berlaku harus dipisahkan dari jasa pendampingan dan dibuktikan.
+- Kategori listrik belum layak dipasarkan sebagai produk perpanjangan generik; SKP Ahli K3 spesialis juga perlu verifikasi tersendiri.
+- Kategori PAA, pesawat uap, PTP, elevator/eskalator, serta teknisi bejana tekanan/tangki timbun dipisahkan menurut rumpun aturan; jangan gabungkan sebagai satu jenis SIO dengan persyaratan seragam.
+
+Bukti status PJK3 dan cakupan akses per kategori tetap menjadi dokumen internal yang harus disimpan sebelum kategori terkait ditandai aktif.
