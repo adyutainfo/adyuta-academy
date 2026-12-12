@@ -917,3 +917,32 @@ Tidak ditemukan dampak teknis langsung dari diff yang hanya menghapus satu item 
 - [ ] QA visual desktop/mobile tetap terbuka.
 
 **Kesimpulan:** perubahan konten disetujui secara editorial; menunggu hasil CI untuk penutupan pemeriksaan teknis.
+
+
+---
+
+## Audit draft internal layanan perpanjangan PAA (2026-12-13)
+
+**Commit yang diaudit:** `f81c34a181123bb75884ca16f45ceb3fe30c1237`  
+**File utama:** `src/content/services/perpanjangan-sio-paa.md`  
+**Workflow:** run #583 — `success`.
+
+### Hasil pemeriksaan
+
+- Frontmatter sesuai schema collection `services`: identitas, slug, editorial dates, status draft, hero, referensi, dan blocks.
+- Seluruh tipe block yang digunakan (`article-intro`, `article-facts`, `article-checklist`, `article-process`, `article-notice`, dan `article-faq`) tersedia pada registry `ServiceBlockRenderer.astro` dan bentuk propertinya sesuai `article-types.ts`.
+- Route `src/pages/layanan/[slug].astro` memfilter `draft: true`, sehingga entri ini tidak dibuat sebagai halaman publik pada static paths. Konten tetap ikut validasi collection/build.
+- Tidak ada harga pada draft PAA; ini tepat karena aktivasi kategori dan tarif belum dikonfirmasi.
+- Ditemukan URL JDIH pada referensi Permenaker 8 Tahun 2020 belum memakai slug judul resmi yang telah diverifikasi pada riset regulasi. URL dikoreksi ke alamat JDIH yang tepat pada commit tindak lanjut.
+
+### Status
+
+- [x] Struktur frontmatter cocok dengan schema service.
+- [x] Tipe block dan propertinya cocok dengan renderer/types.
+- [x] Status draft mencegah halaman masuk static paths publik.
+- [x] Workflow #583 lulus.
+- [x] URL referensi JDIH dikoreksi.
+- [ ] Verifikasi akses PJK3, SOP aktual, dan kategori/kelas PAA tetap terbuka sebelum aktivasi.
+- [ ] QA visual manual tidak dilakukan karena halaman masih draft.
+
+**Kesimpulan:** draft valid secara struktur dan aman tetap non-publik. Koreksi URL referensi dilakukan; tidak ada perubahan pada cakupan bisnis, tarif, atau status aktivasi PAA.
