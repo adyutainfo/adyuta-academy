@@ -7,8 +7,8 @@ slug: operator-alat-berat
 title: "Operator Alat Berat"
 description: "Operator Alat Berat adalah program pembelajaran teori dan praktik untuk menyiapkan peserta memeriksa, menyiapkan, dan mengoperasikan unit sesuai fungsi, kapasitas, manual pabrikan, kondisi lapangan, dan persyaratan keselamatan kerja."
 featuredImage:
-  src: "/images/hero/training-featured-fallback.webp"
-  alt: "Operator memeriksa alat berat sebelum bekerja di area konstruksi"
+  src: "/images/hero/04-operator-alat-berat-staff.webp"
+  alt: "Pelatihan Operator Alat Berat adalah pembelajaran pemeriksaan, persiapan, dan pengoperasian unit secara aman sesuai fungsi dan kondisi lapangan"
 categoryIds: []
 pubDate: '2026-12-11T00:00:00Z'
 updatedDate: '2026-12-11T00:00:00Z'
