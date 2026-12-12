@@ -886,3 +886,34 @@ Perubahan aritmetisnya masing-masing menambahkan Rp350.000 terhadap tarif yang s
 - [x] CI untuk perubahan kode sinkronisasi lulus: run #571 (SKP), #572 (SIO), dan #573 (komponen harga). Run #574 juga lulus untuk pembaruan matriks; pembaruan dokumentasi lanjutan tidak mengubah kode aplikasi.
 
 **Catatan batas:** PNBP yang dimaksud adalah pungutan resmi yang memang berlaku untuk proses standar terkait. Jangan mengarang pungutan jika tidak ada, jangan menagih ulang komponen PNBP yang telah termasuk, dan tetap jelaskan pajak/biaya eksternal lain hanya jika benar-benar berlaku.
+
+
+---
+
+## Review commit penghapusan FAQ pengajuan mandiri SIO (2026-12-13)
+
+**Commit:** `dfd38f4d383037c2588fba3e8a0f0ad5ac3c4628` — `fix: remove self-service license FAQ`  
+**File:** `src/content/services/perpanjangan-sio-operator.md`  
+**Workflow:** run #580 — masih `in_progress` saat pemeriksaan.
+
+### Perubahan yang diperiksa
+
+- Menghapus pertanyaan FAQ “Apakah saya dapat mengajukan perpanjangan lisensi sendiri?” beserta jawaban yang menjelaskan akses personel mandiri melalui TemanK3.
+- Tidak ada perubahan pada tarif, PNBP, syarat dokumen, alur pendampingan, atau komponen aplikasi.
+- FAQ lain pada halaman SIO tetap dipertahankan.
+
+### Penilaian
+
+Perubahan **dapat diterima sebagai keputusan penyederhanaan konten layanan**. Halaman ini berfokus pada layanan pendampingan Adyuta; FAQ jalur mandiri bukan informasi inti untuk konversi layanan dan dapat menimbulkan distraksi. Penghapusan tersebut tidak boleh ditafsirkan sebagai pernyataan bahwa pengajuan mandiri dilarang atau tidak tersedia.
+
+Tidak ditemukan dampak teknis langsung dari diff yang hanya menghapus satu item FAQ. Namun, CI run #580 masih berjalan sehingga kelulusan build dan tes belum dapat dikonfirmasi pada saat review. QA visual desktop/mobile juga belum dilakukan.
+
+### Status tindak lanjut
+
+- [x] Diff commit diperiksa.
+- [x] FAQ SIO setelah perubahan diperiksa; pertanyaan pengajuan mandiri sudah tidak tampil di sumber konten.
+- [x] Konsistensi tarif dan PNBP tidak berubah pada commit ini.
+- [ ] Konfirmasi hasil CI run #580 setelah selesai.
+- [ ] QA visual desktop/mobile tetap terbuka.
+
+**Kesimpulan:** perubahan konten disetujui secara editorial; menunggu hasil CI untuk penutupan pemeriksaan teknis.
