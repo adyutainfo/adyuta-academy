@@ -168,3 +168,72 @@ Sebelum suatu kategori ditampilkan sebagai layanan siap dipesan:
 - TemanK3 — Flow Chart Layanan K3: https://temank3.kemnaker.go.id/page/flowchart
 
 **Kesimpulan:** Produk prioritas publik saat ini adalah konsultasi gratis dan pendampingan SKP Ahli K3 Umum serta konsultasi/penawaran pendampingan lisensi operator setelah klasifikasi. Kategori PAA, Pesawat Uap, PTP, Elevator/Eskalator, dan teknisi Bejana Tekanan/Tangki Timbun harus dipisah menurut regulasi. Tarif publik ditunda sampai pemilik usaha menetapkan jasa dan biaya resmi/eksternal secara terpisah.
+
+
+## 11. Usulan tarif jasa pendampingan berdasarkan benchmark kompetitor
+
+- Tanggal benchmark tambahan: 13 Desember 2026.
+- Status: **usulan tarif untuk persetujuan pemilik usaha; belum menjadi daftar harga publik**.
+- Prinsip harga pemilik usaha: Adyuta Academy tidak menetapkan harga di bawah pola harga kompetitor yang relevan. Posisi yang dipilih adalah setara dengan pembanding kelas atas atau sedikit di atasnya, dengan mengutamakan kualitas dan transparansi layanan, bukan perang harga.
+- Angka berikut merupakan **jasa pendampingan Adyuta Academy per orang**, bukan otomatis biaya resmi pemerintah atau total biaya eksternal.
+
+### 11.1 Ringkasan benchmark publik
+
+| Pembanding | Kategori yang dipublikasikan | Harga yang terlihat | Catatan |
+|---|---|---:|---|
+| BSAFE | Perpanjangan SKP Ahli K3 Umum | Rp1.400.000 | Harga pada halaman produk/daftar training |
+| 4Life | Perpanjangan SKP/Lisensi Ahli K3 Umum | Rp2.000.000 | Belum termasuk PPN menurut halaman |
+| Kiamori Academy | Perpanjangan SKP Ahli K3 Umum | Rp1.500.000 (harga promo); Rp1.750.000 (harga awal) | Harga promo yang tampil pada halaman |
+| Betracom | SKP/Lisensi Ahli K3 Umum dan beberapa spesialis | Rp2.300.000 | Harga per orang |
+| Betracom | SKP/Lisensi Ahli K3 PUBT, PTP, PAA, Lift/Eskalator | Rp2.800.000 | Harga per orang |
+| Betracom | Lisensi teknisi, rigger, operator forklift/crane/boiler/lift, dan lainnya | Rp1.700.000 | Kelompok kategori luas |
+| SIO Forklift Training Indonesia | Perpanjangan SIO Forklift/alat berat | Rp1.500.000 | Halaman menyebut belum termasuk PPN |
+| PT Bina Prima Indonesia | Perpanjangan SIO Forklift, Crane, Boiler, dan alat berat | Rp1.800.000 | Harga yang ditampilkan pada halaman layanan |
+
+Harga kompetitor adalah informasi komersial yang dipublikasikan penyedia masing-masing, bukan tarif resmi pemerintah. Cakupan paket, pajak, biaya eksternal, dan kondisi kasus tidak selalu setara; karena itu benchmark digunakan sebagai jangkar posisi harga, bukan perbandingan identik satu banding satu.
+
+### 11.2 Usulan tarif Adyuta Academy
+
+| Kode | Kategori | Usulan jasa per orang | Dasar posisi |
+|---|---|---:|---|
+| SKP-UMUM | Perpanjangan SKP Ahli K3 Umum | **Rp2.300.000** | Setara benchmark kelas atas Betracom; di atas harga BSAFE, Kiamori, dan 4Life |
+| SKP-SPESIALIS-PAA | SKP Ahli K3 spesialis/PAA | **Rp2.800.000** | Mengikuti benchmark Betracom untuk kelompok SKP spesialis/PAA; hanya setelah SOP dan akses diverifikasi |
+| SIO-PAA | Lisensi Operator PAA: Forklift, Crane, dan alat berat | **Rp1.900.000** | Di atas benchmark Rp1,5–1,8 juta untuk perpanjangan operator |
+| SIO-UAP | Lisensi Operator Pesawat Uap/Boiler | **Rp1.900.000** | Di atas benchmark kelompok operator Rp1,7–1,8 juta |
+| SIO-PTP | Lisensi Operator/teknisi PTP | **Rp1.900.000** | Di atas benchmark kelompok lisensi operator/teknisi Rp1,7 juta |
+| SIO-ELEVATOR | Lisensi Operator/teknisi Elevator dan Eskalator | **Rp1.900.000** | Di atas benchmark kelompok lisensi operator/teknisi Rp1,7 juta |
+| TEKNISI-BEJANA | Lisensi Teknisi Bejana Tekanan/Tangki Timbun | **Rp1.900.000** | Mengikuti posisi kelompok teknisi; perlu validasi kasus dan akses |
+| RIGGER | Lisensi Juru Ikat/Rigger | **Rp1.900.000** | Di atas benchmark lisensi rigger Rp1,7 juta |
+| KHUSUS | Kasus kompleks: kedaluwarsa, mutasi, koreksi data, dokumen hilang/rusak, atau ketidaksesuaian portal | **Mulai Rp2.200.000** | Penawaran khusus setelah pemeriksaan kasus; tidak otomatis berlaku untuk semua kategori |
+
+**Penting:** tarif SKP Ahli K3 spesialis/PAA tidak boleh dianggap sama dengan lisensi operator PAA. Keduanya produk dan dokumen berbeda. Kategori LISTRIK tetap tidak diaktifkan sebagai layanan perpanjangan generik sampai SOP, nomenklatur, dan akses terverifikasi.
+
+### 11.3 Ketentuan komersial yang menyertai usulan tarif
+
+1. Tarif di atas adalah jasa pendampingan Adyuta Academy per orang untuk kasus standar dengan dokumen yang wajar dan lengkap.
+2. Biaya resmi pemerintah/PNBP, bila memang berlaku dan dapat dibuktikan, ditampilkan sebagai komponen terpisah; jangan menyebutnya termasuk dalam jasa Adyuta tanpa dasar.
+3. Pajak, ongkir, perjalanan, dan biaya eksternal yang benar-benar timbul ditampilkan terpisah sesuai kondisi dan status perpajakan usaha.
+4. Kasus khusus tidak otomatis mengikuti tarif standar; pelanggan harus menerima penawaran tertulis dan menyetujuinya sebelum pekerjaan dimulai.
+5. Harga kolektif/perusahaan tidak boleh menurunkan harga satuan di bawah tarif standar hanya untuk mengejar volume. Diskon hanya dapat dipertimbangkan bila efisiensi pekerjaan nyata dan disetujui pemilik usaha, serta tetap menjaga prinsip harga minimum.
+6. Konsultasi awal tetap gratis dan tidak mengikat pelanggan untuk menggunakan jasa pendampingan.
+7. Tidak ada jaminan permohonan disetujui atau dokumen terbit pada tanggal tertentu.
+
+### 11.4 Gerbang sebelum harga dipublikasikan
+
+- [ ] Pemilik usaha menyetujui nominal per kategori.
+- [ ] Dipastikan apakah harga publik ditampilkan sebagai “jasa pendampingan mulai dari” atau total paket dengan komponen biaya resmi yang terverifikasi.
+- [ ] Status pajak dan perlakuan PPN diperiksa.
+- [ ] Cakupan layanan, SOP, dan hak akses tiap kategori dikonfirmasi.
+- [ ] Ketentuan pembayaran, masa berlaku penawaran, pembatalan/refund, dan biaya tambahan disahkan.
+- [ ] Halaman publik ditinjau agar tidak menampilkan tarif untuk kategori yang belum aktif.
+
+**Kesimpulan usulan:** gunakan Rp2.300.000 untuk SKP Ahli K3 Umum, Rp2.800.000 untuk SKP spesialis/PAA, dan Rp1.900.000 untuk kelompok lisensi operator/teknisi/rigger standar. Tarif kasus khusus dimulai Rp2.200.000 melalui penawaran setelah konsultasi. Angka ini menjadi rekomendasi harga internal sampai pemilik usaha menyetujui publikasinya.
+
+### 11.5 Sumber benchmark yang diakses
+
+- BSAFE — https://bsafe.co.id/product/perpanjang-skp-ahli-k3-umum/
+- 4Life — https://4life.id/jasa-k3/perpanjangan-lisensi/perpanjangan-lisensi-skp-ahli-k3-umum/
+- Kiamori Academy — https://kiamori.co.id/perpanjang
+- Betracom — https://pusattrainingk3.com/perpanjangan-ahli-k3-umum/
+- SIO Forklift Training Indonesia — https://www.sioforklift.com/cara-pendaftaran/
+- PT Bina Prima Indonesia — https://binaprima.co.id/perpanjangan-sio/
