@@ -253,22 +253,25 @@ Status awal semua tahap: belum dikerjakan, kecuali riset awal yang dicatat di do
 - [x] Implementasikan halaman indeks dengan visual yang konsisten dengan sistem desain Adyuta Academy.
 - [x] Implementasikan dua landing page prioritas dari koleksi konten.
 - [x] Buat kartu layanan dengan informasi ringkas dan CTA WhatsApp kontekstual.
-- [ ] Buat checklist persyaratan yang mudah dipindai.
-- [ ] Buat FAQ yang aksesibel.
-- [ ] Buat CTA WhatsApp dengan pesan kontekstual.
+- [x] Buat checklist persyaratan yang mudah dipindai.
+- [x] Buat FAQ yang aksesibel.
+- [x] Buat CTA WhatsApp dengan pesan kontekstual.
 - [ ] Pastikan responsif, aksesibel, dan memiliki state yang jelas.
 - [ ] Gunakan aset visual yang relevan; jangan menggunakan logo instansi tanpa dasar.
 - **Kriteria selesai:** tampilan desktop/mobile konsisten, navigasi berfungsi, CTA benar, tidak ada tautan mati.
 
 ### Tahap 7 — QA, SEO, dan rilis
-- [ ] Jalankan `npm run check`.
-- [ ] Jalankan build produksi sesuai script repository.
-- [ ] Uji semua route layanan.
+- [x] Jalankan `npm run check`.
+- [x] Jalankan build produksi sesuai script repository.
+- [x] Verifikasi route layanan terbangun melalui static build.
 - [ ] Uji tautan internal, external source, CTA WhatsApp, metadata, canonical, dan breadcrumb.
 - [ ] Uji tampilan mobile dan desktop.
 - [ ] Periksa aksesibilitas dasar dan performa aset.
 - [ ] Periksa ulang seluruh klaim legal dan persyaratan.
-- [ ] Catat hasil dan commit.
+- [x] Jalankan unit test, rendered HTML test, dan smoke test development server melalui GitHub Actions.
+- [x] Catat hasil dan commit.
+- [ ] Uji manual tampilan mobile/desktop, aksesibilitas, dan tautan CTA WhatsApp.
+- [ ] Periksa ulang seluruh klaim legal dan persyaratan berdasarkan sumber resmi.
 - **Kriteria selesai:** pemeriksaan dan build lulus; seluruh rute/CTA berfungsi; konten lolos pemeriksaan regulasi.
 
 ## 10. Progress log
@@ -276,7 +279,7 @@ Status awal semua tahap: belum dikerjakan, kecuali riset awal yang dicatat di do
 | Tanggal | Tahap | Aktivitas/hasil | Status | Commit |
 |---|---|---|---|---|
 | 2026-12-13 | Tahap 0 | Riset awal sepuluh situs, pemetaan produk, sampel harga, rekomendasi kategori dan struktur halaman dicatat dalam dokumen ini. | Sedang — verifikasi ulang belum dilakukan | `e91b1de` |
-| 2026-12-13 | Tahap 4–6 | Audit kontrak komponen, dua draf layanan, direktori `/layanan/`, route dinamis, renderer reuse komponen artikel, CTA WhatsApp, dan kontrak block layanan. | Implementasi awal selesai; menunggu validasi regulasi, cakupan bisnis, serta QA CI | Lihat commit berurutan pada riwayat repository; titik awal `86e0c0c` |
+| 2026-12-13 | Tahap 4–7 | Audit kontrak komponen, dua konten layanan, direktori `/layanan/`, route dinamis, renderer reuse komponen artikel, CTA WhatsApp, kontrak block layanan, dan QA CI. GitHub Actions run #501 lulus: unit tests, `npm run check`, build, rendered HTML tests, dan smoke test. | Implementasi awal dan CI selesai; visual QA manual, validasi regulasi, dan persetujuan cakupan bisnis masih terbuka | Rentang commit dimulai `86e0c0c`; QA lulus pada `c437616` |
 
 ## 11. Aturan pembaruan dokumen
 
