@@ -42,6 +42,21 @@ import SectionHeading from '@/components/SectionHeading.astro';
     </div>
   </section>
 
+  <section class="section catalogue-section">
+    <div class="container catalogue-grid">
+      <div class="catalogue-copy">
+        <span class="eyebrow">Katalog pelatihan</span>
+        <h2 class="section-title">Satu panduan untuk seluruh program.</h2>
+        <p class="lead">Kenali rangkaian program pelatihan Adyuta Academy dalam satu katalog yang disusun untuk membantu Anda membandingkan kebutuhan, ruang lingkup, dan langkah berikutnya.</p>
+        <a class="button button-primary" href="/pelatihan/">Jelajahi katalog <span aria-hidden="true">↗</span></a>
+      </div>
+      <a class="catalogue-cover" href="/pelatihan/" aria-label="Buka katalog program pelatihan Adyuta Academy">
+        <img src="/images/hero/adyuta-academy-catalog-cover.webp" alt="Katalog program pelatihan Adyuta Academy dengan empat staff di lingkungan pelatihan keselamatan kerja" width="2480" height="3508" loading="lazy" />
+        <span class="catalogue-cover__label">28 PROGRAM / ADYUTA ACADEMY <span aria-hidden="true">↗</span></span>
+      </a>
+    </div>
+  </section>
+
   <section class="section explore-section">
     <div class="container">
       <SectionHeading eyebrow="Explore the academy" title="Mulai dari kebutuhan Anda." description="Telusuri informasi berdasarkan tujuan yang ingin Anda capai." />
@@ -92,6 +107,17 @@ import SectionHeading from '@/components/SectionHeading.astro';
 .intro-grid .section-title { margin-bottom: 0; }
 .intro-grid .lead { margin-top: 0; }
 .arrow-link { display: inline-block; margin-top: 12px; }
+.catalogue-section { background: #f6f3ed; }
+.catalogue-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(280px, .72fr); gap: clamp(44px, 8vw, 120px); align-items: center; }
+.catalogue-copy { max-width: 560px; }
+.catalogue-copy .section-title { max-width: 470px; margin-bottom: 18px; }
+.catalogue-copy .button { margin-top: 22px; }
+.catalogue-cover { position: relative; display: block; max-width: 370px; justify-self: end; overflow: hidden; background: var(--color-deep); box-shadow: 18px 18px 0 #dfe2dc; }
+.catalogue-cover img { display: block; width: 100%; height: auto; transition: transform .35s ease; }
+.catalogue-cover::after { position: absolute; inset: 16px; border: 1px solid rgb(255 255 255 / 54%); content: ''; pointer-events: none; }
+.catalogue-cover:hover img { transform: scale(1.025); }
+.catalogue-cover__label { position: absolute; right: 22px; bottom: 20px; left: 22px; display: flex; justify-content: space-between; gap: 12px; color: white; font-size: .63rem; font-weight: 800; letter-spacing: .1em; text-shadow: 0 1px 12px #14232dcc; }
+.catalogue-cover__label span { color: #ff9b6d; font-size: 1rem; line-height: .7; }
 .explore-section { background: #fff; }
 .section-heading { display: flex; justify-content: space-between; align-items: end; gap: 30px; margin-bottom: 34px; }
 .section-heading .section-title { margin-bottom: 0; }
@@ -110,5 +136,5 @@ import SectionHeading from '@/components/SectionHeading.astro';
 .closing h2 { margin: 12px 0 5px; font-size: clamp(1.8rem, 3.5vw, 2.7rem); line-height: 1.1; letter-spacing: -.04em; }
 .closing p { margin: 0; color: #b6c3c4; }
 @media(max-width: 900px) { .hero-grid { grid-template-columns: 1fr .8fr; gap: 28px; } .hero-visual { min-height: 390px; } .intro-grid { gap: 45px; } }
-@media(max-width: 700px) { .hero-grid { grid-template-columns: 1fr; padding-top: 52px; } .hero-visual { min-height: 360px; } .hero-bottom .container { gap: 12px; flex-wrap: wrap; } .intro-grid { grid-template-columns: 1fr; display: grid; gap: 18px; } .explore-grid { grid-template-columns: 1fr; } .explore-card { min-height: 240px; } .closing-inner { align-items: flex-start; flex-direction: column; } }
+@media(max-width: 700px) { .hero-grid { grid-template-columns: 1fr; padding-top: 52px; } .hero-visual { min-height: 360px; } .hero-bottom .container { gap: 12px; flex-wrap: wrap; } .intro-grid { grid-template-columns: 1fr; display: grid; gap: 18px; } .catalogue-grid { grid-template-columns: 1fr; gap: 34px; } .catalogue-cover { width: min(100%, 330px); justify-self: start; box-shadow: 12px 12px 0 #dfe2dc; } .explore-grid { grid-template-columns: 1fr; } .explore-card { min-height: 240px; } .closing-inner { align-items: flex-start; flex-direction: column; } }
 </style>
