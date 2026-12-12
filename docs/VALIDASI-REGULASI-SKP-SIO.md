@@ -491,3 +491,40 @@ Contoh klasifikasi untuk konsultasi (bukan penetapan otomatis):
 - Rigger adalah kategori personel terpisah; lisensi Operator crane tidak otomatis mencakup kewenangan rigger.
 
 **Kesimpulan:** secara regulasi, perpanjangan Lisensi K3 Operator forklift dan Operator crane memiliki dasar pada Permenaker 8/2020. Kedua halaman dipublikasikan sebagai informasi dan konsultasi awal, sementara penerimaan pendampingan untuk setiap kasus tetap bergantung pada hasil verifikasi operasional.
+
+
+## 14. Validasi Perpanjangan Lisensi K3 Operator Pesawat Uap (13 Desember 2026)
+
+### Regulasi dan klasifikasi
+
+- Dasar utama: **Permenaker 4 Tahun 2025 tentang Operator Pesawat Uap**. JDIH Kemnaker mencantumkan status **Berlaku**: https://jdih.kemnaker.go.id/peraturan/detail/2684/peraturan-menteri-nomor-4-tahun-2025
+- Naskah PDF resmi: https://jdih.kemnaker.go.id/asset/data_puu/2025pmnaker004.pdf
+- Permenaker 4/2025 mencabut PER.01/MEN/1988; jangan memakai ketentuan lama sebagai dasar utama.
+- Pasal 7 ayat (2) mencakup ketel uap, sterilizer, pemanas minyak (oil heater), dan peralatan sejenis yang ditetapkan Direktur Jenderal. Pasal 7 ayat (3) membagi Operator Pesawat Uap menjadi kelas I dan kelas II.
+- Pasal 15 mengatur kewenangan menurut kelas. Untuk ketel uap, kelas I berwenang pada kapasitas uap lebih dari 10 ton/jam, sedangkan kelas II sampai dengan 10 ton/jam. Untuk sterilizer, oil heater, atau peralatan sejenis, ketentuan kewenangan perlu dibaca sesuai Pasal 15 dan Lampiran I; jangan menyimpulkan kelas hanya dari istilah umum "boiler".
+- Cocokkan nama peralatan, jenis, kapasitas, jumlah unit/konfigurasi instalasi, kelas lisensi, dan sertifikat kompetensi pemegang sebelum memberi kesimpulan kelayakan.
+
+### B. Perpanjangan dan dokumen
+
+- Pasal 10 ayat (1): Lisensi K3 Operator Pesawat Uap kelas I dan II berlaku 5 tahun dan dapat diperpanjang untuk jangka waktu yang sama.
+- Pasal 10 ayat (2): permohonan diajukan oleh **pemakai** dengan mengunggah dokumen secara daring kepada Direktur Jenderal. Pemakai didefinisikan Pasal 3 sebagai Pengusaha, Pengurus, atau perorangan khusus untuk keperluan rumah tangga.
+- Dokumen Pasal 10 ayat (2):
+  1. surat permohonan;
+  2. Lisensi K3 yang akan diperpanjang;
+  3. surat keterangan bekerja di Perusahaan yang sama (dikecualikan bagi pemakai perorangan khusus untuk keperluan rumah tangga);
+  4. surat keterangan sehat untuk bekerja dari dokter;
+  5. KTP;
+  6. Sertifikat Kompetensi Kerja sesuai jenis dan kualifikasi; dan
+  7. pas foto dengan latar belakang warna merah.
+- Pasal 10 ayat (3): permohonan diajukan paling lambat 30 hari sebelum masa berlaku Lisensi K3 berakhir.
+- Pasal 12 ayat (1) mengaitkan keberlakuan lisensi dengan pekerjaan di Perusahaan yang mengajukan, dengan pengecualian pemakai perorangan rumah tangga yang mengoperasikan sendiri. Ayat (2) mengatur perubahan lisensi jika pindah tempat kerja sebelum masa berlaku berakhir.
+- Jangan menyamakan pihak pengaju kategori ini dengan kategori PAA: Permenaker 4/2025 secara eksplisit menyebut pemakai sebagai pengaju. PJK3 tidak otomatis menjadi pemohon.
+
+### C. Status layanan dan batas pendampingan
+
+- Halaman `src/content/services/perpanjangan-sio-pesawat-uap.md` tetap publik (`draft: false`) sebagai informasi dan konsultasi awal. Tidak ada harga atau nominal PNBP yang ditampilkan.
+- Konsultasi awal gratis ditangani Rita pukul 09.00–17.00 WIB. Sebelum menawarkan pendampingan administratif, verifikasi prosedur daring/TemanK3 terkini, ruang lingkup PJK3, akses yang benar-benar tersedia, petugas, dan pembagian peran dengan pemakai.
+- Jangan menyatakan Adyuta otomatis menjadi pemohon atau dapat mengambil alih akun personel. Jangan meminta kata sandi atau OTP; dokumen pribadi hanya dikirim melalui kanal aman yang disepakati setelah konsultasi.
+- Adyuta Academy bukan penerbit Lisensi K3 dan tidak menjamin persetujuan maupun waktu terbit.
+
+**Kesimpulan:** dasar perpanjangan operator pesawat uap telah jelas pada Pasal 10 Permenaker 4/2025. Halaman publik layak digunakan untuk informasi dan konsultasi awal, tetapi lingkup pendampingan dan akses pengajuan harus dipastikan per kasus. JDIH dan TemanK3 menjadi rujukan resmi untuk pemeriksaan regulasi dan kanal personel.
