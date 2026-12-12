@@ -758,3 +758,60 @@ Perubahan yang sudah dibuat:
 Edisi berikutnya dibuat dengan menambahkan manifest tahun baru dan aset PDF tahun tersebut. Manifest tahun lama dipertahankan sebagai arsip. PDF katalog gabungan tetap artefak internal dan bukan target deployment.
 
 **Catatan verifikasi:** perubahan sudah masuk ke branch `main`; CI pada HEAD implementasi masih berjalan saat catatan ini diperbarui. R-11 belum dinyatakan tertutup sebelum workflow lulus dan generator berhasil diuji terhadap seluruh PDF 2027.
+
+
+---
+
+## Review perubahan tarif layanan SKP/SIO (2026-12-13)
+
+**Branch:** `main`  
+**HEAD yang diperiksa:** `6ab9d34c79d5ffb27588b0ae933e34f9ae713321`  
+**Commit:** `feat: update service pricing terms`  
+**Workflow:** run #567 — `success`.
+
+### Cakupan perubahan
+
+- Mengubah tarif pada halaman SKP Ahli K3 Umum dari Rp2.300.000 menjadi Rp350.000 per orang.
+- Mengubah tarif pada halaman SIO Operator dari Rp1.900.000 menjadi Rp350.000 per orang.
+- Mengubah keterangan komponen harga agar menyatakan biaya resmi pemerintah/PNBP sudah termasuk.
+- Menghapus FAQ tentang pengajuan mandiri melalui TemanK3 dari halaman SKP Ahli K3 Umum.
+
+### Temuan review
+
+#### R-12 — Perubahan tarif publik tidak konsisten dengan keputusan pemilik usaha sebelumnya
+**Prioritas: blocker keputusan bisnis; bukan kegagalan teknis.**
+
+Keputusan pemilik usaha yang tercatat pada 13 Desember 2026 dan diimplementasikan sebelumnya menetapkan:
+- SKP Ahli K3 Umum: Rp2.300.000/orang.
+- Lisensi operator/teknisi/rigger standar: Rp1.900.000/orang.
+- SKP Ahli K3 spesialis/PAA: Rp2.800.000/orang, belum dipublikasikan sampai verifikasi.
+- Kasus kompleks: mulai Rp2.200.000 setelah pemeriksaan.
+
+Commit `6ab9d34` mengubah dua harga publik menjadi Rp350.000/orang. Tidak ditemukan catatan keputusan baru yang menggantikan persetujuan tarif sebelumnya. Perubahan ini sangat material dan perlu dikonfirmasi eksplisit oleh pemilik usaha sebelum dianggap sebagai keputusan harga baru.
+
+#### R-13 — Pernyataan PNBP termasuk bertentangan dengan struktur penawaran dan FAQ
+**Prioritas: tinggi.**
+
+Panel harga global dan bagian `pricing.includes` pada kedua halaman sekarang menyatakan biaya resmi pemerintah/PNBP sudah termasuk dalam tarif. Namun:
+- FAQ SKP masih menyebut biaya jasa dan biaya resmi (jika ada) dijelaskan dalam penawaran tertulis.
+- FAQ SIO juga masih menyebut biaya jasa dan biaya resmi (jika ada) dijelaskan dalam penawaran tertulis.
+- Keputusan tarif sebelumnya menetapkan biaya resmi/PNBP yang memang berlaku harus diverifikasi dan dipisahkan dari jasa pendampingan, bukan otomatis dinyatakan termasuk.
+- Tidak ada rincian dasar tarif/nominal PNBP per kategori yang dicantumkan untuk mendukung klaim inklusif tersebut.
+
+Jangan menyatakan PNBP termasuk sebelum dipastikan bahwa pungutan resmi memang berlaku, nilainya diketahui, dan sudah dihitung pada setiap kategori. Jika tidak ada PNBP pada suatu proses, jangan membuat kesan seolah-olah ada komponen PNBP yang dibayar.
+
+### Catatan non-blocking
+
+- Penghapusan FAQ pengajuan mandiri TemanK3 dari halaman SKP menghilangkan informasi yang berguna bagi calon pelanggan yang ingin mengurus sendiri. Pertimbangkan untuk mengembalikannya, dengan pengingat agar pengguna tidak membagikan kata sandi atau OTP.
+- Perubahan tidak menyentuh skema konten atau struktur komponen; CI yang sukses membuktikan validitas build dan test, bukan kebenaran keputusan komersial atau klaim biaya.
+
+### Status
+
+- [x] Commit baru dan diff diperiksa.
+- [x] File layanan dan komponen harga diperiksa.
+- [x] GitHub Actions run #567 lulus (unit tests, check/build, rendered HTML tests, smoke test).
+- [ ] Konfirmasi pemilik usaha apakah Rp350.000/orang menggantikan tarif sebelumnya.
+- [ ] Konfirmasi apakah biaya resmi/PNBP benar-benar termasuk dan dasar per kategori tersedia.
+- [ ] Sinkronkan FAQ kedua halaman dengan kebijakan biaya final.
+
+**Kesimpulan:** secara teknis commit lulus CI. Secara bisnis, publikasi tarif Rp350.000 dan klaim PNBP termasuk belum dapat dinyatakan sesuai keputusan yang telah disetujui sebelumnya. Perlu konfirmasi pemilik usaha sebelum review tarif ditutup. Tidak ada perubahan kode yang dilakukan dalam review ini.
