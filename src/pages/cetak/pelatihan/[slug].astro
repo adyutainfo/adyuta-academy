@@ -35,7 +35,7 @@ const { training, schedules = [] } = Astro.props as { training: Training; schedu
 const findBlock = (id: string) => training.blocks.find((block) => block.id === id);
 const summary = findBlock('ringkasan-program');
 const objectives = findBlock('tujuan-pembelajaran');
-const materials = findBlock('ruang-lingkup-materi');
+const materials = findBlock('ruang-lingkup-materi') ?? findBlock('materi-pelatihan');
 const audience = findBlock('sasaran-peserta');
 const summaryItems = summary?.items?.slice(0, 4) ?? [];
 const objectiveItems = objectives?.items?.slice(0, 4) ?? [];
@@ -84,7 +84,7 @@ const shortDateLabel = (label: string) => label.replace(/\s+\d{4}$/, '');
           <ol>{objectiveItems.map((item) => <li><strong>{item.title}</strong><span>{item.description}</span></li>)}</ol>
         </div>
         <div class="content-column content-column--dark">
-          <span class="section-label">RUANG LINGKUP MATERI</span>
+          <span class="section-label">{materials?.id === 'materi-pelatihan' ? 'MATERI PELATIHAN' : 'RUANG LINGKUP MATERI'}</span>
           <h2>{materials?.title ?? 'Ruang lingkup materi'}</h2>
           <ol>{materialItems.map((item) => <li><strong>{item.title}</strong><span>{item.description}</span></li>)}</ol>
         </div>

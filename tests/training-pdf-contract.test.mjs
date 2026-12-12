@@ -23,6 +23,7 @@ test('print template exposes the WhatsApp number as a clickable link', () => {
   const template = fs.readFileSync(fileURLToPath(new URL('../src/pages/cetak/pelatihan/[slug].astro', import.meta.url)), 'utf8');
   assert.match(template, /trainingWhatsappUrl/);
   assert.match(template, /target="_blank"/);
+  assert.match(template, /findBlock\('ruang-lingkup-materi'\) \?\? findBlock\('materi-pelatihan'\)/);
 });
 
 test('builds a training-specific WhatsApp message URL', () => {
