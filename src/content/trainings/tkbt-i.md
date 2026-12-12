@@ -7,8 +7,8 @@ slug: tkbt-i
 title: "TKBT I"
 description: "TKBT I adalah pembinaan K3 bagi tenaga kerja yang bekerja pada lantai kerja tetap dan/atau sementara di bangunan tinggi, dengan fokus perlindungan jatuh dan akses menggunakan tangga sesuai Permenaker Nomor 9 Tahun 2016."
 featuredImage:
-  src: "/images/hero/training-featured-fallback.webp"
-  alt: "Pekerja melakukan pekerjaan pada lantai kerja bangunan tinggi dengan perlindungan jatuh dan akses tangga"
+  src: "/images/hero/25-tkbt-i-staff.webp"
+  alt: "Pelatihan TKBT I adalah pembelajaran pemeriksaan full-body harness, koneksi lanyard, dan penggunaan anchor point untuk perlindungan jatuh"
 categoryIds: []
 pubDate: '2026-12-11T00:00:00+07:00'
 updatedDate: '2026-12-11T00:00:00+07:00'
