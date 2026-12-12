@@ -275,3 +275,50 @@ Pemeriksaan ulang dilakukan terhadap halaman JDIH Permenaker 8 Tahun 2020, halam
 - [ ] CI draft selesai dan QA teknis/visual manual dilakukan.
 
 **Kesimpulan:** regulasi cukup untuk menyiapkan materi edukasi dan draft internal. Layanan PTP belum boleh diaktifkan untuk pemesanan publik sebelum ruang lingkup dan mekanisme pendampingan Adyuta dikonfirmasi.
+
+
+## 10. Validasi rumpun Lisensi K3 Elevator dan Eskalator (13 Desember 2026)
+
+### Sumber dan status regulasi
+
+- **Permenaker 6 Tahun 2017 tentang K3 Elevator dan Eskalator** tercantum berstatus **berlaku** pada JDIH Kemnaker saat pemeriksaan.
+- Halaman JDIH: https://jdih.kemnaker.go.id/peraturan/detail/1498/peraturan-menteri-nomor-6-tahun-2017
+- Naskah resmi: https://jdih.kemnaker.go.id/asset/data_puu/Permen_6_2017.pdf
+- TemanK3 juga mengelompokkan Permenaker 6/2017 sebagai NSPK bidang Elevator dan Eskalator.
+- Riwayat JDIH menyebut regulasi ini mencabut PER.09/MEN/VII/2010, Permenaker 32/2015, dan PER.03/MEN/1999. Karena itu, ketentuan lama tersebut tidak boleh dijadikan dasar checklist perpanjangan.
+
+### Ruang lingkup dan kategori personel
+
+1. **Pasal 5:** cakupan elevator meliputi elevator penumpang, panorama, rumah tinggal, pelayanan/service, pasien, penanggulangan kebakaran, disabilitas, miring, barang, dan jenis lain yang memenuhi definisi. Cakupan eskalator juga meliputi travelator sesuai kriteria sudut dan palet pada pasal tersebut.
+2. **Pasal 54:** pekerjaan pemasangan, perakitan, perbaikan, perawatan, pemeliharaan dan/atau pengoperasian harus dilakukan Teknisi K3; pemeliharaan dan pengoperasian juga dapat dilakukan Operator K3. Keduanya harus memiliki kompetensi dan kewenangan yang dibuktikan dengan lisensi K3.
+3. **Pasal 57–58:** persyaratan awal Teknisi dan Operator berbeda, khususnya pengalaman kerja. Teknisi: pengalaman minimal 2 tahun membantu pekerjaan terkait. Operator: pengalaman minimal 1 tahun membantu pemeliharaan dan/atau pengoperasian. Keduanya memiliki persyaratan pendidikan, sehat, usia minimal 21 tahun, dan lisensi.
+4. Jangan menyamakan tugas, pengalaman, atau ruang lingkup kewenangan Teknisi dan Operator. Identifikasi kategori dari lisensi dan pekerjaan aktual.
+
+### Ketentuan penerbitan dan perpanjangan
+
+- **Pasal 59 ayat (1):** permohonan awal oleh Pengusaha dan/atau Pengurus kepada Direktur Jenderal dengan fotokopi ijazah terakhir; surat keterangan pengalaman kerja dari perusahaan; surat keterangan sehat dokter; fotokopi KTP; fotokopi sertifikat kompetensi; serta pas foto berwarna dua lembar ukuran 2x3 dan dua lembar ukuran 4x6.
+- **Pasal 60 ayat (1):** Lisensi K3 berlaku 5 tahun dan dapat diperpanjang untuk jangka waktu yang sama.
+- **Pasal 60 ayat (2):** perpanjangan diajukan Pengusaha dan/atau Pengurus kepada Direktur Jenderal, melampirkan persyaratan Pasal 59 ayat (1) dan lisensi K3.
+- **Pasal 60 ayat (3):** permohonan diajukan paling lambat 30 hari sebelum masa berlaku lisensi berakhir.
+- **Pasal 61:** lisensi hanya berlaku selama Teknisi K3 atau Operator K3 yang bersangkutan bekerja di perusahaan yang mengajukan permohonan.
+- **Pasal 62:** apabila sertifikat kompetensi sebagaimana Pasal 59 ayat (1) huruf e belum dapat dilaksanakan, dapat digunakan surat keterangan telah mengikuti pembinaan K3 yang diterbitkan Direktur Jenderal. Ini merupakan ketentuan bersyarat, bukan pengganti bebas yang otomatis berlaku untuk semua kasus.
+
+### Alur resmi, akses, dan biaya
+
+- Flow Chart Layanan K3 TemanK3 yang diperiksa menampilkan SOP penerbitan lisensi personel K3 secara umum, tetapi tidak menampilkan SOP perpanjangan khusus Elevator dan Eskalator. Portal Personel menyediakan kanal permohonan perpanjangan secara umum; hal tersebut tidak membuktikan hak akses PJK3 atau alur kategori spesifik.
+- TemanK3 juga mencantumkan panduan Tata Cara Pembinaan Personel K3 di PJK3 dan PNBP V.3.2 (2024). Isi panduan dan penerapannya terhadap kasus perpanjangan kategori ini tetap harus diperiksa langsung sebelum menetapkan peran dan biaya.
+- Karena Pasal 60 menyebut Pengusaha dan/atau Pengurus sebagai pihak pengaju, jangan menyatakan PJK3 otomatis menjadi pemohon. Peran pendampingan dan hak akses aktual perlu dikonfirmasi.
+- Belum ditetapkan nominal PNBP atau tarif jasa khusus kategori ini. Jangan mengasumsikan tarif SIO Operator umum atau komponen PNBP kategori lain otomatis berlaku.
+
+### Status aktivasi
+
+- [x] Status regulasi JDIH dan naskah resmi diperiksa.
+- [x] Kategori teknisi/operator dan ruang lingkup elevator/eskalator ditelaah.
+- [x] Masa berlaku, pihak pengaju, dokumen, tenggat, dan keterikatan perusahaan ditelaah dari Pasal 59–62.
+- [x] Draft internal dibuat dengan `draft: true`, tanpa harga, dan tidak masuk katalog publik.
+- [ ] Konfirmasi hak akses PJK3 dan SOP perpanjangan khusus kategori ini.
+- [ ] Konfirmasi cakupan bidang PJK3 Adyuta, kategori yang dapat ditangani, petugas, dan kanal dokumen aman.
+- [ ] Konfirmasi tarif jasa dan komponen biaya resmi sebelum penawaran.
+- [ ] CI selesai dan QA visual manual dilakukan.
+
+**Kesimpulan:** regulasi cukup untuk menyiapkan materi edukasi dan draft internal. Layanan belum boleh diaktifkan untuk pemesanan publik sebelum hak akses, SOP, cakupan, dan kesiapan operasional dikonfirmasi.
