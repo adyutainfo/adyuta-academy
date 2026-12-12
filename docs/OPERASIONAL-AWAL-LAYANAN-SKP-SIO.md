@@ -150,14 +150,14 @@ Tetap wajib dihindari:
 
 ## 10. Matriks produk dan kebijakan tarif
 
-Matriks rinci produk, status aktivasi, dasar regulasi, segmentasi penawaran, dan kerangka perhitungan harga dipelihara pada dokumen terpisah: docs/MATRIKS-PRODUK-DAN-KERANGKA-TARIF-LAYANAN-SKP-SIO.md.
+Matriks rinci produk, checklist per kategori SKP/SIO, status aktivasi, daftar mutasi, dasar regulasi, segmentasi penawaran, dan kerangka tarif dipelihara sebagai sumber induk pada: docs/MATRIKS-PRODUK-DAN-KERANGKA-TARIF-LAYANAN-SKP-SIO.md (khususnya Bagian 14).
 
 Ringkasan keputusan:
 - Konsultasi awal gratis; tidak ada kewajiban membeli pendampingan.
 - Produk berbayar adalah jasa pendampingan administrasi/pengajuan, bukan penerbitan dokumen.
-- Tarif jasa Adyuta belum ditetapkan dan tidak boleh disamakan dengan harga kompetitor.
-- Biaya resmi/PNBP (jika ada) harus diverifikasi, disertai dasar/bukti, dan dipisahkan dari jasa Adyuta.
+- Tarif publik yang telah disetujui: SKP Ahli K3 Umum Rp2.650.000/orang dan SIO Operator Rp2.250.000/orang; biaya resmi pemerintah/PNBP yang berlaku untuk proses standar sudah termasuk dan tidak ditagihkan ulang. Pajak/biaya eksternal lain yang benar-benar timbul dijelaskan terpisah.
+- Tarif kategori lain belum otomatis ditetapkan; jangan menyalin tarif SKP Umum/SIO Operator atau usulan benchmark ke kategori lain.
 - Produk dipisahkan untuk SKP Ahli K3 Umum, SKP Ahli K3 PAA, lisensi operator/teknisi PAA, operator pesawat uap, PTP, elevator/eskalator, dan teknisi bejana tekanan/tangki timbun.
 - Kategori listrik belum diaktifkan sebagai produk perpanjangan generik; Ahli K3 spesialis diverifikasi per bidang.
 - Kasus kedaluwarsa, mutasi, perubahan data, hilang/rusak, atau ketidaksesuaian portal memerlukan klasifikasi dan penawaran terpisah.
-- Harga publik ditunda sampai pemilik usaha menyetujui tarif jasa, termin, masa berlaku penawaran, pembatalan/refund, dan perlakuan pajak.
+- Ketentuan komersial lain (termin, masa berlaku penawaran, pembatalan/refund, dan perlakuan pajak) tetap perlu disahkan sebelum dipakai sebagai ketentuan umum.
