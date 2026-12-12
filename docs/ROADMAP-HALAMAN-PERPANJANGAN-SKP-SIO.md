@@ -19,8 +19,8 @@ Pola implementasi:
 
 | Prioritas | Halaman/rumpun | Slug usulan | Status publik | Catatan |
 |---|---|---|---|---|
-| 1 | Perpanjangan SKP Ahli K3 Umum | `perpanjangan-skp-ahli-k3-umum` | Aktif | Halaman prioritas; tarif jasa Rp2.300.000/orang telah disetujui dan ditampilkan. |
-| 2 | Perpanjangan Lisensi K3/SIO Pesawat Angkat dan Angkut (PAA) | `perpanjangan-sio-paa` | Perlu verifikasi aktivasi kategori | Cakupan dapat memuat forklift, crane, alat berat, dan rigger; jelaskan kelas serta nomenklatur masing-masing. Tarif standar operator/rigger Rp1.900.000/orang hanya ditampilkan setelah cakupan kasus sesuai. |
+| 1 | Perpanjangan SKP Ahli K3 Umum | `perpanjangan-skp-ahli-k3-umum` | Aktif | Halaman prioritas; tarif layanan Rp2.650.000/orang termasuk PNBP yang berlaku untuk proses standar. |
+| 2 | Perpanjangan Lisensi K3/SIO Pesawat Angkat dan Angkut (PAA) | `perpanjangan-sio-paa` | Perlu verifikasi aktivasi kategori | Cakupan dapat memuat forklift, crane, alat berat, dan rigger; jelaskan kelas serta nomenklatur masing-masing. Tarif layanan SIO Operator Rp2.250.000/orang termasuk PNBP yang berlaku untuk proses standar; penerapan khusus kategori PAA tetap menunggu verifikasi aktivasi. |
 | 3 | Perpanjangan Lisensi Operator Pesawat Uap/Boiler | `perpanjangan-sio-pesawat-uap` | Perlu verifikasi aktivasi kategori | Pisahkan dari PAA; jelaskan kelas dan ketentuan Permenaker 4/2025. |
 | 4 | Perpanjangan Lisensi K3 Pesawat Tenaga dan Produksi (PTP) | `perpanjangan-lisensi-ptp` | Perlu verifikasi aktivasi kategori | Operator dan teknisi mengikuti rumpun aturan PTP; cakupan jenis mesin harus diperiksa. |
 | 5 | Perpanjangan Lisensi K3 Elevator dan Eskalator | `perpanjangan-lisensi-elevator-eskalator` | Perlu verifikasi aktivasi kategori | Pisahkan operator dan teknisi; jangan gabungkan dengan PAA/PTP. |
@@ -60,8 +60,8 @@ Kategori yang belum lolos gerbang tidak boleh ditampilkan sebagai layanan siap d
 ## 5. Urutan implementasi teknis
 
 1. Pertahankan halaman SKP Ahli K3 Umum sebagai halaman produk aktif.
-2. Ubah halaman SIO operator yang sekarang menjadi halaman hub/indeks rumpun, bukan klaim bahwa semua jenis lisensi memiliki proses yang sama.
-3. Buat halaman detail PAA, Pesawat Uap, PTP, Elevator/Eskalator, dan Teknisi Bejana secara bertahap setelah masing-masing lolos gerbang aktivasi.
+2. Pertahankan halaman SIO Operator sebagai halaman konsultasi umum dengan penegasan bahwa kategori dan kelas diverifikasi satu per satu; siapkan halaman rumpun PAA terpisah sebagai draft hingga gerbang aktivasi terpenuhi.
+3. Draft internal PAA telah disiapkan pada `src/content/services/perpanjangan-sio-paa.md` dengan `draft: true`; halaman tidak tampil di katalog publik sampai gerbang aktivasi PAA terpenuhi. Buat halaman detail rumpun lain setelah verifikasi masing-masing.
 4. Buat halaman SKP Ahli K3 PAA setelah verifikasi terpisah selesai; jangan mewarisi SOP SKP Ahli K3 Umum.
 5. Tambahkan tautan silang antarhalaman berdasarkan rumpun dan jenis dokumen, serta breadcrumb konsisten.
 6. Tambahkan pengujian untuk memastikan hanya layanan non-draft yang dirender dan setiap halaman menampilkan harga hanya jika field pricing tersedia.
@@ -79,7 +79,7 @@ Kategori yang belum lolos gerbang tidak boleh ditampilkan sebagai layanan siap d
 
 - Sistem dynamic route `/layanan/[slug]/` sudah tersedia.
 - Dua halaman konten sudah dipublikasikan: SKP Ahli K3 Umum dan Lisensi K3/SIO Operator.
-- Komponen harga reusable sudah tersedia; tarif SKP Ahli K3 Umum Rp2.300.000 dan tarif standar layanan operator/teknisi/rigger Rp1.900.000 ditampilkan sesuai catatan kategori.
+- Komponen harga reusable tersedia; tarif aktif SKP Ahli K3 Umum Rp2.650.000/orang dan SIO Operator Rp2.250.000/orang, termasuk PNBP yang berlaku untuk proses standar. Draft PAA tidak menampilkan harga dan tidak dipublikasikan.
 - GitHub Actions run terakhir untuk commit dokumentasi tarif (#565) berstatus sukses.
 - Satu run sebelumnya pada commit integrasi halaman (#562) gagal saat komponen harga belum masuk pada commit tersebut; rangkaian commit sesudahnya dan run terbaru berhasil. Gunakan hasil run terbaru sebagai status branch saat ini, bukan kegagalan sementara dari commit antara.
 
