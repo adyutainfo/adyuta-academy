@@ -729,3 +729,32 @@ Kelulusan CI membuktikan workflow build/check yang dijalankan berhasil, tetapi t
 - **R-10 perlu diputuskan sebelum katalog gabungan dipromosikan sebagai unduhan publik.**
 - **R-11 perlu ditangani agar daftar isi, file sumber, dan tautan internal tidak menyimpang saat katalog berubah.**
 - Tidak ada perubahan kode aplikasi yang dilakukan dalam review ini; hanya dokumen review ini yang diperbarui.
+
+
+---
+
+## Koreksi keputusan produk dan tindak lanjut R-11 (2026-12-13)
+
+### R-10 — PDF katalog gabungan
+
+**Status: ditutup sebagai keputusan produk, bukan defect.**
+
+PDF katalog gabungan `katalog-pelatihan-2027.pdf` memang tidak ditujukan untuk ditampilkan atau diunduh dari website karena ukuran file sangat besar (sekitar 82 MB). PDF gabungan diperlakukan sebagai artefak internal/lokal untuk kebutuhan penyusunan atau pemeriksaan. PDF individual tiap program tetap menjadi dokumen yang didistribusikan. Karena itu, file gabungan tidak wajib masuk repository maupun deployment. Catatan prioritas tinggi pada review awal tidak berlaku setelah keputusan produk ini dikonfirmasi.
+
+### R-11 — Sinkronisasi manifest katalog
+
+**Status: implementasi fondasi selesai, menunggu verifikasi CI dan uji generator.**
+
+Perbaikan mulai diterapkan dengan menjadikan `src/data/training-catalogs/2027.json` sebagai sumber data edisi 2027. Manifest menyimpan tahun, judul katalog, nama PDF sampul, nama PDF daftar isi, serta 28 program dengan urutan, slug, judul, dan nama PDF masing-masing. Nama PDF disimpan eksplisit untuk mendukung alias historis seperti Rescuer yang nama file PDF-nya tidak identik dengan slug halaman.
+
+Perubahan yang sudah dibuat:
+- `src/lib/training-catalog.ts` membaca manifest tahunan melalui `import.meta.glob` dan menyediakan `getTrainingCatalog(year)`.
+- Route daftar isi katalog 2027 mengambil judul, nomor, slug, dan urutan halaman dari manifest.
+- `scripts/generate-training-catalog.mjs` membaca manifest berdasarkan tahun; daftar file gabungan tidak lagi ditulis manual.
+- Generator memvalidasi urutan dan keunikan entri, keberadaan seluruh PDF sumber, satu halaman per PDF, ukuran A4 portrait, jumlah halaman akhir, serta jumlah tautan daftar isi.
+- `tests/training-catalog-contract.test.mjs` memeriksa pasangan data manifest dan keberadaan file sumber PDF.
+- Panduan pembuatan edisi tahunan ditambahkan pada `docs/TRAINING-CATALOG-MANIFEST.md`.
+
+Edisi berikutnya dibuat dengan menambahkan manifest tahun baru dan aset PDF tahun tersebut. Manifest tahun lama dipertahankan sebagai arsip. PDF katalog gabungan tetap artefak internal dan bukan target deployment.
+
+**Catatan verifikasi:** perubahan sudah masuk ke branch `main`; CI pada HEAD implementasi masih berjalan saat catatan ini diperbarui. R-11 belum dinyatakan tertutup sebelum workflow lulus dan generator berhasil diuji terhadap seluruh PDF 2027.
