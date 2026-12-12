@@ -258,6 +258,7 @@ Status awal semua tahap: belum dikerjakan, kecuali riset awal yang dicatat di do
 - [x] Buat checklist persyaratan yang mudah dipindai.
 - [x] Buat FAQ yang aksesibel.
 - [x] Buat CTA WhatsApp dengan pesan kontekstual.
+- [x] Tambahkan daftar rujukan regulasi resmi per layanan dari frontmatter.
 - [ ] Pastikan responsif, aksesibel, dan memiliki state yang jelas.
 - [ ] Gunakan aset visual yang relevan; jangan menggunakan logo instansi tanpa dasar.
 - **Kriteria selesai:** tampilan desktop/mobile konsisten, navigasi berfungsi, CTA benar, tidak ada tautan mati.
@@ -270,7 +271,7 @@ Status awal semua tahap: belum dikerjakan, kecuali riset awal yang dicatat di do
 - [ ] Uji tampilan mobile dan desktop.
 - [ ] Periksa aksesibilitas dasar dan performa aset.
 - [ ] Periksa ulang seluruh klaim legal dan persyaratan.
-- [x] Jalankan unit test, rendered HTML test, dan smoke test development server melalui GitHub Actions.
+- [x] Jalankan unit test, rendered HTML test, dan smoke test development server melalui GitHub Actions (run #501 dan #512).
 - [x] Catat hasil dan commit.
 - [ ] Uji manual tampilan mobile/desktop, aksesibilitas, dan tautan CTA WhatsApp.
 - [ ] Periksa ulang seluruh klaim legal dan persyaratan berdasarkan sumber resmi.
@@ -282,7 +283,7 @@ Status awal semua tahap: belum dikerjakan, kecuali riset awal yang dicatat di do
 |---|---|---|---|---|
 | 2026-12-13 | Tahap 0 | Riset awal sepuluh situs, pemetaan produk, sampel harga, rekomendasi kategori dan struktur halaman dicatat dalam dokumen ini. | Sedang — verifikasi ulang belum dilakukan | `e91b1de` |
 | 2026-12-13 | Tahap 4–7 | Audit kontrak komponen, dua konten layanan, direktori `/layanan/`, route dinamis, renderer reuse komponen artikel, CTA WhatsApp, kontrak block layanan, dan QA CI. GitHub Actions run #501 lulus: unit tests, `npm run check`, build, rendered HTML tests, dan smoke test. | Implementasi awal dan CI selesai; visual QA manual dan validasi regulasi masih terbuka | Rentang commit dimulai `86e0c0c`; QA lulus pada `c437616` |
-| 2026-12-13 | Tahap 1 | Telaah JDIH Kemnaker dan TemanK3: PER-02/MEN/1992 dan SOP SKP Ahli K3 Umum; Permenaker 8/2020 (PAA: lisensi operator 5 tahun, SKP Ahli K3 PAA 3 tahun, tenggat 30 hari); Permenaker 38/2016 (PTP: lisensi 5 tahun); Permenaker 6/2017 (elevator/eskalator: 5 tahun); Permenaker 37/2016 (teknisi bejana tekanan/tangki timbun: 5 tahun); Permenaker 4/2025 (operator pesawat uap); Permenaker 12/2015 jo. 33/2015 (listrik). Dibuat matriks per kategori, konten SIO ditambah FAQ khusus PAA, dan konten SKP dipersempit ke Ahli K3 Umum. | Validasi awal beberapa rumpun selesai; naskah final pesawat uap, SOP/berkas portal terbaru, Ahli K3 spesialis, listrik sebagai layanan spesifik, dan konfirmasi operasional masih terbuka | `ef9212d`, `685747c`, `31de3f9`, `1978e7c`, `2800283` |
+| 2026-12-13 | Tahap 1 dan implementasi referensi | Telaah JDIH Kemnaker dan TemanK3: PER-02/MEN/1992 dan SOP SKP Ahli K3 Umum; Permenaker 8/2020 (PAA: lisensi operator 5 tahun, SKP Ahli K3 PAA 3 tahun, tenggat 30 hari); Permenaker 38/2016 (PTP: lisensi 5 tahun); Permenaker 6/2017 (elevator/eskalator: 5 tahun); Permenaker 37/2016 (teknisi bejana tekanan/tangki timbun: 5 tahun); Permenaker 4/2025 (operator pesawat uap); Permenaker 12/2015 jo. 33/2015 (listrik). Dibuat matriks per kategori, konten SIO ditambah FAQ khusus PAA, konten SKP dipersempit ke Ahli K3 Umum, dan rujukan resmi ditampilkan di halaman detail layanan. GitHub Actions run #512 lulus seluruh tahap. | Validasi awal beberapa rumpun dan build/tes selesai; naskah final pesawat uap, SOP/berkas portal terbaru, Ahli K3 spesialis, listrik sebagai layanan spesifik, dan konfirmasi operasional masih terbuka | `ef9212d`, `685747c`, `31de3f9`, `1978e7c`, `2800283`, `fd37085`, `c6fafe5`, `938d09e` |
 
 ## 11. Aturan pembaruan dokumen
 
