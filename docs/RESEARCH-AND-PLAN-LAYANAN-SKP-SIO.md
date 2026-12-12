@@ -44,7 +44,7 @@ Peluang diferensiasi Adyuta Academy: informasi persyaratan yang jelas, proses tr
 
 ## 3. Benchmark sepuluh situs
 
-Daftar di bawah merupakan catatan dari penelusuran awal pada 2026-12-13. URL adalah halaman yang dirujuk dalam riset awal. Sebelum konten publik diterbitkan, buka ulang setiap sumber, pastikan masih aktif, dan catat tanggal verifikasi serta bukti yang benar-benar tersedia.
+Daftar di bawah merupakan catatan dari penelusuran awal pada 2026-12-13. Verifikasi ulang seluruh sepuluh situs telah dilakukan pada 2026-12-13; status dan temuan terbaru dicatat terpisah dalam [dokumen verifikasi kompetitor](./VERIFIKASI-KOMPETITOR-LAYANAN-SKP-SIO.md).
 
 | No. | Penyedia | Halaman sumber | Penawaran/hal yang diamati |
 |---|---|---|---|
@@ -213,11 +213,12 @@ Status awal semua tahap: belum dikerjakan, kecuali riset awal yang dicatat di do
 - **Kriteria selesai:** tidak ada klaim persyaratan/prosedur publik yang hanya bersumber dari situs kompetitor; semua rumpun yang ditawarkan telah diverifikasi.
 
 ### Tahap 2 — Riset kompetitor terverifikasi
-- [ ] Buka ulang sepuluh sumber pada tabel benchmark.
-- [ ] Catat tanggal akses dan halaman spesifik.
-- [ ] Simpan bukti produk, persyaratan, harga, estimasi, dan CTA yang benar-benar terlihat.
-- [ ] Tandai sumber tidak aktif, informasi tidak ditemukan, atau klaim yang belum dapat diverifikasi.
-- [ ] Bandingkan cakupan layanan dan celah konten yang dapat menjadi diferensiasi.
+- [x] Buka ulang sepuluh sumber pada tabel benchmark.
+- [x] Catat tanggal akses dan halaman spesifik.
+- [x] Catat bukti produk, persyaratan, harga, estimasi, dan CTA yang benar-benar terlihat.
+- [x] Tandai klaim yang belum dapat diverifikasi atau tidak boleh diperlakukan sebagai ketentuan resmi.
+- [x] Bandingkan cakupan layanan dan celah konten yang dapat menjadi diferensiasi.
+- [x] Simpan hasil di `docs/VERIFIKASI-KOMPETITOR-LAYANAN-SKP-SIO.md`.
 - **Kriteria selesai:** sepuluh entri memiliki status verifikasi dan catatan sumber; harga tidak diperlakukan sebagai tarif resmi.
 
 ### Tahap 3 — Definisi produk dan model layanan Adyuta Academy
@@ -284,6 +285,7 @@ Status awal semua tahap: belum dikerjakan, kecuali riset awal yang dicatat di do
 | 2026-12-13 | Tahap 0 | Riset awal sepuluh situs, pemetaan produk, sampel harga, rekomendasi kategori dan struktur halaman dicatat dalam dokumen ini. | Sedang — verifikasi ulang belum dilakukan | `e91b1de` |
 | 2026-12-13 | Tahap 4–7 | Audit kontrak komponen, dua konten layanan, direktori `/layanan/`, route dinamis, renderer reuse komponen artikel, CTA WhatsApp, kontrak block layanan, dan QA CI. GitHub Actions run #501 lulus: unit tests, `npm run check`, build, rendered HTML tests, dan smoke test. | Implementasi awal dan CI selesai; visual QA manual dan validasi regulasi masih terbuka | Rentang commit dimulai `86e0c0c`; QA lulus pada `c437616` |
 | 2026-12-13 | Tahap 1 dan implementasi referensi | Telaah JDIH Kemnaker dan TemanK3: PER-02/MEN/1992 dan SOP SKP Ahli K3 Umum; Permenaker 8/2020 (PAA: lisensi operator 5 tahun, SKP Ahli K3 PAA 3 tahun, tenggat 30 hari); Permenaker 38/2016 (PTP: lisensi 5 tahun); Permenaker 6/2017 (elevator/eskalator: 5 tahun); Permenaker 37/2016 (teknisi bejana tekanan/tangki timbun: 5 tahun); Permenaker 4/2025 (operator pesawat uap); Permenaker 12/2015 jo. 33/2015 (listrik). Dibuat matriks per kategori, konten SIO ditambah FAQ khusus PAA, konten SKP dipersempit ke Ahli K3 Umum, dan rujukan resmi ditampilkan di halaman detail layanan. GitHub Actions run #512 lulus seluruh tahap. | Validasi awal beberapa rumpun dan build/tes selesai; naskah final pesawat uap, SOP/berkas portal terbaru, Ahli K3 spesialis, listrik sebagai layanan spesifik, dan konfirmasi operasional masih terbuka | `ef9212d`, `685747c`, `31de3f9`, `1978e7c`, `2800283`, `fd37085`, `c6fafe5`, `938d09e` |
+| 2026-12-13 | Tahap 2 | Verifikasi ulang sepuluh situs benchmark: seluruh halaman layanan ditemukan/terakses. Dicatat penawaran, checklist yang dipublikasikan, harga/estimasi yang terlihat, perbedaan antara produk, serta klaim kompetitor yang tidak boleh diperlakukan sebagai aturan resmi. | Tahap 2 selesai; mystery check harga/komponen biaya dan validasi legalitas penyedia belum dilakukan | `b81e685` |
 
 ## 11. Aturan pembaruan dokumen
 
@@ -297,6 +299,6 @@ Status awal semua tahap: belum dikerjakan, kecuali riset awal yang dicatat di do
 
 ## 12. Titik mulai saat pekerjaan dilanjutkan
 
-**Langkah berikutnya yang paling tepat:** lanjutkan Tahap 1 dengan audit peraturan untuk rumpun operator lain (pesawat tenaga dan produksi, bejana tekanan/tangki timbun, elevator/eskalator, listrik, dan kategori lain yang memang akan ditawarkan), lalu konfirmasi SOP TemanK3 terbaru dan alur operasional Adyuta Academy. Setelah itu lakukan Tahap 2 dan Tahap 3 sebelum memperluas katalog layanan.
+**Langkah berikutnya yang paling tepat:** masuk ke Tahap 3 — tetapkan produk yang benar-benar akan dijual, batas pendampingan, mitra/akses resmi yang tersedia, wilayah layanan, struktur harga, dan SOP internal. Sebelum keputusan tersebut disetujui, jangan memperluas daftar layanan atau menampilkan harga. Secara paralel, lengkapi detail naskah final Permenaker 4/2025 dan SOP TemanK3 terbaru untuk kategori yang akan dipilih.
 
 Jangan langsung mengimplementasikan semua jenis layanan dari daftar awal. Daftar tersebut adalah hipotesis katalog yang perlu disaring berdasarkan regulasi, kewenangan, kemampuan operasional, dan kebutuhan pasar.
