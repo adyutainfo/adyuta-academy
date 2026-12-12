@@ -83,3 +83,5 @@ Kategori yang belum lolos gerbang tidak boleh ditampilkan sebagai layanan siap d
 - GitHub Actions run terakhir untuk commit dokumentasi tarif (#565) berstatus sukses.
 - Satu run sebelumnya pada commit integrasi halaman (#562) gagal saat komponen harga belum masuk pada commit tersebut; rangkaian commit sesudahnya dan run terbaru berhasil. Gunakan hasil run terbaru sebagai status branch saat ini, bukan kegagalan sementara dari commit antara.
 
+
+- **Perpanjangan Lisensi Operator Pesawat Uap/Boiler:** draft internal dibuat pada `src/content/services/perpanjangan-sio-pesawat-uap.md` dengan `draft: true`. Halaman tidak dipublikasikan; Permenaker 4/2025 menyebut pemakai sebagai pengaju dan hak akses/mekanisme PJK3 masih perlu diverifikasi. Tidak ada harga di draft.
