@@ -12,7 +12,7 @@
     "build": "npm run check && astro build",
     "preview": "astro preview",
     "images:style": "node scripts/image-styles.mjs",
-    "test": "node --experimental-strip-types --test tests/training-block-contract.test.mjs tests/training-renderer-structure.test.mjs tests/article-block-contract.test.mjs tests/article-renderer-structure.test.mjs tests/training-pdf-contract.test.mjs tests/training-catalog-cover-contract.test.mjs",
+    "test": "node --experimental-strip-types --test tests/training-block-contract.test.mjs tests/training-renderer-structure.test.mjs tests/article-block-contract.test.mjs tests/article-renderer-structure.test.mjs tests/training-pdf-contract.test.mjs tests/training-catalog-cover-contract.test.mjs tests/training-catalog-contract.test.mjs",
     "test:render": "node --test tests/training-rendered-html.test.mjs"
   },
   "overrides": {
@@ -25,6 +25,7 @@
   "dependencies": {
     "@tailwindcss/vite": "4.3.3",
     "astro": "7.4.0",
+    "pdf-lib": "^1.17.1",
     "tailwindcss": "4.3.3"
   },
   "devDependencies": {

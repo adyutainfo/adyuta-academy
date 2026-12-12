@@ -126,14 +126,18 @@ Bagian ini adalah catatan keputusan final agar pekerjaan dapat dilanjutkan tanpa
 - Logo, nomor WhatsApp, judul, ringkasan, tujuan/kompetensi, peserta atau persyaratan, materi utama, dan kontak.
 - Validasi ukuran kertas, jumlah halaman, keberadaan teks penting, dan keberadaan asset.
 - Halaman sampul depan katalog gabungan 2027 sudah dibuat sebagai route cetak A4 dan asset PDF terpisah untuk digabungkan pada tahap final.
+- Daftar isi katalog gabungan 2027 sudah dibuat sebagai halaman kedua dengan 28 baris program dan link internal menuju halaman pelatihan masing-masing.
+- PDF katalog gabungan 2027 sudah dibuat menjadi 30 halaman A4: sampul, daftar isi, dan 28 halaman pelatihan.
 
 ### Bukan scope batch pertama
 
-- PDF katalog gabungan 28 pelatihan (sampul sudah tersedia; penggabungan final tetap tahap berikutnya).
+- PDF katalog gabungan 28 pelatihan sudah tersedia di `public/downloads/pelatihan/2027/katalog-pelatihan-2027.pdf`; daftar isi dan link internal sudah terpasang.
 - Sampul depan dan sampul belakang katalog gabungan.
 - Daftar isi katalog gabungan.
 
-Asset sampul `adyuta-academy-catalog-cover.webp` dipakai oleh route `/cetak/katalog-pelatihan-2027/` dan output `public/downloads/pelatihan/2027/katalog-pelatihan-2027-sampul-depan.pdf`. Sampul sudah divalidasi A4 satu halaman, menggunakan logo, nomor WhatsApp yang dapat diklik, dan identitas edisi 2027. Pekerjaan penggabungan katalog, daftar isi, dan sampul belakang tetap dibuat sebagai tahap terpisah setelah PDF individual stabil.
+Asset sampul `adyuta-academy-catalog-cover.webp` dipakai oleh route `/cetak/katalog-pelatihan-2027/` dan output `public/downloads/pelatihan/2027/katalog-pelatihan-2027-sampul-depan.pdf`. Sampul sudah divalidasi A4 satu halaman, menggunakan logo, nomor WhatsApp yang dapat diklik, dan identitas edisi 2027. Sampul belakang belum dibuat dan tetap menjadi tahap berikutnya bila diperlukan.
+
+Daftar isi memakai route `/cetak/katalog-pelatihan-2027/daftar-isi/` dan output sementara `public/downloads/pelatihan/2027/katalog-pelatihan-2027-daftar-isi.pdf`. Generator `scripts/generate-training-catalog.mjs` menggabungkan sampul, daftar isi, dan seluruh PDF pelatihan, lalu menambahkan 28 anotasi link internal pada halaman daftar isi. Karena jumlah halaman menjadi tepat 30, katalog ini siap dicetak bolak-balik dalam 15 lembar A4 tanpa halaman kosong.
 
 ## Target file and responsibilities
 
