@@ -203,12 +203,14 @@ Status awal semua tahap: belum dikerjakan, kecuali riset awal yang dicatat di do
 - [ ] Verifikasi ulang seluruh sumber dan harga secara langsung.
 
 ### Tahap 1 — Validasi regulasi dan nomenklatur
-- [ ] Kumpulkan sumber resmi terbaru untuk SKP/lisensi Ahli K3.
-- [ ] Kumpulkan sumber resmi terbaru untuk SIO/lisensi operator per jenis dan kelas.
-- [ ] Buat matriks: nama dokumen, nama bidang/kelas, penerbit, masa berlaku, syarat, prosedur perpanjangan, prosedur mutasi, kondisi kedaluwarsa.
-- [ ] Tandai layanan yang dapat didampingi Adyuta Academy dan batas peran pendamping.
-- [ ] Hapus/ubah item katalog yang tidak terbukti atau tidak relevan.
-- **Kriteria selesai:** tidak ada klaim persyaratan/prosedur publik yang hanya bersumber dari situs kompetitor.
+- [x] Kumpulkan sumber resmi untuk SKP Ahli K3 Umum: PER-02/MEN/1992 dan SOP perpanjangan khusus pada portal TemanK3. Cakupan Ahli K3 spesialis masih perlu verifikasi terpisah.
+- [x] Kumpulkan sumber resmi awal untuk operator PAA (Permenaker 8/2020) dan operator pesawat uap (Permenaker 4/2025). Jenis operator lain belum selesai ditelaah.
+- [x] Buat matriks awal status regulasi, nomenklatur, dan batas klaim untuk SKP Ahli K3 Umum, PAA, dan pesawat uap; matriks lengkap per jenis/kelas masih terbuka.
+- [x] Tandai batas peran pendamping: konsultasi/pemeriksaan awal; keputusan dan penerbitan tetap oleh instansi berwenang.
+- [x] Persempit konten SKP ke Ahli K3 Umum sebagai layanan prioritas; spesialis diperiksa terpisah.
+- [x] Koreksi konten SIO: PER.09/MEN/VII/2010 berstatus tidak berlaku dan dicabut oleh Permenaker 8/2020; pesawat uap memakai aturan bidang tersendiri (Permenaker 4/2025).
+- [ ] Konfirmasi prosedur/daftar dokumen portal terkini dan perluas audit ke seluruh rumpun operator.
+- **Kriteria selesai:** tidak ada klaim persyaratan/prosedur publik yang hanya bersumber dari situs kompetitor; semua rumpun yang ditawarkan telah diverifikasi.
 
 ### Tahap 2 — Riset kompetitor terverifikasi
 - [ ] Buka ulang sepuluh sumber pada tabel benchmark.
@@ -279,7 +281,8 @@ Status awal semua tahap: belum dikerjakan, kecuali riset awal yang dicatat di do
 | Tanggal | Tahap | Aktivitas/hasil | Status | Commit |
 |---|---|---|---|---|
 | 2026-12-13 | Tahap 0 | Riset awal sepuluh situs, pemetaan produk, sampel harga, rekomendasi kategori dan struktur halaman dicatat dalam dokumen ini. | Sedang — verifikasi ulang belum dilakukan | `e91b1de` |
-| 2026-12-13 | Tahap 4–7 | Audit kontrak komponen, dua konten layanan, direktori `/layanan/`, route dinamis, renderer reuse komponen artikel, CTA WhatsApp, kontrak block layanan, dan QA CI. GitHub Actions run #501 lulus: unit tests, `npm run check`, build, rendered HTML tests, dan smoke test. | Implementasi awal dan CI selesai; visual QA manual, validasi regulasi, dan persetujuan cakupan bisnis masih terbuka | Rentang commit dimulai `86e0c0c`; QA lulus pada `c437616` |
+| 2026-12-13 | Tahap 4–7 | Audit kontrak komponen, dua konten layanan, direktori `/layanan/`, route dinamis, renderer reuse komponen artikel, CTA WhatsApp, kontrak block layanan, dan QA CI. GitHub Actions run #501 lulus: unit tests, `npm run check`, build, rendered HTML tests, dan smoke test. | Implementasi awal dan CI selesai; visual QA manual dan validasi regulasi masih terbuka | Rentang commit dimulai `86e0c0c`; QA lulus pada `c437616` |
+| 2026-12-13 | Tahap 1 | Telaah JDIH Kemnaker dan TemanK3: PER-02/MEN/1992, SOP perpanjangan SKP Ahli K3 Umum, Permenaker 8/2020 (PAA; mencabut PER.09/2010), Permenaker 4/2025 (operator pesawat uap), dan Kepmenaker 46/2025. Dibuat matriks awal dan konten layanan dikoreksi agar tidak menggeneralisasi prosedur. | Validasi awal selesai untuk Ahli K3 Umum, PAA, dan pesawat uap; audit rumpun operator lain, detail SOP/berkas portal terbaru, dan konfirmasi operasional masih terbuka | `ef9212d`, `685747c`, `31de3f9` |
 
 ## 11. Aturan pembaruan dokumen
 
@@ -293,6 +296,6 @@ Status awal semua tahap: belum dikerjakan, kecuali riset awal yang dicatat di do
 
 ## 12. Titik mulai saat pekerjaan dilanjutkan
 
-**Langkah berikutnya yang paling tepat:** kerjakan Tahap 1 — validasi regulasi dan nomenklatur SKP Ahli K3 serta SIO Operator. Setelah matriks resmi selesai, lakukan verifikasi kompetitor Tahap 2 dan tetapkan produk yang benar-benar akan dijual sebelum menulis copy komersial atau membuat halaman.
+**Langkah berikutnya yang paling tepat:** lanjutkan Tahap 1 dengan audit peraturan untuk rumpun operator lain (pesawat tenaga dan produksi, bejana tekanan/tangki timbun, elevator/eskalator, listrik, dan kategori lain yang memang akan ditawarkan), lalu konfirmasi SOP TemanK3 terbaru dan alur operasional Adyuta Academy. Setelah itu lakukan Tahap 2 dan Tahap 3 sebelum memperluas katalog layanan.
 
 Jangan langsung mengimplementasikan semua jenis layanan dari daftar awal. Daftar tersebut adalah hipotesis katalog yang perlu disaring berdasarkan regulasi, kewenangan, kemampuan operasional, dan kebutuhan pasar.
