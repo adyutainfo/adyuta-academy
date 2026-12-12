@@ -1,0 +1,39 @@
+---
+import ArticleIntroPanel from '@/components/article/ArticleIntroPanel.astro';
+import ArticleDefinitionBlock from '@/components/article/ArticleDefinitionBlock.astro';
+import ArticleKeyFacts from '@/components/article/ArticleKeyFacts.astro';
+import ArticleRequirementsChecklist from '@/components/article/ArticleRequirementsChecklist.astro';
+import ArticleProcessSteps from '@/components/article/ArticleProcessSteps.astro';
+import ArticleLegalNotice from '@/components/article/ArticleLegalNotice.astro';
+import ArticleFaqAccordion from '@/components/article/ArticleFaqAccordion.astro';
+import ArticleQuoteCallout from '@/components/article/ArticleQuoteCallout.astro';
+
+interface Props {
+  blocks?: Record<string, unknown>[];
+}
+
+const { blocks = [] } = Astro.props;
+const componentRegistry = {
+  'article-intro': ArticleIntroPanel,
+  'base-article-definition': ArticleDefinitionBlock,
+  'article-facts': ArticleKeyFacts,
+  'article-checklist': ArticleRequirementsChecklist,
+  'article-process': ArticleProcessSteps,
+  'article-notice': ArticleLegalNotice,
+  'article-faq': ArticleFaqAccordion,
+  'article-quote': ArticleQuoteCallout,
+} as const;
+---
+<div class="service-blocks">
+  {blocks.map((block, index) => {
+    const type = typeof block.type === 'string' ? block.type : '';
+    const Component = componentRegistry[type as keyof typeof componentRegistry];
+    if (!Component) {
+      throw new Error(`Service block type "${type}" tidak dikenal pada block ke-${index + 1}.`);
+    }
+    return <Component block={block} />;
+  })}
+</div>
+<style>
+  .service-blocks { display: grid; gap: 28px; }
+</style>
