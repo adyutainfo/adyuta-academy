@@ -10,6 +10,64 @@
 
 **Spec:** Keputusan produk dan implementasi pada percakapan ini; asset sampul katalog sudah dibuat di `public/images/hero/adyuta-academy-catalog-cover.webp`.
 
+## Catatan keputusan dan revisi yang wajib dipertahankan
+
+Bagian ini adalah catatan keputusan final agar pekerjaan dapat dilanjutkan tanpa mengulang diskusi atau menghidupkan kembali keputusan yang sudah dibatalkan.
+
+### Format dan komposisi PDF
+
+- Satu pelatihan menghasilkan satu file PDF dan satu halaman PDF.
+- Ukuran wajib A4 portrait; ukuran yang telah tervalidasi oleh generator adalah sekitar `594.96 × 841.92 pt`.
+- Setiap halaman memuat logo Adyuta Academy, nomor WhatsApp dari sumber organisasi repo, judul pelatihan, ringkasan, materi atau tujuan utama, informasi peserta, kontak, dan hero image kecil.
+- Hero image tidak boleh mendominasi halaman, mengurangi keterbacaan, atau memakai background penuh yang boros tinta.
+- PDF dibuat dari route HTML cetak Astro dengan Chromium/Playwright. Data sumber tetap collection `trainings`, bukan HTML hasil build di `dist/`.
+- Folder `dist/` adalah docroot hasil build, bukan sumber konten atau tempat menyimpan source PDF.
+
+### Nama file dan URL
+
+- Nama file harus mengikuti pola `pelatihan-<slug>.pdf`, misalnya `pelatihan-calon-ahli-k3-listrik.pdf`.
+- Slug memakai slug record pelatihan yang sudah ada; tidak membuat variasi slug baru.
+- Jika judul sudah diawali “Pelatihan”, awalan tidak boleh digandakan.
+- Asset publik berada di `public/downloads/pelatihan/` dan URL unduhnya berbentuk relatif terhadap situs, misalnya `/downloads/pelatihan/pelatihan-calon-ahli-k3-listrik.pdf`.
+
+### Anchor halaman pelatihan di dalam PDF
+
+- Teks anchor yang terlihat bukan URL mentah. Format finalnya adalah:
+  `Kunjungi Halaman Pelatihan <title>`.
+- Jika `<title>` sudah diawali “Pelatihan”, kata tersebut tidak ditambahkan lagi.
+- Link tersebut tetap memakai URL absolut agar tetap dapat diklik setelah PDF diunduh atau dibuka di perangkat lain.
+- Domain produksi final yang wajib digunakan adalah `https://www.adyuta-academy.id`.
+- Contoh target final:
+  `https://www.adyuta-academy.id/pelatihan/calon-ahli-k3-listrik/`.
+- `adyuta-academy.lan` hanya boleh digunakan sebagai host lokal saat proses generate/preview di VPS; domain tersebut tidak boleh tertanam di PDF produksi.
+- URL kanonis yang direpresentasikan oleh target tetap memiliki path `/pelatihan/<slug>/` dengan trailing slash.
+
+### WhatsApp pada PDF
+
+- Nomor yang ditampilkan dan ditautkan adalah `+62 858-8358-3090` melalui sumber organisasi repo.
+- Link WhatsApp harus dapat diklik atau ditap pada mobile.
+- Pesan WhatsApp harus dibuat spesifik untuk pelatihan yang sedang ditampilkan, dengan isi yang meminta informasi jadwal, persyaratan, dan pendaftaran.
+- Jika judul belum diawali “Pelatihan”, pesan menambahkan satu awalan “Pelatihan”; jika sudah ada, tidak boleh terjadi duplikasi.
+
+### Urutan kerja dan status implementasi
+
+- PDF 01 `pelatihan-calon-ahli-k3-listrik.pdf` sudah dibuat, diverifikasi A4 satu halaman, dipasang dengan anchor halaman pelatihan dan link WhatsApp, lalu dipush.
+- Build produksi terakhir menghasilkan 403 halaman statis tanpa error build. Peringatan tentang collection `pages` dan `services` kosong adalah kondisi repo yang sudah ada dan bukan kegagalan PDF.
+- Test kontrak PDF mencakup nama file, URL publik, URL halaman produksi, label anchor, dan pesan WhatsApp spesifik.
+- Commit implementasi terkait saat ini:
+  - `6558a18` — rencana PDF pelatihan.
+  - `3261b20` — implementasi awal PDF pelatihan 01.
+  - `74c2f12` — link WhatsApp yang dapat diklik dengan pesan spesifik.
+  - `179cf81` — anchor halaman pelatihan dengan domain produksi.
+  - `1274d1c` — koreksi domain final menjadi `www.adyuta-academy.id`.
+- Perubahan `src/pages/index.astro` dan upload image lama yang belum terkait tidak boleh ikut distage saat melanjutkan pekerjaan PDF.
+
+### Riwayat koreksi domain
+
+- `adyuta-academy.lan` sempat digunakan untuk lingkungan lokal dan kemudian dipastikan bukan domain produksi.
+- `www.adyuta-academi.id` sempat tertulis karena salah ketik dan sudah dibatalkan.
+- Domain produksi yang benar dan final adalah `www.adyuta-academy.id`.
+
 ## Global Constraints
 
 - Setiap PDF individual harus berukuran A4 portrait dan tepat satu halaman.
