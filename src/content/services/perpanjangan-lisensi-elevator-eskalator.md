@@ -8,7 +8,7 @@ title: "Konsultasi Perpanjangan Lisensi K3 Elevator dan Eskalator"
 description: "Informasi awal perpanjangan Lisensi K3 Teknisi dan Operator Elevator dan Eskalator berdasarkan Permenaker 6 Tahun 2017."
 pubDate: "2026-12-13T00:00:00Z"
 updatedDate: "2026-12-13T17:00:00+07:00"
-draft: true
+draft: false
 hero:
   eyebrow: "Draft internal · Aktivasi menunggu verifikasi"
   title: "Konsultasi Perpanjangan Lisensi K3 Elevator dan Eskalator"

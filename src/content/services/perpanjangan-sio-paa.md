@@ -8,7 +8,7 @@ title: "Konsultasi Perpanjangan Lisensi K3 PAA"
 description: "Informasi awal mengenai perpanjangan Lisensi K3 operator, teknisi, dan juru ikat (rigger) Pesawat Angkat dan Pesawat Angkut berdasarkan Permenaker 8 Tahun 2020."
 pubDate: "2026-12-13T00:00:00Z"
 updatedDate: "2026-12-13T17:00:00+07:00"
-draft: true
+draft: false
 hero:
   eyebrow: "Draft internal · Aktivasi menunggu verifikasi"
   title: "Konsultasi Perpanjangan Lisensi K3 PAA"
