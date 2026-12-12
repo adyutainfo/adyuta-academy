@@ -21,8 +21,8 @@ Pola implementasi:
 
 | Prioritas | Halaman/rumpun | Slug usulan | Status publik | Catatan |
 |---|---|---|---|---|
-| 1 | Perpanjangan SKP Ahli K3 Umum | `perpanjangan-skp-ahli-k3-umum` | Aktif | Halaman prioritas; tarif layanan Rp2.650.000/orang termasuk PNBP yang berlaku untuk proses standar. |
-| 2 | Perpanjangan Lisensi K3/SIO Pesawat Angkat dan Angkut (PAA) | `perpanjangan-sio-paa` | Perlu verifikasi aktivasi kategori | Cakupan dapat memuat forklift, crane, alat berat, dan rigger; jelaskan kelas serta nomenklatur masing-masing. Tarif layanan SIO Operator Rp2.250.000/orang termasuk PNBP yang berlaku untuk proses standar; penerapan khusus kategori PAA tetap menunggu verifikasi aktivasi. |
+| 1 | Perpanjangan SKP Ahli K3 Umum | `perpanjangan-skp-ahli-k3` | Aktif — produk prioritas | Slug sesuai file aktual `perpanjangan-skp-ahli-k3.md`; tarif layanan Rp2.650.000/orang termasuk PNBP yang berlaku untuk proses standar. |
+| 2 | Perpanjangan Lisensi K3/SIO Pesawat Angkat dan Angkut (PAA) | `perpanjangan-sio-paa` | Draft internal untuk rumpun umum; halaman Forklift dan Crane sudah publik sebagai informasi/konsultasi | File generik `perpanjangan-sio-paa.md` tetap `draft: true`. Halaman khusus `perpanjangan-lisensi-operator-forklift` dan `perpanjangan-lisensi-operator-crane` berstatus publik. Rigger dan alat PAA lainnya belum otomatis tercakup. Tarif SIO Operator Rp2.250.000/orang tidak berlaku otomatis untuk semua kategori; penawaran hanya setelah verifikasi kategori, akses, dan cakupan.
 | 3 | Perpanjangan Lisensi Operator Pesawat Uap/Boiler | `perpanjangan-sio-pesawat-uap` | Publik sebagai informasi dan konsultasi awal | Permenaker 4/2025 Pasal 10: lisensi 5 tahun; pemakai mengajukan secara daring paling lambat 30 hari sebelum berakhir. Konsultasi gratis; ruang lingkup pendampingan dan akses PJK3 diverifikasi per kasus. |
 | 4 | Perpanjangan Lisensi K3 Pesawat Tenaga dan Produksi (PTP) | `perpanjangan-lisensi-ptp` | Publik sebagai informasi dan konsultasi awal | Operator dan teknisi mengikuti rumpun aturan PTP; jenis mesin, kelas, akses, dan ruang lingkup pendampingan diperiksa per kasus. |
 | 5 | Perpanjangan Lisensi K3 Elevator dan Eskalator | `perpanjangan-lisensi-elevator-eskalator` | Publik sebagai informasi dan konsultasi awal | Pisahkan operator dan teknisi; hak akses, SOP, dan ruang lingkup pendampingan diperiksa per kasus. |
@@ -77,13 +77,16 @@ Kategori yang belum lolos gerbang tidak boleh ditampilkan sebagai layanan siap d
 - Judul dan deskripsi tidak boleh menyiratkan jaminan hasil atau status resmi yang tidak dapat dibuktikan.
 - CTA utama adalah konsultasi awal gratis bersama Rita pukul 09.00–17.00 WIB.
 
-## 7. Kondisi implementasi saat dokumen dibuat
+## 7. Status implementasi terkini
 
-- Sistem dynamic route `/layanan/[slug]/` sudah tersedia.
-- Dua halaman konten sudah dipublikasikan: SKP Ahli K3 Umum dan Lisensi K3/SIO Operator.
-- Komponen harga reusable tersedia; tarif aktif SKP Ahli K3 Umum Rp2.650.000/orang dan SIO Operator Rp2.250.000/orang, termasuk PNBP yang berlaku untuk proses standar. Draft PAA tidak menampilkan harga dan tidak dipublikasikan.
-- GitHub Actions run terakhir untuk commit dokumentasi tarif (#565) berstatus sukses.
-- Satu run sebelumnya pada commit integrasi halaman (#562) gagal saat komponen harga belum masuk pada commit tersebut; rangkaian commit sesudahnya dan run terbaru berhasil. Gunakan hasil run terbaru sebagai status branch saat ini, bukan kegagalan sementara dari commit antara.
+Bagian ini menggantikan snapshot awal pada saat roadmap pertama disusun. Status rinci dan checklist per kategori tetap merujuk Bagian 14 pada dokumen matriks induk.
+
+- Sistem dynamic route `/layanan/[slug]/` tersedia.
+- Halaman publik yang sudah tersedia mencakup SKP Ahli K3 Umum, SIO Operator umum, Operator Forklift, Operator Crane, Operator Pesawat Uap, PTP, Elevator/Eskalator, dan Teknisi Bejana Tekanan/Tangki Timbun. Halaman selain produk prioritas berfungsi sebagai informasi dan konsultasi awal; publikasi tidak berarti akses pendampingan/pengajuan telah terverifikasi untuk setiap kasus.
+- `perpanjangan-sio-paa.md` adalah draft internal untuk rumpun PAA umum. Halaman Forklift dan Crane merupakan halaman khusus yang sudah publik; jangan menyimpulkan seluruh kategori PAA sudah aktif.
+- Belum tersedia halaman khusus SKP Ahli K3 PAA maupun SKP spesialis lainnya. SKP PAA harus diteliti terpisah dari SIO Operator/Teknisi/Rigger PAA.
+- Tarif publik Rp2.650.000/orang untuk SKP Ahli K3 Umum dan Rp2.250.000/orang untuk SIO Operator mencakup PNBP yang berlaku pada proses standar. Tarif SIO Operator hanya diterapkan pada kategori yang telah diverifikasi dapat ditangani; jangan menggeneralisasikannya ke seluruh rumpun.
+- Status CI harus diperiksa berdasarkan workflow run pada commit terbaru; catatan nomor run historis tidak digunakan sebagai bukti status branch saat ini.
 
 
 - **Perpanjangan Lisensi Operator Pesawat Uap/Boiler:** halaman informasi publik tersedia pada `src/content/services/perpanjangan-sio-pesawat-uap.md` dengan `draft: false`; konsultasi awal gratis, tanpa harga. Permenaker 4/2025 menyebut pemakai sebagai pengaju. Mekanisme portal, ruang lingkup PJK3, dan hak akses tetap diverifikasi sebelum pendampingan kasus diterima.
