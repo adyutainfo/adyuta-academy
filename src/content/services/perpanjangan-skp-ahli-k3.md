@@ -7,7 +7,20 @@ slug: "perpanjangan-skp-ahli-k3"
 title: "Perpanjangan SKP Ahli K3 Umum"
 description: "Konsultasi awal gratis dan pendampingan proses perpanjangan Surat Keputusan Penunjukan (SKP) Ahli K3 Umum melalui layanan Adyuta Academy sebagai PJK3 Pembinaan. Kebutuhan Ahli K3 spesialis diperiksa terpisah."
 pubDate: "2026-12-13T00:00:00Z"
-updatedDate: "2026-12-13T12:00:00+07:00"
+updatedDate: "2026-12-13T13:00:00+07:00"
+pricing:
+  amount: 2300000
+  label: "Jasa pendampingan per orang"
+  description: "Tarif layanan standar untuk pendampingan perpanjangan SKP Ahli K3 Umum."
+  includes:
+    - "Konsultasi awal gratis bersama Rita pukul 09.00–17.00 WIB."
+    - "Pemeriksaan awal kategori dan status dokumen."
+    - "Pendampingan administrasi dan pengajuan sesuai SOP serta akses resmi."
+    - "Informasi perkembangan proses dan tindak lanjut administrasi."
+  excludes:
+    - "Biaya resmi pemerintah/PNBP jika berlaku."
+    - "Pajak yang berlaku dan biaya eksternal yang disetujui."
+    - "Penanganan kasus khusus seperti dokumen kedaluwarsa, mutasi, atau koreksi data kompleks; dikenakan penawaran terpisah."
 draft: false
 hero:
   eyebrow: "Konsultasi gratis · Pendampingan PJK3"
