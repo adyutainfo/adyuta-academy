@@ -5,7 +5,7 @@
 - **Ruang lingkup prioritas:** Perpanjangan SKP Ahli K3 Umum dan lisensi K3/SIO Operator.
 - **Konsultasi awal:** Gratis.
 - **Petugas konsultasi:** Rita.
-- **Jam operasional konsultasi:** Setiap hari kerja operasional, pukul 09.00–17.00 WIB (hari kerja/libur perlu mengikuti kebijakan internal yang berlaku).
+- **Jam operasional konsultasi:** Pukul 09.00–17.00 WIB. Hari operasional (termasuk akhir pekan/libur) belum dirinci dan perlu ditetapkan internal.
 - **Kapasitas pengajuan:** Pemilik usaha menyatakan Adyuta Academy merupakan PJK3 Pembinaan dan karena status tersebut memiliki akses untuk melakukan proses pengajuan perpanjangan lisensi K3, SIO, dan SKP kepada Kemnaker.
 
 > Catatan pembuktian dan batas klaim: status PJK3 Pembinaan serta akses pengajuan dicatat sebagai informasi operasional yang dikonfirmasi pemilik usaha. Sebelum menampilkan klaim yang lebih spesifik, pastikan status/ruang lingkup PJK3, akun petugas, hak akses, dan alur pengajuan yang berlaku memang mencakup jenis SKP/lisensi yang ditawarkan. Adyuta Academy tetap bukan instansi penerbit dan tidak dapat menjamin keputusan atau waktu penerbitan.
@@ -92,7 +92,7 @@ Jika kasus memenuhi cakupan dan dokumen lengkap dibutuhkan, petugas menjelaskan 
 ## 5. Petugas dan standar komunikasi
 
 - **Petugas konsultasi awal:** Rita.
-- **Jam layanan konsultasi:** 09.00–17.00 WIB.
+- **Jam layanan konsultasi:** 09.00–17.00 WIB; hari operasional perlu diumumkan secara terpisah.
 - Di luar jam tersebut, pesan dapat diterima tetapi tidak boleh dijanjikan akan dijawab saat itu juga.
 - Rita mengumpulkan informasi minimum dan meneruskan kasus yang memerlukan verifikasi teknis/regulasi.
 - Hanya petugas yang diberi kewenangan internal yang boleh mengakses sistem pengajuan dan dokumen pelanggan.
