@@ -1,0 +1,85 @@
+# Roadmap Halaman Khusus Perpanjangan SKP dan Lisensi K3
+
+- Tanggal: 13 Desember 2026
+- Status: rancangan arsitektur konten; halaman kategori baru dipublikasikan setelah gerbang aktivasi kategori terpenuhi.
+- Repository: `adyutainfo/adyuta-academy`
+
+## 1. Keputusan arsitektur
+
+Setiap rumpun perpanjangan yang benar-benar siap dilayani memiliki halaman detail tersendiri di bawah direktori `/layanan/`. Halaman dibuat sebagai entri content collection `services`, bukan file Astro hardcoded baru untuk setiap kategori.
+
+Pola implementasi:
+- Direktori: `/layanan/` sebagai katalog/hub.
+- Detail: `/layanan/[slug]/`, dirender oleh `src/pages/layanan/[slug].astro`.
+- Konten: satu file Markdown per produk/rumpun di `src/content/services/`.
+- Komponen harga, blok konten, referensi, dan CTA dipakai ulang.
+- Kelas/jenis alat yang masih berada dalam satu rumpun regulasi dapat dijelaskan sebagai subbagian di halaman rumpun; halaman terpisah dibuat jika perbedaan persyaratan, pencarian, atau kebutuhan pelanggan memang signifikan.
+
+## 2. Peta halaman yang direncanakan
+
+| Prioritas | Halaman/rumpun | Slug usulan | Status publik | Catatan |
+|---|---|---|---|---|
+| 1 | Perpanjangan SKP Ahli K3 Umum | `perpanjangan-skp-ahli-k3-umum` | Aktif | Halaman prioritas; tarif jasa Rp2.300.000/orang telah disetujui dan ditampilkan. |
+| 2 | Perpanjangan Lisensi K3/SIO Pesawat Angkat dan Angkut (PAA) | `perpanjangan-sio-paa` | Perlu verifikasi aktivasi kategori | Cakupan dapat memuat forklift, crane, alat berat, dan rigger; jelaskan kelas serta nomenklatur masing-masing. Tarif standar operator/rigger Rp1.900.000/orang hanya ditampilkan setelah cakupan kasus sesuai. |
+| 3 | Perpanjangan Lisensi Operator Pesawat Uap/Boiler | `perpanjangan-sio-pesawat-uap` | Perlu verifikasi aktivasi kategori | Pisahkan dari PAA; jelaskan kelas dan ketentuan Permenaker 4/2025. |
+| 4 | Perpanjangan Lisensi K3 Pesawat Tenaga dan Produksi (PTP) | `perpanjangan-lisensi-ptp` | Perlu verifikasi aktivasi kategori | Operator dan teknisi mengikuti rumpun aturan PTP; cakupan jenis mesin harus diperiksa. |
+| 5 | Perpanjangan Lisensi K3 Elevator dan Eskalator | `perpanjangan-lisensi-elevator-eskalator` | Perlu verifikasi aktivasi kategori | Pisahkan operator dan teknisi; jangan gabungkan dengan PAA/PTP. |
+| 6 | Perpanjangan Lisensi Teknisi Bejana Tekanan/Tangki Timbun | `perpanjangan-lisensi-teknisi-bejana-tekanan` | Konsultasi terbatas; verifikasi sebelum publikasi sebagai layanan aktif | Gunakan nomenklatur teknisi, bukan operator generik. |
+| 7 | Perpanjangan SKP Ahli K3 PAA/spesialis | `perpanjangan-skp-ahli-k3-paa` | Belum dipublikasikan | Tarif usulan Rp2.800.000/orang tidak boleh ditampilkan sampai nomenklatur, SOP, dan akses kategori terverifikasi. Ini berbeda dari SIO operator PAA. |
+| 8 | Personel K3 Listrik | — | Tidak dibuat sebagai halaman perpanjangan saat ini | Audit belum menemukan dasar yang cukup untuk layanan perpanjangan generik. |
+
+## 3. Konten wajib pada setiap halaman detail
+
+1. Identitas dokumen yang tepat dan istilah yang lazim dipakai pelanggan.
+2. Kategori personel, rumpun alat, kelas/kualifikasi yang relevan.
+3. Regulasi aktif dan pasal terkait perpanjangan.
+4. Masa berlaku dan tenggat pengajuan hanya jika didukung regulasi kategori tersebut.
+5. Pihak yang berwenang mengajukan (personel/perusahaan/pengurus/PJK3) sesuai aturan.
+6. Persyaratan awal dan checklist resmi yang telah diverifikasi; jangan menyajikan daftar perkiraan sebagai checklist final.
+7. Alur konsultasi gratis, verifikasi kasus, penawaran tertulis, persetujuan, pengajuan resmi, dan pemantauan.
+8. Harga jasa per orang jika telah disetujui dan kategori telah lolos gerbang aktivasi.
+9. Biaya pemerintah/PNBP, pajak, dan biaya eksternal ditampilkan terpisah bila memang berlaku.
+10. Batas kewenangan: Adyuta Academy mendampingi proses, bukan penerbit/penentu persetujuan; tidak menjamin hasil atau waktu terbit.
+11. CTA konsultasi yang meminta informasi non-sensitif saja.
+12. Referensi resmi JDIH Kemnaker/TemanK3 yang relevan dengan kategori.
+
+## 4. Gerbang aktivasi sebelum halaman kategori dipublikasikan
+
+- [ ] Nomenklatur dokumen dan kategori personel telah dipastikan.
+- [ ] Regulasi aktif dan ketentuan perpanjangan telah ditelaah.
+- [ ] SOP/flow layanan terbaru telah diperiksa.
+- [ ] Ruang lingkup PJK3 dan hak akses pengajuan Adyuta untuk kategori tersebut telah dikonfirmasi.
+- [ ] Pihak pengaju dan kewenangan tiap pihak telah dipastikan.
+- [ ] Petugas internal, alur eskalasi, dan kanal aman dokumen telah ditetapkan.
+- [ ] Tarif jasa dan komponen eksternal telah disetujui.
+- [ ] Konten telah ditinjau agar tidak menyamaratakan persyaratan atau menjanjikan persetujuan/waktu.
+- [ ] Build, rendered HTML tests, dan smoke test lulus.
+
+Kategori yang belum lolos gerbang tidak boleh ditampilkan sebagai layanan siap dipesan. Bila diperlukan, pengunjung dapat diarahkan ke konsultasi awal untuk pemeriksaan kelayakan, dengan penjelasan bahwa ketersediaan layanan belum dipastikan.
+
+## 5. Urutan implementasi teknis
+
+1. Pertahankan halaman SKP Ahli K3 Umum sebagai halaman produk aktif.
+2. Ubah halaman SIO operator yang sekarang menjadi halaman hub/indeks rumpun, bukan klaim bahwa semua jenis lisensi memiliki proses yang sama.
+3. Buat halaman detail PAA, Pesawat Uap, PTP, Elevator/Eskalator, dan Teknisi Bejana secara bertahap setelah masing-masing lolos gerbang aktivasi.
+4. Buat halaman SKP Ahli K3 PAA setelah verifikasi terpisah selesai; jangan mewarisi SOP SKP Ahli K3 Umum.
+5. Tambahkan tautan silang antarhalaman berdasarkan rumpun dan jenis dokumen, serta breadcrumb konsisten.
+6. Tambahkan pengujian untuk memastikan hanya layanan non-draft yang dirender dan setiap halaman menampilkan harga hanya jika field pricing tersedia.
+
+## 6. Prinsip SEO dan pengalaman pengguna
+
+- Satu halaman menargetkan satu kebutuhan utama/rumpun regulasi agar judul, metadata, dan kontennya spesifik.
+- Hindari membuat halaman tipis yang hanya mengganti nama alat tetapi mengulang isi identik.
+- Perbedaan kelas/jenis alat dibahas sebagai subbagian jika aturan dan alurnya masih satu rumpun.
+- Gunakan tautan internal dari direktori layanan, artikel edukasi terkait, dan halaman kategori yang relevan.
+- Judul dan deskripsi tidak boleh menyiratkan jaminan hasil atau status resmi yang tidak dapat dibuktikan.
+- CTA utama adalah konsultasi awal gratis bersama Rita pukul 09.00–17.00 WIB.
+
+## 7. Kondisi implementasi saat dokumen dibuat
+
+- Sistem dynamic route `/layanan/[slug]/` sudah tersedia.
+- Dua halaman konten sudah dipublikasikan: SKP Ahli K3 Umum dan Lisensi K3/SIO Operator.
+- Komponen harga reusable sudah tersedia; tarif SKP Ahli K3 Umum Rp2.300.000 dan tarif standar layanan operator/teknisi/rigger Rp1.900.000 ditampilkan sesuai catatan kategori.
+- GitHub Actions run terakhir untuk commit dokumentasi tarif (#565) berstatus sukses.
+- Satu run sebelumnya pada commit integrasi halaman (#562) gagal saat komponen harga belum masuk pada commit tersebut; rangkaian commit sesudahnya dan run terbaru berhasil. Gunakan hasil run terbaru sebagai status branch saat ini, bukan kegagalan sementara dari commit antara.
+
