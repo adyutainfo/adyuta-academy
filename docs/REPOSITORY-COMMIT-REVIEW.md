@@ -815,3 +815,39 @@ Jangan menyatakan PNBP termasuk sebelum dipastikan bahwa pungutan resmi memang b
 - [ ] Sinkronkan FAQ kedua halaman dengan kebijakan biaya final.
 
 **Kesimpulan:** secara teknis commit lulus CI. Secara bisnis, publikasi tarif Rp350.000 dan klaim PNBP termasuk belum dapat dinyatakan sesuai keputusan yang telah disetujui sebelumnya. Perlu konfirmasi pemilik usaha sebelum review tarif ditutup. Tidak ada perubahan kode yang dilakukan dalam review ini.
+
+
+
+---
+
+## Tindak lanjut koreksi tarif SKP/SIO (2026-12-13)
+
+**Commit:** `e14d470f0e78cbadd0ad903fc2705de625d9751f` — `fix: add service surcharge to approved tariffs`  
+**Parent:** `edc4004656f8f7042ea60b87e90bbb2d6852a1c8`  
+**Workflow:** run #569 — `success`.
+
+### Perubahan yang diperiksa
+
+Commit ini mengoreksi nominal Rp350.000 pada dua halaman layanan menjadi:
+- SKP Ahli K3 Umum: **Rp2.650.000/orang**.
+- SIO Operator: **Rp2.250.000/orang**.
+
+Perubahan aritmetisnya masing-masing menambahkan Rp350.000 terhadap tarif yang sebelumnya disetujui (Rp2.300.000 untuk SKP Ahli K3 Umum dan Rp1.900.000 untuk kelompok lisensi operator/teknisi/rigger standar). Commit menyebutnya sebagai *service surcharge*. File lain dan kebijakan biaya tidak berubah pada commit ini.
+
+### Hasil review lanjutan
+
+- **R-12 — salah nominal Rp350.000:** koreksi angka pada dua halaman sudah dilakukan. Risiko salah tampilnya nominal Rp350.000 telah diperbaiki. Namun, matriks tarif internal masih mencatat tarif dasar yang disetujui Rp2.300.000 dan Rp1.900.000; belum ada penjelasan tertulis di matriks mengenai tambahan Rp350.000 maupun komponen yang ditanggung surcharge. Sinkronisasi dokumen internal masih diperlukan.
+- **R-13 — klaim PNBP termasuk:** belum terselesaikan. Komponen harga masih menyatakan biaya resmi pemerintah/PNBP termasuk, sedangkan matriks internal bagian 12.3 menyatakan biaya resmi/PNBP yang berlaku ditampilkan terpisah. Tidak ada rincian nominal atau dasar PNBP per kategori pada halaman.
+- **Konsistensi FAQ:** FAQ pada kedua halaman masih mengatakan biaya jasa dan biaya resmi (jika ada) dijelaskan dalam penawaran tertulis. Ini belum konsisten dengan klaim bahwa PNBP sudah termasuk tarif.
+- **FAQ TemanK3:** halaman SIO memiliki penjelasan pengajuan mandiri; FAQ serupa pada halaman SKP sebelumnya dihapus. Ini bukan blocker, tetapi informasi pengajuan mandiri sebaiknya konsisten dan tetap mengingatkan pengguna agar tidak membagikan kata sandi/OTP.
+
+### Status checklist
+
+- [x] Commit koreksi terbaru dan diff diperiksa.
+- [x] Nominal Rp350.000 telah dikoreksi menjadi Rp2.650.000 (SKP) dan Rp2.250.000 (SIO).
+- [x] GitHub Actions run #569 lulus.
+- [ ] Perbarui matriks tarif internal untuk menjelaskan tambahan Rp350.000 dan dasar komponen tarif final.
+- [ ] Pastikan apakah PNBP benar-benar berlaku pada masing-masing kategori, beserta nominal/dasar resminya.
+- [ ] Sinkronkan klaim panel harga, daftar termasuk/tidak termasuk, dan FAQ kedua halaman.
+
+**Kesimpulan:** koreksi nominal telah memperbaiki kesalahan harga Rp350.000 dan CI lulus. Review komersial belum dapat ditutup karena dasar tambahan Rp350.000 belum terdokumentasi di matriks, serta klaim PNBP termasuk masih bertentangan dengan kebijakan biaya internal dan FAQ. Tidak ada perubahan kode aplikasi dalam review ini.
