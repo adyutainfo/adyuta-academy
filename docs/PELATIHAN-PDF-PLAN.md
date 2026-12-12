@@ -52,7 +52,7 @@ Bagian ini adalah catatan keputusan final agar pekerjaan dapat dilanjutkan tanpa
 
 ### Urutan kerja dan status implementasi
 
-- PDF 01 `pelatihan-calon-ahli-k3-listrik.pdf`, PDF 02 `pelatihan-calon-ahli-k3-umum.pdf`, PDF 03 `pelatihan-juru-ikat-rigger.pdf`, PDF 04 `pelatihan-operator-alat-berat.pdf`, PDF 05 `pelatihan-operator-boiler-kelas-i.pdf`, PDF 06 `pelatihan-operator-boiler-kelas-ii.pdf`, PDF 07 `pelatihan-operator-crane-kelas-i.pdf`, PDF 08 `pelatihan-operator-crane-kelas-ii.pdf`, PDF 09 `pelatihan-operator-crane-kelas-iii.pdf`, PDF 10 `pelatihan-operator-forklift-kelas-ii.pdf`, PDF 11 `pelatihan-operator-penggerak-mula-i.pdf`, PDF 12 `pelatihan-operator-penggerak-mula-ii.pdf`, PDF 13 `pelatihan-operator-ptp-i.pdf`, dan PDF 14 `pelatihan-operator-ptp-ii.pdf` untuk tahun 2027 sudah dibuat, diverifikasi A4 satu halaman, dipasang dengan anchor halaman pelatihan dan link WhatsApp, lalu dipush.
+- PDF 01 `pelatihan-calon-ahli-k3-listrik.pdf`, PDF 02 `pelatihan-calon-ahli-k3-umum.pdf`, PDF 03 `pelatihan-juru-ikat-rigger.pdf`, PDF 04 `pelatihan-operator-alat-berat.pdf`, PDF 05 `pelatihan-operator-boiler-kelas-i.pdf`, PDF 06 `pelatihan-operator-boiler-kelas-ii.pdf`, PDF 07 `pelatihan-operator-crane-kelas-i.pdf`, PDF 08 `pelatihan-operator-crane-kelas-ii.pdf`, PDF 09 `pelatihan-operator-crane-kelas-iii.pdf`, PDF 10 `pelatihan-operator-forklift-kelas-ii.pdf`, PDF 11 `pelatihan-operator-penggerak-mula-i.pdf`, PDF 12 `pelatihan-operator-penggerak-mula-ii.pdf`, PDF 13 `pelatihan-operator-ptp-i.pdf`, PDF 14 `pelatihan-operator-ptp-ii.pdf`, dan PDF 15 `pelatihan-petugas-damkar-kelas-a.pdf` untuk tahun 2027 sudah dibuat, diverifikasi A4 satu halaman, dipasang dengan anchor halaman pelatihan dan link WhatsApp, lalu dipush.
 - PDF 02 memakai URL `/downloads/pelatihan/2027/pelatihan-calon-ahli-k3-umum.pdf` dan memuat ringkasan jadwal 12 angkatan tahun 2027.
 - PDF 03 memakai URL `/downloads/pelatihan/2027/pelatihan-juru-ikat-rigger.pdf` dan memakai block `materi-pelatihan` melalui fallback template.
 - PDF 04 memakai URL `/downloads/pelatihan/2027/pelatihan-operator-alat-berat.pdf` dan memakai block `materi-pelatihan` melalui fallback template.
@@ -66,6 +66,7 @@ Bagian ini adalah catatan keputusan final agar pekerjaan dapat dilanjutkan tanpa
 - PDF 12 memakai URL `/downloads/pelatihan/2027/pelatihan-operator-penggerak-mula-ii.pdf` dan memakai block `materi-pelatihan` melalui fallback template.
 - PDF 13 memakai URL `/downloads/pelatihan/2027/pelatihan-operator-ptp-i.pdf` dan memakai block `materi-pelatihan` melalui fallback template.
 - PDF 14 memakai URL `/downloads/pelatihan/2027/pelatihan-operator-ptp-ii.pdf` dan memakai block `materi-pelatihan` melalui fallback template.
+- PDF 15 memakai URL `/downloads/pelatihan/2027/pelatihan-petugas-damkar-kelas-a.pdf` dan memakai block `materi-pelatihan` melalui fallback template.
 - Build produksi terakhir menghasilkan 403 halaman statis tanpa error build. Peringatan tentang collection `pages` dan `services` kosong adalah kondisi repo yang sudah ada dan bukan kegagalan PDF.
 - Test kontrak PDF mencakup nama file, URL publik, URL halaman produksi, label anchor, dan pesan WhatsApp spesifik.
 - Commit implementasi terkait saat ini:
