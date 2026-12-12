@@ -224,16 +224,16 @@ Status awal semua tahap: belum dikerjakan, kecuali riset awal yang dicatat di do
 - **Kriteria selesai:** sepuluh entri memiliki status verifikasi dan catatan sumber; harga tidak diperlakukan sebagai tarif resmi.
 
 ### Tahap 3 — Definisi produk dan model layanan Adyuta Academy
-- [ ] Putuskan layanan yang benar-benar akan ditawarkan.
+- [x] Putuskan layanan prioritas: konsultasi awal gratis dan pendampingan proses pengajuan perpanjangan SKP/lisensi K3/SIO sesuai cakupan resmi.
 - [x] Susun rekomendasi model konservatif: konsultasi dan identifikasi informasi non-sensitif saja pada tahap awal.
-- [ ] Setujui apakah layanan hanya konsultasi/pemeriksaan informasi awal atau juga pendampingan proses.
-- [ ] Tentukan partner/instansi berwenang jika ada proses yang membutuhkan pihak lain; jangan mengklaim kemitraan sebelum terbukti.
+- [x] Pemilik usaha menyetujui konsultasi awal gratis dan pendampingan proses pengajuan resmi melalui kapasitas Adyuta Academy sebagai PJK3 Pembinaan.
+- [x] Pemilik usaha mengonfirmasi Adyuta Academy sebagai PJK3 Pembinaan memiliki akses untuk melakukan proses pengajuan perpanjangan lisensi K3/SIO/SKP ke Kemnaker; ruang lingkup per kategori dan hak akses operasional tetap perlu dicocokkan dengan SOP.
 - [ ] Tentukan wilayah layanan dan kanal penanganan.
 - [ ] Susun model biaya dan komponen biaya.
 - [ ] Tentukan SLA internal yang realistis, bukan jaminan waktu penerbitan.
 - [x] Susun draf SOP penerimaan konsultasi, klasifikasi kebutuhan, penjelasan hasil, dan penutupan.
 - [x] Susun aturan kontak awal tanpa pengumpulan dokumen sensitif serta batas klaim publik.
-- [ ] Setujui jam operasional, penanggung jawab, kanal resmi, biaya konsultasi, kanal aman dokumen, mitra, wilayah, dan SLA internal.
+- [x] Pemilik usaha menetapkan konsultasi gratis, ditangani Rita pukul 09.00–17.00 WIB. [ ] Kanal resmi, kanal aman dokumen, biaya pendampingan, cakupan kategori, wilayah, dan SLA internal masih perlu ditetapkan.
 - **Kriteria selesai:** setiap produk punya cakupan, batas layanan, persyaratan, harga/aturan penawaran, penanggung jawab, dan alur yang disetujui pemilik usaha.
 
 ### Tahap 4 — Arsitektur konten dan data
@@ -295,7 +295,7 @@ Status awal semua tahap: belum dikerjakan, kecuali riset awal yang dicatat di do
 | 2026-12-13 | Tahap 3 dan 5 | Disusun usulan model operasional awal yang membatasi layanan publik pada konsultasi dan identifikasi informasi non-sensitif sampai mitra/akses, kanal aman, dan kewenangan proses lanjutan dikonfirmasi. Dua halaman layanan diberi batas pengajuan dan instruksi privasi pada checklist, CTA konsultasi awal, serta direktori `/layanan/` diselaraskan. Penambahan privacy block kedua sempat memicu kontrak duplikasi; block terpisah dihapus dan informasi privasi digabung ke deskripsi checklist. | Model operasional masih menunggu persetujuan pemilik usaha; konten dan perubahan kontrak lolos CI run #531; visual QA manual belum dilakukan | `cbd475c`, `5248a2d`, `acdddf7`, `112f49e`, `f6a44b9`, `6c84f99`, `cf3a99d`, `4fe968e`, `8b30c01`, `924e1d4` |
 | 2026-12-13 | Tahap 1, 4, dan 5 | Pemeriksaan ulang halaman Personel TemanK3 menemukan tombol pembuatan akun mandiri dan permohonan perpanjangan Lisensi/SKP Personel K3. Tautan resmi dan FAQ jalur mandiri ditambahkan ke kedua halaman; panduan versi 2.1 ditandai sebagai referensi lama, bukan sumber tunggal persyaratan terbaru. CI run #535 dan #536 lulus seluruh tahap. | Jalur akses mandiri terverifikasi dari halaman publik; daftar berkas/kelayakan tiap kategori setelah login masih perlu konfirmasi | `e0b60b0`, `e72c7c7`, `50b578f` |
 
-## 11. Aturan pembaruan dokumen
+| 2026-12-13 | Tahap 3 dan 5 | Pemilik usaha menetapkan konsultasi awal gratis, petugas Rita, jam konsultasi 09.00–17.00 WIB, serta mengonfirmasi kapasitas Adyuta Academy sebagai PJK3 Pembinaan untuk proses pengajuan perpanjangan lisensi K3/SIO/SKP ke Kemnaker. Dokumen operasional dan halaman layanan SKP, SIO, serta indeks `/layanan/` diselaraskan. Klaim pengajuan dibatasi pada kategori yang tercakup dalam SOP dan akses resmi; persetujuan/penerbitan tetap kewenangan instansi. | Keputusan model awal diterima; tarif pendampingan, kanal aman, daftar kategori/hak akses, SLA, dan visual QA masih terbuka | `0d8d670`, `e8842d2`, `103eedb`, `ebecf93` |\n\n## 11. Aturan pembaruan dokumen
 
 - Perbarui dokumen ini setiap kali ada keputusan, perubahan cakupan, hasil verifikasi, atau tahap yang selesai.
 - Tandai checklist `[x]` hanya setelah pekerjaan benar-benar diverifikasi; gunakan `[ ]` untuk yang belum selesai.
@@ -307,6 +307,6 @@ Status awal semua tahap: belum dikerjakan, kecuali riset awal yang dicatat di do
 
 ## 12. Titik mulai saat pekerjaan dilanjutkan
 
-**Langkah berikutnya yang paling tepat:** minta persetujuan pemilik usaha atas draf `docs/OPERASIONAL-AWAL-LAYANAN-SKP-SIO.md`, khususnya biaya konsultasi, jam operasional, penanggung jawab, wilayah layanan, kanal aman dokumen, SLA, dan apakah ada mitra/akses resmi. Setelah keputusan itu, baru tetapkan apakah konten perlu diperluas menjadi pendampingan pengajuan. Secara paralel, konfirmasi SOP TemanK3 terbaru untuk SKP Ahli K3 Umum/PAA serta selesaikan pemeriksaan kategori Ahli K3 spesialis dan listrik hanya jika benar-benar akan dijual.
+**Langkah berikutnya yang paling tepat:** tetapkan tarif pendampingan per kategori, kanal resmi konsultasi dan kanal aman dokumen, daftar kategori yang benar-benar dapat diajukan melalui akses PJK3, petugas yang berwenang, serta SLA internal. Secara paralel, konfirmasi SOP TemanK3 terbaru untuk SKP Ahli K3 Umum/PAA dan selesaikan verifikasi kategori spesifik sebelum memperluas katalog.
 
 Jangan langsung mengimplementasikan semua jenis layanan dari daftar awal. Daftar tersebut adalah hipotesis katalog yang perlu disaring berdasarkan regulasi, kewenangan, kemampuan operasional, dan kebutuhan pasar.
