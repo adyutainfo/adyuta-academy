@@ -127,13 +127,13 @@ OUTPUT: One image, 16:9 landscape, minimum 1920x1080, suitable as website hero. 
 
 ---
 
-## 25/28 — Tenaga Kerja Bangunan Tinggi Tingkat 1 (TKBT I)
+## 25/28 — TKBT I
 
 **Nama aset:** `hero-tkbt-i.webp`  
 **Staf:** Rita dan Amel
 
 ```text
-Create one premium photorealistic 16:9 landscape hero photograph for the Adyuta Academy training program "Tenaga Kerja Bangunan Tinggi Tingkat 1 (TKBT I)".
+Create one premium photorealistic 16:9 landscape hero photograph for the Adyuta Academy training program "TKBT I".
 
 STRICT STAFF IDENTITY REFERENCES: Use the supplied canonical reference images for exactly these recurring Adyuta Academy staff members: Rita dan Amel. Reproduce each as the same individual, preserving exact facial identity, face geometry, skin tone, hairstyle, and apparent age. Never substitute, merge, swap, or redesign their faces. These are permanent staff, not instructors or trainees.
 
@@ -148,13 +148,13 @@ OUTPUT: One image, 16:9 landscape, minimum 1920x1080, suitable as website hero. 
 
 ---
 
-## 26/28 — Tenaga Kerja Bangunan Tinggi Tingkat 2 (TKBT II)
+## 26/28 — TKBT II
 
 **Nama aset:** `hero-tkbt-ii.webp`  
 **Staf:** Galih dan Bambang
 
 ```text
-Create one premium photorealistic 16:9 landscape hero photograph for the Adyuta Academy training program "Tenaga Kerja Bangunan Tinggi Tingkat 2 (TKBT II)".
+Create one premium photorealistic 16:9 landscape hero photograph for the Adyuta Academy training program "TKBT II".
 
 STRICT STAFF IDENTITY REFERENCES: Use the supplied canonical reference images for exactly these recurring Adyuta Academy staff members: Galih dan Bambang. Reproduce each as the same individual, preserving exact facial identity, face geometry, skin tone, hairstyle, and apparent age. Never substitute, merge, swap, or redesign their faces. These are permanent staff, not instructors or trainees.
 
@@ -169,13 +169,13 @@ OUTPUT: One image, 16:9 landscape, minimum 1920x1080, suitable as website hero. 
 
 ---
 
-## 27/28 — Tenaga Kerja Pada Ketinggian Tingkat 1 (TKPK I)
+## 27/28 — TKPK I
 
 **Nama aset:** `hero-tkpk-i.webp`  
 **Staf:** Amel, Rita, Bambang, dan Galih
 
 ```text
-Create one premium photorealistic 16:9 landscape hero photograph for the Adyuta Academy training program "Tenaga Kerja Pada Ketinggian Tingkat 1 (TKPK I)".
+Create one premium photorealistic 16:9 landscape hero photograph for the Adyuta Academy training program "TKPK I".
 
 STRICT STAFF IDENTITY REFERENCES: Use the supplied canonical reference images for exactly these recurring Adyuta Academy staff members: Amel, Rita, Bambang, dan Galih. Reproduce each as the same individual, preserving exact facial identity, face geometry, skin tone, hairstyle, and apparent age. Never substitute, merge, swap, or redesign their faces. These are permanent staff, not instructors or trainees.
 
@@ -190,13 +190,13 @@ OUTPUT: One image, 16:9 landscape, minimum 1920x1080, suitable as website hero. 
 
 ---
 
-## 28/28 — Tenaga Kerja Pada Ketinggian Tingkat 2 (TKPK II)
+## 28/28 — TKPK II
 
 **Nama aset:** `hero-tkpk-ii.webp`  
 **Staf:** Rita, Bambang, dan Galih
 
 ```text
-Create one premium photorealistic 16:9 landscape hero photograph for the Adyuta Academy training program "Tenaga Kerja Pada Ketinggian Tingkat 2 (TKPK II)".
+Create one premium photorealistic 16:9 landscape hero photograph for the Adyuta Academy training program "TKPK II".
 
 STRICT STAFF IDENTITY REFERENCES: Use the supplied canonical reference images for exactly these recurring Adyuta Academy staff members: Rita, Bambang, dan Galih. Reproduce each as the same individual, preserving exact facial identity, face geometry, skin tone, hairstyle, and apparent age. Never substitute, merge, swap, or redesign their faces. These are permanent staff, not instructors or trainees.
 
