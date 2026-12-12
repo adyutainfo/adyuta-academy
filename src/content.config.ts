@@ -259,6 +259,13 @@ const services = defineCollection({
     ...editorial,
     image: z.string().optional(),
     hero: openRecord.optional(),
+    pricing: z.object({
+      amount: z.number().int().positive(),
+      label: z.string().min(1),
+      description: z.string().min(1),
+      includes: z.array(z.string().min(1)).default([]),
+      excludes: z.array(z.string().min(1)).default([]),
+    }).optional(),
     sections: z.array(openRecord).default([]),
     blocks: contentBlocks,
   }).passthrough(),
