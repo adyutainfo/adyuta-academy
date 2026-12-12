@@ -7,8 +7,8 @@ slug: petugas-damkar-kelas-d
 title: "Petugas Damkar Kelas D"
 description: "Petugas Damkar Kelas D adalah program pembinaan teknis penanggulangan kebakaran tingkat Dasar I untuk tenaga kerja yang dipersiapkan menjalankan peran petugas peran kebakaran di tempat kerja. Pembelajaran mencakup dasar K3 kebakaran, manajemen pengamanan, teori api, pencegahan, sistem proteksi, prosedur darurat, serta praktik pemadaman menggunakan APAR dan hidran."
 featuredImage:
-  src: "/images/hero/training-featured-fallback.webp"
-  alt: "Ilustrasi pembinaan petugas peran kebakaran"
+  src: "/images/hero/18-petugas-damkar-kelas-d-staff.webp"
+  alt: "Pelatihan Petugas Damkar Kelas D adalah pembelajaran pemadaman kebakaran logam menggunakan media pemadam khusus"
 categoryIds: []
 pubDate: '2026-12-11T00:00:00+07:00'
 updatedDate: '2026-12-11T00:00:00+07:00'
