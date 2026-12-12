@@ -17,6 +17,7 @@ draft: false
 trainingId: 1
 blocks:
   - type: "alt-article-intro"
+    id: "intro-calon-ahli-k3-listrik"
     title: "Memahami posisi calon Ahli K3 Listrik"
     paragraphs:
       - "Calon Ahli K3 Listrik adalah tenaga teknis yang sedang mengikuti pembinaan, pelatihan, dan proses sertifikasi untuk memenuhi kualifikasi Ahli Keselamatan dan Kesehatan Kerja bidang listrik. Istilah calon menunjukkan bahwa proses tersebut belum sama dengan penunjukan resmi sebagai Ahli K3 oleh Kementerian Ketenagakerjaan Republik Indonesia."
