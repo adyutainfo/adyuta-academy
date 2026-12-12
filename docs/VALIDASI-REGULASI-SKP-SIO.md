@@ -155,3 +155,33 @@ Konsekuensi untuk katalog:
 - Kategori PAA, pesawat uap, PTP, elevator/eskalator, serta teknisi bejana tekanan/tangki timbun dipisahkan menurut rumpun aturan; jangan gabungkan sebagai satu jenis SIO dengan persyaratan seragam.
 
 Bukti status PJK3 dan cakupan akses per kategori tetap menjadi dokumen internal yang harus disimpan sebelum kategori terkait ditandai aktif.
+
+
+## 7. Pemeriksaan ulang sumber resmi untuk tahap aktivasi PAA (13 Desember 2026)
+
+Pemeriksaan ulang dilakukan terhadap halaman JDIH Permenaker 8 Tahun 2020, halaman Flow Chart Layanan K3, dan halaman Personel TemanK3.
+
+### Temuan yang dikonfirmasi
+
+1. **Permenaker 8 Tahun 2020 masih berstatus berlaku** pada halaman JDIH Kemnaker. Regulasi tersebut mencabut PER.09/MEN/VII/2010. Rujukan resmi:
+   - JDIH: https://jdih.kemnaker.go.id/peraturan/detail/1668/peraturan-menteri-ketenagakerjaan-nomor-8-tahun-2020
+   - Naskah PDF, bagian Pasal 162–163: https://jdih.kemnaker.go.id/asset/data_puu/Permen_8_Tahun_2020.pdf
+2. Pasal 162 membedakan masa berlaku SKP/kartu tanda kewenangan Ahli K3 PAA (3 tahun) dari Lisensi K3 Teknisi, Operator, dan/atau Juru Ikat/rigger (5 tahun). Permohonan perpanjangan lisensi operator/teknisi/rigger diajukan Pengurus dan/atau Pengusaha paling lambat 30 hari sebelum masa berlaku berakhir.
+3. Dokumen perpanjangan lisensi operator/teknisi/rigger pada Pasal 162 ayat (4) meliputi lisensi asli, surat keterangan sehat untuk bekerja dari dokter, fotokopi KTP, fotokopi sertifikat kompetensi sesuai jenis/kualifikasi, dan pas foto berwarna ukuran 2x3 serta 4x6. Ini adalah ringkasan ketentuan regulasi, bukan jaminan bahwa daftar unggahan/format portal terkini tidak memiliki ketentuan administratif tambahan.
+4. Pasal 163 mengatur keterikatan dokumen pada perusahaan yang mengajukan serta mekanisme perubahan ketika personel pindah perusahaan. Kasus mutasi tidak boleh diproses sebagai perpanjangan standar tanpa klasifikasi.
+5. Halaman Flow Chart TemanK3 yang dapat diakses publik menampilkan **SOP Penerbitan Lisensi Personil K3**, tetapi tidak menampilkan label SOP publik khusus “perpanjangan lisensi PAA”. Halaman Personel TemanK3 menampilkan akses Buat Akun Personel Mandiri dan Login Personel Mandiri untuk permohonan perpanjangan Lisensi/SKP Personel K3.
+
+### Batas kesimpulan dan gerbang aktivasi
+
+- Regulasi PAA memberi dasar untuk menjelaskan masa berlaku, tenggat, pihak pengaju, dan dokumen utama sebagaimana Pasal 162–163.
+- Tampilan publik TemanK3 belum cukup untuk membuktikan alur operasional terbaru bagi PJK3 untuk setiap jenis dan kelas PAA. User Guide versi 2.1 yang lebih lama tidak boleh diperlakukan sebagai bukti bahwa UI, prosedur, atau kewenangan akses saat ini masih sama.
+- Sebelum halaman PAA dipublikasikan sebagai layanan siap dipesan, Adyuta perlu mengonfirmasi secara internal bahwa ruang lingkup PJK3 Pembinaan dan akun/hak akses yang tersedia mencakup permohonan perpanjangan kategori yang akan ditawarkan; pastikan juga alur aktual dan petugas yang berwenang.
+- Sampai gerbang itu dikonfirmasi, halaman PAA hanya boleh disiapkan sebagai draft internal atau konsultasi kelayakan tanpa klaim ketersediaan proses dan tanpa menampilkan tarif sebagai harga pasti kategori tersebut.
+
+### Referensi hasil pemeriksaan ulang
+
+- JDIH Kemnaker — Permenaker 8 Tahun 2020: https://jdih.kemnaker.go.id/peraturan/detail/1668/peraturan-menteri-ketenagakerjaan-nomor-8-tahun-2020
+- JDIH Kemnaker — naskah Permenaker 8 Tahun 2020 (PDF): https://jdih.kemnaker.go.id/asset/data_puu/Permen_8_Tahun_2020.pdf
+- TemanK3 — Flow Chart Layanan K3: https://temank3.kemnaker.go.id/page/flowchart
+- TemanK3 — Personel: https://temank3.kemnaker.go.id/page/personel
+- TemanK3 — User Guide lama versi 2.1: https://temank3.kemnaker.go.id/public/media/files/220720025302.pdf (referensi historis alur portal; bukan sumber tunggal persyaratan terkini).
