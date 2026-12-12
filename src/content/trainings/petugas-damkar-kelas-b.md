@@ -7,8 +7,8 @@ slug: petugas-damkar-kelas-b
 title: "Petugas Damkar Kelas B"
 description: "Petugas Damkar Kelas B adalah program pembinaan penanggulangan kebakaran tingkat Ahli Pratama yang berkaitan dengan peran Koordinator Unit Penanggulangan Kebakaran di tempat kerja. Pembelajaran membahas pengawasan K3, sistem manajemen, perencanaan proteksi, inspeksi bahaya, pelaporan, tanggap darurat, serta pemeriksaan sistem proteksi. Program mengacu pada Kepmenaker KEP.186/MEN/1999."
 featuredImage:
-  src: "/images/hero/training-featured-fallback.webp"
-  alt: "Ilustrasi pembinaan Koordinator Unit Penanggulangan Kebakaran Kelas B"
+  src: "/images/hero/16-petugas-damkar-kelas-b-staff.webp"
+  alt: "Pelatihan Petugas Damkar Kelas B adalah pembelajaran koordinasi dan teknik penanggulangan kebakaran cairan mudah terbakar"
 categoryIds: []
 pubDate: '2026-12-11T00:00:00+07:00'
 updatedDate: '2026-12-11T00:00:00+07:00'
