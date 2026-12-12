@@ -1,6 +1,7 @@
 ---
 import { getValidatedContent } from '@/lib/content';
-import { organization, organizationLinks } from '@/lib/organization';
+import { organization } from '@/lib/organization';
+import { trainingWhatsappUrl } from '@/lib/training-pdf';
 
 type PdfItem = { label?: string; value?: string; title?: string; description?: string };
 type PdfBlock = { type?: string; id?: string; title?: string; description?: string; items?: PdfItem[] };
@@ -30,6 +31,7 @@ const summaryItems = summary?.items?.slice(0, 4) ?? [];
 const objectiveItems = objectives?.items?.slice(0, 4) ?? [];
 const materialItems = materials?.items?.slice(0, 6) ?? [];
 const audienceItems = audience?.items?.slice(0, 3) ?? [];
+const whatsappUrl = trainingWhatsappUrl(training.title);
 ---
 <!doctype html>
 <html lang="id">
@@ -42,7 +44,7 @@ const audienceItems = audience?.items?.slice(0, 3) ?? [];
     <main class="pdf-page">
       <header class="pdf-header">
         <div class="brand"><img src={organization.logoMark} alt="" width="42" height="42" /><div><strong>{organization.academyName}</strong><span>{organization.legalName}</span></div></div>
-        <div class="contact"><span>INFORMASI PELATIHAN</span><a class="contact-link" href={organizationLinks.whatsapp} target="_blank" rel="noreferrer">{organization.whatsappDisplay}</a></div>
+        <div class="contact"><span>INFORMASI PELATIHAN</span><a class="contact-link" href={whatsappUrl} target="_blank" rel="noreferrer">{organization.whatsappDisplay}</a></div>
       </header>
 
       <section class="pdf-heading">
@@ -75,7 +77,7 @@ const audienceItems = audience?.items?.slice(0, 3) ?? [];
       <section class="audience"><span class="section-label">SASARAN PESERTA</span><div>{audienceItems.map((item) => <p><strong>{item.title}</strong>{item.description}</p>)}</div></section>
 
       <footer class="pdf-footer">
-        <div><strong>Butuh informasi lebih lanjut?</strong><span>{organization.email} · <a href={organizationLinks.whatsapp} target="_blank" rel="noreferrer">WhatsApp {organization.whatsappDisplay}</a></span></div>
+        <div><strong>Butuh informasi lebih lanjut?</strong><span>{organization.email} · <a href={whatsappUrl} target="_blank" rel="noreferrer">WhatsApp {organization.whatsappDisplay}</a></span></div>
         <span>{organization.address}</span>
       </footer>
     </main>

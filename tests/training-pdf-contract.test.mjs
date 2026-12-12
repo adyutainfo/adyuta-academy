@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { trainingPdfFileName, trainingPdfUrl } from '../src/lib/training-pdf.ts';
+import { trainingPdfFileName, trainingPdfUrl, trainingWhatsappUrl } from '../src/lib/training-pdf.ts';
 
 test('builds the canonical filename from a training slug', () => {
   assert.equal(trainingPdfFileName('calon-ahli-k3-listrik'), 'pelatihan-calon-ahli-k3-listrik.pdf');
@@ -20,6 +20,13 @@ test('builds the public URL from the canonical filename', () => {
 
 test('print template exposes the WhatsApp number as a clickable link', () => {
   const template = fs.readFileSync(fileURLToPath(new URL('../src/pages/cetak/pelatihan/[slug].astro', import.meta.url)), 'utf8');
-  assert.match(template, /organizationLinks\.whatsapp/);
+  assert.match(template, /trainingWhatsappUrl/);
   assert.match(template, /target="_blank"/);
+});
+
+test('builds a training-specific WhatsApp message URL', () => {
+  assert.equal(
+    trainingWhatsappUrl('Calon Ahli K3 Listrik'),
+    'https://wa.me/6285883583090?text=Halo%20Adyuta%20Academy%2C%20saya%20ingin%20mendapatkan%20informasi%20tentang%20Pelatihan%20Calon%20Ahli%20K3%20Listrik.%20Mohon%20informasi%20jadwal%2C%20persyaratan%2C%20dan%20pendaftaran.',
+  );
 });

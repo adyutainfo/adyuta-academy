@@ -1,3 +1,5 @@
+import { organizationLinks } from './organization.ts';
+
 const PDF_DIRECTORY = '/downloads/pelatihan';
 
 function normalizedTrainingSlug(slug: string) {
@@ -10,4 +12,11 @@ export function trainingPdfFileName(slug: string) {
 
 export function trainingPdfUrl(slug: string) {
   return `${PDF_DIRECTORY}/${trainingPdfFileName(slug)}`;
+}
+
+export function trainingWhatsappUrl(title: string) {
+  const cleanTitle = title.trim();
+  const trainingLabel = /^pelatihan\b/i.test(cleanTitle) ? cleanTitle : `Pelatihan ${cleanTitle}`;
+  const message = `Halo Adyuta Academy, saya ingin mendapatkan informasi tentang ${trainingLabel}. Mohon informasi jadwal, persyaratan, dan pendaftaran.`;
+  return `${organizationLinks.whatsapp}?text=${encodeURIComponent(message)}`;
 }
