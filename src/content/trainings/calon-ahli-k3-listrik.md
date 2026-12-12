@@ -8,7 +8,7 @@ title: "Calon Ahli K3 Listrik"
 description: "Calon Ahli K3 Listrik adalah program pembelajaran keselamatan dan kesehatan kerja bidang kelistrikan yang membahas pengenalan bahaya listrik, pengendalian risiko, persyaratan instalasi, pengawasan pekerjaan, serta pemeriksaan dan pemeliharaan sesuai ruang lingkup dan ketentuan yang berlaku."
 featuredImage:
   src: "/images/hero/01-calon-ahli-k3-listrik-staff.webp"
-  alt: "Instruktur menjelaskan bahaya listrik kepada peserta bersama staf pendamping Adyuta Academy"
+  alt: "Pelatihan Calon Ahli K3 Listrik adalah pembelajaran keselamatan dan kesehatan kerja bidang kelistrikan"
 categoryIds: []
 pubDate: '2026-12-11T00:00:00+07:00'
 updatedDate: '2026-12-11T00:00:00+07:00'
