@@ -7,8 +7,8 @@ slug: operator-crane-kelas-i
 title: "Operator Crane Kelas I"
 description: "Operator Crane Kelas I adalah program pembinaan untuk menyiapkan personel mengoperasikan crane sesuai kelas, kapasitas, karakteristik alat, dan kondisi pengangkatan dengan memperhatikan pemeriksaan, stabilitas, load chart, komunikasi, dan pengendalian bahaya."
 featuredImage:
-  src: "/images/hero/training-featured-fallback.webp"
-  alt: "Operator crane memantau pengangkatan beban besar dari area aman"
+  src: "/images/hero/07-operator-crane-kelas-i-staff.webp"
+  alt: "Pelatihan Operator Crane Kelas I adalah pembelajaran pemeriksaan, stabilitas, load chart, komunikasi, dan pengendalian bahaya pengangkatan"
 categoryIds: []
 pubDate: '2026-12-11T00:00:00Z'
 updatedDate: '2026-12-11T00:00:00Z'
