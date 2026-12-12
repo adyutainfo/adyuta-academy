@@ -33,7 +33,7 @@ test('builds a training-specific WhatsApp message URL', () => {
 
 test('builds the canonical training page URL', () => {
   assert.equal(trainingPagePath('calon-ahli-k3-listrik'), '/pelatihan/calon-ahli-k3-listrik/');
-  assert.equal(trainingPageUrl('calon-ahli-k3-listrik'), 'https://www.adyuta-academi.id/pelatihan/calon-ahli-k3-listrik/');
+  assert.equal(trainingPageUrl('calon-ahli-k3-listrik'), 'https://www.adyuta-academy.id/pelatihan/calon-ahli-k3-listrik/');
   assert.equal(trainingPageAnchorLabel('Calon Ahli K3 Listrik'), 'Kunjungi Halaman Pelatihan Calon Ahli K3 Listrik');
   assert.equal(trainingPageAnchorLabel('Pelatihan Calon Ahli K3 Listrik'), 'Kunjungi Halaman Pelatihan Calon Ahli K3 Listrik');
 });

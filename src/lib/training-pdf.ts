@@ -1,7 +1,7 @@
 import { organizationLinks } from './organization.ts';
 
 const PDF_DIRECTORY = '/downloads/pelatihan';
-const SITE_ORIGIN = 'https://www.adyuta-academi.id';
+const SITE_ORIGIN = 'https://www.adyuta-academy.id';
 
 function normalizedTrainingSlug(slug: string) {
   return slug.trim().toLowerCase().replace(/^pelatihan-+/, '');
