@@ -62,7 +62,7 @@ PHOTOGRAPHY AND BRAND FEEL:
 Authentic Indonesian training environment, premium documentary-corporate photography, natural human expressions, realistic skin and hands, cinematic but believable daylight, balanced composition, subtle deep navy and safety-orange accents, clean visual hierarchy, enough environmental context to identify the training subject. Professional and human-centered, not overly staged. PPE and work procedures must be technically appropriate and safe.
 
 OUTPUT:
-One single image, 16:9 landscape, minimum 1920x1080, high detail, suitable as a website training hero. Export as WEBP, quality 90–95. No watermark, no collage, no split panel. Do not invent a logo. If a banner is specified, use only the exact wording in the scene description; keep it legible and do not cover any face. If text rendering is unreliable, use a clean blank banner area for later typesetting.
+One single image, 16:9 landscape, minimum 1920x1080, high detail, suitable as a website training hero. Export as WEBP, quality 90–95. No watermark, no collage, no split panel. Choose 1 provided logo. If a banner is specified, use only the exact wording in the scene description; keep it legible and do not cover any face. If text rendering is unreliable, use a clean blank banner area for later typesetting.
 ```
 
 ---
@@ -88,7 +88,7 @@ PHOTOGRAPHY AND BRAND FEEL:
 Authentic Indonesian training environment, premium documentary-corporate photography, natural human expressions, realistic skin and hands, cinematic but believable daylight, balanced composition, subtle deep navy and safety-orange accents, clean visual hierarchy, enough environmental context to identify the training subject. Professional and human-centered, not overly staged. PPE and work procedures must be technically appropriate and safe.
 
 OUTPUT:
-One single image, 16:9 landscape, minimum 1920x1080, high detail, suitable as a website training hero. Export as WEBP, quality 90–95. No watermark, no collage, no split panel. Do not invent a logo. If a banner is specified, use only the exact wording in the scene description; keep it legible and do not cover any face. If text rendering is unreliable, use a clean blank banner area for later typesetting.
+One single image, 16:9 landscape, minimum 1920x1080, high detail, suitable as a website training hero. Export as WEBP, quality 90–95. No watermark, no collage, no split panel. Choose 1 provided logo. If a banner is specified, use only the exact wording in the scene description; keep it legible and do not cover any face. If text rendering is unreliable, use a clean blank banner area for later typesetting.
 ```
 
 ---
@@ -114,7 +114,7 @@ PHOTOGRAPHY AND BRAND FEEL:
 Authentic Indonesian training environment, premium documentary-corporate photography, natural human expressions, realistic skin and hands, cinematic but believable daylight, balanced composition, subtle deep navy and safety-orange accents, clean visual hierarchy, enough environmental context to identify the training subject. Professional and human-centered, not overly staged. PPE and work procedures must be technically appropriate and safe.
 
 OUTPUT:
-One single image, 16:9 landscape, minimum 1920x1080, high detail, suitable as a website training hero. Export as WEBP, quality 90–95. No watermark, no collage, no split panel. Do not invent a logo. If a banner is specified, use only the exact wording in the scene description; keep it legible and do not cover any face. If text rendering is unreliable, use a clean blank banner area for later typesetting.
+One single image, 16:9 landscape, minimum 1920x1080, high detail, suitable as a website training hero. Export as WEBP, quality 90–95. No watermark, no collage, no split panel. Choose 1 provided logo. If a banner is specified, use only the exact wording in the scene description; keep it legible and do not cover any face. If text rendering is unreliable, use a clean blank banner area for later typesetting.
 ```
 
 ---
@@ -140,7 +140,7 @@ PHOTOGRAPHY AND BRAND FEEL:
 Authentic Indonesian training environment, premium documentary-corporate photography, natural human expressions, realistic skin and hands, cinematic but believable daylight, balanced composition, subtle deep navy and safety-orange accents, clean visual hierarchy, enough environmental context to identify the training subject. Professional and human-centered, not overly staged. PPE and work procedures must be technically appropriate and safe.
 
 OUTPUT:
-One single image, 16:9 landscape, minimum 1920x1080, high detail, suitable as a website training hero. Export as WEBP, quality 90–95. No watermark, no collage, no split panel. Do not invent a logo. If a banner is specified, use only the exact wording in the scene description; keep it legible and do not cover any face. If text rendering is unreliable, use a clean blank banner area for later typesetting.
+One single image, 16:9 landscape, minimum 1920x1080, high detail, suitable as a website training hero. Export as WEBP, quality 90–95. No watermark, no collage, no split panel. Choose 1 provided logo. If a banner is specified, use only the exact wording in the scene description; keep it legible and do not cover any face. If text rendering is unreliable, use a clean blank banner area for later typesetting.
 ```
 
 ---
@@ -166,7 +166,7 @@ PHOTOGRAPHY AND BRAND FEEL:
 Authentic Indonesian training environment, premium documentary-corporate photography, natural human expressions, realistic skin and hands, cinematic but believable daylight, balanced composition, subtle deep navy and safety-orange accents, clean visual hierarchy, enough environmental context to identify the training subject. Professional and human-centered, not overly staged. PPE and work procedures must be technically appropriate and safe.
 
 OUTPUT:
-One single image, 16:9 landscape, minimum 1920x1080, high detail, suitable as a website training hero. Export as WEBP, quality 90–95. No watermark, no collage, no split panel. Do not invent a logo. If a banner is specified, use only the exact wording in the scene description; keep it legible and do not cover any face. If text rendering is unreliable, use a clean blank banner area for later typesetting.
+One single image, 16:9 landscape, minimum 1920x1080, high detail, suitable as a website training hero. Export as WEBP, quality 90–95. No watermark, no collage, no split panel. Choose 1 provided logo. If a banner is specified, use only the exact wording in the scene description; keep it legible and do not cover any face. If text rendering is unreliable, use a clean blank banner area for later typesetting.
 ```
 
 ---
@@ -192,7 +192,7 @@ PHOTOGRAPHY AND BRAND FEEL:
 Authentic Indonesian training environment, premium documentary-corporate photography, natural human expressions, realistic skin and hands, cinematic but believable daylight, balanced composition, subtle deep navy and safety-orange accents, clean visual hierarchy, enough environmental context to identify the training subject. Professional and human-centered, not overly staged. PPE and work procedures must be technically appropriate and safe.
 
 OUTPUT:
-One single image, 16:9 landscape, minimum 1920x1080, high detail, suitable as a website training hero. Export as WEBP, quality 90–95. No watermark, no collage, no split panel. Do not invent a logo. If a banner is specified, use only the exact wording in the scene description; keep it legible and do not cover any face. If text rendering is unreliable, use a clean blank banner area for later typesetting.
+One single image, 16:9 landscape, minimum 1920x1080, high detail, suitable as a website training hero. Export as WEBP, quality 90–95. No watermark, no collage, no split panel. Choose 1 provided logo. If a banner is specified, use only the exact wording in the scene description; keep it legible and do not cover any face. If text rendering is unreliable, use a clean blank banner area for later typesetting.
 ```
 
 ---
@@ -218,7 +218,7 @@ PHOTOGRAPHY AND BRAND FEEL:
 Authentic Indonesian training environment, premium documentary-corporate photography, natural human expressions, realistic skin and hands, cinematic but believable daylight, balanced composition, subtle deep navy and safety-orange accents, clean visual hierarchy, enough environmental context to identify the training subject. Professional and human-centered, not overly staged. PPE and work procedures must be technically appropriate and safe.
 
 OUTPUT:
-One single image, 16:9 landscape, minimum 1920x1080, high detail, suitable as a website training hero. Export as WEBP, quality 90–95. No watermark, no collage, no split panel. Do not invent a logo. If a banner is specified, use only the exact wording in the scene description; keep it legible and do not cover any face. If text rendering is unreliable, use a clean blank banner area for later typesetting.
+One single image, 16:9 landscape, minimum 1920x1080, high detail, suitable as a website training hero. Export as WEBP, quality 90–95. No watermark, no collage, no split panel. Choose 1 provided logo. If a banner is specified, use only the exact wording in the scene description; keep it legible and do not cover any face. If text rendering is unreliable, use a clean blank banner area for later typesetting.
 ```
 
 ---
@@ -244,7 +244,7 @@ PHOTOGRAPHY AND BRAND FEEL:
 Authentic Indonesian training environment, premium documentary-corporate photography, natural human expressions, realistic skin and hands, cinematic but believable daylight, balanced composition, subtle deep navy and safety-orange accents, clean visual hierarchy, enough environmental context to identify the training subject. Professional and human-centered, not overly staged. PPE and work procedures must be technically appropriate and safe.
 
 OUTPUT:
-One single image, 16:9 landscape, minimum 1920x1080, high detail, suitable as a website training hero. Export as WEBP, quality 90–95. No watermark, no collage, no split panel. Do not invent a logo. If a banner is specified, use only the exact wording in the scene description; keep it legible and do not cover any face. If text rendering is unreliable, use a clean blank banner area for later typesetting.
+One single image, 16:9 landscape, minimum 1920x1080, high detail, suitable as a website training hero. Export as WEBP, quality 90–95. No watermark, no collage, no split panel. Choose 1 provided logo. If a banner is specified, use only the exact wording in the scene description; keep it legible and do not cover any face. If text rendering is unreliable, use a clean blank banner area for later typesetting.
 ```
 
 ---
@@ -270,7 +270,7 @@ PHOTOGRAPHY AND BRAND FEEL:
 Authentic Indonesian training environment, premium documentary-corporate photography, natural human expressions, realistic skin and hands, cinematic but believable daylight, balanced composition, subtle deep navy and safety-orange accents, clean visual hierarchy, enough environmental context to identify the training subject. Professional and human-centered, not overly staged. PPE and work procedures must be technically appropriate and safe.
 
 OUTPUT:
-One single image, 16:9 landscape, minimum 1920x1080, high detail, suitable as a website training hero. Export as WEBP, quality 90–95. No watermark, no collage, no split panel. Do not invent a logo. If a banner is specified, use only the exact wording in the scene description; keep it legible and do not cover any face. If text rendering is unreliable, use a clean blank banner area for later typesetting.
+One single image, 16:9 landscape, minimum 1920x1080, high detail, suitable as a website training hero. Export as WEBP, quality 90–95. No watermark, no collage, no split panel. Choose 1 provided logo. If a banner is specified, use only the exact wording in the scene description; keep it legible and do not cover any face. If text rendering is unreliable, use a clean blank banner area for later typesetting.
 ```
 
 ---
@@ -296,7 +296,7 @@ PHOTOGRAPHY AND BRAND FEEL:
 Authentic Indonesian training environment, premium documentary-corporate photography, natural human expressions, realistic skin and hands, cinematic but believable daylight, balanced composition, subtle deep navy and safety-orange accents, clean visual hierarchy, enough environmental context to identify the training subject. Professional and human-centered, not overly staged. PPE and work procedures must be technically appropriate and safe.
 
 OUTPUT:
-One single image, 16:9 landscape, minimum 1920x1080, high detail, suitable as a website training hero. Export as WEBP, quality 90–95. No watermark, no collage, no split panel. Do not invent a logo. If a banner is specified, use only the exact wording in the scene description; keep it legible and do not cover any face. If text rendering is unreliable, use a clean blank banner area for later typesetting.
+One single image, 16:9 landscape, minimum 1920x1080, high detail, suitable as a website training hero. Export as WEBP, quality 90–95. No watermark, no collage, no split panel. Choose 1 provided logo. If a banner is specified, use only the exact wording in the scene description; keep it legible and do not cover any face. If text rendering is unreliable, use a clean blank banner area for later typesetting.
 ```
 
 ---
