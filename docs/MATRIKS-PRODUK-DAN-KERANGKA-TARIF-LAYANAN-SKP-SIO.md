@@ -76,7 +76,7 @@ Tidak otomatis masuk paket standar:
 | Komponen | Cara menentukan | Ketentuan |
 |---|---|---|
 | Biaya resmi/PNBP | Untuk tarif publik standar SKP Ahli K3 Umum dan SIO Operator, komponen resmi/PNBP yang berlaku sudah termasuk | Jangan menagih PNBP yang sama sekali lagi; verifikasi dasar dan nominal resmi untuk proses terkait. Jika tidak ada pungutan resmi, jangan mengarang komponen biaya pemerintah |
-| Jasa pendampingan | Berdasarkan waktu kerja, kompleksitas kategori, jumlah tahap, dan tanggung jawab petugas | Pendapatan jasa Adyuta; pisahkan jelas dari biaya resmi |
+| Jasa pendampingan | Komponen internal pembentuk tarif layanan, berdasarkan waktu kerja, kompleksitas kategori, jumlah tahap, dan tanggung jawab petugas | Jangan menampilkan PNBP sebagai tagihan terpisah jika sudah termasuk tarif publik; rincian internal tetap dapat dipakai untuk kalkulasi biaya |
 | Pemeriksaan dokumen | Berdasarkan jumlah/variasi dokumen dan kebutuhan verifikasi | Jelaskan apakah termasuk paket atau dihitung terpisah |
 | Koordinasi perusahaan | Berdasarkan kebutuhan koordinasi HR/pengurus, jumlah personel, dan pelaporan | Dapat menjadi komponen paket kolektif |
 | Perjalanan/kurir | Hanya jika benar-benar diperlukan dan disetujui | Rincian dan bukti biaya harus transparan |
@@ -101,7 +101,7 @@ Setiap penawaran tertulis minimal memuat:
 4. Daftar dokumen dan pihak yang bertanggung jawab menyediakannya.
 5. Tahapan pekerjaan Adyuta Academy.
 6. Biaya jasa Adyuta.
-7. Biaya resmi/eksternal (jika ada), berikut dasar dan bukti.
+7. Penegasan bahwa PNBP yang berlaku untuk proses standar sudah termasuk dalam tarif layanan; rincian pajak/biaya eksternal lain (jika ada), berikut dasar dan bukti.
 8. Total tagihan dan termin pembayaran.
 9. Hal yang tidak termasuk dalam layanan.
 10. Estimasi waktu kerja internal, bukan janji waktu penerbitan.
@@ -112,19 +112,19 @@ Setiap penawaran tertulis minimal memuat:
 
 - Harga “pasti terbit” atau harga yang dikaitkan dengan jaminan persetujuan.
 - Biaya tidak resmi atau biaya yang tidak dapat dijelaskan.
-- Menyebut seluruh biaya sebagai PNBP/biaya Kemnaker tanpa dasar.
+- Menyebut biaya yang tidak resmi sebagai PNBP/biaya Kemnaker atau menagih ulang PNBP yang sudah termasuk dalam tarif publik.
 - Menawarkan jalur cepat yang menyiratkan perlakuan khusus dari instansi.
 - Menetapkan tarif publik untuk kategori yang belum diverifikasi akses dan SOP-nya.
 - Memungut biaya pendampingan tanpa persetujuan ruang lingkup dan penawaran tertulis.
 
 ## 7. Formulir keputusan harga internal
 
-Bagian ini harus dilengkapi pemilik usaha sebelum tarif dipublikasikan.
+Bagian ini mencatat keputusan operasional yang masih perlu dilengkapi. Tarif publik SKP Ahli K3 Umum dan SIO Operator sudah ditetapkan pada bagian 12–13.
 
 | Keputusan | Status |
 |---|---|
-| Tarif jasa SKP Ahli K3 Umum individu | Belum ditetapkan |
-| Tarif jasa lisensi PAA individu | Belum ditetapkan; perlu dibedakan menurut kategori/kelas |
+| Tarif layanan publik SKP Ahli K3 Umum | Rp2.650.000/orang, termasuk PNBP yang berlaku untuk proses standar |
+| Tarif layanan SIO/operator di luar kategori terverifikasi | Penawaran per kategori setelah verifikasi kelas, SOP, cakupan PJK3, dan akses |
 | Tarif jasa operator pesawat uap | Belum ditetapkan |
 | Tarif jasa PTP | Belum ditetapkan |
 | Tarif jasa elevator/eskalator | Belum ditetapkan |
@@ -154,7 +154,7 @@ Sebelum suatu kategori ditampilkan sebagai layanan siap dipesan:
 - Halaman direktori /layanan/ menampilkan SKP Ahli K3 Umum dan pendampingan lisensi operator secara umum.
 - Halaman SIO menjelaskan rumpun kategori dan meminta pengunjung menyebutkan jenis alat serta kelas; jangan menampilkan seluruh kategori sebagai satu produk berharga tunggal.
 - Buat landing page khusus per rumpun setelah produk benar-benar diaktifkan: PAA, Pesawat Uap, PTP, Elevator/Eskalator.
-- Tarif belum perlu ditampilkan publik sampai keputusan harga disetujui dan seluruh biaya eksternal dapat dibedakan.
+- Tarif publik SKP Ahli K3 Umum dan SIO Operator telah ditetapkan dan ditampilkan sesuai bagian 12–13; pajak dan biaya eksternal yang memang berlaku tetap dirinci terpisah.
 - Tombol CTA diarahkan ke konsultasi awal gratis; CTA meminta informasi non-sensitif saja.
 
 ## 10. Referensi regulasi utama
@@ -167,13 +167,13 @@ Sebelum suatu kategori ditampilkan sebagai layanan siap dipesan:
 - TemanK3 — Personel: https://temank3.kemnaker.go.id/page/personel
 - TemanK3 — Flow Chart Layanan K3: https://temank3.kemnaker.go.id/page/flowchart
 
-**Kesimpulan:** Produk prioritas publik saat ini adalah konsultasi gratis dan pendampingan SKP Ahli K3 Umum serta konsultasi/penawaran pendampingan lisensi operator setelah klasifikasi. Kategori PAA, Pesawat Uap, PTP, Elevator/Eskalator, dan teknisi Bejana Tekanan/Tangki Timbun harus dipisah menurut regulasi. Tarif publik ditunda sampai pemilik usaha menetapkan jasa dan biaya resmi/eksternal secara terpisah.
+**Kesimpulan (pembaruan):** Halaman SKP Ahli K3 Umum dan SIO Operator telah menampilkan tarif publik final sebagaimana bagian 12–13. Kategori lain tetap harus diverifikasi per rumpun, kelas, SOP, cakupan PJK3, dan akses sebelum dipasarkan sebagai produk aktif.
 
 
 ## 11. Usulan tarif jasa pendampingan berdasarkan benchmark kompetitor
 
 - Tanggal benchmark tambahan: 13 Desember 2026.
-- Status: **usulan tarif untuk persetujuan pemilik usaha; belum menjadi daftar harga publik**.
+- Status: **benchmark dan usulan historis**; nominal usulan pada bagian ini telah diperbarui oleh keputusan final pada bagian 12–13.
 - Prinsip harga pemilik usaha: Adyuta Academy tidak menetapkan harga di bawah pola harga kompetitor yang relevan. Posisi yang dipilih adalah setara dengan pembanding kelas atas atau sedikit di atasnya, dengan mengutamakan kualitas dan transparansi layanan, bukan perang harga.
 - Angka berikut merupakan **tarif layanan publik per orang** untuk kategori yang telah diaktifkan. Tarif yang ditampilkan pada halaman SKP Ahli K3 Umum dan SIO Operator sudah mencakup biaya resmi pemerintah/PNBP yang berlaku pada proses standar; pajak dan biaya eksternal lain dijelaskan terpisah bila memang timbul.
 
@@ -220,14 +220,14 @@ Harga kompetitor adalah informasi komersial yang dipublikasikan penyedia masing-
 
 ### 11.4 Gerbang sebelum harga dipublikasikan
 
-- [ ] Pemilik usaha menyetujui nominal per kategori.
-- [ ] Dipastikan apakah harga publik ditampilkan sebagai “jasa pendampingan mulai dari” atau total paket dengan komponen biaya resmi yang terverifikasi.
+- [x] Pemilik usaha menyetujui tarif publik SKP Ahli K3 Umum dan SIO Operator (bagian 12–13).
+- [x] Harga publik ditampilkan sebagai tarif layanan per orang dan PNBP yang berlaku untuk proses standar sudah termasuk.
 - [ ] Status pajak dan perlakuan PPN diperiksa.
 - [ ] Cakupan layanan, SOP, dan hak akses tiap kategori dikonfirmasi.
 - [ ] Ketentuan pembayaran, masa berlaku penawaran, pembatalan/refund, dan biaya tambahan disahkan.
 - [ ] Halaman publik ditinjau agar tidak menampilkan tarif untuk kategori yang belum aktif.
 
-**Kesimpulan usulan:** gunakan Rp2.300.000 untuk SKP Ahli K3 Umum, Rp2.800.000 untuk SKP spesialis/PAA, dan Rp1.900.000 untuk kelompok lisensi operator/teknisi/rigger standar. Tarif kasus khusus dimulai Rp2.200.000 melalui penawaran setelah konsultasi. Angka ini menjadi rekomendasi harga internal sampai pemilik usaha menyetujui publikasinya.
+**Catatan status:** angka pada tabel bagian 11.2 merupakan usulan awal sebelum penyesuaian tarif final. Untuk harga publik SKP Ahli K3 Umum dan SIO Operator, gunakan nominal final pada bagian 12–13. Tarif kategori lain tidak otomatis aktif dan tetap memerlukan persetujuan serta verifikasi tersendiri.
 
 ### 11.5 Sumber benchmark yang diakses
 
@@ -244,9 +244,9 @@ Harga kompetitor adalah informasi komersial yang dipublikasikan penyedia masing-
 **Status keputusan: DISETUJUI pemilik usaha pada 13 Desember 2026.**
 
 Tarif jasa pendampingan yang disahkan:
-- SKP Ahli K3 Umum: **Rp2.300.000 per orang**.
+- SKP Ahli K3 Umum: tarif dasar Rp2.300.000 ditambah penyesuaian Rp350.000; tarif layanan publik final **Rp2.650.000 per orang**, termasuk PNBP yang berlaku untuk proses standar.
 - SKP Ahli K3 spesialis/PAA: **Rp2.800.000 per orang**, tetapi belum ditampilkan sebagai produk publik tersendiri sebelum SOP, nomenklatur, dan akses kategori tersebut diverifikasi.
-- Lisensi operator/teknisi/rigger standar: **Rp1.900.000 per orang**.
+- SIO Operator: tarif dasar kelompok standar Rp1.900.000 ditambah penyesuaian Rp350.000; tarif layanan publik final **Rp2.250.000 per orang**, termasuk PNBP yang berlaku untuk proses standar, untuk kategori yang telah diverifikasi dapat ditangani.
 - Kasus kompleks: mulai **Rp2.200.000**, berdasarkan pemeriksaan dan penawaran tertulis.
 
 Implementasi publik awal:
