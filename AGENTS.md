@@ -95,6 +95,8 @@ Follow this workflow whenever creating, importing, or substantially editing a co
 - Keep source image files outside the repository when the site only needs generated optimized output. Commit only optimized assets under the appropriate `public/images/` path.
 - Preserve stable output names and paths so content records and Astro components reference the generated asset directly.
 - Do not add a second image-conversion dependency without a concrete requirement that the existing tool cannot satisfy.
+- For training images, the `alt` value must explain the training itself and follow the pattern `Pelatihan <title> adalah ...`, using a specific subject description rather than generic text such as `Gambar utama ...` or a scene-only description.
+- If `<title>` already begins with `Pelatihan` (case-insensitive), do not prepend another `Pelatihan`; use the title once, followed by `adalah ...`, to avoid duplicated wording.
 
 ## Antislop guidance
 
