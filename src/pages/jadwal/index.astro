@@ -33,7 +33,7 @@ const venue = resolveScheduleVenue({ name: organization.academyName, address: or
 ---
 <SiteLayout title="Jadwal Pelatihan | Adyuta Academy" description="Informasi jadwal pelaksanaan program pelatihan Adyuta Academy.">
   <Breadcrumb items={[{ label: 'Beranda', href: '/' }, { label: 'Jadwal' }]} />
-  <PageHero eyebrow="Training schedule" title="Jadwal pelatihan" description="Baca kalender pelaksanaan program K3 dan Pesawat Angkat dan Angkut Adyuta Academy. Pilih program, periksa tanggal, lalu konfirmasikan ketersediaannya kepada tim kami." />
+  <PageHero eyebrow="Training schedule" title="Jadwal pelatihan" description="Baca kalender pelaksanaan program K3 dan Pesawat Angkat dan Angkut Adyuta Academy. Pilih program, periksa tanggal, lalu konfirmasikan ketersediaannya kepada tim kami." fullBleed featuredImage={{ src: '/images/hero/jadwal-pelatihan-2027-adyuta-academy.webp', alt: 'Jadwal pelatihan 2027 Adyuta Academy dalam presentasi kantor' }} />
   <section class="container page-content">
     <ScheduleDirectory schedules={publishedSchedules} venue={venue} />
   </section>
