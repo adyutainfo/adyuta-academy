@@ -9,7 +9,7 @@ description: "Konsultasi awal gratis dan pendampingan proses perpanjangan Surat 
 pubDate: "2026-12-13T00:00:00Z"
 updatedDate: "2026-12-13T13:00:00+07:00"
 pricing:
-  amount: 350000
+  amount: 2650000
   label: "Jasa pendampingan per orang"
   description: "Tarif layanan standar untuk pendampingan perpanjangan SKP Ahli K3 Umum."
   includes:

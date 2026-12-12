@@ -9,7 +9,7 @@ description: "Konsultasi awal gratis dan pendampingan proses perpanjangan lisens
 pubDate: "2026-12-13T00:00:00Z"
 updatedDate: "2026-12-13T13:00:00+07:00"
 pricing:
-  amount: 350000
+  amount: 2250000
   label: "Jasa pendampingan per orang"
   description: "Tarif standar untuk kategori lisensi operator/teknisi yang telah diverifikasi dapat ditangani. Nominal jasa sama untuk kategori yang tercantum; kelayakan tiap dokumen tetap diperiksa sebelum penawaran."
   includes:
