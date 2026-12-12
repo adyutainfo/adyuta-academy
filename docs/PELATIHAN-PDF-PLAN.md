@@ -1,0 +1,219 @@
+# Pelatihan PDF Download dan Preview Implementation Plan
+
+> **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
+
+**Goal:** Menyediakan satu PDF profil A4 satu halaman untuk setiap pelatihan, menampilkannya sebagai preview portrait pada halaman pelatihan terkait, dan menyediakan tombol unduh untuk pengguna.
+
+**Architecture:** Data PDF diambil langsung dari collection `trainings`, bukan dengan scraping HTML di `dist/`. Template cetak dibuat reusable untuk seluruh pelatihan; setiap PDF hasil render disimpan sebagai asset publik dengan nama yang stabil, lalu halaman pelatihan merujuk file berdasarkan slug record. Pembuatan, validasi, dan commit dilakukan satu pelatihan pada satu waktu.
+
+**Tech Stack:** Astro, content collections YAML, CSS print/A4, Chromium/Playwright untuk render PDF, Sharp untuk optimasi image jika diperlukan, Git.
+
+**Spec:** Keputusan produk dan implementasi pada percakapan ini; asset sampul katalog sudah dibuat di `public/images/hero/adyuta-academy-catalog-cover.webp`.
+
+## Global Constraints
+
+- Setiap PDF individual harus berukuran A4 portrait dan tepat satu halaman.
+- Satu PDF mewakili satu pelatihan.
+- Data editorial harus berasal dari `src/content/trainings/`; jangan menjadikan HTML `dist/` sebagai sumber data.
+- Setiap halaman PDF harus memuat logo Adyuta dan nomor telepon/WhatsApp sesuai sumber organisasi di repo.
+- Hero image pelatihan boleh digunakan, tetapi ukurannya harus kecil dan tidak boleh mengalahkan keterbacaan informasi.
+- Nama file wajib mengandung `pelatihan` dan judul pelatihan dalam format URL-safe lowercase dengan tanda hubung:
+  `pelatihan-<title>.pdf`.
+- Jika judul mengandung tanda baca atau singkatan, gunakan bentuk slug yang sudah dipakai record pelatihan; jangan membuat variasi nama file yang tidak stabil.
+- Contoh: `pelatihan-calon-ahli-k3-listrik.pdf`, `pelatihan-operator-boiler-kelas-i.pdf`, `pelatihan-tkpk-ii.pdf`.
+- Jika judul editorial sudah diawali kata “Pelatihan”, jangan menggandakan kata tersebut pada nama file.
+- Asset PDF disimpan di `public/downloads/pelatihan/` agar dapat dilayani langsung oleh situs static.
+- Halaman pelatihan harus menyediakan preview PDF portrait dan tombol unduh PDF yang merujuk asset yang sama.
+- Preview harus memiliki fallback link untuk browser yang tidak mendukung embedded PDF, terutama perangkat mobile.
+- Commit harus dibuat per pelatihan setelah PDF, preview, validasi, dan build untuk pelatihan tersebut selesai.
+- Jangan men-stage atau menghapus upload lama yang tidak terkait di `public/images/`.
+- Jangan memasukkan teks editorial baru langsung ke komponen jika seharusnya berasal dari content record.
+- Perubahan pada homepage yang sedang berjalan di `src/pages/index.astro` tetap dipertahankan dan tidak boleh tertimpa saat mengerjakan PDF.
+
+## Scope and non-goals
+
+### Scope saat ini
+
+- 28 PDF individual, urut dari 01 sampai 28.
+- Satu halaman A4 per pelatihan.
+- Preview dan tombol unduh pada halaman pelatihan terkait.
+- Logo, nomor WhatsApp, judul, ringkasan, tujuan/kompetensi, peserta atau persyaratan, materi utama, dan kontak.
+- Validasi ukuran kertas, jumlah halaman, keberadaan teks penting, dan keberadaan asset.
+
+### Bukan scope batch pertama
+
+- PDF katalog gabungan 28 pelatihan.
+- Sampul depan dan sampul belakang katalog gabungan.
+- Daftar isi katalog gabungan.
+
+Asset sampul `adyuta-academy-catalog-cover.webp` tetap dipelihara karena akan dipakai pada tahap katalog gabungan atau section katalog di homepage. Pekerjaan katalog gabungan dibuat sebagai tahap terpisah setelah PDF individual stabil.
+
+## Target file and responsibilities
+
+- Create: `src/components/training/TrainingPdfSection.astro` — section preview portrait, tombol unduh, fallback link, dan aksesibilitas.
+- Create: `src/lib/training-pdf.ts` — fungsi penamaan file dan pemetaan asset PDF berdasarkan record training.
+- Create: `src/pages/cetak/pelatihan/[slug].astro` atau template cetak setara — HTML print-only yang mengambil satu record training.
+- Create: `scripts/generate-training-pdf.mjs` — render halaman cetak menggunakan Chromium/Playwright, memaksa format A4 portrait, dan menulis satu file PDF.
+- Create: `tests/training-pdf-contract.test.mjs` — pengujian kontrak nama file, pemetaan slug, dan markup/link preview.
+- Modify: `src/pages/pelatihan/[slug]/index.astro` — sisipkan `TrainingPdfSection` pada posisi yang konsisten setelah informasi utama dan sebelum CTA akhir.
+- Create per batch: `public/downloads/pelatihan/pelatihan-<title>.pdf` — output final satu pelatihan.
+- Do not modify: file upload lama yang tidak terkait dan file hasil build `dist/` sebagai source.
+
+## PDF page contract
+
+Setiap halaman PDF harus memiliki komposisi tetap:
+
+1. Header: logo Adyuta Academy, label katalog/profil pelatihan, dan nomor WhatsApp.
+2. Judul: judul record training secara konsisten.
+3. Hero image kecil: rasio terjaga, tidak memenuhi halaman, dan memiliki alt text yang menjelaskan pelatihan.
+4. Ringkasan: blok pertama menjelaskan apa pelatihan tersebut dan dimulai dengan judul record.
+5. Informasi inti: tujuan/kompetensi, peserta atau persyaratan, serta materi atau cakupan utama.
+6. Footer: nomor WhatsApp, email atau kontak yang tersedia dari `src/lib/organization.ts`, dan nomor halaman bila diperlukan.
+
+Aturan layout:
+
+- Gunakan `@page { size: A4 portrait; margin: ... }`.
+- Gunakan ukuran font cetak yang terbaca dan kontras tinggi.
+- Gunakan `break-inside: avoid` pada blok informasi.
+- Jangan membiarkan satu blok heading terpisah dari isi utamanya.
+- Hero image menggunakan ukuran terbatas; hindari background image penuh yang mengurangi keterbacaan dan boros tinta.
+- Semua isi harus muat satu halaman. Jika record terlalu panjang, gunakan ringkasan terstruktur dan item utama yang sudah ada di data; jangan mengecilkan font sampai tidak terbaca.
+
+## Web preview contract
+
+`TrainingPdfSection` harus:
+
+- Menerima `pdfUrl`, `pdfFileName`, `trainingTitle`, dan bila diperlukan `downloadLabel` sebagai props.
+- Menampilkan heading yang jelas, misalnya “Profil pelatihan dalam PDF”.
+- Menampilkan preview portrait dengan rasio A4, bukan container landscape.
+- Memiliki tombol `Unduh PDF` dengan `download` atau perilaku unduh yang konsisten.
+- Memiliki link fallback “Buka PDF di tab baru”.
+- Menyediakan teks bantuan singkat jika embedded viewer tidak tersedia.
+- Tidak membuat request ke URL yang tidak ada.
+- Tidak menggandakan isi PDF secara penuh di HTML; halaman web tetap menjadi sumber informasi utama yang dapat diakses dan dicari.
+
+## Training order and output names
+
+Gunakan urutan ini dan commit satu per satu:
+
+1. 01 — Calon Ahli K3 Listrik → `pelatihan-calon-ahli-k3-listrik.pdf`
+2. 02 — Calon Ahli K3 Umum → `pelatihan-calon-ahli-k3-umum.pdf`
+3. 03 — Juru Ikat (Rigger) → `pelatihan-juru-ikat-rigger.pdf`
+4. 04 — Operator Alat Berat → `pelatihan-operator-alat-berat.pdf`
+5. 05 — Operator Boiler Kelas I → `pelatihan-operator-boiler-kelas-i.pdf`
+6. 06 — Operator Boiler Kelas II → `pelatihan-operator-boiler-kelas-ii.pdf`
+7. 07 — Operator Crane Kelas I → `pelatihan-operator-crane-kelas-i.pdf`
+8. 08 — Operator Crane Kelas II → `pelatihan-operator-crane-kelas-ii.pdf`
+9. 09 — Operator Crane Kelas III → `pelatihan-operator-crane-kelas-iii.pdf`
+10. 10 — Operator Forklift Kelas II → `pelatihan-operator-forklift-kelas-ii.pdf`
+11. 11 — Operator Penggerak Mula I → `pelatihan-operator-penggerak-mula-i.pdf`
+12. 12 — Operator Penggerak Mula II → `pelatihan-operator-penggerak-mula-ii.pdf`
+13. 13 — Operator PTP I → `pelatihan-operator-ptp-i.pdf`
+14. 14 — Operator PTP II → `pelatihan-operator-ptp-ii.pdf`
+15. 15 — Petugas Damkar Kelas A → `pelatihan-petugas-damkar-kelas-a.pdf`
+16. 16 — Petugas Damkar Kelas B → `pelatihan-petugas-damkar-kelas-b.pdf`
+17. 17 — Petugas Damkar Kelas C → `pelatihan-petugas-damkar-kelas-c.pdf`
+18. 18 — Petugas Damkar Kelas D → `pelatihan-petugas-damkar-kelas-d.pdf`
+19. 19 — Petugas K3 Penyelamat Ruang Terbatas (Rescuer) → `pelatihan-petugas-k3-penyelamat-ruang-terbatas-rescuer.pdf`
+20. 20 — Supervisi Perancah → `pelatihan-supervisi-perancah.pdf`
+21. 21 — Teknisi K3 Deteksi Gas Ruang Terbatas → `pelatihan-teknisi-k3-deteksi-gas-ruang-terbatas.pdf`
+22. 22 — Teknisi K3 Listrik → `pelatihan-teknisi-k3-listrik.pdf`
+23. 23 — Teknisi K3 Ruang Terbatas (CSE) → `pelatihan-teknisi-k3-ruang-terbatas-cse.pdf`
+24. 24 — Teknisi Perancah → `pelatihan-teknisi-perancah.pdf`
+25. 25 — TKBT I → `pelatihan-tkbt-i.pdf`
+26. 26 — TKBT II → `pelatihan-tkbt-ii.pdf`
+27. 27 — TKPK I → `pelatihan-tkpk-i.pdf`
+28. 28 — TKPK II → `pelatihan-tkpk-ii.pdf`
+
+## Review Focus
+
+- A4 page size and one-page output: PDF metadata must report A4 dimensions and exactly one page.
+- Long titles and dense content: title and core information must remain readable and inside the page.
+- Missing or mismatched assets: preview URL, download URL, filesystem output, and training slug must agree.
+- Mobile preview: embedded PDF must degrade to a clear open/download link without breaking the training page.
+- Organization identity: every PDF must show the same logo and WhatsApp number as the repository source.
+
+## Implementation tasks
+
+### Task 1: Define the naming and PDF mapping contract
+
+**Files:**
+- Create: `src/lib/training-pdf.ts`
+- Test: `tests/training-pdf-contract.test.mjs`
+
+- [ ] Write tests for all representative names, including parentheses, Roman numerals, and titles containing “Pelatihan”.
+- [ ] Implement one canonical filename function that returns `pelatihan-<slug>.pdf` without duplicate `pelatihan`.
+- [ ] Implement the public URL function returning `/downloads/pelatihan/<filename>`.
+- [ ] Run the contract tests and confirm the expected filenames.
+- [ ] Commit the mapping contract independently if no unrelated changes are included.
+
+### Task 2: Build the one-page A4 print template
+
+**Files:**
+- Create: `src/pages/cetak/pelatihan/[slug].astro`
+- Modify if needed: shared organization or image helpers only when an existing helper is the correct source.
+
+- [ ] Read the training schema and representative records before selecting fields.
+- [ ] Render only the structured fields supported by the schema.
+- [ ] Add logo and organization contact data from the existing repo source.
+- [ ] Add the small featured image with the existing training alt convention.
+- [ ] Add print CSS for A4 portrait, margins, page breaks, readable typography, and one-page composition.
+- [ ] Render the 01 page in a browser and inspect it at print scale.
+- [ ] Confirm no unsupported field, invented business data, or missing relationship is introduced.
+
+### Task 3: Add the reusable web PDF section
+
+**Files:**
+- Create: `src/components/training/TrainingPdfSection.astro`
+- Modify: `src/pages/pelatihan/[slug]/index.astro`
+- Test: `tests/training-pdf-contract.test.mjs`
+
+- [ ] Add the section after the principal training information and before the final CTA.
+- [ ] Pass the training title, PDF URL, filename, and accessible labels from the page data.
+- [ ] Render a portrait preview, download button, and fallback new-tab link.
+- [ ] Verify that the section does not display a broken preview before the PDF exists; for the first batch, create the PDF before enabling its final link.
+- [ ] Check desktop and mobile widths, including a narrow viewport.
+- [ ] Run `npm run check` and the relevant tests.
+
+### Task 4: Generate and validate PDF 01
+
+**Files:**
+- Create: `scripts/generate-training-pdf.mjs` if not already created in the reusable setup.
+- Create: `public/downloads/pelatihan/pelatihan-calon-ahli-k3-listrik.pdf`
+- Modify: the 01 training page only.
+
+- [ ] Render the 01 print route with Chromium/Playwright using A4 portrait settings.
+- [ ] Inspect PDF metadata and confirm one page, A4 dimensions, non-empty text, logo, WhatsApp number, title, and image.
+- [ ] Confirm the related page preview and download button resolve to the same public file.
+- [ ] Run `git diff --check`, `npm run check`, `npm test`, and `npm run build`.
+- [ ] Commit only the reusable setup, 01 PDF, and 01 page integration with a focused message.
+- [ ] Push the commit before proceeding to 02.
+
+### Task 5: Repeat the generate–inspect–validate–commit cycle for 02–28
+
+- [ ] For each training, verify the source record and filename against the list above.
+- [ ] Generate exactly one A4 portrait page.
+- [ ] Inspect title, logo, WhatsApp, image, text density, and page count.
+- [ ] Attach preview and download link to the matching page.
+- [ ] Run the relevant check/build.
+- [ ] Create one commit for that training and push it before starting the next training.
+- [ ] Never use a broad `git add -A`; stage only intended PDF, page, template, and test files.
+
+### Task 6: Final inventory and handoff
+
+- [ ] Verify all 28 PDF files exist under `public/downloads/pelatihan/`.
+- [ ] Verify all 28 training pages contain the corresponding PDF section and working URL.
+- [ ] Verify there are no duplicate filenames, dangling links, or missing assets.
+- [ ] Run the full checks: `git diff --check`, `npm run check`, `npm test`, and `npm run build`.
+- [ ] Report each commit, PDF filename, page count, and final build result.
+
+## Resume checklist
+
+When continuing this work in a later session:
+
+- [ ] Read this file completely.
+- [ ] Run `git status --short` and inspect the latest training-PDF commit.
+- [ ] Determine the next number from the output list and existing files.
+- [ ] Do not regenerate or overwrite a committed PDF unless the user explicitly requests a correction.
+- [ ] Check that any current homepage work in `src/pages/index.astro` remains intact.
+- [ ] Continue with the next training using the same validation and commit sequence.
