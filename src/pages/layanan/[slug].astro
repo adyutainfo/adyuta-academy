@@ -24,7 +24,7 @@ const heroEyebrow = typeof hero.eyebrow === 'string' ? hero.eyebrow : 'Layanan A
 const actionLabel = typeof hero.actionLabel === 'string' ? hero.actionLabel : undefined;
 const actionMessage = typeof hero.actionMessage === 'string' ? hero.actionMessage : undefined;
 ---
-<SiteLayout title={service.title + ' | Layanan Adyuta Academy'} description={service.description} serviceTitle={service.title}>
+<SiteLayout title={service.title + ' | Layanan Adyuta Academy'} description={service.description}>
   <Breadcrumb items={[{ label: 'Beranda', href: '/' }, { label: 'Layanan', href: '/layanan/' }, { label: service.title }]} />
   <PageHero eyebrow={heroEyebrow} title={heroTitle} description={heroDescription} />
   <section class="container service-content">
