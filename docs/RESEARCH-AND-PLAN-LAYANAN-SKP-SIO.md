@@ -3,7 +3,7 @@
 - **Proyek:** Adyuta Academy
 - **Repository:** `adyutainfo/adyuta-academy`
 - **Tanggal pencatatan:** 2026-12-13
-- **Status:** Riset kompetitor dan implementasi awal selesai; model layanan telah diputuskan pemilik usaha; matriks produk dan kerangka tarif internal tersedia, nominal tarif masih menunggu keputusan
+- **Status:** Riset kompetitor dan implementasi awal selesai; model layanan dan tarif publik SKP Ahli K3 Umum/SIO Operator telah diputuskan; checklist induk katalog SKP, SIO, dan mutasi dipelihara pada matriks produk.
 - **Halaman sasaran:** `/layanan/`
 - **Prioritas bisnis:** Perpanjangan SKP Tenaga Ahli K3 dan SIO Operator K3
 
@@ -88,6 +88,8 @@ Sebelum menetapkan harga Adyuta Academy, lakukan mystery check ulang: tanggal ak
 ## 5. Rekomendasi arsitektur katalog layanan
 
 Kategori utama yang direkomendasikan:
+
+**Sumber status kategori terkini:** gunakan Bagian 14, “Master katalog layanan dan checklist status per kategori”, pada `docs/MATRIKS-PRODUK-DAN-KERANGKA-TARIF-LAYANAN-SKP-SIO.md`. Daftar di bawah adalah arsitektur awal; bila ada perbedaan status, matriks induk tersebut menjadi acuan. Jangan membuat checklist kategori paralel.
 
 ### A. Perpanjangan SKP dan lisensi Ahli K3
 
