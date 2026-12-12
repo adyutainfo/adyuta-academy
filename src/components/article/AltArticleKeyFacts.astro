@@ -1,0 +1,35 @@
+---
+import type { ArticleBlock } from './article-types';
+const { block } = Astro.props as { block: ArticleBlock };
+---
+<section class="alt-facts">
+  <div class="alt-facts__head">
+    {block.title && <h2>{block.title}</h2>}
+    {block.description && <p class="description">{block.description}</p>}
+  </div>
+  <div class="alt-facts__list">
+    {block.items?.map((item, index) => (
+      <div class="fact">
+        <span class="index">{String(index + 1).padStart(2, '0')}</span>
+        <div class="fact__body">
+          <span class="label">{item.label || item.title}</span>
+          <strong>{item.value || item.description}</strong>
+          {item.detail && <small>{item.detail}</small>}
+        </div>
+      </div>
+    ))}
+  </div>
+</section>
+<style>
+  .alt-facts { padding: 36px 0; border-bottom: 1px solid var(--color-line); }
+  .alt-facts__head { margin-bottom: 20px; }
+  h2 { margin: 0 0 10px; font-size: clamp(1.65rem, 3vw, 2.3rem); line-height: 1.1; letter-spacing: -.045em; }
+  .description { margin: 0; color: var(--color-muted); }
+  .alt-facts__list { display: grid; gap: 10px; }
+  .fact { display: grid; grid-template-columns: 54px 1fr; gap: 14px; padding: 16px 18px; border: 1px solid var(--color-line); background: white; }
+  .index { color: var(--color-orange); font-size: 1.4rem; font-weight: 900; letter-spacing: -.04em; line-height: 1; padding-top: 2px; }
+  .fact__body { display: grid; gap: 6px; }
+  .label { color: var(--color-muted); font-size: .72rem; font-weight: 850; letter-spacing: .1em; text-transform: uppercase; }
+  strong { line-height: 1.35; color: var(--color-ink); }
+  small { color: var(--color-muted); line-height: 1.5; }
+</style>

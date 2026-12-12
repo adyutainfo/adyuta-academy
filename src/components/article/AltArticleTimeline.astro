@@ -1,0 +1,38 @@
+---
+import type { ArticleBlock } from './article-types';
+const { block } = Astro.props as { block: ArticleBlock };
+---
+<section class="alt-timeline">
+  <header class="alt-timeline__head">
+    {block.title && <h2>{block.title}</h2>}
+    {block.description && <p class="description">{block.description}</p>}
+  </header>
+  <ol class="rail">
+    {block.items?.map((item, index) => (
+      <li class="node">
+        <div class="node__marker">
+          <span class="step">{String(index + 1).padStart(2, '0')}</span>
+          <span class="dot" aria-hidden="true"></span>
+        </div>
+        <div class="node__body">
+          <h3>{item.title}</h3>
+          <p>{item.description}</p>
+        </div>
+      </li>
+    ))}
+  </ol>
+</section>
+<style>
+  .alt-timeline { padding: 36px 0; border-bottom: 1px solid var(--color-line); }
+  h2 { margin: 0 0 10px; font-size: clamp(1.65rem, 3vw, 2.3rem); line-height: 1.1; letter-spacing: -.045em; }
+  .description { margin: 0; color: var(--color-muted); }
+  .rail { display: grid; gap: 0; margin: 26px 0 0; padding: 0; list-style: none; }
+  .node { display: grid; grid-template-columns: 72px 1fr; gap: 10px; align-items: start; }
+  .node__marker { display: flex; flex-direction: column; align-items: flex-start; }
+  .step { color: var(--color-orange); font-size: .78rem; font-weight: 850; letter-spacing: .08em; }
+  .dot { width: 12px; height: 12px; margin-top: 8px; border-radius: 50%; background: var(--color-orange); box-shadow: 0 0 0 4px #fff3ea; }
+  .node__body { padding: 0 0 24px 18px; border-left: 2px solid #edc6ad; }
+  .node:last-child .node__body { padding-bottom: 4px; }
+  h3 { margin: -2px 0 6px; font-size: 1.05rem; color: var(--color-ink); }
+  .node__body p { margin: 0; color: var(--color-muted); line-height: 1.6; }
+</style>

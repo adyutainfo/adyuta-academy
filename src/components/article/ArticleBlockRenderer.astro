@@ -1,56 +1,107 @@
 ---
-interface ArticleItem { title?: string; description?: string }
-interface ArticleTable { columns?: string[]; rows?: string[][] }
-interface ArticleBlock {
-  type?: string;
-  id?: string;
-  title?: string;
-  description?: string;
-  paragraphs?: string[];
-  text?: string;
-  items?: ArticleItem[];
-  table?: ArticleTable;
-}
+import ArticleComparisonTable from './ArticleComparisonTable.astro';
+import ArticleDefinitionBlock from './ArticleDefinitionBlock.astro';
+import ArticleFaqAccordion from './ArticleFaqAccordion.astro';
+import ArticleGlossary from './ArticleGlossary.astro';
+import ArticleIntroPanel from './ArticleIntroPanel.astro';
+import ArticleKeyFacts from './ArticleKeyFacts.astro';
+import ArticleLegalNotice from './ArticleLegalNotice.astro';
+import ArticleProcessSteps from './ArticleProcessSteps.astro';
+import ArticleQuoteCallout from './ArticleQuoteCallout.astro';
+import ArticleRelatedTraining from './ArticleRelatedTraining.astro';
+import ArticleRequirementsChecklist from './ArticleRequirementsChecklist.astro';
+import ArticleRiskGrid from './ArticleRiskGrid.astro';
+import ArticleTimeline from './ArticleTimeline.astro';
+import ArticleTrainingCta from './ArticleTrainingCta.astro';
+import AltArticleComparisonTable from './AltArticleComparisonTable.astro';
+import AltArticleDefinitionBlock from './AltArticleDefinitionBlock.astro';
+import AltArticleFaqAccordion from './AltArticleFaqAccordion.astro';
+import AltArticleGlossary from './AltArticleGlossary.astro';
+import AltArticleIntroPanel from './AltArticleIntroPanel.astro';
+import AltArticleKeyFacts from './AltArticleKeyFacts.astro';
+import AltArticleLegalNotice from './AltArticleLegalNotice.astro';
+import CerryArticleDefinition from './CerryArticleDefinition.astro';
+import GumArticleDefinition from './GumArticleDefinition.astro';
+import AlfaArticleDefinition from './AlfaArticleDefinition.astro';
+import MintArticleDefinition from './MintArticleDefinition.astro';
+import SlateArticleDefinition from './SlateArticleDefinition.astro';
+import VoidArticleDefinition from './VoidArticleDefinition.astro';
+import NovaArticleDefinition from './NovaArticleDefinition.astro';
+import LumaArticleDefinition from './LumaArticleDefinition.astro';
+import PikoArticleDefinition from './PikoArticleDefinition.astro';
+import TeraArticleDefinition from './TeraArticleDefinition.astro';
+import OrixArticleDefinition from './OrixArticleDefinition.astro';
+import VeraArticleDefinition from './VeraArticleDefinition.astro';
+import AltArticleProcessSteps from './AltArticleProcessSteps.astro';
+import AltArticleQuoteCallout from './AltArticleQuoteCallout.astro';
+import AltArticleRelatedTraining from './AltArticleRelatedTraining.astro';
+import AltArticleRequirementsChecklist from './AltArticleRequirementsChecklist.astro';
+import AltArticleRiskGrid from './AltArticleRiskGrid.astro';
+import AltArticleTimeline from './AltArticleTimeline.astro';
+import AltArticleTrainingCta from './AltArticleTrainingCta.astro';
+import type { ArticleBlock } from './article-types';
 
-interface Props { blocks: Record<string, unknown>[] }
-const blocks = Astro.props.blocks as ArticleBlock[];
+interface Props {
+  blocks: Record<string, unknown>[];
+  relatedTraining?: { title: string; slug: string };
+}
+const { blocks: rawBlocks, relatedTraining } = Astro.props as Props;
+const blocks = rawBlocks as ArticleBlock[];
+const componentRegistry = {
+  'article-intro': ArticleIntroPanel,
+  'alt-article-intro': AltArticleIntroPanel,
+  'base-article-definition': ArticleDefinitionBlock,
+  'alt-article-definition': AltArticleDefinitionBlock,
+  'cerry-article-definition': CerryArticleDefinition,
+  'gum-article-definition': GumArticleDefinition,
+  'alfa-article-definition': AlfaArticleDefinition,
+  'mint-article-definition': MintArticleDefinition,
+  'slate-article-definition': SlateArticleDefinition,
+  'void-article-definition': VoidArticleDefinition,
+  'nova-article-definition': NovaArticleDefinition,
+  'luma-article-definition': LumaArticleDefinition,
+  'piko-article-definition': PikoArticleDefinition,
+  'tera-article-definition': TeraArticleDefinition,
+  'orix-article-definition': OrixArticleDefinition,
+  'vera-article-definition': VeraArticleDefinition,
+  'article-facts': ArticleKeyFacts,
+  'alt-article-facts': AltArticleKeyFacts,
+  'article-table': ArticleComparisonTable,
+  'alt-article-table': AltArticleComparisonTable,
+  'article-timeline': ArticleTimeline,
+  'alt-article-timeline': AltArticleTimeline,
+  'article-process': ArticleProcessSteps,
+  'alt-article-process': AltArticleProcessSteps,
+  'article-checklist': ArticleRequirementsChecklist,
+  'alt-article-checklist': AltArticleRequirementsChecklist,
+  'article-risk': ArticleRiskGrid,
+  'alt-article-risk': AltArticleRiskGrid,
+  'article-notice': ArticleLegalNotice,
+  'alt-article-notice': AltArticleLegalNotice,
+  'article-faq': ArticleFaqAccordion,
+  'alt-article-faq': AltArticleFaqAccordion,
+  'article-quote': ArticleQuoteCallout,
+  'alt-article-quote': AltArticleQuoteCallout,
+  'article-related-training': ArticleRelatedTraining,
+  'alt-article-related-training': AltArticleRelatedTraining,
+  'article-glossary': ArticleGlossary,
+  'alt-article-glossary': AltArticleGlossary,
+  'article-training-cta': ArticleTrainingCta,
+  'alt-article-training-cta': AltArticleTrainingCta,
+  'article-section': ArticleKeyFacts,
+  'alt-article-section': AltArticleKeyFacts,
+} as const;
 ---
 
 <div class="article-blocks">
-  {blocks.map((block) => (
-    <section id={block.id} class:list={['article-section', { 'article-section--notice': block.type === 'article-notice', 'article-section--table': block.type === 'article-table' }]}>
-      {block.title && <h2>{block.title}</h2>}
-      {block.description && <p class="article-section__description">{block.description}</p>}
-      {block.paragraphs?.map((paragraph) => <p>{paragraph}</p>)}
-      {block.items && <div class="article-items">{block.items.map((item) => <div><h3>{item.title}</h3><p>{item.description}</p></div>)}</div>}
-      {block.text && <p>{block.text}</p>}
-      {block.table && <div class="article-table-wrap" role="region" aria-label={block.title || 'Tabel artikel'} tabindex="0">
-        <table>
-          <thead><tr>{block.table.columns?.map((column) => <th scope="col">{column}</th>)}</tr></thead>
-          <tbody>{block.table.rows?.map((row) => <tr>{row.map((cell) => <td>{cell}</td>)}</tr>)}</tbody>
-        </table>
-      </div>}
-    </section>
-  ))}
+  {blocks.map((block) => {
+    const Component = componentRegistry[block.type as keyof typeof componentRegistry] || ArticleDefinitionBlock;
+    return Component === ArticleTrainingCta || Component === AltArticleTrainingCta
+      ? <Component block={block} training={relatedTraining} />
+      : <Component block={block} />;
+  })}
 </div>
 
 <style>
-  .article-section { padding: 30px 0; border-bottom: 1px solid var(--color-line); }
-  .article-section h2 { margin: 0 0 14px; font-size: clamp(1.65rem, 3vw, 2.35rem); line-height: 1.1; letter-spacing: -.045em; }
-  .article-section h3 { margin: 0 0 5px; font-size: 1.05rem; line-height: 1.25; }
-  .article-section p { color: var(--color-muted); }
-  .article-section__description { margin-top: 0; }
-  .article-items { display: grid; gap: 18px; margin-top: 22px; }
-  .article-items > div { padding-left: 18px; border-left: 3px solid #f0c4aa; }
-  .article-items p { margin: 0; }
-  .article-section--notice { margin-top: 24px; padding: 24px; border: 1px solid #edc6ad; background: #fff8f2; }
-  .article-section--notice p { margin-bottom: 0; }
-  .article-table-wrap { overflow-x: auto; margin-top: 22px; border: 1px solid var(--color-line); background: var(--color-white); }
-  .article-table-wrap:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; }
-  table { width: 100%; min-width: 620px; border-collapse: collapse; text-align: left; }
-  th, td { padding: 15px 16px; vertical-align: top; border-bottom: 1px solid var(--color-line); }
-  th { color: var(--color-ink); background: #f6f3ed; font-size: .76rem; letter-spacing: .08em; text-transform: uppercase; }
-  td { color: var(--color-muted); font-size: .92rem; }
-  tbody tr:last-child td { border-bottom: 0; }
-  tbody tr:nth-child(even) { background: #fffaf5; }
+  .article-blocks { display: grid; gap: 0; }
 </style>

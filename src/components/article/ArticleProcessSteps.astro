@@ -1,0 +1,17 @@
+---
+import type { ArticleBlock } from './article-types';
+const { block } = Astro.props as { block: ArticleBlock };
+---
+<section class="process-block">
+  {block.title && <h2>{block.title}</h2>}
+  {block.description && <p class="description">{block.description}</p>}
+  <div class="process-grid">{block.items?.map((item, index) => <div class="process-card"><span>{index + 1}</span><h3>{item.title}</h3><p>{item.description}</p></div>)}</div>
+</section>
+<style>
+  .process-block { padding: 36px 0; border-bottom: 1px solid var(--color-line); }
+  h2 { margin: 0 0 10px; font-size: clamp(1.65rem, 3vw, 2.3rem); line-height: 1.1; letter-spacing: -.045em; } .description { color: var(--color-muted); }
+  .process-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 24px; }
+  .process-card { min-height: 180px; padding: 18px; border-top: 3px solid var(--color-orange); background: #fffaf5; }
+  .process-card > span { color: var(--color-orange); font-size: 1.6rem; font-weight: 900; } h3 { margin: 20px 0 7px; font-size: 1rem; } .process-card p { margin: 0; color: var(--color-muted); line-height: 1.55; }
+  @media(max-width:650px) { .process-grid { grid-template-columns: 1fr; } .process-card { min-height: 0; } }
+</style>

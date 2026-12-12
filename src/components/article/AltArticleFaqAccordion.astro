@@ -1,0 +1,27 @@
+---
+import type { ArticleBlock } from './article-types';
+const { block } = Astro.props as { block: ArticleBlock };
+---
+<section class="alt-faq">
+  {block.title && <h2>{block.title}</h2>}
+  {block.description && <p class="description">{block.description}</p>}
+  <div class="faq-grid">
+    {block.items?.map((item) => (
+      <article class="qa">
+        <h3><span class="q">Q</span>{item.question || item.title}</h3>
+        <p>{item.answer || item.description}</p>
+      </article>
+    ))}
+  </div>
+</section>
+<style>
+  .alt-faq { padding: 36px 0; border-bottom: 1px solid var(--color-line); }
+  h2 { margin: 0 0 10px; font-size: clamp(1.65rem, 3vw, 2.3rem); line-height: 1.1; letter-spacing: -.045em; }
+  .description { margin: 0; color: var(--color-muted); }
+  .faq-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 22px; }
+  .qa { padding: 20px; border: 1px solid var(--color-line); background: #fcfbf8; }
+  h3 { display: flex; gap: 10px; margin: 0 0 10px; font-size: 1rem; line-height: 1.4; color: var(--color-ink); }
+  .q { display: inline-grid; place-items: center; flex: 0 0 26px; width: 26px; height: 26px; background: var(--color-orange); color: #fff; font-size: .72rem; font-weight: 850; }
+  .qa p { margin: 0; padding-left: 36px; color: var(--color-muted); line-height: 1.65; }
+  @media(max-width:760px) { .faq-grid { grid-template-columns: 1fr; } .qa p { padding-left: 0; } }
+</style>

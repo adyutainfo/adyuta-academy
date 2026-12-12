@@ -1,0 +1,39 @@
+---
+import { organizationLinks } from '@/lib/organization';
+import type { ArticleBlock } from './article-types';
+
+interface Props {
+  block: ArticleBlock;
+  training?: { title: string; slug: string };
+}
+const { block, training } = Astro.props as Props;
+const trainingTitle = training?.title || 'program pelatihan terkait';
+const trainingHref = training ? `/pelatihan/${training.slug}/` : '/pelatihan/';
+const whatsappMessage = `Halo Adyuta Academy, saya ingin mengetahui informasi tentang ${trainingTitle}.`;
+---
+<section class="alt-training-cta">
+  <div class="alt-training-cta__inner">
+    <div class="copy">
+      <span class="eyebrow">Langkah berikutnya</span>
+      <h2>{block.title || `Pelajari ${trainingTitle}`}</h2>
+      <p>{block.description || `Baca ruang lingkup ${trainingTitle}, periksa jadwal yang tersedia, lalu konfirmasikan kebutuhan Anda kepada tim Adyuta Academy.`}</p>
+    </div>
+    <div class="actions">
+      <a class="primary" href={trainingHref}>Lihat pelatihan <span aria-hidden="true">↗</span></a>
+      <a class="secondary" href={`${organizationLinks.whatsapp}?text=${encodeURIComponent(whatsappMessage)}`} target="_blank" rel="noreferrer">Tanya melalui WhatsApp <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</section>
+<style>
+  .alt-training-cta { margin-top: 28px; padding: 6px; background: linear-gradient(135deg, #d86b2c, #f0b089); }
+  .alt-training-cta__inner { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 24px; align-items: end; padding: 28px; background: #fffaf5; }
+  .eyebrow { color: #b24e18; font-size: .7rem; font-weight: 850; letter-spacing: .1em; text-transform: uppercase; }
+  h2 { margin: 12px 0 9px; font-size: clamp(1.5rem, 3vw, 2.1rem); line-height: 1.08; letter-spacing: -.045em; color: var(--color-ink); }
+  p { max-width: 58ch; margin: 0; color: var(--color-muted); line-height: 1.65; }
+  .actions { display: grid; gap: 10px; min-width: 240px; }
+  a { padding: 12px 14px; font-size: .8rem; font-weight: 850; text-align: center; }
+  .primary { color: #fff; background: var(--color-ink); } .secondary { color: var(--color-ink); border: 1px solid #d8c9bb; background: #fff; }
+  .primary:hover { background: #2a3d48; } .secondary:hover { border-color: var(--color-ink); }
+  @media(max-width:820px) { .alt-training-cta__inner { grid-template-columns: 1fr; } .actions { min-width: 0; } }
+  @media(max-width:560px) { .alt-training-cta__inner { padding: 22px; } }
+</style>

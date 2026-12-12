@@ -1,0 +1,29 @@
+---
+import type { ArticleBlock } from './article-types';
+const { block } = Astro.props as { block: ArticleBlock };
+---
+<section class="alfa-definition">
+  <div class="alfa-definition__badge">
+    <span class="eyebrow">Konteks</span>
+  </div>
+  <div class="alfa-definition__panel">
+    {block.title && <h2>{block.title}</h2>}
+    <p class="lead">{block.description || block.text}</p>
+    {block.paragraphs && block.paragraphs.length > 0 && (
+      <div class="alfa-definition__stack">
+        {block.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+      </div>
+    )}
+  </div>
+</section>
+<style>
+  .alfa-definition { margin: 10px 0; display: grid; grid-template-columns: 120px 1fr; gap: 0; border: 1px solid #d6e0e2; background: #f4f8f8; }
+  .alfa-definition__badge { padding: 28px 20px; background: #e8f0f1; border-right: 1px solid #d6e0e2; }
+  .eyebrow { display: inline-block; color: #1f5f66; font-size: .7rem; font-weight: 850; letter-spacing: .13em; text-transform: uppercase; writing-mode: horizontal-tb; }
+  .alfa-definition__panel { padding: 28px 30px; }
+  h2 { margin: 0 0 14px; font-size: clamp(1.5rem, 2.6vw, 2.05rem); line-height: 1.1; letter-spacing: -.04em; color: var(--color-ink); }
+  .lead { margin: 0; color: var(--color-ink); font-size: 1rem; font-weight: 650; line-height: 1.75; }
+  .alfa-definition__stack { margin-top: 18px; display: grid; gap: 14px; }
+  .alfa-definition__stack p { margin: 0; padding: 14px 16px; background: #fff; border: 1px solid #dce7e8; color: var(--color-muted); line-height: 1.75; }
+  @media(max-width:760px) { .alfa-definition { grid-template-columns: 1fr; } .alfa-definition__badge { padding: 16px 20px; border-right: 0; border-bottom: 1px solid #d6e0e2; } .alfa-definition__panel { padding: 22px; } }
+</style>

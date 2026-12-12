@@ -1,0 +1,17 @@
+---
+import type { ArticleBlock } from './article-types';
+const { block } = Astro.props as { block: ArticleBlock };
+---
+<div class="intro-panel">
+  <span class="eyebrow">{block.eyebrow || 'Ringkasan editorial'}</span>
+  {block.title && <h2>{block.title}</h2>}
+  {block.paragraphs?.map((paragraph) => <p>{paragraph}</p>)}
+</div>
+<style>
+  .intro-panel { padding: 32px; color: white; background: var(--color-ink); }
+  .eyebrow { color: #ffb17f; font-size: .72rem; font-weight: 850; letter-spacing: .12em; text-transform: uppercase; }
+  h2 { margin: 14px 0 16px; font-size: clamp(1.8rem, 3vw, 2.55rem); line-height: 1.06; letter-spacing: -.05em; }
+  p { margin: 0 0 12px; color: #c4d0d0; line-height: 1.75; }
+  p:last-child { margin-bottom: 0; }
+  @media(max-width:560px) { .intro-panel { padding: 24px; } }
+</style>

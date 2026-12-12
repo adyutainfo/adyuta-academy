@@ -1,0 +1,8 @@
+---
+import type { ArticleBlock } from './article-types';
+const { block } = Astro.props as { block: ArticleBlock };
+---
+<figure class="quote-block"><blockquote>“{block.quote || block.text}”</blockquote>{block.attribution && <figcaption>{block.attribution}</figcaption>}</figure>
+<style>
+  .quote-block { margin: 0; padding: 28px 0 28px 24px; border-left: 4px solid var(--color-orange); } blockquote { margin: 0; color: var(--color-ink); font-size: clamp(1.25rem, 2.3vw, 1.7rem); font-weight: 750; line-height: 1.35; letter-spacing: -.025em; } figcaption { margin-top: 14px; color: var(--color-muted); font-size: .8rem; }
+</style>

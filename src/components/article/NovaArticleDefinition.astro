@@ -1,0 +1,29 @@
+---
+import type { ArticleBlock } from './article-types';
+const { block } = Astro.props as { block: ArticleBlock };
+---
+<section class="nova-definition">
+  <div class="nova-definition__rail" aria-hidden="true">
+    <span class="eyebrow">Konteks</span>
+  </div>
+  <div class="nova-definition__main">
+    {block.title && <h2>{block.title}</h2>}
+    <p class="lead">{block.description || block.text}</p>
+    {block.paragraphs && block.paragraphs.length > 0 && (
+      <div class="nova-definition__paras">
+        {block.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+      </div>
+    )}
+  </div>
+</section>
+<style>
+  .nova-definition { display: grid; grid-template-columns: 56px 1fr; margin: 10px 0; border: 1px solid var(--color-line); background: #fff; }
+  .nova-definition__rail { display: flex; align-items: flex-start; justify-content: center; padding: 28px 0; background: var(--color-orange); }
+  .eyebrow { color: #fff; font-size: .68rem; font-weight: 850; letter-spacing: .14em; text-transform: uppercase; writing-mode: vertical-rl; transform: rotate(180deg); }
+  .nova-definition__main { padding: 28px 30px; }
+  h2 { margin: 0 0 14px; font-size: clamp(1.55rem, 2.8vw, 2.15rem); line-height: 1.08; letter-spacing: -.045em; color: var(--color-ink); }
+  .lead { margin: 0; color: var(--color-ink); font-size: 1.02rem; font-weight: 650; line-height: 1.75; }
+  .nova-definition__paras { margin-top: 20px; padding-top: 18px; border-top: 1px dashed #d9d4cb; display: grid; gap: 14px; }
+  .nova-definition__paras p { margin: 0; color: var(--color-muted); line-height: 1.8; }
+  @media(max-width:650px) { .nova-definition { grid-template-columns: 1fr; } .nova-definition__rail { padding: 12px 18px; justify-content: flex-start; } .eyebrow { writing-mode: horizontal-tb; transform: none; } .nova-definition__main { padding: 22px; } }
+</style>

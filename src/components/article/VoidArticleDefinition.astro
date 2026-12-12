@@ -1,0 +1,34 @@
+---
+import type { ArticleBlock } from './article-types';
+const { block } = Astro.props as { block: ArticleBlock };
+---
+<section class="void-definition">
+  <header class="void-definition__head">
+    <span class="eyebrow">Konteks</span>
+    {block.title && <h2>{block.title}</h2>}
+  </header>
+  <div class="void-definition__leadbox">
+    <p class="lead">{block.description || block.text}</p>
+  </div>
+  {block.paragraphs && block.paragraphs.length > 0 && (
+    <div class="void-definition__body">
+      {block.paragraphs.map((paragraph, index) => (
+        <div class="void-definition__para" style={`--i:${index};`}>
+          <p>{paragraph}</p>
+        </div>
+      ))}
+    </div>
+  )}
+</section>
+<style>
+  .void-definition { margin: 10px 0; padding: 34px 30px; background: var(--color-ink); color: #eef3f3; }
+  .void-definition__head { margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #ffffff2a; }
+  .eyebrow { color: #ffb17f; font-size: .7rem; font-weight: 850; letter-spacing: .13em; text-transform: uppercase; }
+  h2 { margin: 12px 0 0; font-size: clamp(1.6rem, 2.8vw, 2.3rem); line-height: 1.08; letter-spacing: -.045em; color: #fff; max-width: 46rem; }
+  .void-definition__leadbox { margin-bottom: 22px; }
+  .lead { margin: 0; max-width: 62ch; color: #f3f6f6; font-size: 1.06rem; line-height: 1.75; font-weight: 600; }
+  .void-definition__body { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .void-definition__para { padding: 18px; border: 1px solid #ffffff1f; background: #ffffff08; }
+  .void-definition__para p { margin: 0; color: #c4d0d0; line-height: 1.8; font-size: .95rem; }
+  @media(max-width:760px) { .void-definition { padding: 26px 22px; } .void-definition__body { grid-template-columns: 1fr; } }
+</style>

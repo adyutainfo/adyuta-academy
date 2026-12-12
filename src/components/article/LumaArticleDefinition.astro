@@ -1,0 +1,38 @@
+---
+import type { ArticleBlock } from './article-types';
+const { block } = Astro.props as { block: ArticleBlock };
+---
+<section class="luma-definition">
+  <div class="luma-definition__card">
+    <div class="luma-definition__meta">
+      <span class="eyebrow">Konteks</span>
+      <span class="rule" aria-hidden="true"></span>
+    </div>
+    {block.title && <h2>{block.title}</h2>}
+    <p class="lead">{block.description || block.text}</p>
+  </div>
+  {block.paragraphs && block.paragraphs.length > 0 && (
+    <div class="luma-definition__notes">
+      {block.paragraphs.map((paragraph) => (
+        <div class="note">
+          <span class="dot" aria-hidden="true"></span>
+          <p>{paragraph}</p>
+        </div>
+      ))}
+    </div>
+  )}
+</section>
+<style>
+  .luma-definition { margin: 10px 0; display: grid; gap: 14px; }
+  .luma-definition__card { padding: 28px 30px; background: #f7f4ee; border: 1px solid #e5dfd4; border-radius: 2px; }
+  .luma-definition__meta { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
+  .eyebrow { color: #8a5a2b; font-size: .7rem; font-weight: 850; letter-spacing: .13em; text-transform: uppercase; }
+  .rule { flex: 1; height: 1px; background: #d8cdb9; }
+  h2 { margin: 0 0 14px; font-size: clamp(1.55rem, 2.8vw, 2.15rem); line-height: 1.08; letter-spacing: -.045em; color: var(--color-ink); }
+  .lead { margin: 0; color: #3f3a33; font-size: 1.02rem; line-height: 1.75; font-weight: 600; max-width: 64ch; }
+  .luma-definition__notes { display: grid; gap: 10px; padding: 0 6px; }
+  .note { display: grid; grid-template-columns: 18px 1fr; gap: 10px; align-items: start; }
+  .dot { width: 8px; height: 8px; margin-top: 9px; border-radius: 50%; background: var(--color-orange); }
+  .note p { margin: 0; color: var(--color-muted); line-height: 1.8; }
+  @media(max-width:650px) { .luma-definition__card { padding: 22px; } }
+</style>

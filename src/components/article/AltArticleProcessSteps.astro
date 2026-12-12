@@ -1,0 +1,31 @@
+---
+import type { ArticleBlock } from './article-types';
+const { block } = Astro.props as { block: ArticleBlock };
+---
+<section class="alt-process">
+  {block.title && <h2>{block.title}</h2>}
+  {block.description && <p class="description">{block.description}</p>}
+  <ol class="steps">
+    {block.items?.map((item, index) => (
+      <li class="step-card">
+        <div class="step-card__top">
+          <span class="num">{index + 1}</span>
+          <h3>{item.title}</h3>
+        </div>
+        <p>{item.description}</p>
+      </li>
+    ))}
+  </ol>
+</section>
+<style>
+  .alt-process { padding: 36px 0; border-bottom: 1px solid var(--color-line); }
+  h2 { margin: 0 0 10px; font-size: clamp(1.65rem, 3vw, 2.3rem); line-height: 1.1; letter-spacing: -.045em; }
+  .description { margin: 0; color: var(--color-muted); }
+  .steps { display: grid; gap: 12px; margin: 24px 0 0; padding: 0; list-style: none; counter-reset: none; }
+  .step-card { padding: 18px 20px; background: white; border: 1px solid var(--color-line); }
+  .step-card__top { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; }
+  .num { display: inline-grid; place-items: center; min-width: 34px; height: 34px; border-radius: 999px; background: var(--color-ink); color: #ffb17f; font-size: .9rem; font-weight: 850; }
+  h3 { margin: 0; font-size: 1.02rem; color: var(--color-ink); }
+  .step-card p { margin: 0; color: var(--color-muted); line-height: 1.6; padding-left: 46px; }
+  @media(max-width:560px) { .step-card p { padding-left: 0; } }
+</style>

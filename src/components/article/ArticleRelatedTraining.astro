@@ -1,0 +1,8 @@
+---
+import type { ArticleBlock } from './article-types';
+const { block } = Astro.props as { block: ArticleBlock };
+---
+<section class="related-block"><span class="eyebrow">Lanjutkan ke program</span>{block.title && <h2>{block.title}</h2>}<p>{block.description || block.text}</p><a href={block.href || '/pelatihan/'}>Lihat program pelatihan <span aria-hidden="true">↗</span></a></section>
+<style>
+  .related-block { display: grid; gap: 12px; margin-top: 28px; padding: 24px; color: white; background: var(--color-ink); } .eyebrow { color: #ffb17f; font-size: .7rem; font-weight: 850; letter-spacing: .1em; text-transform: uppercase; } h2 { margin: 0; font-size: 1.5rem; line-height: 1.1; } p { margin: 0; color: #c4d0d0; line-height: 1.6; } a { justify-self: start; margin-top: 4px; padding: 10px 13px; color: var(--color-ink); background: #ffb17f; font-size: .8rem; font-weight: 850; } a:hover { background: white; }
+</style>

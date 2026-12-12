@@ -1,0 +1,26 @@
+---
+import type { ArticleBlock } from './article-types';
+const { block } = Astro.props as { block: ArticleBlock };
+---
+<section class="alt-definition">
+  <div class="alt-definition__marker" aria-hidden="true">
+    <span class="eyebrow">Konteks</span>
+    <span class="line"></span>
+  </div>
+  <div class="alt-definition__content">
+    {block.title && <h2>{block.title}</h2>}
+    <p class="lead">{block.description || block.text}</p>
+    {block.paragraphs?.map((paragraph) => <p>{paragraph}</p>)}
+  </div>
+</section>
+<style>
+  .alt-definition { position: relative; margin: 10px 0; padding: 34px 30px 34px 36px; background: var(--color-ink); color: #eef3f3; }
+  .alt-definition__marker { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; }
+  .eyebrow { color: #ffb17f; font-size: .7rem; font-weight: 850; letter-spacing: .13em; text-transform: uppercase; white-space: nowrap; }
+  .line { flex: 1; height: 1px; background: #ffffff33; }
+  h2 { margin: 0 0 16px; font-size: clamp(1.55rem, 2.8vw, 2.2rem); line-height: 1.08; letter-spacing: -.045em; color: #fff; }
+  p { max-width: 66ch; margin: 0 0 14px; color: #c4d0d0; font-size: .98rem; line-height: 1.8; }
+  p:last-child { margin-bottom: 0; }
+  .lead { color: #f3f6f6; font-size: 1.06rem; font-weight: 650; line-height: 1.7; border-left: 3px solid #ffb17f; padding-left: 16px; }
+  @media(max-width:650px) { .alt-definition { padding: 26px 22px; } }
+</style>

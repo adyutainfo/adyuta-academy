@@ -1,0 +1,21 @@
+---
+import type { ArticleBlock } from './article-types';
+const { block } = Astro.props as { block: ArticleBlock };
+---
+<section class="alt-related">
+  <div>
+    <span class="eyebrow">Lanjutkan ke program</span>
+    {block.title && <h2>{block.title}</h2>}
+    <p>{block.description || block.text}</p>
+  </div>
+  <a class="action" href={block.href || '/pelatihan/'}><span>Lihat program pelatihan</span><span aria-hidden="true">↗</span></a>
+</section>
+<style>
+  .alt-related { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; margin-top: 28px; padding: 26px 28px; border: 1px solid #edc6ad; border-top: 4px solid var(--color-orange); background: #fff8f2; }
+  .eyebrow { color: var(--color-orange); font-size: .7rem; font-weight: 850; letter-spacing: .1em; text-transform: uppercase; }
+  h2 { margin: 10px 0 8px; font-size: 1.5rem; line-height: 1.1; color: var(--color-ink); }
+  p { max-width: 56ch; margin: 0; color: var(--color-muted); line-height: 1.65; }
+  .action { display: inline-flex; align-items: center; gap: 12px; flex-shrink: 0; padding: 12px 16px; border: 1px solid var(--color-ink); color: var(--color-ink); font-size: .82rem; font-weight: 850; background: white; }
+  .action:hover { background: var(--color-ink); color: #fff; }
+  @media(max-width:760px) { .alt-related { flex-direction: column; align-items: flex-start; } }
+</style>

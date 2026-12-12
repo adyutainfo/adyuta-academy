@@ -1,0 +1,20 @@
+---
+import type { ArticleBlock } from './article-types';
+const { block } = Astro.props as { block: ArticleBlock };
+---
+<aside class="alt-notice" role="note">
+  <div class="alt-notice__icon" aria-hidden="true">!</div>
+  <div class="alt-notice__body">
+    <span class="label">Catatan verifikasi</span>
+    {block.title && <h2>{block.title}</h2>}
+    <p>{block.text || block.description}</p>
+  </div>
+</aside>
+<style>
+  .alt-notice { display: grid; grid-template-columns: 52px 1fr; gap: 16px; margin: 18px 0; padding: 24px; border: 1px solid #e6d4b8; background: #fbf7ef; }
+  .alt-notice__icon { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: #b24e18; color: #fff; font-size: 1.1rem; font-weight: 900; }
+  .label { color: #b24e18; font-size: .7rem; font-weight: 850; letter-spacing: .1em; text-transform: uppercase; }
+  h2 { margin: 10px 0 8px; font-size: 1.35rem; color: var(--color-ink); }
+  p { margin: 0; color: var(--color-muted); line-height: 1.7; }
+  @media(max-width:560px) { .alt-notice { grid-template-columns: 1fr; gap: 10px; } }
+</style>

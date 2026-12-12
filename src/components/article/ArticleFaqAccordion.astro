@@ -1,0 +1,8 @@
+---
+import type { ArticleBlock } from './article-types';
+const { block } = Astro.props as { block: ArticleBlock };
+---
+<section class="faq-block">{block.title && <h2>{block.title}</h2>}{block.description && <p class="description">{block.description}</p>}<div class="faq-list">{block.items?.map((item) => <details><summary>{item.question || item.title}</summary><p>{item.answer || item.description}</p></details>)}</div></section>
+<style>
+  .faq-block { padding: 36px 0; border-bottom: 1px solid var(--color-line); } h2 { margin: 0 0 10px; font-size: clamp(1.65rem, 3vw, 2.3rem); line-height: 1.1; letter-spacing: -.045em; } .description { color: var(--color-muted); } .faq-list { margin-top: 22px; border-top: 1px solid var(--color-line); } details { border-bottom: 1px solid var(--color-line); } summary { padding: 17px 32px 17px 0; color: var(--color-ink); font-weight: 800; cursor: pointer; list-style: none; position: relative; } summary::-webkit-details-marker { display: none; } summary::after { content: '+'; position: absolute; right: 0; color: var(--color-orange); font-size: 1.3rem; } details[open] summary::after { content: '−'; } details p { margin: 0 0 17px; color: var(--color-muted); line-height: 1.6; }
+</style>

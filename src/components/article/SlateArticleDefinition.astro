@@ -1,0 +1,31 @@
+---
+import type { ArticleBlock } from './article-types';
+const { block } = Astro.props as { block: ArticleBlock };
+---
+<section class="slate-definition">
+  <div class="slate-definition__intro">
+    <span class="eyebrow">Konteks</span>
+    {block.title && <h2>{block.title}</h2>}
+    <p class="lead">{block.description || block.text}</p>
+  </div>
+  {block.paragraphs && block.paragraphs.length > 0 && (
+    <div class="slate-definition__details">
+      <p class="details-label">Penjelasan</p>
+      <div class="details-body">
+        {block.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+      </div>
+    </div>
+  )}
+</section>
+<style>
+  .slate-definition { margin: 10px 0; overflow: hidden; border: 1px solid #d8d5cc; background: #f3f1eb; }
+  .slate-definition__intro { padding: 30px 30px 26px; }
+  .eyebrow { color: #7a5a2a; font-size: .7rem; font-weight: 850; letter-spacing: .13em; text-transform: uppercase; }
+  h2 { margin: 12px 0 14px; font-size: clamp(1.55rem, 2.8vw, 2.15rem); line-height: 1.08; letter-spacing: -.045em; color: var(--color-ink); }
+  .lead { margin: 0; max-width: 64ch; color: #3e3a33; font-size: 1.02rem; line-height: 1.75; font-weight: 600; }
+  .slate-definition__details { display: grid; grid-template-columns: 150px 1fr; gap: 0; border-top: 1px solid #d8d5cc; background: #fbfaf7; }
+  .details-label { margin: 0; padding: 22px 24px; color: #7a5a2a; font-size: .74rem; font-weight: 850; letter-spacing: .1em; text-transform: uppercase; border-right: 1px solid #d8d5cc; background: #f0ede5; }
+  .details-body { padding: 22px 28px; display: grid; gap: 14px; }
+  .details-body p { margin: 0; color: var(--color-muted); line-height: 1.8; }
+  @media(max-width:760px) { .slate-definition__intro { padding: 24px; } .slate-definition__details { grid-template-columns: 1fr; } .details-label { border-right: 0; border-bottom: 1px solid #d8d5cc; padding: 14px 20px; } .details-body { padding: 20px; } }
+</style>

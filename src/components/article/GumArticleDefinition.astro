@@ -1,0 +1,36 @@
+---
+import type { ArticleBlock } from './article-types';
+const { block } = Astro.props as { block: ArticleBlock };
+---
+<section class="gum-definition">
+  <div class="gum-definition__top">
+    <div class="gum-definition__title">
+      <span class="eyebrow">Konteks</span>
+      {block.title && <h2>{block.title}</h2>}
+    </div>
+    <p class="lead">{block.description || block.text}</p>
+  </div>
+  {block.paragraphs && block.paragraphs.length > 0 && (
+    <div class="gum-definition__items">
+      {block.paragraphs.map((paragraph, index) => (
+        <div class="gum-definition__item">
+          <span class="num" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
+          <p>{paragraph}</p>
+        </div>
+      ))}
+    </div>
+  )}
+</section>
+<style>
+  .gum-definition { margin: 10px 0; padding: 30px 0; border-top: 3px solid var(--color-ink); border-bottom: 1px solid var(--color-line); }
+  .gum-definition__top { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 28px; align-items: start; }
+  .eyebrow { color: var(--color-orange); font-size: .7rem; font-weight: 850; letter-spacing: .13em; text-transform: uppercase; }
+  h2 { margin: 12px 0 0; font-size: clamp(1.55rem, 2.8vw, 2.15rem); line-height: 1.08; letter-spacing: -.045em; color: var(--color-ink); }
+  .lead { margin: 0; color: var(--color-ink); font-size: 1.02rem; line-height: 1.75; font-weight: 600; }
+  .gum-definition__items { display: grid; gap: 0; margin-top: 26px; border-top: 1px solid var(--color-line); }
+  .gum-definition__item { display: grid; grid-template-columns: 44px 1fr; gap: 14px; padding: 16px 0; border-bottom: 1px solid var(--color-line); }
+  .gum-definition__item:last-child { border-bottom: 0; padding-bottom: 0; }
+  .num { color: var(--color-orange); font-size: .82rem; font-weight: 850; letter-spacing: .06em; padding-top: 2px; }
+  .gum-definition__item p { margin: 0; color: var(--color-muted); line-height: 1.8; }
+  @media(max-width:760px) { .gum-definition__top { grid-template-columns: 1fr; gap: 14px; } }
+</style>

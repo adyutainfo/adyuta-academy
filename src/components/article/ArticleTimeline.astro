@@ -1,0 +1,18 @@
+---
+import type { ArticleBlock } from './article-types';
+const { block } = Astro.props as { block: ArticleBlock };
+---
+<section class="timeline-block">
+  {block.title && <h2>{block.title}</h2>}
+  {block.description && <p class="description">{block.description}</p>}
+  <ol>{block.items?.map((item, index) => <li><span class="step">{String(index + 1).padStart(2, '0')}</span><div><h3>{item.title}</h3><p>{item.description}</p></div></li>)}</ol>
+</section>
+<style>
+  .timeline-block { padding: 36px 0; border-bottom: 1px solid var(--color-line); }
+  h2 { margin: 0 0 10px; font-size: clamp(1.65rem, 3vw, 2.3rem); line-height: 1.1; letter-spacing: -.045em; }
+  .description, li p { color: var(--color-muted); }
+  ol { display: grid; gap: 0; margin: 24px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--color-line); }
+  li { display: grid; grid-template-columns: 48px 1fr; gap: 16px; padding: 18px 0; border-bottom: 1px solid var(--color-line); }
+  .step { color: var(--color-orange); font-size: 1.3rem; font-weight: 850; letter-spacing: -.04em; }
+  h3 { margin: 0 0 5px; font-size: 1.05rem; } li p { margin: 0; line-height: 1.6; }
+</style>

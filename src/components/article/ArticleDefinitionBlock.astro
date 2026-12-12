@@ -1,0 +1,27 @@
+---
+import type { ArticleBlock } from './article-types';
+const { block } = Astro.props as { block: ArticleBlock };
+---
+<section class="definition-block">
+  <header class="definition-heading">
+    <span class="eyebrow">Konteks</span>
+    {block.title && <h2>{block.title}</h2>}
+    <span class="definition-rule" aria-hidden="true"></span>
+  </header>
+  <div class="definition-copy">
+    <p class="definition-lead">{block.description || block.text}</p>
+    {block.paragraphs?.map((paragraph) => <p>{paragraph}</p>)}
+  </div>
+</section>
+<style>
+  .definition-block { display: grid; grid-template-columns: minmax(170px, .38fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 64px); margin: 10px 0; padding: 38px 30px 42px; border-top: 3px solid var(--color-ink); border-bottom: 1px solid var(--color-line); background: #f7f4ee; }
+  .definition-heading { position: relative; align-self: start; padding-right: 12px; }
+  .eyebrow { color: var(--color-orange); font-size: .7rem; font-weight: 850; letter-spacing: .13em; text-transform: uppercase; }
+  h2 { margin: 14px 0 0; color: var(--color-ink); font-size: clamp(1.55rem, 2.8vw, 2.15rem); line-height: 1.05; letter-spacing: -.05em; }
+  .definition-rule { display: block; width: 46px; height: 4px; margin-top: 24px; background: var(--color-orange); }
+  .definition-copy { min-width: 0; }
+  p { max-width: 64ch; margin: 0 0 16px; color: var(--color-muted); font-size: .98rem; line-height: 1.8; }
+  p:last-child { margin-bottom: 0; }
+  .definition-lead { color: var(--color-ink); font-size: 1.08rem; font-weight: 650; line-height: 1.65; }
+  @media(max-width:650px) { .definition-block { grid-template-columns: 1fr; gap: 22px; padding: 28px 22px 30px; } .definition-rule { margin-top: 17px; } }
+</style>

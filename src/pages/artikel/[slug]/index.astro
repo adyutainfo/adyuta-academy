@@ -7,26 +7,63 @@ import { getValidatedContent } from '@/lib/content';
 
 export async function getStaticPaths() {
   const { articles, trainings } = await getValidatedContent();
-  const trainingById = new Map(trainings.map(({ data }) => [data.id, data.title]));
-  return articles.filter(({ data }) => !data.draft && data.type === 'article').map(({ data }) => ({
+  const trainingById = new Map(trainings.map(({ data }) => [data.id, { title: data.title, slug: data.slug }]));
+  const publishedArticles = articles.filter(({ data }) => !data.draft && data.type === 'article');
+  return publishedArticles.map(({ data }) => ({
     params: { slug: data.slug },
-    props: { article: data, serviceTitle: data.trainingId ? trainingById.get(data.trainingId) : undefined },
+    props: {
+      article: data,
+      serviceTitle: data.trainingId ? trainingById.get(data.trainingId)?.title : undefined,
+      relatedTraining: data.trainingId ? trainingById.get(data.trainingId) : undefined,
+      otherArticles: publishedArticles
+        .filter(({ data: other }) => other.slug !== data.slug)
+        .sort((a, b) => b.data.updatedDate.localeCompare(a.data.updatedDate))
+        .map(({ data: other }) => ({ slug: other.slug, title: other.title, category: other.category })),
+    },
   }));
 }
 
-const { article, serviceTitle } = Astro.props;
+const { article, serviceTitle, relatedTraining, otherArticles = [] } = Astro.props;
 ---
 
 <SiteLayout title={`${article.title} | Adyuta Academy`} description={article.description} serviceTitle={serviceTitle}>
   <Breadcrumb items={[{ label: 'Beranda', href: '/' }, { label: 'Artikel', href: '/artikel/' }, { label: article.title }]} />
   <PageHero eyebrow={article.category} title={article.title} description={article.description} />
-  <article class="container article-detail">
-    <ArticleBlockRenderer blocks={article.blocks} />
-    <a class="back-link" href="/artikel/">← Kembali ke artikel</a>
-  </article>
+  <div class="container article-layout">
+    <article class="article-detail">
+      <ArticleBlockRenderer blocks={article.blocks} relatedTraining={relatedTraining} />
+      <a class="back-link" href="/artikel/">← Kembali ke artikel</a>
+    </article>
+    {otherArticles.length > 0 && (
+      <aside class="article-aside" aria-labelledby="other-articles-title">
+        <span class="eyebrow">Baca juga</span>
+        <h2 id="other-articles-title">Artikel lainnya</h2>
+        <nav aria-label="Artikel lainnya">
+          {otherArticles.map((other) => (
+            <a class="article-aside__item" href={`/artikel/${other.slug}/`}>
+              <span>{other.category}</span>
+              <strong>{other.title}</strong>
+              <small>Baca artikel ↗</small>
+            </a>
+          ))}
+        </nav>
+      </aside>
+    )}
+  </div>
 </SiteLayout>
 
 <style>
-  .article-detail { max-width: var(--container-reading); padding-block: 56px 110px; }
+  .article-layout { display: grid; grid-template-columns: minmax(0, var(--container-reading)) minmax(230px, 1fr); align-items: start; gap: 48px; padding-block: 56px 110px; }
+  .article-detail { min-width: 0; }
   .back-link { display: inline-flex; margin-top: 32px; color: var(--color-orange); font-weight: 800; }
+  .article-aside { position: sticky; top: 28px; padding: 24px; border: 1px solid var(--color-line); border-top: 3px solid var(--color-orange); background: var(--color-white); }
+  .article-aside h2 { margin: 10px 0 20px; font-size: 1.45rem; line-height: 1.1; letter-spacing: -.04em; }
+  .article-aside nav { display: grid; }
+  .article-aside__item { display: grid; gap: 7px; padding: 16px 0; border-top: 1px solid var(--color-line); }
+  .article-aside__item span { color: var(--color-orange); font-size: .7rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+  .article-aside__item strong { font-size: .98rem; line-height: 1.25; }
+  .article-aside__item small { color: var(--color-muted); font-size: .75rem; font-weight: 750; }
+  .article-aside__item:hover strong, .article-aside__item:hover small { color: var(--color-orange); }
+  @media(max-width:900px) { .article-layout { grid-template-columns: minmax(0, var(--container-reading)); } .article-aside { position: static; } }
+  @media(max-width:760px) { .article-layout { grid-template-columns: 1fr; } }
 </style>

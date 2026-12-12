@@ -1,0 +1,33 @@
+---
+import { organizationLinks } from '@/lib/organization';
+import type { ArticleBlock } from './article-types';
+
+interface Props {
+  block: ArticleBlock;
+  training?: { title: string; slug: string };
+}
+const { block, training } = Astro.props as Props;
+const trainingTitle = training?.title || 'program pelatihan terkait';
+const trainingHref = training ? `/pelatihan/${training.slug}/` : '/pelatihan/';
+const whatsappMessage = `Halo Adyuta Academy, saya ingin mengetahui informasi tentang ${trainingTitle}.`;
+---
+<section class="training-cta">
+  <span class="eyebrow">Langkah berikutnya</span>
+  <h2>{block.title || `Pelajari ${trainingTitle}`}</h2>
+  <p>{block.description || `Baca ruang lingkup ${trainingTitle}, periksa jadwal yang tersedia, lalu konfirmasikan kebutuhan Anda kepada tim Adyuta Academy.`}</p>
+  <div class="actions">
+    <a class="primary" href={trainingHref}>Lihat pelatihan <span aria-hidden="true">↗</span></a>
+    <a class="secondary" href={`${organizationLinks.whatsapp}?text=${encodeURIComponent(whatsappMessage)}`} target="_blank" rel="noreferrer">Tanya melalui WhatsApp <span aria-hidden="true">↗</span></a>
+  </div>
+</section>
+<style>
+  .training-cta { margin-top: 28px; padding: 28px; color: white; background: var(--color-ink); }
+  .eyebrow { color: #ffb17f; font-size: .7rem; font-weight: 850; letter-spacing: .1em; text-transform: uppercase; }
+  h2 { margin: 12px 0 9px; font-size: clamp(1.5rem, 3vw, 2.1rem); line-height: 1.08; letter-spacing: -.045em; }
+  p { max-width: 58ch; margin: 0; color: #c4d0d0; line-height: 1.65; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+  a { padding: 11px 14px; font-size: .8rem; font-weight: 850; }
+  .primary { color: var(--color-ink); background: #ffb17f; } .secondary { color: white; border: 1px solid #ffffff55; }
+  a:hover { background: white; color: var(--color-ink); }
+  @media(max-width:560px) { .training-cta { padding: 22px; } .actions { display: grid; } }
+</style>

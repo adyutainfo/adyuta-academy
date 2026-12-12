@@ -1,0 +1,32 @@
+---
+import type { ArticleBlock } from './article-types';
+const { block } = Astro.props as { block: ArticleBlock };
+---
+<section class="alt-risk">
+  {block.title && <h2>{block.title}</h2>}
+  {block.description && <p class="description">{block.description}</p>}
+  <div class="risk-list">
+    {block.items?.map((item) => (
+      <article class="risk-item">
+        <div class="risk-item__bar" aria-hidden="true"></div>
+        <div class="risk-item__body">
+          <span class="risk-label">Perlu diperhatikan</span>
+          <h3>{item.title}</h3>
+          <p>{item.description}</p>
+        </div>
+      </article>
+    ))}
+  </div>
+</section>
+<style>
+  .alt-risk { padding: 36px 0; border-bottom: 1px solid var(--color-line); }
+  h2 { margin: 0 0 10px; font-size: clamp(1.65rem, 3vw, 2.3rem); line-height: 1.1; letter-spacing: -.045em; }
+  .description { margin: 0; color: var(--color-muted); }
+  .risk-list { display: grid; gap: 10px; margin-top: 24px; }
+  .risk-item { display: grid; grid-template-columns: 6px 1fr; border: 1px solid #ead7c9; background: #fffdfb; }
+  .risk-item__bar { background: linear-gradient(180deg, #d86b2c, #f0b089); }
+  .risk-item__body { padding: 16px 18px; }
+  .risk-label { color: #b24e18; font-size: .68rem; font-weight: 850; letter-spacing: .1em; text-transform: uppercase; }
+  h3 { margin: 10px 0 6px; font-size: 1rem; color: var(--color-ink); }
+  .risk-item__body p { margin: 0; color: var(--color-muted); line-height: 1.55; }
+</style>
