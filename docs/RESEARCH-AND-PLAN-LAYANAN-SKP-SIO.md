@@ -1,0 +1,292 @@
+# Riset Pasar dan Rencana Kerja Halaman Layanan SKP/SIO
+
+- **Proyek:** Adyuta Academy
+- **Repository:** `adyutainfo/adyuta-academy`
+- **Tanggal pencatatan:** 2026-12-13
+- **Status:** Riset awal terdokumentasi; verifikasi sumber, validasi regulasi, dan implementasi belum selesai
+- **Halaman sasaran:** `/layanan/`
+- **Prioritas bisnis:** Perpanjangan SKP Tenaga Ahli K3 dan SIO Operator K3
+
+> Dokumen ini adalah catatan kerja berkelanjutan. Gunakan sebagai titik pemulihan apabila pekerjaan terhenti dan dilanjutkan pada sesi/hari lain. Jangan menganggap daftar layanan, persyaratan, harga, atau estimasi pada riset awal sebagai ketentuan resmi yang sudah tervalidasi.
+
+---
+
+## 1. Tujuan dan ruang lingkup
+
+Membangun halaman `/layanan/` sebagai katalog layanan komersial Adyuta Academy yang melengkapi katalog pelatihan di `/pelatihan/`.
+
+- `/pelatihan/` berfungsi untuk menawarkan pendidikan dan pelatihan K3.
+- `/layanan/` berfungsi untuk menawarkan konsultasi dan pendampingan administrasi dokumen/personel K3, terutama perpanjangan SKP Ahli K3 dan SIO Operator.
+- Posisi Adyuta Academy harus transparan sebagai penyedia konsultasi/pendampingan administrasi, bukan sebagai instansi penerbit dokumen.
+
+### Sasaran pengguna
+
+1. Tenaga Ahli K3 yang SKP/lisensinya akan berakhir atau perlu dikonsultasikan statusnya.
+2. Operator K3 yang SIO/lisensinya akan berakhir.
+3. Tenaga K3 yang berpindah perusahaan dan perlu konsultasi mutasi.
+4. Perusahaan yang mengurus dokumen beberapa personel sekaligus.
+5. Individu/perusahaan yang membutuhkan pemeriksaan kelengkapan dan arahan administrasi.
+
+## 2. Ringkasan temuan riset pasar
+
+Penelusuran awal terhadap sepuluh situs penyedia jasa menunjukkan bahwa penawaran pasar tidak terbatas pada “perpanjangan kartu”. Penyedia umumnya mengemas beberapa kebutuhan berikut:
+
+1. Perpanjangan SKP/lisensi Ahli K3.
+2. Perpanjangan SIO/lisensi operator berdasarkan jenis alat dan kelas.
+3. Penerbitan/pengurusan baru (hanya jika tersedia dan sesuai kewenangan/prosedur).
+4. Mutasi SKP/lisensi ketika tenaga kerja berpindah perusahaan.
+5. Konsultasi persyaratan dan pemeriksaan dokumen.
+6. Bantuan administrasi, misalnya format surat dan penyiapan laporan kegiatan.
+7. Layanan kolektif untuk perusahaan.
+8. Pada beberapa penyedia, layanan terkait inspeksi/pemeriksaan alat juga ditawarkan sebagai produk terpisah.
+
+Peluang diferensiasi Adyuta Academy: informasi persyaratan yang jelas, proses transparan, pemeriksaan awal dokumen, komunikasi WhatsApp yang kontekstual, dan layanan perusahaan/kolektif.
+
+## 3. Benchmark sepuluh situs
+
+Daftar di bawah merupakan catatan dari penelusuran awal pada 2026-12-13. URL adalah halaman yang dirujuk dalam riset awal. Sebelum konten publik diterbitkan, buka ulang setiap sumber, pastikan masih aktif, dan catat tanggal verifikasi serta bukti yang benar-benar tersedia.
+
+| No. | Penyedia | Halaman sumber | Penawaran/hal yang diamati |
+|---|---|---|---|
+| 1 | SAFETRA | https://safetra.co.id/jasa-resertifikasi-perpanjangan-lisensi-skp-sio-murah-cepat/ | Cakupan perpanjangan/resertifikasi SKP dan SIO untuk beragam bidang Ahli K3 dan operator; mengemas banyak rumpun lisensi dalam satu layanan; konsultasi kendala dokumen juga menjadi nilai jual. |
+| 2 | 4Life Training | https://4life.id/jasa-k3/perpanjangan-lisensi/perpanjangan-lisensi-skp-ahli-k3-umum/ | Halaman khusus perpanjangan Ahli K3 Umum; menjelaskan biaya, persyaratan, laporan kegiatan, surat penunjukan, formulir, dan konsultasi. |
+| 3 | PT Bintang Inspeksi Indonesia | https://www.bintanginspeksi.com/our-service/sertifikasi-lisensi-k3/ | Pengelompokan berdasarkan jenis pesawat/peralatan dan bidang K3; cakupan operator Forklift, Crane, Boiler, Genset, serta Ahli K3; persyaratan dapat berbeda antarjenis. |
+| 4 | Kiamori Academy | https://kiamori.co.id/layanan | Mengelompokkan transaksi menjadi penerbitan baru, perpanjangan, dan mutasi; mencakup Ahli K3, operator PAA, Damkar, P3K, dan bidang lain. |
+| 5 | SIO Forklift Training Indonesia | https://www.sioforklift.com/cara-pendaftaran/ | Informasi pendaftaran/perpanjangan SIO Forklift; menampilkan harga, skema pembayaran, estimasi proses, dan daftar dokumen. |
+| 6 | JasaSIO.com | https://jasasio.com/ | Model biro jasa/konsultasi untuk SIO, AK3 Umum, Damkar, dan lisensi K3 lain; mengarahkan calon pelanggan ke konsultasi langsung. |
+| 7 | PT Betracom Gemilang Nusa / Pusat Training K3 | https://pusattrainingk3.com/perpanjangan-ahli-k3-umum/ | Perpanjangan dan mutasi SKP/lisensi; bantuan format/administrasi dokumen; menyebut surat keterangan proses pada penawarannya. |
+| 8 | PT Bina Selamat Veritas (BSAFE) | https://bsafe.co.id/product/perpanjang-skp-ahli-k3-umum/ | Perpanjangan, penerbitan, dan mutasi SKP Ahli K3 Umum; penjelasan persyaratan dan bantuan laporan kegiatan. |
+| 9 | Global Safety | https://www.globalsafety.co.id/perpanjangan-sio.html | Cakupan perpanjangan SKP Ahli K3 dan SIO sejumlah jenis operator, termasuk Forklift, Crane, Boiler, dan Gondola; menyatakan jangkauan layanan luas. |
+| 10 | Solusi Prima Safety | https://www.solusiprimasafety.web.id/layanan/ | Pengurusan SIO/SKP dipadukan dengan layanan inspeksi/pemeriksaan K3; perlu dibedakan mana layanan dokumen dan mana layanan inspeksi. |
+
+### Pelajaran dari benchmark
+
+- **Katalog luas:** SAFETRA dan Global Safety menunjukkan manfaat menampilkan banyak jenis lisensi dalam struktur kategori yang mudah dipindai.
+- **Detail persyaratan:** 4Life dan BSAFE menunjukkan nilai halaman khusus yang menjawab dokumen apa saja yang harus disiapkan.
+- **Jenis transaksi:** Kiamori menunjukkan pola pemisahan layanan baru, perpanjangan, dan mutasi.
+- **Harga dan alur:** SIO Forklift Training menunjukkan transparansi harga, pembayaran, dan estimasi proses dapat mengurangi pertanyaan awal.
+- **Bantuan administrasi:** Betracom dan BSAFE menunjukkan kebutuhan pelanggan terhadap bantuan dokumen, bukan hanya pengajuan.
+- **Layanan korporat/adjacent:** Solusi Prima Safety memperlihatkan peluang layanan terkait, tetapi jangan mencampur inspeksi alat dengan pengurusan lisensi tanpa penjelasan.
+
+## 4. Catatan harga benchmark (indikatif, bukan tarif resmi)
+
+Angka berikut dicatat dari penawaran yang disebutkan dalam riset awal dan harus diperiksa ulang langsung pada sumber sebelum digunakan untuk keputusan harga.
+
+| Penyedia | Produk yang disebut | Harga yang tercatat |
+|---|---|---:|
+| BSAFE | Perpanjangan SKP Ahli K3 Umum | sekitar Rp1.400.000 |
+| SIO Forklift Training | Perpanjangan SIO | sekitar Rp1.500.000 |
+| Betracom | Lisensi operator | sekitar Rp1.700.000 |
+| Betracom | SKP/lisensi Ahli K3 Umum | sekitar Rp2.300.000 |
+| Betracom | SKP/lisensi Ahli K3 spesialis tertentu | sekitar Rp2.800.000 |
+| 4Life Training | Perpanjangan SKP/lisensi Ahli K3 Umum | sekitar Rp2.000.000 |
+
+**Interpretasi sementara:** sampel harga yang ditemukan berada pada kisaran sekitar Rp1,4–2 juta untuk beberapa layanan perpanjangan SKP Ahli K3 Umum, Rp1,5–1,7 juta untuk contoh SIO operator, dan Rp2,3–2,8 juta untuk beberapa layanan Ahli K3 spesialis. Ini bukan survei harga representatif, bukan tarif pemerintah, dan tidak boleh dipublikasikan sebagai harga Adyuta Academy. Harga dapat berubah dan mungkin memiliki cakupan/komponen biaya berbeda.
+
+Sebelum menetapkan harga Adyuta Academy, lakukan mystery check ulang: tanggal akses, produk persis, apakah harga termasuk biaya resmi, biaya administrasi, pajak, pengiriman, dan apakah berlaku untuk semua kondisi dokumen.
+
+## 5. Rekomendasi arsitektur katalog layanan
+
+Kategori utama yang direkomendasikan:
+
+### A. Perpanjangan SKP dan lisensi Ahli K3
+
+Calon kelompok layanan (daftar awal untuk validasi, bukan daftar final):
+
+- Ahli K3 Umum.
+- Ahli K3 Konstruksi.
+- Ahli K3 Listrik.
+- Ahli K3 Kimia.
+- Ahli K3 Kebakaran.
+- Ahli K3 Pesawat Angkat dan Angkut.
+- Ahli K3 Pesawat Uap dan Bejana Tekan.
+- Ahli K3 Pesawat Tenaga dan Produksi.
+- Ahli K3 Lift dan Eskalator.
+
+Nama resmi bidang, nomenklatur dokumen, kewenangan penerbit, dan apakah masing-masing memiliki proses perpanjangan yang sama wajib diverifikasi sebelum menjadi pilihan layanan.
+
+### B. Perpanjangan SIO/lisensi Operator
+
+Kelompok awal untuk riset lanjutan:
+
+1. **Pesawat Angkat dan Angkut:** Forklift kelas I/II; Crane kelas I/II/III; Mobile Crane; Tower Crane; Overhead Crane; Gondola; Juru Ikat/Rigger.
+2. **Pesawat Tenaga dan Produksi:** operator genset dan jenis mesin/produksi yang relevan sesuai klasifikasi resmi.
+3. **Pesawat Uap dan Bejana Tekan:** Operator Boiler kelas I/II.
+4. **Alat berat:** Excavator, Bulldozer, Wheel Loader, Motor Grader, Dump Truck, dan jenis lain yang benar-benar memiliki nomenklatur serta mekanisme lisensi yang relevan.
+
+Jangan menyamakan semua sertifikat pelatihan, lisensi, SIO, dan dokumen operator. Setiap item perlu diperiksa nomenklatur resmi, kelas, masa berlaku, dan mekanisme administrasinya.
+
+### C. Mutasi SKP dan lisensi
+
+- Mutasi SKP Ahli K3 Umum.
+- Mutasi SKP Ahli K3 spesialis.
+- Mutasi lisensi petugas/teknisi K3.
+- Mutasi lisensi operator.
+
+Ketersediaan proses mutasi harus diperiksa berdasarkan jenis dokumen dan ketentuan yang berlaku.
+
+### D. Konsultasi dan bantuan administrasi K3
+
+- Konsultasi persyaratan perpanjangan.
+- Pemeriksaan awal kelengkapan dokumen.
+- Panduan penyusunan laporan kegiatan Ahli K3.
+- Panduan surat permohonan/penunjukan yang relevan.
+- Konsultasi dokumen hilang atau rusak.
+- Konsultasi dokumen yang sudah kedaluwarsa.
+- Konsultasi mutasi tenaga K3.
+- Konsultasi pengurusan kolektif perusahaan.
+
+Bantuan penyusunan dokumen harus berdasarkan data/kegiatan nyata pelanggan. Jangan membuat atau merekayasa laporan kegiatan, bukti pengalaman, surat penunjukan, atau dokumen pendukung.
+
+## 6. Rekomendasi struktur URL
+
+Mulai dengan dua landing page prioritas; jangan langsung membuat puluhan halaman tipis.
+
+- `/layanan/` — halaman indeks seluruh kategori.
+- `/layanan/perpanjangan-skp-ahli-k3/` — landing page perpanjangan SKP Ahli K3.
+- `/layanan/perpanjangan-sio-operator/` — landing page perpanjangan SIO Operator.
+- Tahap berikutnya, bila data dan kebutuhan pencarian mendukung:
+  - `/layanan/mutasi-skp-lisensi-k3/`
+  - `/layanan/konsultasi-administrasi-k3/`
+
+Jenis Ahli K3/operator pada tahap awal dapat menjadi pilihan terstruktur dalam landing page utama. Buat halaman detail individual hanya jika kontennya benar-benar unik, persyaratan sudah diverifikasi, dan ada nilai bagi pengguna/pencarian.
+
+## 7. Spesifikasi konten setiap landing page
+
+Komponen minimum:
+
+1. **Hero:** nama layanan, manfaat yang realistis, ringkasan siapa yang membutuhkan, CTA konsultasi.
+2. **Penjelasan:** arti dan ruang lingkup dokumen/layanan dengan istilah yang tepat.
+3. **Siapa yang membutuhkan:** kondisi pengguna dan perusahaan.
+4. **Pilihan jenis/kelas:** hanya pilihan yang sudah diverifikasi.
+5. **Persyaratan:** daftar dokumen, penanda wajib/bergantung kondisi, format file, dan catatan privasi.
+6. **Alur layanan:** konsultasi → pemeriksaan awal → konfirmasi persyaratan/biaya → persetujuan pelanggan → pendampingan administrasi → pemantauan proses → penyerahan informasi/dokumen yang diterbitkan pihak berwenang.
+7. **Estimasi waktu:** hanya setelah ada dasar proses aktual; jelaskan bahwa waktu dapat dipengaruhi verifikasi dan instansi penerbit.
+8. **Biaya:** harga transparan atau “minta penawaran”; jelaskan komponen biaya dan apa yang termasuk/tidak termasuk.
+9. **FAQ:** masa berlaku, dokumen kedaluwarsa, dokumen hilang, mutasi, laporan kegiatan, proses resmi, dan status proses.
+10. **CTA WhatsApp:** pesan awal memuat konteks layanan/jenis operator yang sedang dilihat.
+11. **Catatan legal:** Adyuta Academy bukan penerbit dokumen; keputusan dan penerbitan mengikuti instansi berwenang serta peraturan yang berlaku.
+
+### CTA dan pengalaman pengguna
+
+- Tombol konsultasi WhatsApp harus menyertakan nama layanan dan pilihan jenis/kelas (jika dipilih).
+- Sediakan checklist dokumen yang bisa dibaca tanpa harus menghubungi admin.
+- Jangan meminta pengguna mengirim data pribadi sensitif melalui formulir publik yang tidak aman.
+- Sediakan jalur layanan perusahaan/kolektif dan permintaan penawaran.
+- Jangan menjanjikan “pasti terbit”, “pasti lolos”, “tanpa proses resmi”, atau waktu pasti yang tidak dapat dikendalikan.
+
+## 8. Legalitas, regulasi, dan akurasi
+
+Ini merupakan gerbang wajib sebelum publikasi.
+
+1. Verifikasi ketentuan terkini untuk setiap jenis SKP/lisensi/SIO pada sumber resmi pemerintah/instansi berwenang.
+2. Periksa apakah istilah “SKP”, “lisensi”, “SIO”, “sertifikat kompetensi”, dan “sertifikat pelatihan” digunakan secara tepat untuk masing-masing jenis.
+3. Periksa masa berlaku, pihak penerbit, syarat perpanjangan, syarat mutasi, dan prosedur ketika dokumen kedaluwarsa.
+4. Portal Teman K3 Kemnaker disebut dalam riset awal sebagai salah satu kanal informasi/proses layanan personel K3: https://temank3.kemnaker.go.id/
+5. Dokumen panduan yang dirujuk dalam riset awal: https://temank3.kemnaker.go.id/public/media/files/220720025302.pdf — perlu dibuka ulang dan diperiksa relevansi serta tanggal/versinya.
+6. Bedakan peran instansi penerbit, penyedia pendampingan administrasi, perusahaan pemohon, dan pemegang lisensi.
+7. Jangan menyatakan Adyuta Academy berwenang menerbitkan atau memperpanjang dokumen jika kewenangan tersebut tidak dimiliki.
+8. Jangan mengiklankan jalur pintas atau menjanjikan hasil yang melangkahi proses resmi.
+9. Jangan menampilkan logo/atribusi lembaga pemerintah seolah-olah sebagai mitra atau pemberi persetujuan tanpa izin dan bukti.
+10. Persyaratan yang berbeda menurut bidang/kelas harus ditampilkan secara spesifik, tidak digeneralisasi.
+
+## 9. Rencana kerja bertahap
+
+Status awal semua tahap: belum dikerjakan, kecuali riset awal yang dicatat di dokumen ini.
+
+### Tahap 0 — Dokumentasi riset awal
+- [x] Mencatat sepuluh situs benchmark dan URL sumber yang ditemukan.
+- [x] Mencatat pola produk/jasa yang dijual.
+- [x] Mencatat sampel harga indikatif.
+- [x] Menyusun kategori layanan awal.
+- [x] Menetapkan dua landing page prioritas.
+- [ ] Verifikasi ulang seluruh sumber dan harga secara langsung.
+
+### Tahap 1 — Validasi regulasi dan nomenklatur
+- [ ] Kumpulkan sumber resmi terbaru untuk SKP/lisensi Ahli K3.
+- [ ] Kumpulkan sumber resmi terbaru untuk SIO/lisensi operator per jenis dan kelas.
+- [ ] Buat matriks: nama dokumen, nama bidang/kelas, penerbit, masa berlaku, syarat, prosedur perpanjangan, prosedur mutasi, kondisi kedaluwarsa.
+- [ ] Tandai layanan yang dapat didampingi Adyuta Academy dan batas peran pendamping.
+- [ ] Hapus/ubah item katalog yang tidak terbukti atau tidak relevan.
+- **Kriteria selesai:** tidak ada klaim persyaratan/prosedur publik yang hanya bersumber dari situs kompetitor.
+
+### Tahap 2 — Riset kompetitor terverifikasi
+- [ ] Buka ulang sepuluh sumber pada tabel benchmark.
+- [ ] Catat tanggal akses dan halaman spesifik.
+- [ ] Simpan bukti produk, persyaratan, harga, estimasi, dan CTA yang benar-benar terlihat.
+- [ ] Tandai sumber tidak aktif, informasi tidak ditemukan, atau klaim yang belum dapat diverifikasi.
+- [ ] Bandingkan cakupan layanan dan celah konten yang dapat menjadi diferensiasi.
+- **Kriteria selesai:** sepuluh entri memiliki status verifikasi dan catatan sumber; harga tidak diperlakukan sebagai tarif resmi.
+
+### Tahap 3 — Definisi produk dan model layanan Adyuta Academy
+- [ ] Putuskan layanan yang benar-benar akan ditawarkan.
+- [ ] Tentukan apakah layanan hanya konsultasi/pemeriksaan dokumen atau juga pendampingan proses.
+- [ ] Tentukan partner/instansi berwenang jika ada proses yang membutuhkan pihak lain; jangan mengklaim kemitraan sebelum terbukti.
+- [ ] Tentukan wilayah layanan dan kanal penanganan.
+- [ ] Susun model biaya dan komponen biaya.
+- [ ] Tentukan SLA internal yang realistis, bukan jaminan waktu penerbitan.
+- [ ] Susun SOP penerimaan, pemeriksaan, persetujuan, pembaruan status, dan penutupan layanan.
+- **Kriteria selesai:** setiap produk punya cakupan, batas layanan, persyaratan, harga/aturan penawaran, penanggung jawab, dan alur yang disetujui.
+
+### Tahap 4 — Arsitektur konten dan data
+- [ ] Audit struktur konten Astro yang sedang digunakan.
+- [ ] Tentukan model data layanan sesuai pola repository (frontmatter/schema/content collection yang berlaku).
+- [ ] Definisikan kategori, slug, judul, deskripsi, target pengguna, dokumen, FAQ, CTA, status publikasi, dan referensi regulasi.
+- [ ] Rancang hubungan antara halaman indeks dan dua landing page.
+- [ ] Siapkan metadata SEO, canonical, Open Graph, breadcrumb, dan internal linking.
+- [ ] Pastikan konten layanan tidak tercampur dengan katalog pelatihan.
+- **Kriteria selesai:** struktur data tervalidasi oleh pola kode dan build/check proyek.
+
+### Tahap 5 — Penulisan konten
+- [ ] Tulis halaman indeks `/layanan/`.
+- [ ] Tulis landing page perpanjangan SKP Ahli K3.
+- [ ] Tulis landing page perpanjangan SIO Operator.
+- [ ] Tulis persyaratan hanya berdasarkan sumber resmi dan SOP aktual.
+- [ ] Tulis FAQ berdasarkan pertanyaan pelanggan yang nyata/umum.
+- [ ] Tulis catatan legal dan privasi.
+- [ ] Tinjau bahasa, kejelasan manfaat, dan klaim komersial.
+- **Kriteria selesai:** konten siap tayang, tidak ada placeholder, klaim tanpa sumber, atau janji hasil yang tidak dapat dipenuhi.
+
+### Tahap 6 — Implementasi UI Astro
+- [ ] Implementasikan halaman indeks dengan visual yang konsisten dengan sistem desain Adyuta Academy.
+- [ ] Implementasikan dua landing page prioritas.
+- [ ] Buat kartu kategori/layanan dengan informasi ringkas dan CTA.
+- [ ] Buat checklist persyaratan yang mudah dipindai.
+- [ ] Buat FAQ yang aksesibel.
+- [ ] Buat CTA WhatsApp dengan pesan kontekstual.
+- [ ] Pastikan responsif, aksesibel, dan memiliki state yang jelas.
+- [ ] Gunakan aset visual yang relevan; jangan menggunakan logo instansi tanpa dasar.
+- **Kriteria selesai:** tampilan desktop/mobile konsisten, navigasi berfungsi, CTA benar, tidak ada tautan mati.
+
+### Tahap 7 — QA, SEO, dan rilis
+- [ ] Jalankan `npm run check`.
+- [ ] Jalankan build produksi sesuai script repository.
+- [ ] Uji semua route layanan.
+- [ ] Uji tautan internal, external source, CTA WhatsApp, metadata, canonical, dan breadcrumb.
+- [ ] Uji tampilan mobile dan desktop.
+- [ ] Periksa aksesibilitas dasar dan performa aset.
+- [ ] Periksa ulang seluruh klaim legal dan persyaratan.
+- [ ] Catat hasil dan commit.
+- **Kriteria selesai:** pemeriksaan dan build lulus; seluruh rute/CTA berfungsi; konten lolos pemeriksaan regulasi.
+
+## 10. Progress log
+
+| Tanggal | Tahap | Aktivitas/hasil | Status | Commit |
+|---|---|---|---|---|
+| 2026-12-13 | Tahap 0 | Riset awal sepuluh situs, pemetaan produk, sampel harga, rekomendasi kategori dan struktur halaman dicatat dalam dokumen ini. | Sedang — verifikasi ulang belum dilakukan | Diisi setelah commit |
+
+## 11. Aturan pembaruan dokumen
+
+- Perbarui dokumen ini setiap kali ada keputusan, perubahan cakupan, hasil verifikasi, atau tahap yang selesai.
+- Tandai checklist `[x]` hanya setelah pekerjaan benar-benar diverifikasi; gunakan `[ ]` untuk yang belum selesai.
+- Setiap tahap yang selesai harus mencatat tanggal, hasil, dan hash/tautan commit.
+- Catat sumber resmi dan tanggal akses untuk setiap klaim regulasi/persyaratan.
+- Simpan harga kompetitor sebagai data bertanggal; jangan menyalinnya menjadi harga Adyuta Academy tanpa keputusan bisnis.
+- Jika pekerjaan dihentikan, biarkan status dan “langkah berikutnya” tetap eksplisit agar dapat dilanjutkan tanpa mengulang riset.
+- Pisahkan perubahan dokumentasi, data konten, dan implementasi bila memungkinkan agar riwayat commit mudah ditinjau.
+
+## 12. Titik mulai saat pekerjaan dilanjutkan
+
+**Langkah berikutnya yang paling tepat:** kerjakan Tahap 1 — validasi regulasi dan nomenklatur SKP Ahli K3 serta SIO Operator. Setelah matriks resmi selesai, lakukan verifikasi kompetitor Tahap 2 dan tetapkan produk yang benar-benar akan dijual sebelum menulis copy komersial atau membuat halaman.
+
+Jangan langsung mengimplementasikan semua jenis layanan dari daftar awal. Daftar tersebut adalah hipotesis katalog yang perlu disaring berdasarkan regulasi, kewenangan, kemampuan operasional, dan kebutuhan pasar.
