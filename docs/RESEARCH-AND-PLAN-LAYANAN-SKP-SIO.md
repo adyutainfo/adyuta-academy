@@ -3,7 +3,7 @@
 - **Proyek:** Adyuta Academy
 - **Repository:** `adyutainfo/adyuta-academy`
 - **Tanggal pencatatan:** 2026-12-13
-- **Status:** Riset kompetitor dan implementasi awal selesai; model operasional sementara telah disusun, menunggu keputusan pemilik usaha
+- **Status:** Riset kompetitor dan implementasi awal selesai; model layanan telah diputuskan pemilik usaha; matriks produk dan kerangka tarif internal tersedia, nominal tarif masih menunggu keputusan
 - **Halaman sasaran:** `/layanan/`
 - **Prioritas bisnis:** Perpanjangan SKP Tenaga Ahli K3 dan SIO Operator K3
 
@@ -17,7 +17,7 @@ Membangun halaman `/layanan/` sebagai katalog layanan komersial Adyuta Academy y
 
 - `/pelatihan/` berfungsi untuk menawarkan pendidikan dan pelatihan K3.
 - `/layanan/` berfungsi untuk menawarkan konsultasi dan pendampingan administrasi dokumen/personel K3, terutama perpanjangan SKP Ahli K3 dan SIO Operator.
-- Posisi Adyuta Academy harus transparan sebagai penyedia konsultasi/pendampingan administrasi, bukan sebagai instansi penerbit dokumen.
+- Posisi Adyuta Academy harus transparan sebagai PJK3 Pembinaan yang menyediakan konsultasi dan pendampingan proses pengajuan sesuai ruang lingkup, SOP, dan akses resmi; Adyuta bukan instansi penerbit dokumen.
 
 ### Sasaran pengguna
 
@@ -206,7 +206,7 @@ Status awal semua tahap: belum dikerjakan, kecuali riset awal yang dicatat di do
 - [x] Kumpulkan sumber resmi untuk SKP Ahli K3 Umum: PER-02/MEN/1992 dan SOP perpanjangan khusus pada portal TemanK3. Cakupan Ahli K3 spesialis masih perlu verifikasi terpisah.
 - [x] Kumpulkan sumber resmi untuk operator PAA (Permenaker 8/2020), PTP (Permenaker 38/2016), elevator/eskalator (Permenaker 6/2017), teknisi bejana tekanan/tangki timbun (Permenaker 37/2016), dan operator pesawat uap (Permenaker 4/2025). Untuk listrik, dasar K3 bidang ditemukan tetapi belum cukup untuk menetapkan produk perpanjangan SIO generik.
 - [x] Buat matriks awal status regulasi, nomenklatur, masa berlaku, tenggat pengajuan, dan batas klaim untuk SKP Ahli K3 Umum, PAA, PTP, elevator/eskalator, teknisi bejana tekanan/tangki timbun, dan operator pesawat uap.
-- [x] Tandai batas peran pendamping: konsultasi/pemeriksaan awal; keputusan dan penerbitan tetap oleh instansi berwenang.
+- [x] Tandai batas peran pendamping: konsultasi gratis dan pendampingan administrasi/pengajuan sesuai kategori; keputusan dan penerbitan tetap oleh instansi berwenang.
 - [x] Persempit konten SKP ke Ahli K3 Umum sebagai layanan prioritas; spesialis diperiksa terpisah.
 - [x] Koreksi konten SIO: PER.09/MEN/VII/2010 berstatus tidak berlaku dan dicabut oleh Permenaker 8/2020; pesawat uap memakai aturan bidang tersendiri (Permenaker 4/2025).
 - [x] Telaah naskah final Permenaker 4/2025: lisensi Operator Pesawat Uap kelas I/II berlaku 5 tahun, perpanjangan paling lambat 30 hari sebelum habis, dokumen perpanjangan, dan perubahan lisensi saat pindah perusahaan (Pasal 10–12).
@@ -229,7 +229,7 @@ Status awal semua tahap: belum dikerjakan, kecuali riset awal yang dicatat di do
 - [x] Pemilik usaha menyetujui konsultasi awal gratis dan pendampingan proses pengajuan resmi melalui kapasitas Adyuta Academy sebagai PJK3 Pembinaan.
 - [x] Pemilik usaha mengonfirmasi Adyuta Academy sebagai PJK3 Pembinaan memiliki akses untuk melakukan proses pengajuan perpanjangan lisensi K3/SIO/SKP ke Kemnaker; ruang lingkup per kategori dan hak akses operasional tetap perlu dicocokkan dengan SOP.
 - [ ] Tentukan wilayah layanan dan kanal penanganan.
-- [ ] Susun model biaya dan komponen biaya.
+- [x] Susun kerangka model biaya dan komponen biaya; nominal tarif per kategori masih menunggu keputusan pemilik usaha.
 - [ ] Tentukan SLA internal yang realistis, bukan jaminan waktu penerbitan.
 - [x] Susun draf SOP penerimaan konsultasi, klasifikasi kebutuhan, penjelasan hasil, dan penutupan.
 - [x] Susun aturan kontak awal tanpa pengumpulan dokumen sensitif serta batas klaim publik.
@@ -254,7 +254,7 @@ Status awal semua tahap: belum dikerjakan, kecuali riset awal yang dicatat di do
 - [ ] Tulis persyaratan hanya berdasarkan sumber resmi dan SOP aktual.
 - [ ] Tulis FAQ berdasarkan pertanyaan pelanggan yang nyata/umum.
 - [x] Tulis catatan batas kewenangan dan privasi pada dua landing page.
-- [x] Tinjau bahasa layanan agar tidak mengesankan Adyuta Academy sebagai penerbit atau pengaju permohonan.
+- [x] Tinjau bahasa layanan agar jelas Adyuta Academy dapat mendampingi proses pengajuan sesuai akses PJK3, tetapi bukan penerbit atau penentu persetujuan.
 - [ ] Tinjau final bahasa, manfaat, dan klaim komersial bersama pemilik usaha.
 - **Kriteria selesai:** konten siap tayang, tidak ada placeholder, klaim tanpa sumber, atau janji hasil yang tidak dapat dipenuhi.
 
