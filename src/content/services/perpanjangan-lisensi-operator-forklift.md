@@ -104,3 +104,4 @@ blocks:
         answer: "Pengusaha dan/atau Pengurus mengajukan permohonan kepada Direktur Jenderal. Peran pendampingan PJK3 dan hak akses aktual perlu diverifikasi."
       - quest: "Apakah Adyuta sudah menerima pengajuan perpanjangan forklift?"
         answer: "Belum ada penawaran publik untuk kategori ini. Adyuta perlu memverifikasi cakupan PJK3, hak akses, SOP, dan kesiapan operasional terlebih dahulu."
+---
