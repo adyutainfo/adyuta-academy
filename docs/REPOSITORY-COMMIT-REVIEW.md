@@ -651,4 +651,4 @@ Rendered HTML fixture telah ditambahkan. Workflow run `48773402320` pada commit 
 
 Quality gate otomatis ini memeriksa kontrak data dan konsistensi registry. Pemeriksaan visual responsivitas setiap varian tetap memerlukan QA hasil render pada viewport desktop dan mobile; test statis tidak dianggap sebagai pengganti pemeriksaan visual.
 
-**Status:** implementasi berada pada branch perbaikan. Hasil CI/build setelah perubahan menunggu verifikasi workflow.
+**Status:** implementasi berada pada branch perbaikan. GitHub Actions run #365 pada commit `1ce26b406f3dfa2faa5cdcbf8a46f5b0baf80167` berakhir `success`. Unit tests, Astro/TypeScript check + production build, rendered HTML tests, dan development-server smoke test seluruhnya lulus. QA visual responsivitas setiap varian tetap terbuka dan belum diklaim selesai.
