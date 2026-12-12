@@ -10,9 +10,9 @@ pubDate: "2026-12-13T00:00:00Z"
 updatedDate: "2026-12-13T17:00:00+07:00"
 draft: false
 hero:
-  eyebrow: "Draft internal · Aktivasi menunggu verifikasi"
+  eyebrow: "Informasi layanan · Konsultasi awal gratis"
   title: "Konsultasi Perpanjangan Lisensi K3 Elevator dan Eskalator"
-  description: "Halaman persiapan internal untuk konsultasi perpanjangan Lisensi K3 Teknisi dan Operator Elevator dan Eskalator. Kategori personel, status hubungan kerja, mekanisme pengajuan, dan cakupan pendampingan harus diverifikasi sebelum layanan ditawarkan."
+  description: "Informasi awal perpanjangan Lisensi K3 Teknisi dan Operator Elevator dan Eskalator. Konsultasi awal gratis; kategori personel, hubungan kerja, mekanisme pengajuan, serta ruang lingkup pendampingan diperiksa sebelum kasus diterima."
   actionLabel: "Konsultasi awal"
   actionMessage: "Halo Adyuta Academy, saya ingin menanyakan informasi awal perpanjangan Lisensi K3 Elevator atau Eskalator."
 references:
@@ -37,11 +37,11 @@ references:
 blocks:
   - type: "article-intro"
     id: "ringkasan-konsultasi-elevator-eskalator"
-    eyebrow: "Persiapan layanan Elevator dan Eskalator"
+    eyebrow: "Informasi layanan Elevator dan Eskalator"
     title: "Bedakan lisensi Teknisi K3 dan Operator K3"
     paragraphs:
       - "Permenaker 6 Tahun 2017 membedakan Teknisi K3 Elevator dan Eskalator dari Operator K3 Elevator dan Eskalator. Teknisi menangani pekerjaan seperti pemasangan, perakitan, perbaikan, perawatan dan pemeliharaan sesuai penugasan; operator dapat melakukan pemeliharaan dan pengoperasian sesuai kewenangannya. Keduanya memiliki lisensi K3 dan ketentuan perpanjangan yang diatur dalam Pasal 60."
-      - "Ruang lingkup peralatan meliputi berbagai jenis elevator, eskalator, serta travelator sesuai definisi dan cakupan Pasal 5. Halaman ini masih berupa draft internal. Adyuta Academy belum mengaktifkan penawaran publik sebelum hak akses, SOP perpanjangan, ruang lingkup PJK3, dan kesiapan operasional dikonfirmasi."
+      - "Ruang lingkup peralatan meliputi berbagai jenis elevator, eskalator, serta travelator sesuai definisi dan cakupan Pasal 5. Halaman ini merupakan informasi publik dan membuka konsultasi awal gratis. Sebelum pendampingan pada kasus tertentu ditawarkan, Adyuta akan memeriksa hak akses, SOP perpanjangan, ruang lingkup PJK3, kategori personel, dan kesiapan operasional."
   - type: "article-facts"
     id: "fakta-lisensi-elevator-eskalator"
     title: "Ketentuan utama perpanjangan"
@@ -84,7 +84,7 @@ blocks:
   - type: "article-process"
     id: "alur-verifikasi-elevator-eskalator"
     title: "Pemeriksaan sebelum layanan ditawarkan"
-    description: "Tahapan ini merupakan alur verifikasi konsultasi internal, bukan pengganti permohonan resmi yang diajukan Pengusaha dan/atau Pengurus."
+    description: "Tahapan konsultasi awal untuk menilai apakah kasus dapat didampingi; bukan pengganti permohonan resmi yang diajukan Pengusaha dan/atau Pengurus."
     items:
       - title: "Identifikasi jenis peralatan"
         description: "Pastikan apakah dokumen terkait elevator penumpang/barang/jenis lainnya, eskalator, atau travelator sesuai definisi Permenaker."
@@ -100,8 +100,8 @@ blocks:
         description: "Jelaskan ruang lingkup bantuan, tarif yang disetujui, dan PNBP/pajak/biaya eksternal yang benar-benar berlaku. Jangan mengasumsikan tarif kategori lain berlaku."
   - type: "article-notice"
     id: "batas-aktivasi-elevator-eskalator"
-    title: "Status layanan: belum diaktifkan untuk pemesanan publik"
-    text: "Halaman ini berstatus draft internal dan tidak ditampilkan di katalog publik. Permenaker menyebut Pengusaha dan/atau Pengurus sebagai pihak pengaju perpanjangan. Lisensi hanya berlaku selama personel bekerja di perusahaan pengaju. Flow chart TemanK3 yang diperiksa belum menunjukkan SOP perpanjangan khusus kategori ini; hak akses PJK3 dan mekanisme aktual harus dikonfirmasi. Adyuta Academy bukan instansi penerbit dan tidak menjamin persetujuan maupun waktu terbit."
+    title: "Informasi layanan dan batas pendampingan"
+    text: "Halaman ini menyediakan informasi awal dan konsultasi gratis yang ditangani Rita pukul 09.00–17.00 WIB. Ketersediaan informasi publik tidak berarti setiap kasus otomatis dapat didampingi. Kategori Teknisi/Operator, hubungan kerja, ruang lingkup PJK3, hak akses, dan SOP perpanjangan aktual diperiksa terlebih dahulu. Permohonan resmi diajukan Pengusaha dan/atau Pengurus. Adyuta Academy bukan instansi penerbit dan tidak menjamin persetujuan maupun waktu terbit."
   - type: "article-faq"
     id: "faq-internal-elevator-eskalator"
     title: "Pertanyaan regulasi"
@@ -118,6 +118,6 @@ blocks:
         answer: "Pasal 62 memungkinkan penggunaan surat keterangan telah mengikuti pembinaan K3 yang diterbitkan Direktur Jenderal apabila sertifikat kompetensi sebagaimana Pasal 59 ayat (1) huruf e belum dapat dilaksanakan."
       - question: "Apakah lisensi tetap berlaku setelah pindah perusahaan?"
         answer: "Pasal 61 menyatakan lisensi hanya berlaku selama Teknisi K3 atau Operator K3 yang bersangkutan bekerja di perusahaan yang mengajukan permohonan. Kondisi pindah perusahaan harus diperiksa terpisah."
-      - question: "Apakah Adyuta sudah menerima permohonan perpanjangan kategori ini?"
-        answer: "Belum dinyatakan tersedia sebagai layanan publik. Hak akses, SOP perpanjangan, cakupan PJK3, dan kesiapan operasional masih harus dikonfirmasi."
+      - question: "Bagaimana memulai konsultasi perpanjangan kategori ini?"
+        answer: "Hubungi Adyuta untuk konsultasi awal gratis. Rita menangani konsultasi pukul 09.00–17.00 WIB. Kategori personel, hubungan kerja, ruang lingkup PJK3, hak akses dan SOP aktual akan diperiksa sebelum Adyuta menyampaikan apakah kasus dapat didampingi."
 ---
