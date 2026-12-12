@@ -101,3 +101,4 @@ blocks:
     id: "prinsip-layanan-sio"
     quote: "Identifikasi jenis alat dan kelas dengan benar sebelum memulai proses administrasi."
     attribution: "Prinsip konsultasi SIO Operator"
+---
