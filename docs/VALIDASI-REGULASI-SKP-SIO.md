@@ -484,10 +484,10 @@ Contoh klasifikasi untuk konsultasi (bukan penetapan otomatis):
 
 ### D. Status layanan dan gerbang aktivasi
 
-- Dua draft internal dibuat: src/content/services/perpanjangan-lisensi-operator-forklift.md (draft: true) dan src/content/services/perpanjangan-lisensi-operator-crane.md (draft: true).
-- Tidak ada harga jasa atau nominal PNBP yang ditetapkan. Jangan menganggap PNBP berlaku atau memakai tarif layanan lain tanpa verifikasi.
+- Dua halaman informasi layanan tersedia untuk publik: src/content/services/perpanjangan-lisensi-operator-forklift.md dan src/content/services/perpanjangan-lisensi-operator-crane.md (`draft: false`). Halaman diposisikan sebagai informasi dan konsultasi awal, bukan pernyataan bahwa semua pengajuan dapat langsung diproses oleh PJK3.
+- Konsultasi awal gratis ditangani Rita pukul 09.00–17.00 WIB. Tidak ada harga jasa atau nominal PNBP kategori ini yang ditetapkan pada halaman. Jangan menganggap PNBP berlaku atau memakai tarif layanan lain tanpa verifikasi.
 - Permenaker menyebut Pengusaha dan/atau Pengurus sebagai pihak pengaju. Status PJK3 Pembinaan saja tidak membuktikan ruang lingkup dan hak akses Adyuta untuk kedua kategori.
-- Sebelum aktivasi, verifikasi SOP perpanjangan terkini di TemanK3, akses akun/pihak pengaju, ruang lingkup PJK3, petugas, kanal aman dokumen, serta tarif/biaya yang benar-benar berlaku.
+- Sebelum menerima pendampingan pada kasus tertentu, verifikasi SOP perpanjangan terkini di TemanK3, akses akun/pihak pengaju, ruang lingkup PJK3, petugas, kanal aman dokumen, serta tarif/biaya yang benar-benar berlaku. Sampaikan lingkup pendampingan secara tertulis setelah pemeriksaan.
 - Rigger adalah kategori personel terpisah; lisensi Operator crane tidak otomatis mencakup kewenangan rigger.
 
-**Kesimpulan:** secara regulasi, perpanjangan Lisensi K3 Operator forklift dan Operator crane memiliki dasar yang jelas pada Permenaker 8/2020. Keduanya layak dipersiapkan sebagai dua halaman layanan terpisah, tetapi tetap berstatus draft internal sampai seluruh gerbang operasional Adyuta terkonfirmasi.
+**Kesimpulan:** secara regulasi, perpanjangan Lisensi K3 Operator forklift dan Operator crane memiliki dasar pada Permenaker 8/2020. Kedua halaman dipublikasikan sebagai informasi dan konsultasi awal, sementara penerimaan pendampingan untuk setiap kasus tetap bergantung pada hasil verifikasi operasional.
