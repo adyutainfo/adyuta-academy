@@ -5,33 +5,50 @@ interface Props {
   description: string;
   definedTerm?: boolean;
   featuredImage?: { src: string; alt: string };
+  fullBleed?: boolean;
+  accentTitleText?: string;
+  titleLines?: string[];
 }
-const { eyebrow, title, description, definedTerm = false, featuredImage } = Astro.props;
+const { eyebrow, title, description, definedTerm = false, featuredImage, fullBleed = false, accentTitleText, titleLines } = Astro.props;
+const hasAccentTitle = Boolean(accentTitleText && title.endsWith(accentTitleText));
+const titleLead = hasAccentTitle ? title.slice(0, -accentTitleText!.length) : title;
 ---
-<section class="page-hero" {...(definedTerm ? { itemscope: true, itemtype: 'https://schema.org/DefinedTerm' } : {})}>
-  <div class="container">
-    <div class:list={['page-hero__grid', { 'page-hero__grid--with-image': featuredImage }]}>
+<section class:list={['page-hero', { 'page-hero--full-bleed': fullBleed }]} style={featuredImage ? `--page-hero-image: url(${featuredImage.src})` : undefined} {...(definedTerm ? { itemscope: true, itemtype: 'https://schema.org/DefinedTerm' } : {})}>
+  {featuredImage && <img class="page-hero__background" src={featuredImage.src} alt={featuredImage.alt} width="2172" height="724" loading="eager" fetchpriority="high" />}
+  <div class="container page-hero__container">
+    <div class:list={['page-hero__grid', { 'page-hero__grid--with-image': featuredImage && !fullBleed }]}>
       <div>
         <span class="eyebrow">{eyebrow}</span>
-        <h1 class="section-title" itemprop={definedTerm ? 'name' : undefined}>{title}</h1>
+        <h1 class="section-title" itemprop={definedTerm ? 'name' : undefined}>{titleLines ? titleLines.map((line) => <span class="page-hero__title-line">{line === accentTitleText ? <span class="page-hero__title-accent">{line}</span> : line}</span>) : hasAccentTitle ? <>{titleLead}<span class="page-hero__title-accent">{accentTitleText}</span></> : title}</h1>
         <p class="lead" itemprop={definedTerm ? 'description' : undefined}>{description}</p>
       </div>
-      {featuredImage && (
+      {featuredImage && !fullBleed && (
         <figure class="page-hero__image">
           <img src={featuredImage.src} alt={featuredImage.alt} width="720" height="405" loading="eager" fetchpriority="high" />
         </figure>
       )}
     </div>
   </div>
+  {fullBleed && <div class="page-hero__bottom"><div class="container"><span>01 — DISCOVER</span><span>02 — UNDERSTAND</span><span>03 — TAKE ACTION</span></div></div>}
 </section>
 <style>
-.page-hero { padding: 76px 0 60px; background: #eeece5; }
+.page-hero { position: relative; padding: 76px 0 60px; overflow: hidden; background: #eeece5; }
+.page-hero--full-bleed { padding: 0; background: #eeece5 var(--page-hero-image) center / cover no-repeat; }
+.page-hero__background { position: absolute; inset: 0; z-index: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; }
+.page-hero--full-bleed::before { position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, rgb(238 236 229 / 97%) 0%, rgb(238 236 229 / 88%) 38%, rgb(238 236 229 / 30%) 70%, rgb(238 236 229 / 5%) 100%); content: ''; }
+.page-hero__container { position: relative; z-index: 2; }
+.page-hero--full-bleed .page-hero__container { min-height: 700px; display: flex; align-items: center; padding-top: 62px; padding-bottom: 72px; }
+.page-hero--full-bleed .page-hero__grid { width: 100%; }
 .page-hero__grid--with-image { display: grid; grid-template-columns: minmax(0, 1fr) minmax(280px, .55fr); gap: 54px; align-items: center; }
 .page-hero .section-title { margin-bottom: 12px; }
+.page-hero__title-line { display: block; }
+.page-hero__title-accent { color: #f28a5a; }
 .page-hero .lead { margin: 0; }
 .page-hero__image { position: relative; margin: 0; aspect-ratio: 16 / 9; overflow: hidden; background: var(--color-deep); }
 .page-hero__image::after { content: ''; position: absolute; inset: 14px; border: 1px solid rgb(255 255 255 / 42%); pointer-events: none; }
 .page-hero__image img { width: 100%; height: 100%; object-fit: cover; }
+.page-hero__bottom { position: relative; z-index: 2; border-top: 1px solid #000; background: #000; }
+.page-hero__bottom .container { display: flex; justify-content: space-between; padding-block: 16px; color: #f1efe8; font-size: .65rem; font-weight: 800; letter-spacing: .12em; }
 @media(max-width:850px) { .page-hero__grid--with-image { grid-template-columns: 1fr; gap: 30px; } .page-hero__image { max-width: 620px; } }
-@media(max-width:700px) { .page-hero { padding: 58px 0 44px; } }
+@media(max-width:700px) { .page-hero { padding: 58px 0 44px; } .page-hero--full-bleed { padding: 0; background-position: 64% center; } .page-hero--full-bleed .page-hero__background { object-position: 64% center; } .page-hero--full-bleed::before { background: linear-gradient(90deg, rgb(238 236 229 / 97%) 0%, rgb(238 236 229 / 78%) 55%, rgb(238 236 229 / 24%) 100%); } .page-hero--full-bleed .page-hero__container { min-height: 760px; padding-top: 52px; padding-bottom: 72px; } .page-hero__bottom .container { gap: 12px; flex-wrap: wrap; } }
 </style>
