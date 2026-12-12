@@ -146,3 +146,18 @@ Tetap wajib dihindari:
 7. Materi publik tidak menjanjikan hasil atau waktu keputusan instansi.
 
 **Kesimpulan:** konsultasi awal diberikan gratis oleh Rita pada pukul 09.00–17.00 WIB. Adyuta Academy menyatakan memiliki kapasitas pendampingan pengajuan resmi sebagai PJK3 Pembinaan. Pelaksanaan tetap dilakukan per kategori sesuai ruang lingkup, hak akses, SOP, dan ketentuan instansi; keputusan dan penerbitan tetap berada pada pihak berwenang.
+
+
+## 10. Matriks produk dan kebijakan tarif
+
+Matriks rinci produk, status aktivasi, dasar regulasi, segmentasi penawaran, dan kerangka perhitungan harga dipelihara pada dokumen terpisah: docs/MATRIKS-PRODUK-DAN-KERANGKA-TARIF-LAYANAN-SKP-SIO.md.
+
+Ringkasan keputusan:
+- Konsultasi awal gratis; tidak ada kewajiban membeli pendampingan.
+- Produk berbayar adalah jasa pendampingan administrasi/pengajuan, bukan penerbitan dokumen.
+- Tarif jasa Adyuta belum ditetapkan dan tidak boleh disamakan dengan harga kompetitor.
+- Biaya resmi/PNBP (jika ada) harus diverifikasi, disertai dasar/bukti, dan dipisahkan dari jasa Adyuta.
+- Produk dipisahkan untuk SKP Ahli K3 Umum, SKP Ahli K3 PAA, lisensi operator/teknisi PAA, operator pesawat uap, PTP, elevator/eskalator, dan teknisi bejana tekanan/tangki timbun.
+- Kategori listrik belum diaktifkan sebagai produk perpanjangan generik; Ahli K3 spesialis diverifikasi per bidang.
+- Kasus kedaluwarsa, mutasi, perubahan data, hilang/rusak, atau ketidaksesuaian portal memerlukan klasifikasi dan penawaran terpisah.
+- Harga publik ditunda sampai pemilik usaha menyetujui tarif jasa, termin, masa berlaku penawaran, pembatalan/refund, dan perlakuan pajak.
