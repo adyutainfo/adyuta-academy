@@ -1,6 +1,8 @@
 ---
 import type { ArticleBlock } from './article-types';
 const { block } = Astro.props as { block: ArticleBlock };
+const paragraphs = block.paragraphs ?? [];
+const [firstParagraph, ...restParagraphs] = paragraphs;
 ---
 <section class="piko-definition">
   <header class="piko-definition__head">
@@ -11,12 +13,17 @@ const { block } = Astro.props as { block: ArticleBlock };
     <aside class="piko-definition__lead">
       <p>{block.description || block.text}</p>
     </aside>
-    {block.paragraphs && block.paragraphs.length > 0 && (
+    {firstParagraph && (
       <div class="piko-definition__body">
-        {block.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+        <p>{firstParagraph}</p>
       </div>
     )}
   </div>
+  {restParagraphs.length > 0 && (
+    <div class="piko-definition__extra">
+      {restParagraphs.map((paragraph) => <p>{paragraph}</p>)}
+    </div>
+  )}
 </section>
 <style>
   .piko-definition { margin: 10px 0; padding: 30px; border: 1px solid var(--color-line); border-top: 5px solid #1f5f66; background: #fff; }
@@ -28,5 +35,7 @@ const { block } = Astro.props as { block: ArticleBlock };
   .piko-definition__lead p { margin: 0; color: #1f3a3d; font-size: 1rem; font-weight: 650; line-height: 1.75; }
   .piko-definition__body { display: grid; gap: 14px; }
   .piko-definition__body p { margin: 0; color: var(--color-muted); line-height: 1.8; }
+  .piko-definition__extra { margin-top: 22px; display: grid; gap: 14px; }
+  .piko-definition__extra p { margin: 0; color: var(--color-muted); line-height: 1.8; }
   @media(max-width:800px) { .piko-definition { padding: 24px; } .piko-definition__grid { grid-template-columns: 1fr; gap: 18px; } }
 </style>
