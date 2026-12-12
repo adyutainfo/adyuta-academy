@@ -10,7 +10,10 @@ const { block } = Astro.props as { block: ArticleBlock };
   <div class="luma-facts__stack">
     {block.items?.map((item) => (
       <div class="row">
-        <p class="value"><span class="label">{item.label || item.title}</span><strong>{item.value || item.description}</strong></p>
+        <div class="value">
+          <span class="label">{item.label || item.title}</span>
+          <p class="value-text">{item.value || item.description}</p>
+        </div>
         {item.detail && <p class="detail">{item.detail}</p>}
       </div>
     ))}
@@ -22,9 +25,9 @@ const { block } = Astro.props as { block: ArticleBlock };
   .description { margin: 0; color: var(--color-muted); }
   .luma-facts__stack { margin-top: 22px; display: grid; gap: 10px; }
   .row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 18px; padding: 18px 20px; border-left: 4px solid var(--color-orange); background: #fffaf5; }
-  .value { margin: 0; display: grid; gap: 6px; }
-  .label { color: var(--color-orange); font-size: .72rem; font-weight: 850; letter-spacing: .1em; text-transform: uppercase; }
-  strong { color: var(--color-ink); line-height: 1.35; }
-  .detail { margin: 0; color: var(--color-muted); line-height: 1.6; font-size: .92rem; align-self: center; }
-  @media(max-width:700px) { .row { grid-template-columns: 1fr; gap: 8px; } }
+  .value { margin: 0; display: grid; gap: 6px; align-content: start; }
+  .label { color: #b45a22; font-size: .72rem; font-weight: 750; letter-spacing: .08em; text-transform: uppercase; }
+  .value-text { margin: 0; color: var(--color-ink); font-size: 1rem; font-weight: 650; line-height: 1.45; }
+  .detail { margin: 0; color: var(--color-muted); line-height: 1.65; font-size: .92rem; align-self: center; }
+  @media(max-width:700px) { .row { grid-template-columns: 1fr; gap: 10px; } .detail { align-self: start; } }
 </style>
