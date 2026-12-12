@@ -440,3 +440,54 @@ Contoh klasifikasi untuk konsultasi (bukan penetapan otomatis):
 - Pengangkutan/pemindahan yang tidak menggunakan Pesawat Angkat/Angkut yang diatur Permenaker 8/2020: perlu pemeriksaan dasar regulasi lain yang relevan; jangan mengekstrapolasi lisensi PAA.
 
 **Kesimpulan yang diperbarui:** bukan berarti semua Operator yang disebut Pasal 59 otomatis memerlukan satu lisensi khusus Bejana/Tangki. Jika pekerja mengoperasikan alat yang termasuk Pesawat Angkat/Angkut, layanan perpanjangan yang tepat dapat berupa perpanjangan Lisensi K3 Operator Pesawat Angkat dan Pesawat Angkut menurut jenis/kualifikasi alat. Sebelum membuat halaman layanan, perlu diketahui jenis alat, kelas, dokumen aktual yang dipegang, dan dikonfirmasi SOP serta hak akses/ruang lingkup PJK3 Adyuta. Jangan menetapkan harga atau menyatakan Adyuta dapat mengajukan kategori tersebut sebelum verifikasi operasional.
+
+## 13. Validasi Perpanjangan Lisensi K3 Operator Forklift dan Operator Crane (13 Desember 2026)
+
+### Regulasi dan status perubahan
+
+- Dasar utama: **Permenaker 8 Tahun 2020 tentang K3 Pesawat Angkat dan Pesawat Angkut**. JDIH Kemnaker mencantumkan status **Berlaku**: https://jdih.kemnaker.go.id/peraturan/detail/1668/peraturan-menteri-nomor-8-tahun-2020
+- PDF resmi: https://jdih.kemnaker.go.id/asset/data_puu/Permen_8_Tahun_2020.pdf
+- Catatan status: basis data BPK memberi catatan pencabutan sebagian oleh Permenaker 11/2026. Ketentuan yang dicabut adalah Pasal 1 angka 5, Pasal 141 ayat (4), dan Pasal 173 ayat (3), bukan keseluruhan peraturan. Ketentuan kategori operator dan perpanjangan pada Pasal 145, 147–154, 162, dan 163 tidak termasuk daftar pencabutan sebagian yang tercatat. Permenaker 11/2026 kemudian diubah oleh Permenaker 15/2026; perubahan tersebut mengubah aturan tata cara pengawasan ketenagakerjaan, bukan pasal-pasal lisensi operator yang dirujuk dalam draft ini.
+- Rujukan status perubahan: https://peraturan.bpk.go.id/Details/163270/permenaker-no-8-tahun-2020 dan https://jdih.kemnaker.go.id/peraturan/detail/3109
+
+### A. Operator forklift/lifttruck
+
+- Pasal 151 huruf a memasukkan Operator forklift/lifttruck dalam kelompok Operator Pesawat Angkut.
+- Pasal 152 ayat (1) membagi Operator forklift/lifttruck, rack stackers, reach stackers, dan telehandler menjadi kelas II dan kelas I.
+- Pasal 153 ayat (1): Operator kelas II minimal SMP/sederajat, pengalaman paling singkat 1 tahun membantu pelayanan bidangnya, sehat menurut dokter, usia minimal 19 tahun, memiliki sertifikat kompetensi bidangnya, dan Lisensi K3.
+- Pasal 153 ayat (2): Operator kelas I minimal SMA/sederajat, pengalaman paling singkat 2 tahun membantu pelayanan bidangnya, sehat menurut dokter, usia minimal 20 tahun, memiliki sertifikat kompetensi bidangnya, dan Lisensi K3.
+- Pasal 154 mengatur peningkatan kelas II ke kelas I dengan pendidikan SMA/sederajat, pengalaman sebagai Operator kelas II paling singkat 2 tahun terus-menerus, dan lulus uji sesuai kualifikasi.
+- Pasal 165 ayat (6)–(7) mengatur batas kewenangan: kelas I dapat mengoperasikan kapasitas lebih dari 15 ton dan mengawasi/membimbing kelas II; kelas II mengoperasikan kapasitas sampai dengan 15 ton. Cocokkan kapasitas dan jenis unit aktual dengan dokumen personel.
+
+### B. Operator crane/keran angkat
+
+- Pasal 145 huruf b memasukkan beragam keran angkat, antara lain overhead crane, hoist crane, gantry crane, mobile crane, truck crane, tower crane, crawler crane, dan jenis lain yang sejenis.
+- Pasal 147 membagi Operator keran angkat menjadi kelas III, II, dan I. Hydraulic drilling rig dan piling crane/mesin pancang dikecualikan dari pembagian kelas umum tersebut menurut Pasal 147 ayat (2); jangan memaksakan kelas I/II/III pada kategori khusus ini.
+- Pasal 148 ayat (1): kelas III minimal SMP/sederajat, pengalaman paling singkat 1 tahun membantu pelayanan bidangnya, sehat menurut dokter, usia minimal 19 tahun, sertifikat kompetensi, dan Lisensi K3.
+- Pasal 148 ayat (2): kelas II minimal SMA/sederajat, pengalaman paling singkat 1 tahun, sehat menurut dokter, usia minimal 19 tahun, sertifikat kompetensi, dan Lisensi K3.
+- Pasal 148 ayat (3): kelas I minimal SMA/sederajat, pengalaman paling singkat 2 tahun, sehat menurut dokter, usia minimal 20 tahun, sertifikat kompetensi, dan Lisensi K3.
+- Pasal 149 mengatur peningkatan kelas berdasarkan pengalaman terus-menerus paling singkat 2 tahun pada kelas sebelumnya dan lulus uji sesuai kualifikasi.
+- Pasal 165 ayat (3)–(5) mengatur batas kewenangan: kelas III sampai dengan 25 ton atau tinggi menara sampai dengan 40 m; kelas II lebih dari 25 ton sampai dengan 100 ton atau tinggi menara sampai dengan 60 m; kelas I lebih dari 100 ton atau menara tanpa batasan ketinggian, dengan ketentuan pengawasan/pembimbingan kelas di bawahnya. Jenis crane dan kapasitas/tinggi menara harus diperiksa sebelum mengidentifikasi kelas.
+
+### C. Ketentuan perpanjangan yang berlaku untuk kedua kategori
+
+- Pasal 162 ayat (2): Lisensi K3 Teknisi, Operator, dan/atau Juru Ikat (rigger) berlaku 5 tahun dan dapat diperpanjang untuk jangka waktu yang sama.
+- Pasal 162 ayat (4): permohonan perpanjangan lisensi Operator diajukan Pengurus dan/atau Pengusaha kepada Direktur Jenderal, dengan lampiran:
+  1. Lisensi K3 asli yang akan diperpanjang;
+  2. surat keterangan sehat untuk bekerja dari dokter;
+  3. fotokopi KTP;
+  4. fotokopi sertifikat kompetensi sesuai jenis dan kualifikasi; dan
+  5. pas foto berwarna 2x3 sebanyak 3 lembar dan 4x6 sebanyak 2 lembar.
+- Pasal 162 ayat (5): permohonan diajukan paling lambat 30 hari sebelum masa berlaku berakhir.
+- Pasal 163 ayat (1): Lisensi K3 hanya berlaku selama personel bekerja di perusahaan yang mengajukan. Ayat (2) mengatur perubahan lisensi jika personel pindah perusahaan sebelum masa berlaku berakhir.
+- Jangan mencampur checklist perpanjangan ini dengan checklist permohonan awal Pasal 159, atau dengan persyaratan peningkatan kelas Pasal 154/149.
+
+### D. Status layanan dan gerbang aktivasi
+
+- Dua draft internal dibuat: src/content/services/perpanjangan-lisensi-operator-forklift.md (draft: true) dan src/content/services/perpanjangan-lisensi-operator-crane.md (draft: true).
+- Tidak ada harga jasa atau nominal PNBP yang ditetapkan. Jangan menganggap PNBP berlaku atau memakai tarif layanan lain tanpa verifikasi.
+- Permenaker menyebut Pengusaha dan/atau Pengurus sebagai pihak pengaju. Status PJK3 Pembinaan saja tidak membuktikan ruang lingkup dan hak akses Adyuta untuk kedua kategori.
+- Sebelum aktivasi, verifikasi SOP perpanjangan terkini di TemanK3, akses akun/pihak pengaju, ruang lingkup PJK3, petugas, kanal aman dokumen, serta tarif/biaya yang benar-benar berlaku.
+- Rigger adalah kategori personel terpisah; lisensi Operator crane tidak otomatis mencakup kewenangan rigger.
+
+**Kesimpulan:** secara regulasi, perpanjangan Lisensi K3 Operator forklift dan Operator crane memiliki dasar yang jelas pada Permenaker 8/2020. Keduanya layak dipersiapkan sebagai dua halaman layanan terpisah, tetapi tetap berstatus draft internal sampai seluruh gerbang operasional Adyuta terkonfirmasi.
