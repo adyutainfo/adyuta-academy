@@ -53,7 +53,7 @@ Create one premium photorealistic 16:9 landscape hero photograph for the Adyuta 
 
 STRICT STAFF IDENTITY REFERENCES: Use the supplied canonical reference images for exactly these recurring Adyuta Academy staff members: Rita, Bambang, dan Galih. Reproduce each as the same individual, preserving exact facial identity, face geometry, skin tone, hairstyle, and apparent age. Never substitute, merge, swap, or redesign their faces. These are permanent staff, not instructors or trainees.
 
-TRAINING SCENE: Praktik inspeksi dan pemantauan mesin penggerak mula di ruang utilitas industri. Instruktur dan peserta memeriksa indikator, sistem pelumasan, pendinginan, serta checklist pada mesin berhenti. Galih dan Bambang berdiri berdampingan sebagai staf operasional, mengenakan pakaian kerja dan APD sesuai. Sudut kamera lebar menonjolkan mesin.
+TRAINING SCENE: Praktik inspeksi dan pemantauan mesin penggerak mula di ruang utilitas industri. Instruktur dan peserta memeriksa indikator, sistem pelumasan, pendinginan, serta checklist pada mesin berhenti. Galih dan Bambang mendampingi praktik sebagai staf operasional, sementara Rita sebagai staf pemasaran mengamati dan mendokumentasikan sesi dari area aman. Sudut kamera lebar menonjolkan mesin.
 
 PEOPLE AND STORY: Show a believable real training moment, not a posed stock-photo group. Instructor and trainees are variable non-staff adults with distinct natural Indonesian appearances and may change in every image. Keep requested staff identities exact and recognizable; show the requested combination only. Do not add unrequested recurring staff.
 
@@ -95,7 +95,7 @@ Create one premium photorealistic 16:9 landscape hero photograph for the Adyuta 
 
 STRICT STAFF IDENTITY REFERENCES: Use the supplied canonical reference images for exactly these recurring Adyuta Academy staff members: Rita, Bambang, dan Galih. Reproduce each as the same individual, preserving exact facial identity, face geometry, skin tone, hairstyle, and apparent age. Never substitute, merge, swap, or redesign their faces. These are permanent staff, not instructors or trainees.
 
-TRAINING SCENE: Sesi praktik operator pesawat tenaga dan produksi, peserta mengamati pemeriksaan komponen dan prosedur start-stop pada mesin latihan yang diamankan. Bambang berdiri bersama instruktur di dekat panel, Galih berinteraksi dengan peserta di sisi lain. Perlihatkan guard mesin, emergency stop, dan area tertib.
+TRAINING SCENE: Sesi praktik operator pesawat tenaga dan produksi, peserta mengamati pemeriksaan komponen dan prosedur start-stop pada mesin latihan yang diamankan. Bambang berdiri bersama instruktur di dekat panel, Galih berinteraksi dengan peserta di sisi lain, sementara Rita mengamati dari area aman sebagai staf pemasaran. Perlihatkan guard mesin, emergency stop, dan area tertib.
 
 PEOPLE AND STORY: Show a believable real training moment, not a posed stock-photo group. Instructor and trainees are variable non-staff adults with distinct natural Indonesian appearances and may change in every image. Keep requested staff identities exact and recognizable; show the requested combination only. Do not add unrequested recurring staff.
 
