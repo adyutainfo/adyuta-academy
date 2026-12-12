@@ -44,7 +44,7 @@ blocks:
     title: "Mulai dengan memastikan dokumen, jenis alat, dan klasifikasi operator"
     paragraphs:
       - "Layanan ini membantu operator atau perusahaan mengidentifikasi dokumen lisensi K3 yang di pasar sering disebut SIO. Konsultasi awal memeriksa nama dokumen, jenis alat, klasifikasi, kelas/kualifikasi, masa berlaku, serta status data pemegang."
-      - "Istilah lisensi, SIO, sertifikat kompetensi, dan sertifikat pelatihan tidak selalu dapat dipertukarkan. Tim akan memeriksa nomenklatur dokumen yang dimiliki sebelum menyampaikan ruang lingkup pendampingan."
+      - "Istilah lisensi, SIO, sertifikat kompetensi, dan sertifikat pelatihan tidak selalu dapat dipertukarkan. Tim membantu mengidentifikasi nomenklatur dokumen sebelum menjelaskan informasi awal yang relevan. Konsultasi ini belum mencakup pengajuan kepada instansi."
   - type: "article-facts"
     id: "fakta-layanan-sio"
     title: "Gambaran layanan"
