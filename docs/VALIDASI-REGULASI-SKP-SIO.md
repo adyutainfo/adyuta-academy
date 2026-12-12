@@ -322,3 +322,53 @@ Pemeriksaan ulang dilakukan terhadap halaman JDIH Permenaker 8 Tahun 2020, halam
 - [ ] CI selesai dan QA visual manual dilakukan.
 
 **Kesimpulan:** regulasi cukup untuk menyiapkan materi edukasi dan draft internal. Layanan belum boleh diaktifkan untuk pemesanan publik sebelum hak akses, SOP, cakupan, dan kesiapan operasional dikonfirmasi.
+
+
+## 11. Validasi Lisensi K3 Teknisi Bejana Tekanan dan Tangki Timbun (13 Desember 2026)
+
+### Sumber regulasi dan status perubahan
+
+- **Permenaker 37 Tahun 2016 tentang K3 Bejana Tekanan dan Tangki Timbun** ditetapkan 27 Desember 2016. JDIH Kemnaker masih menampilkan status **berlaku** dan TemanK3 mencantumkannya sebagai NSPK bidang Bejana Tekanan dan Tangki Timbun.
+- JDIH Kemnaker: https://jdih.kemnaker.go.id/peraturan/detail/1429/peraturan-menteri-nomor-37-tahun-2016
+- PDF resmi: https://jdih.kemnaker.go.id/asset/data_puu/Permen_37_2016.pdf
+- **Catatan perubahan penting:** basis data peraturan BPK mencatat Permenaker 37/2016 dicabut sebagian oleh Permenaker 11 Tahun 2026, yaitu Pasal 1 angka 9, Pasal 7 ayat (5), Pasal 79, Pasal 80 ayat (1), dan Pasal 86. Daftar pencabutan tersebut tidak mencakup Pasal 59–64 tentang personel dan Lisensi K3 teknisi.
+- Permenaker 11 Tahun 2026: https://jdih.kemnaker.go.id/peraturan/detail/3070/peraturan-menteri-ketenagakerjaan-nomor-11-tahun-2026
+- Permenaker 11/2026 kemudian diubah oleh Permenaker 15 Tahun 2026: https://jdih.kemnaker.go.id/peraturan/detail/3109
+- Kesimpulan untuk layanan teknisi harus dibatasi pada Pasal 59–64 yang tidak termasuk daftar pencabutan sebagian tersebut. Jangan menyatakan seluruh Permenaker 37/2016 tidak berubah atau seluruhnya dicabut.
+
+### Pembedaan personel dan ruang lingkup
+
+1. **Pasal 59 ayat (1):** pengangkutan Bejana Tekanan dan Tangki Timbun dilakukan oleh Operator K3.
+2. **Pasal 59 ayat (2):** pemasangan, pemeliharaan, perbaikan, modifikasi, dan pengisian dilakukan oleh Teknisi K3 bidang Bejana Tekanan dan Tangki Timbun.
+3. **Pasal 59 ayat (3):** pekerjaan pengelasan pada pembuatan, pemasangan, pemeliharaan, perbaikan, atau modifikasi dilakukan juru las.
+4. Draft layanan ini secara sengaja hanya untuk **Teknisi K3**. Jangan memasukkan Operator K3, juru las, atau Ahli K3 sebagai sinonim kategori lisensi ini.
+
+### Persyaratan dan perpanjangan teknisi
+
+- **Pasal 60:** teknisi harus berpendidikan minimal SMK jurusan teknik/SMA jurusan IPA atau memiliki pengalaman paling sedikit 3 tahun di bidang Bejana Tekanan; sehat menurut keterangan dokter; berumur paling rendah 21 tahun; dan memiliki Lisensi K3.
+- **Pasal 61 ayat (1):** permohonan awal oleh Pengusaha atau Pengurus kepada Direktur Jenderal dengan fotokopi ijazah terakhir; surat keterangan pengalaman kerja membantu teknisi Bejana Tekanan dan Tangki Timbun dari perusahaan; surat sehat dokter; fotokopi KTP; fotokopi sertifikat kompetensi; dan pas foto berwarna ukuran 2x3 dua lembar serta 4x6 dua lembar.
+- **Pasal 62 ayat (1):** Lisensi K3 berlaku 5 tahun dan dapat diperpanjang untuk jangka waktu yang sama.
+- **Pasal 62 ayat (2):** permohonan perpanjangan diajukan Pengusaha atau Pengurus kepada Direktur Jenderal, melampirkan persyaratan Pasal 61 ayat (1) dan Lisensi K3 asli.
+- **Pasal 62 ayat (3):** permohonan diajukan paling lambat 30 hari sebelum masa berlaku lisensi berakhir.
+- **Pasal 63:** lisensi hanya berlaku selama teknisi bekerja di perusahaan yang mengajukan permohonan.
+- **Pasal 64:** apabila sertifikat kompetensi sebagaimana Pasal 61 ayat (1) huruf e belum dapat dilaksanakan, dapat digunakan surat keterangan telah mengikuti pembinaan K3 yang diterbitkan Direktur Jenderal. Ini adalah pengecualian bersyarat, bukan pengganti otomatis dalam semua kasus.
+
+### Akses layanan, PJK3, dan biaya
+
+- TemanK3 mencantumkan Permenaker 37/2016 dalam NSPK bidang Bejana Tekanan dan Tangki Timbun. Formulir pendaftaran PJK3 di TemanK3 juga memisahkan bidang Bejana Tekanan dan Tangki Timbun dari bidang lain; ini menguatkan perlunya memeriksa ruang lingkup/registrasi bidang PJK3, bukan menganggap semua PJK3 Pembinaan otomatis memiliki ruang lingkup teknis ini.
+- Flow Chart Layanan K3 publik yang diperiksa belum cukup untuk memastikan SOP perpanjangan khusus Teknisi Bejana Tekanan dan Tangki Timbun.
+- Permenaker menyebut Pengusaha atau Pengurus sebagai pihak yang mengajukan. Jangan mengiklankan PJK3 sebagai pemohon otomatis. Konfirmasi hak akses dan peran pendampingan aktual.
+- Belum ada dasar yang diperiksa untuk menetapkan nominal PNBP atau tarif jasa kategori ini. Tidak ada harga dalam draft.
+
+### Status aktivasi
+
+- [x] JDIH Kemnaker dan TemanK3 diperiksa untuk regulasi bidang.
+- [x] Catatan pencabutan sebagian oleh Permenaker 11/2026 diperiksa silang dengan basis data peraturan BPK.
+- [x] Pasal 59–64 tentang kategori teknisi, kualifikasi, dokumen, masa berlaku, pengaju, tenggat, dan hubungan kerja dipetakan.
+- [x] Draft internal dibuat dengan `draft: true`, tanpa harga, dan tidak masuk katalog publik.
+- [ ] Verifikasi apakah Adyuta memiliki ruang lingkup/registrasi PJK3 yang relevan untuk Bejana Tekanan dan Tangki Timbun.
+- [ ] Konfirmasi hak akses, SOP perpanjangan dan pembagian peran Pengusaha/Pengurus dengan PJK3.
+- [ ] Konfirmasi tarif jasa, PNBP, pajak, dan biaya eksternal yang berlaku.
+- [ ] CI selesai dan QA visual manual dilakukan.
+
+**Kesimpulan:** Pasal 59–64 Permenaker 37/2016 menjadi dasar yang dapat digunakan untuk materi internal perpanjangan lisensi Teknisi K3. Namun kategori ini tidak boleh diaktifkan sebagai layanan publik sebelum ruang lingkup PJK3 Adyuta, hak akses, SOP, dan kesiapan operasional diverifikasi.
