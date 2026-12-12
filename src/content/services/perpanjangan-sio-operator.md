@@ -126,8 +126,6 @@ blocks:
     items:
       - question: "Jenis operator apa saja yang dapat dikonsultasikan?"
         answer: "Sampaikan jenis alat dan kelas yang tercantum pada dokumen. Jenis seperti forklift, crane, boiler, dan peralatan lain harus diidentifikasi berdasarkan nomenklatur serta rumpun regulasinya. Contohnya, PAA mengacu pada Permenaker 8 Tahun 2020, sedangkan operator pesawat uap diatur dalam Permenaker 4 Tahun 2025. Kami tidak menganggap semua jenis alat memiliki persyaratan yang sama."
-      - question: "Apakah saya dapat mengajukan perpanjangan lisensi sendiri?"
-        answer: "Portal TemanK3 menyediakan akses personel mandiri. Jika ingin mengurus sendiri, gunakan akun pribadi dan jangan membagikan kata sandi atau OTP. Jika membutuhkan bantuan, Adyuta Academy sebagai PJK3 Pembinaan dapat mendampingi proses pengajuan sesuai cakupan akses resmi dan persyaratan yang berlaku."
       - question: "Apakah SIO yang sudah kedaluwarsa masih dapat diproses?"
         answer: "Status kedaluwarsa perlu diperiksa terlebih dahulu. Mekanisme setelah masa berlaku berakhir dapat berbeda dari perpanjangan sebelum kedaluwarsa dan harus dikonfirmasi kepada pihak berwenang."
       - question: "Apakah sertifikat pelatihan sama dengan SIO?"
