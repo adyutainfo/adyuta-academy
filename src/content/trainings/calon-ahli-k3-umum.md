@@ -8,7 +8,7 @@ title: "Calon Ahli K3 Umum"
 description: "Calon Ahli K3 Umum adalah pelatihan yang membahas dasar hukum K3, identifikasi bahaya, penilaian dan pengendalian risiko, serta pengelolaan program keselamatan dan kesehatan kerja. Peserta diperkenalkan pada peran pendukung penerapan K3 di tempat kerja; keikutsertaan pelatihan tidak otomatis menjadi penunjukan formal sebagai Ahli K3."
 featuredImage:
   src: "/images/hero/02-calon-ahli-k3-umum-staff.webp"
-  alt: "Pelatihan Calon Ahli K3 Umum adalah pembelajaran dasar hukum, identifikasi bahaya, dan pengendalian risiko K3"
+  alt: "Pelatihan Calon Ahli K3 Umum adalah pembelajaran dasar hukum K3, identifikasi bahaya, penilaian risiko, dan pengendalian risiko di tempat kerja"
 categoryIds: []
 pubDate: '2026-12-11T00:00:00+07:00'
 updatedDate: '2026-12-11T00:00:00+07:00'
