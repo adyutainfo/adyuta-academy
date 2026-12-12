@@ -372,3 +372,43 @@ Pemeriksaan ulang dilakukan terhadap halaman JDIH Permenaker 8 Tahun 2020, halam
 - [ ] CI selesai dan QA visual manual dilakukan.
 
 **Kesimpulan:** Pasal 59–64 Permenaker 37/2016 menjadi dasar yang dapat digunakan untuk materi internal perpanjangan lisensi Teknisi K3. Namun kategori ini tidak boleh diaktifkan sebagai layanan publik sebelum ruang lingkup PJK3 Adyuta, hak akses, SOP, dan kesiapan operasional diverifikasi.
+
+
+## 12. Validasi Operator K3 Bejana Tekanan dan Tangki Timbun (13 Desember 2026)
+
+### Ruang lingkup yang diatur
+
+- Dasar utama yang diperiksa: **Permenaker 37 Tahun 2016 tentang K3 Bejana Tekanan dan Tangki Timbun**. JDIH Kemnaker mencantumkan status Berlaku: https://jdih.kemnaker.go.id/peraturan/detail/1429/peraturan-menteri-nomor-37-tahun-2016
+- Naskah PDF resmi: https://jdih.kemnaker.go.id/asset/data_puu/Permen_37_2016.pdf
+- **Pasal 59 ayat (1):** pengangkutan Bejana Tekanan dan Tangki Timbun dilakukan oleh Operator K3.
+- **Pasal 59 ayat (4):** Operator K3, Teknisi K3, dan juru las sebagaimana dimaksud pasal tersebut harus memiliki kompetensi dan kewenangan sesuai ketentuan peraturan perundang-undangan.
+- Pasal 59 ayat (2) secara terpisah menetapkan pekerjaan pemasangan, pemeliharaan, perbaikan, modifikasi, dan pengisian sebagai lingkup Teknisi K3 bidang Bejana Tekanan dan Tangki Timbun. Pekerjaan pengelasan diatur tersendiri pada ayat (3).
+
+### Temuan tentang lisensi dan perpanjangan Operator
+
+1. Pasal 60 mengatur kualifikasi Teknisi K3, bukan Operator K3.
+2. Pasal 61 mengatur permohonan untuk memperoleh Lisensi K3 Teknisi Bejana Tekanan dan Tangki Timbun.
+3. Pasal 62 mengatur masa berlaku lima tahun dan perpanjangan lisensi Teknisi, termasuk dokumen, pihak pengaju, serta tenggat 30 hari sebelum lisensi berakhir.
+4. Pasal 63–64 juga berbicara khusus tentang Teknisi dan lisensinya.
+5. Tidak ditemukan pasal dalam rangkaian Pasal 59–64 yang menetapkan masa berlaku, dokumen perpanjangan, pihak pengaju, atau tenggat perpanjangan Lisensi K3 Operator Bejana Tekanan dan Tangki Timbun.
+6. Pasal 59 ayat (4) merupakan rujukan umum kepada ketentuan peraturan perundang-undangan lain; ayat ini sendiri tidak menetapkan jenis sertifikat/lisensi Operator, lembaga penerbit, masa berlaku, maupun mekanisme perpanjangan.
+
+### Batas kesimpulan dan hal yang belum boleh diasumsikan
+
+- Jangan menyamakan Operator K3 Bejana Tekanan dan Tangki Timbun dengan Teknisi K3 Bejana Tekanan dan Tangki Timbun.
+- Jangan menerapkan masa berlaku lima tahun, tenggat 30 hari, atau checklist Pasal 61–62 kepada Operator. Ketentuan tersebut secara tekstual mengatur lisensi Teknisi.
+- Jangan mengasumsikan istilah pemasaran “Lisensi K3 Operator Bejana Tekanan dan Tangki Timbun” merupakan nomenklatur resmi dokumen yang dapat diperpanjang.
+- Apabila pengangkutan dilakukan menggunakan forklift, crane, kendaraan, atau alat angkut tertentu, kewenangan operator atas alat tersebut perlu diperiksa berdasarkan regulasi alat/jenis operasi yang relevan. Itu tidak otomatis membuktikan adanya lisensi khusus bernama Operator Bejana Tekanan dan Tangki Timbun.
+- Belum ada dasar untuk menetapkan masa berlaku, persyaratan, prosedur, tarif jasa, atau PNBP layanan perpanjangan Operator.
+
+### Status dan rekomendasi
+
+- [x] Pasal 59–64 Permenaker 37/2016 diperiksa melalui naskah resmi JDIH.
+- [x] Fungsi Operator, Teknisi, dan juru las dibedakan.
+- [x] Ketentuan perpanjangan Teknisi dipastikan tidak digeneralisasi kepada Operator.
+- [x] Penelusuran sumber publik resmi tidak menemukan ketentuan perpanjangan khusus Operator pada rumpun regulasi ini.
+- [ ] Minta contoh dokumen aktual yang dimiliki personel/pelanggan (nama dokumen, penerbit, masa berlaku), tanpa meminta data pribadi pada tahap konsultasi awal.
+- [ ] Konfirmasi kepada unit Kemnaker/Disnaker yang berwenang mengenai dasar kompetensi dan nomenklatur kewenangan Operator pada Pasal 59 ayat (1).
+- [ ] Telusuri regulasi spesifik sesuai moda pengangkutan/alat yang benar-benar digunakan, bila kasus pelanggan mengarah ke operator forklift, crane, atau kendaraan tertentu.
+
+**Kesimpulan:** roadmap untuk sementara ditutup dengan status **belum tervalidasi sebagai layanan perpanjangan lisensi**. Tidak dibuat file layanan publik maupun draft layanan yang menyiratkan adanya prosedur perpanjangan Operator. Tahap berikutnya adalah memastikan nomenklatur dokumen aktual dan dasar kewenangannya; setelah itu baru dapat diputuskan apakah kebutuhan tersebut merupakan perpanjangan lisensi, sertifikasi kompetensi, atau kewenangan operator alat angkut lain.
