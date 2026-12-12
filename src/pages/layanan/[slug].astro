@@ -23,12 +23,35 @@ const heroDescription = typeof hero.description === 'string' ? hero.description 
 const heroEyebrow = typeof hero.eyebrow === 'string' ? hero.eyebrow : 'Layanan Adyuta Academy';
 const actionLabel = typeof hero.actionLabel === 'string' ? hero.actionLabel : undefined;
 const actionMessage = typeof hero.actionMessage === 'string' ? hero.actionMessage : undefined;
+const references = Array.isArray(service.references)
+  ? service.references.filter((reference) =>
+      reference &&
+      typeof reference.title === 'string' &&
+      typeof reference.url === 'string' &&
+      reference.url.startsWith('https://'),
+    )
+  : [];
 ---
 <SiteLayout title={service.title + ' | Layanan Adyuta Academy'} description={service.description}>
   <Breadcrumb items={[{ label: 'Beranda', href: '/' }, { label: 'Layanan', href: '/layanan/' }, { label: service.title }]} />
   <PageHero eyebrow={heroEyebrow} title={heroTitle} description={heroDescription} />
   <section class="container service-content">
     <ServiceBlockRenderer blocks={service.blocks} />
+    {references.length > 0 && (
+      <aside class="service-references" aria-labelledby="service-references-title">
+        <span class="eyebrow">Transparansi informasi</span>
+        <h2 id="service-references-title">Rujukan resmi</h2>
+        <p class="service-references__intro">Rujukan berikut membantu menjelaskan dasar dan jalur administrasi. Persyaratan yang berlaku tetap perlu dicocokkan dengan jenis dokumen, status pemegang, dan petunjuk instansi terbaru.</p>
+        <ul>
+          {references.map((reference) => (
+            <li>
+              <a href={reference.url} target="_blank" rel="noopener noreferrer">{reference.title} <span aria-hidden="true">↗</span></a>
+              {typeof reference.note === 'string' && <p>{reference.note}</p>}
+            </li>
+          ))}
+        </ul>
+      </aside>
+    )}
     <ServiceContactCta
       title={service.title}
       description="Ceritakan jenis dokumen dan kondisi yang sedang Anda hadapi. Tim kami akan membantu memeriksa kebutuhan awal serta menjelaskan ruang lingkup layanan sebelum Anda memutuskan."
@@ -39,4 +62,14 @@ const actionMessage = typeof hero.actionMessage === 'string' ? hero.actionMessag
 </SiteLayout>
 <style>
   .service-content { padding-block: 48px 100px; }
+  .service-references { margin-top: 44px; padding: 28px; border: 1px solid var(--color-line); background: #fff; }
+  .eyebrow { color: var(--color-orange); font-size: .7rem; font-weight: 850; letter-spacing: .1em; text-transform: uppercase; }
+  .service-references h2 { margin: 10px 0; font-size: clamp(1.5rem, 2.6vw, 2rem); letter-spacing: -.04em; }
+  .service-references__intro { max-width: 72ch; color: var(--color-muted); line-height: 1.65; }
+  .service-references ul { display: grid; gap: 0; margin: 22px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--color-line); }
+  .service-references li { padding: 16px 0; border-bottom: 1px solid var(--color-line); }
+  .service-references li a { display: inline-flex; gap: 8px; color: var(--color-ink); font-weight: 800; }
+  .service-references li a:hover { color: var(--color-orange); }
+  .service-references li a span { color: var(--color-orange); }
+  .service-references li p { margin: 6px 0 0; color: var(--color-muted); font-size: .88rem; line-height: 1.55; }
 </style>
