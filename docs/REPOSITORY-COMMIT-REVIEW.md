@@ -622,3 +622,33 @@ Rendered HTML fixture telah ditambahkan. Workflow run `48773402320` pada commit 
 - Workflow run `48773402320` berakhir `success`. Seluruh langkah utama: unit tests, check/build, rendered HTML tests, dan dev-server smoke test berhasil.
 - Tidak ada perubahan terhadap 22 master awal. Juru Ikat ditambahkan sebagai program ke-23.
 - Status tahap konten: **selesai dan lolos CI**. Status visual: **belum selesai**, karena featured image masih fallback generik dan belum ada visual QA viewport.
+
+
+---
+
+## Tindak lanjut review artikel — Article Component Quality Gate (2026-12-12)
+
+**Base commit:** `dd07751c232bc53e5b0d72b25081ba5e956bd567`  
+**Branch perbaikan:** `fix/article-component-quality-gate`
+
+### Temuan yang ditindaklanjuti
+
+- Kontrak blok artikel sebelumnya memeriksa tipe yang dikenal dan pemakaian tipe/komponen berulang, tetapi belum memeriksa ID serta bentuk data yang diperlukan renderer.
+- Registry renderer belum memiliki pengujian otomatis untuk memastikan seluruh tipe kontrak terdaftar dan setiap komponen yang direferensikan benar-benar diimpor serta tersedia.
+- Suite `npm test` belum menjalankan pengujian khusus artikel.
+
+### Perbaikan
+
+- Memperketat `src/lib/article-block-contract.ts`: setiap blok wajib memiliki ID slug yang valid dan unik dalam satu artikel serta judul nonkosong.
+- Menambahkan pemeriksaan struktur berdasarkan jenis blok: intro/definition, facts/section, table, timeline/process/checklist/risk, FAQ, glossary, notice, dan quote.
+- Memvalidasi isi item, kolom/baris tabel, dan konsistensi jumlah sel tabel.
+- Menambahkan ID stabil pada dua blok intro artikel yang sebelumnya belum memilikinya.
+- Menambahkan unit test untuk kasus valid, ID hilang/tidak valid/duplikat, alias komponen berulang, dan struktur data yang tidak lengkap.
+- Menambahkan pemeriksaan sinkronisasi `ARTICLE_BLOCK_TYPES` dengan registry `ArticleBlockRenderer.astro`, termasuk validitas import dan keberadaan file komponen.
+- Memasukkan kedua test artikel ke dalam perintah `npm test`.
+
+### Batas verifikasi
+
+Quality gate otomatis ini memeriksa kontrak data dan konsistensi registry. Pemeriksaan visual responsivitas setiap varian tetap memerlukan QA hasil render pada viewport desktop dan mobile; test statis tidak dianggap sebagai pengganti pemeriksaan visual.
+
+**Status:** implementasi berada pada branch perbaikan. Hasil CI/build setelah perubahan menunggu verifikasi workflow.
