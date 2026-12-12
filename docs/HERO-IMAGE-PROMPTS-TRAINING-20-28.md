@@ -109,14 +109,14 @@ OUTPUT: One image, 16:9 landscape, minimum 1920x1080, suitable as website hero. 
 ## 24/28 — Teknisi Perancah
 
 **Nama aset:** `hero-teknisi-perancah.webp`  
-**Staf:** Bambang dan Galih
+**Staf:** Amel, Bambang, dan Galih
 
 ```text
 Create one premium photorealistic 16:9 landscape hero photograph for the Adyuta Academy training program "Teknisi Perancah".
 
-STRICT STAFF IDENTITY REFERENCES: Use the supplied canonical reference images for exactly these recurring Adyuta Academy staff members: Bambang dan Galih. Reproduce each as the same individual, preserving exact facial identity, face geometry, skin tone, hairstyle, and apparent age. Never substitute, merge, swap, or redesign their faces. These are permanent staff, not instructors or trainees.
+STRICT STAFF IDENTITY REFERENCES: Use the supplied canonical reference images for exactly these recurring Adyuta Academy staff members: Amel, Bambang, dan Galih. Reproduce each as the same individual, preserving exact facial identity, face geometry, skin tone, hairstyle, and apparent age. Never substitute, merge, swap, or redesign their faces. These are permanent staff, not instructors or trainees.
 
-TRAINING SCENE: Pelatihan teknisi perancah di area praktik konstruksi. Peserta memeriksa dan merakit bagian scaffold pada ketinggian rendah dengan pengawasan instruktur. Bambang dan Galih berdiri dekat material yang tertata, satu menunjuk sambungan sementara instruktur mengawasi. Gunakan helm, sarung tangan, sepatu keselamatan, dan proteksi jatuh sesuai. Struktur stabil.
+TRAINING SCENE: Pelatihan teknisi perancah di area praktik konstruksi. Peserta memeriksa dan merakit bagian scaffold pada ketinggian rendah dengan pengawasan instruktur. Amel, Bambang, dan Galih berdiri dekat material yang tertata, satu menunjuk sambungan sementara instruktur mengawasi. Gunakan helm, sarung tangan, sepatu keselamatan, dan proteksi jatuh sesuai. Struktur stabil.
 
 PEOPLE AND STORY: Show a believable real training moment, not a posed stock-photo group. Instructor and trainees are variable non-staff adults with distinct natural Indonesian appearances and may change in every image. Keep requested staff identities exact and recognizable; show the requested combination only. Do not add unrequested recurring staff.
 
@@ -172,14 +172,14 @@ OUTPUT: One image, 16:9 landscape, minimum 1920x1080, suitable as website hero. 
 ## 27/28 — Tenaga Kerja Pada Ketinggian Tingkat 1 (TKPK I)
 
 **Nama aset:** `hero-tkpk-i.webp`  
-**Staf:** Amel dan Rita
+**Staf:** Amel, Rita, Bambang, dan Galih
 
 ```text
 Create one premium photorealistic 16:9 landscape hero photograph for the Adyuta Academy training program "Tenaga Kerja Pada Ketinggian Tingkat 1 (TKPK I)".
 
-STRICT STAFF IDENTITY REFERENCES: Use the supplied canonical reference images for exactly these recurring Adyuta Academy staff members: Amel dan Rita. Reproduce each as the same individual, preserving exact facial identity, face geometry, skin tone, hairstyle, and apparent age. Never substitute, merge, swap, or redesign their faces. These are permanent staff, not instructors or trainees.
+STRICT STAFF IDENTITY REFERENCES: Use the supplied canonical reference images for exactly these recurring Adyuta Academy staff members: Amel, Rita, Bambang, dan Galih. Reproduce each as the same individual, preserving exact facial identity, face geometry, skin tone, hairstyle, and apparent age. Never substitute, merge, swap, or redesign their faces. These are permanent staff, not instructors or trainees.
 
-TRAINING SCENE: Pelatihan tenaga kerja pada ketinggian di fasilitas outdoor dengan platform kerja dan struktur latihan. Instruktur mengajarkan pemeriksaan APD dan prosedur akses aman kepada peserta di ground level. Amel dan Rita menjadi dua staf pendamping, berdiri di samping banner “PELATIHAN TKPK I” dan “ADYUTA ACADEMY”. Suasana terbuka, cerah, dokumenter.
+TRAINING SCENE: Pelatihan tenaga kerja pada ketinggian di fasilitas outdoor dengan platform kerja dan struktur latihan. Instruktur mengajarkan pemeriksaan APD dan prosedur akses aman kepada peserta di ground level. Amel, Rita, Bambang, dan Galih menjadi dua staf pendamping, berdiri di samping banner “PELATIHAN TKPK I” dan “ADYUTA ACADEMY”. Suasana terbuka, cerah, dokumenter.
 
 PEOPLE AND STORY: Show a believable real training moment, not a posed stock-photo group. Instructor and trainees are variable non-staff adults with distinct natural Indonesian appearances and may change in every image. Keep requested staff identities exact and recognizable; show the requested combination only. Do not add unrequested recurring staff.
 
