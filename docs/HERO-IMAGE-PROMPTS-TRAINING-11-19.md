@@ -137,7 +137,7 @@ Create one premium photorealistic 16:9 landscape hero photograph for the Adyuta 
 
 STRICT STAFF IDENTITY REFERENCES: Use the supplied canonical reference images for exactly these recurring Adyuta Academy staff members: Rita, Bambang, dan Galih. Reproduce each as the same individual, preserving exact facial identity, face geometry, skin tone, hairstyle, and apparent age. Never substitute, merge, swap, or redesign their faces. These are permanent staff, not instructors or trainees.
 
-TRAINING SCENE: Simulasi pemadaman kebakaran kelas B di fire ground pelatihan. Instruktur mendemonstrasikan teknik pemadaman cairan mudah terbakar menggunakan media latihan yang sesuai. Peserta menggunakan pakaian pelindung lengkap dan berdiri di zona aman. Rita, Bambang, dan Galih mengamati dari sisi frame. Adegan terkendali, tanpa api menyebar.
+TRAINING SCENE: Simulasi pemadaman kebakaran kelas B di fire ground pelatihan. Instruktur mendemonstrasikan teknik pemadaman cairan mudah terbakar menggunakan media latihan yang sesuai. Peserta menggunakan pakaian pelindung lengkap dan berdiri di zona aman. Rita, Bambang, dan Galih mengamati dari sisi frame sebagai staf tetap Adyuta Academy. Adegan terkendali, tanpa api menyebar.
 
 PEOPLE AND STORY: Show a believable real training moment, not a posed stock-photo group. Instructor and trainees are variable non-staff adults with distinct natural Indonesian appearances and may change in every image. Keep requested staff identities exact and recognizable; show the requested combination only. Do not add unrequested recurring staff.
 
