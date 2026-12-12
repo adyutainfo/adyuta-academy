@@ -1080,3 +1080,20 @@ Tidak ditemukan dampak teknis langsung dari diff yang hanya menghapus satu item 
 Sebelum membuat halaman layanan, minta identifikasi dokumen aktual yang dimaksud pelanggan dan konfirmasi dasar kompetensi/kewenangan Operator kepada otoritas terkait. Jika aktivitas pengangkutan menggunakan alat tertentu (misalnya forklift atau crane), periksa lisensi operator alat tersebut secara terpisah. Jangan menamainya sebagai perpanjangan lisensi Operator Bejana Tekanan tanpa dasar.
 
 **Kesimpulan:** riset regulasi awal selesai; kategori belum lolos gerbang aktivasi dan tidak dibuatkan halaman layanan.
+
+
+### Addendum riset — Operator Pesawat Angkat/Angkut untuk pemindahan Bejana/Tangki
+
+Penelusuran lanjutan mengidentifikasi Permenaker 8 Tahun 2020 sebagai dasar relevan jika kegiatan pengangkutan/pemindahan bejana atau tangki dilakukan dengan Pesawat Angkat dan/atau Pesawat Angkut. JDIH Kemnaker mencantumkan regulasi ini berstatus Berlaku.
+
+- Pasal 1 angka 16 dan 18 mendefinisikan Operator PAA dan Lisensi K3.
+- Pasal 141–142 mensyaratkan Operator sesuai jenis dan kapasitas alat.
+- Pasal 145 dan 151 menguraikan kelompok Operator Pesawat Angkat dan Pesawat Angkut, termasuk crane, forklift/lifttruck dan truk pengangkut bahan berbahaya.
+- Pasal 162 ayat (2): Lisensi K3 Operator berlaku 5 tahun dan dapat diperpanjang untuk jangka waktu yang sama.
+- Pasal 162 ayat (4): perpanjangan oleh Pengurus dan/atau Pengusaha kepada Direktur Jenderal dengan Lisensi K3 asli, surat sehat kerja, KTP, sertifikat kompetensi sesuai jenis/kualifikasi, serta pas foto 2x3 (3 lembar) dan 4x6 (2 lembar).
+- Pasal 162 ayat (5): pengajuan paling lambat 30 hari sebelum berakhir.
+- Pasal 163: lisensi terkait perusahaan yang mengajukan.
+
+Implikasi: tidak dibuat produk khusus “Operator Bejana Tekanan dan Tangki Timbun”. Kebutuhan pelanggan harus diarahkan ke jenis Lisensi K3 Operator PAA sesuai alat yang benar-benar dioperasikan (atau rigger jika tugasnya pengikatan muatan), bukan berdasarkan jenis muatan semata. Untuk kendaraan pengangkut bahan berbahaya, pastikan cakupan alat/pekerjaan dan dokumen aktual terlebih dahulu.
+
+**Pekerjaan lanjutan sebelum layanan dibuat:** verifikasi alat dan kelas/kualifikasi, nomenklatur dokumen aktual, SOP proses perpanjangan, ruang lingkup PJK3 dan akses Adyuta, serta tarif/komponen biaya. Tidak ada halaman layanan atau harga baru yang dibuat dalam commit ini.
