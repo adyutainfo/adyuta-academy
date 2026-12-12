@@ -220,13 +220,13 @@ Pemeriksaan ulang dilakukan terhadap halaman JDIH Permenaker 8 Tahun 2020, halam
 - [x] Regulasi utama dan status berlakunya diperiksa.
 - [x] Masa berlaku, batas waktu, pemohon, dan dokumen perpanjangan diekstrak dari Pasal 10.
 - [x] Ketentuan perubahan lisensi akibat pindah tempat kerja diperiksa pada Pasal 12.
-- [x] Draft internal dibuat dengan `draft: true`, tanpa harga, dan tidak masuk katalog publik.
+- [x] Halaman informasi publik tersedia dengan `draft: false`, tanpa harga, dan membuka konsultasi awal gratis.
 - [ ] Konfirmasi tertulis/operasional mengenai mekanisme portal dan hak akses yang dapat digunakan Adyuta.
 - [ ] Konfirmasi apakah ruang lingkup PJK3 Adyuta mencakup pendampingan kategori ini dan batas perannya terhadap pemakai sebagai pemohon.
 - [ ] Konfirmasi petugas internal, alur dokumen aman, dan biaya yang benar-benar berlaku sebelum penawaran.
-- [ ] CI untuk commit draft dan QA teknis selesai; QA visual manual belum dilakukan.
+- [ ] CI untuk halaman publik dan QA teknis selesai; QA visual manual belum dilakukan.
 
-**Kesimpulan:** dasar regulasi perpanjangan sudah cukup untuk menyusun konten edukasi dan draft internal, tetapi belum cukup untuk mengaktifkan layanan publik. Pertahankan draft sebagai non-publik sampai mekanisme pengajuan dan ruang lingkup operasional Adyuta dikonfirmasi.
+**Kesimpulan:** halaman Operator Pesawat Uap tersedia untuk informasi publik dan konsultasi awal gratis. Pendampingan kasus tetap memerlukan konfirmasi mekanisme portal, peran pemakai sebagai pengaju, ruang lingkup PJK3, hak akses, dan biaya yang berlaku.
 
 
 ## 9. Validasi rumpun Lisensi K3 Pesawat Tenaga dan Produksi (PTP) (13 Desember 2026)
