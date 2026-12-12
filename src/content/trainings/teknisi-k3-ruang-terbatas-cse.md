@@ -7,8 +7,8 @@ slug: teknisi-k3-ruang-terbatas-cse
 title: "Teknisi K3 Ruang Terbatas (CSE)"
 description: "Teknisi K3 Ruang Terbatas (CSE) adalah pekerja yang ditunjuk untuk melaksanakan pekerjaan di ruang terbatas dengan menerapkan persyaratan K3, mengenali bahaya, menjalankan prosedur kerja aman, serta melakukan pemasangan, perakitan, pemeliharaan, perawatan, perbaikan, atau pemeriksaan peralatan sesuai kompetensi dan kewenangannya."
 featuredImage:
-  src: "/images/hero/training-featured-fallback.webp"
-  alt: "Teknisi menyiapkan pekerjaan dan peralatan keselamatan sebelum bekerja di ruang terbatas"
+  src: "/images/hero/23-teknisi-k3-ruang-terbatas-cse-staff.webp"
+  alt: "Pelatihan Teknisi K3 Ruang Terbatas (CSE) adalah pembelajaran izin kerja, pengendalian bahaya, pemantauan atmosfer, harness, dan lifeline"
 categoryIds: []
 pubDate: '2026-12-11T00:00:00+07:00'
 updatedDate: '2026-12-11T00:00:00+07:00'
