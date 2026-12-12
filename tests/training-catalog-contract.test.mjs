@@ -24,18 +24,18 @@ test('2027 manifest contains 28 unique, sequentially ordered programs with paire
 });
 
 test('catalog table of contents renders rows from the selected yearly manifest', () => {
-  assert.match(route, /getTrainingCatalog\(2027\)/);
-  assert.match(route, /catalog\.programs\.map/);
-  assert.match(route, /data-toc-row=/);
-  assert.match(route, /href=\{\`#training-\$\{entry\.slug\}\`\}/);
-  assert.match(route, /entry\.title/);
+  assert.ok(route.includes('getTrainingCatalog(2027)'));
+  assert.ok(route.includes('catalog.programs.map'));
+  assert.ok(route.includes('data-toc-row='));
+  assert.ok(route.includes('href={`#training-${entry.slug}`}'));
+  assert.ok(route.includes('entry.title'));
 });
 
 test('catalog generator derives PDF sequence and validation from the yearly manifest', () => {
-  assert.match(generator, /training-catalogs\\/\$\{year\}\.json/);
-  assert.match(generator, /\[manifest\.cover, manifest\.toc, \.\.\.manifest\.programs\.map/);
-  assert.match(generator, /manifest\.programs\.length \+ 2/);
-  assert.match(generator, /source\.getPageCount\(\) !== 1/);
-  assert.match(generator, /Subtype: PDFName\.of\('Link'\)/);
-  assert.doesNotMatch(generator, /'pelatihan-calon-ahli-k3-listrik\.pdf'/);
+  assert.ok(generator.includes('../src/data/training-catalogs/${year}.json'));
+  assert.ok(generator.includes('[manifest.cover, manifest.toc, ...manifest.programs.map'));
+  assert.ok(generator.includes('manifest.programs.length + 2'));
+  assert.ok(generator.includes('source.getPageCount() !== 1'));
+  assert.ok(generator.includes("Subtype: PDFName.of('Link')"));
+  assert.ok(!generator.includes("'pelatihan-calon-ahli-k3-listrik.pdf'"));
 });
