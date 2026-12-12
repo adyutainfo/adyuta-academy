@@ -412,3 +412,31 @@ Pemeriksaan ulang dilakukan terhadap halaman JDIH Permenaker 8 Tahun 2020, halam
 - [ ] Telusuri regulasi spesifik sesuai moda pengangkutan/alat yang benar-benar digunakan, bila kasus pelanggan mengarah ke operator forklift, crane, atau kendaraan tertentu.
 
 **Kesimpulan:** roadmap untuk sementara ditutup dengan status **belum tervalidasi sebagai layanan perpanjangan lisensi**. Tidak dibuat file layanan publik maupun draft layanan yang menyiratkan adanya prosedur perpanjangan Operator. Tahap berikutnya adalah memastikan nomenklatur dokumen aktual dan dasar kewenangannya; setelah itu baru dapat diputuskan apakah kebutuhan tersebut merupakan perpanjangan lisensi, sertifikasi kompetensi, atau kewenangan operator alat angkut lain.
+
+
+### Addendum — hubungan dengan Lisensi Operator Pesawat Angkat dan Pesawat Angkut (13 Desember 2026)
+
+Penelusuran lanjutan menemukan dasar yang lebih tepat untuk kasus ketika pengangkutan/pemindahan Bejana Tekanan atau Tangki Timbun menggunakan Pesawat Angkat dan/atau Pesawat Angkut:
+
+- **Permenaker 8 Tahun 2020 tentang K3 Pesawat Angkat dan Pesawat Angkut** tercantum berstatus Berlaku pada JDIH Kemnaker: https://jdih.kemnaker.go.id/peraturan/detail/1668/peraturan-menteri-nomor-8-tahun-2020
+- PDF resmi: https://jdih.kemnaker.go.id/asset/data_puu/Permen_8_Tahun_2020.pdf
+- Pasal 1 angka 16 mendefinisikan Operator sebagai tenaga kerja yang memiliki kemampuan/keterampilan khusus dalam pengoperasian Pesawat Angkat dan Pesawat Angkut. Pasal 1 angka 18 mendefinisikan Lisensi K3 sebagai kartu tanda kewenangan bagi Teknisi, Operator, atau Juru Ikat (rigger) bidang tersebut.
+- Pasal 140 ayat (3)–(4) membedakan bukti kompetensi (sertifikat kompetensi) dari bukti kewenangan (Lisensi K3).
+- Pasal 141–142 mengatur bahwa pengoperasian Pesawat Angkat/Angkut dilakukan Operator dengan kualifikasi sesuai jenis dan kapasitas alat. Operator dibagi menjadi Operator Pesawat Angkat dan Operator Pesawat Angkut.
+- Pasal 145 dan Pasal 151 memerinci kelompok alat, antara lain crane, forklift/lifttruck, truk pengangkut bahan berbahaya, dan jenis alat lain. Kualifikasi Operator mengikuti jenis alat dan kelas yang relevan (misalnya Pasal 152–156).
+- Pasal 159 mengatur perolehan Lisensi K3 Operator. Pasal 162 ayat (2) menetapkan Lisensi K3 Teknisi, Operator, dan/atau rigger berlaku 5 tahun dan dapat diperpanjang untuk jangka waktu yang sama.
+- Pasal 162 ayat (4) menetapkan dokumen perpanjangan: Lisensi K3 asli, surat keterangan sehat untuk bekerja dari dokter, fotokopi KTP, fotokopi sertifikat kompetensi sesuai jenis/kualifikasi, dan pas foto berwarna 2x3 sebanyak 3 lembar serta 4x6 sebanyak 2 lembar. Permohonan diajukan Pengurus dan/atau Pengusaha kepada Direktur Jenderal.
+- Pasal 162 ayat (5): permohonan diajukan paling lambat 30 hari sebelum masa berlaku berakhir.
+- Pasal 163 ayat (1): Lisensi K3 hanya berlaku selama personel bekerja di perusahaan yang mengajukan permohonan. Perubahan perusahaan sebelum lisensi berakhir diatur pada ayat (2).
+
+### Implikasi untuk istilah “Operator Bejana Tekanan dan Tangki Timbun”
+
+Permenaker 37/2016 Pasal 59 ayat (1) mengatur bahwa pengangkutan Bejana Tekanan dan Tangki Timbun dilakukan Operator K3, tetapi tidak membentuk nomenklatur lisensi khusus dengan nama “Operator Bejana Tekanan dan Tangki Timbun”. Pasal 59 ayat (4) merujuk kompetensi dan kewenangan pada peraturan perundang-undangan. Bila aktivitasnya menggunakan Pesawat Angkat/Angkut, dasar kewenangan operator alat yang relevan perlu diperiksa berdasarkan Permenaker 8/2020.
+
+Contoh klasifikasi untuk konsultasi (bukan penetapan otomatis):
+- Pemindahan silinder/bejana dengan forklift: periksa Lisensi K3 Operator forklift/lifttruck sesuai kelas/kapasitas dan jenis alat.
+- Pengangkatan bejana/tangki dengan crane: periksa Lisensi K3 Operator keran angkat sesuai jenis dan kelas/kapasitas; kebutuhan rigger diperiksa terpisah.
+- Pengangkutan dengan truk pengangkut bahan berbahaya: periksa apakah kendaraan/aktivitas dan kategori operator masuk ruang lingkup Pasal 151 huruf d serta persyaratan terkait; jangan mengasumsikan semua kendaraan pengangkut bejana termasuk kategori tersebut.
+- Pengangkutan/pemindahan yang tidak menggunakan Pesawat Angkat/Angkut yang diatur Permenaker 8/2020: perlu pemeriksaan dasar regulasi lain yang relevan; jangan mengekstrapolasi lisensi PAA.
+
+**Kesimpulan yang diperbarui:** bukan berarti semua Operator yang disebut Pasal 59 otomatis memerlukan satu lisensi khusus Bejana/Tangki. Jika pekerja mengoperasikan alat yang termasuk Pesawat Angkat/Angkut, layanan perpanjangan yang tepat dapat berupa perpanjangan Lisensi K3 Operator Pesawat Angkat dan Pesawat Angkut menurut jenis/kualifikasi alat. Sebelum membuat halaman layanan, perlu diketahui jenis alat, kelas, dokumen aktual yang dipegang, dan dikonfirmasi SOP serta hak akses/ruang lingkup PJK3 Adyuta. Jangan menetapkan harga atau menyatakan Adyuta dapat mengajukan kategori tersebut sebelum verifikasi operasional.
