@@ -96,12 +96,12 @@ blocks:
     id: "faq-operator-crane"
     title: "Pertanyaan yang perlu dipastikan"
     items:
-      - quest: "Apakah semua jenis crane memiliki kelas operator yang sama?"
+      - question: "Apakah semua jenis crane memiliki kelas operator yang sama?"
         answer: "Tidak semua. Operator keran angkat umumnya dibagi kelas III, II, dan I, tetapi jenis tertentu seperti hydraulic drilling rig dan piling crane/mesin pancang memiliki ketentuan khusus. Jenis alat dan kewenangannya harus diperiksa."
-      - quest: "Apa dasar pembagian kelas operator crane?"
+      - question: "Apa dasar pembagian kelas operator crane?"
         answer: "Pasal 147–149 dan ketentuan kewenangan dalam peraturan membedakan kelas berdasarkan jenis alat, kapasitas angkat, atau tinggi menara."
-      - quest: "Berapa masa berlaku Lisensi K3 Operator crane?"
+      - question: "Berapa masa berlaku Lisensi K3 Operator crane?"
         answer: "Pasal 162 ayat (2) menetapkan lima tahun dan dapat diperpanjang untuk jangka waktu yang sama."
-      - quest: "Apakah lisensi Operator crane sama dengan lisensi rigger?"
+      - question: "Apakah lisensi Operator crane sama dengan lisensi rigger?"
         answer: "Tidak. Operator dan Juru Ikat (rigger) merupakan kategori personel yang berbeda dan masing-masing memiliki kewenangan tersendiri."
 ---

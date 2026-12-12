@@ -96,12 +96,12 @@ blocks:
     id: "faq-operator-forklift"
     title: "Pertanyaan yang perlu dipastikan"
     items:
-      - quest: "Apakah forklift kelas I dan kelas II memiliki persyaratan yang sama?"
+      - question: "Apakah forklift kelas I dan kelas II memiliki persyaratan yang sama?"
         answer: "Tidak. Pasal 153 membedakan persyaratan pendidikan, pengalaman, dan usia untuk kelas II dan kelas I. Perpanjangan tetap harus dicocokkan dengan kelas dan sertifikat kompetensi yang dimiliki."
-      - quest: "Berapa lama masa berlaku Lisensi K3 Operator forklift?"
+      - question: "Berapa lama masa berlaku Lisensi K3 Operator forklift?"
         answer: "Pasal 162 ayat (2) menetapkan masa berlaku lima tahun dan dapat diperpanjang untuk jangka waktu yang sama."
-      - quest: "Siapa yang mengajukan perpanjangan?"
+      - question: "Siapa yang mengajukan perpanjangan?"
         answer: "Pengusaha dan/atau Pengurus mengajukan permohonan kepada Direktur Jenderal. Peran pendampingan PJK3 dan hak akses aktual perlu diverifikasi."
-      - quest: "Apakah Adyuta sudah menerima pengajuan perpanjangan forklift?"
+      - question: "Apakah Adyuta sudah menerima pengajuan perpanjangan forklift?"
         answer: "Belum ada penawaran publik untuk kategori ini. Adyuta perlu memverifikasi cakupan PJK3, hak akses, SOP, dan kesiapan operasional terlebih dahulu."
 ---
