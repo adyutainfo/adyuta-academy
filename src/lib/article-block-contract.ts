@@ -89,44 +89,6 @@ function componentGroup(type: string): string {
 
 type ArticleRecord = { id: number; slug: string; title: string; blocks?: Record<string, unknown>[] };
 
-export function collectArticleBlockIssues(articles: ArticleRecord[]): string[] {
-  const issues: string[] = [];
-  for (const article of articles) {
-    const blocks = article.blocks ?? [];
-    const seenTypes = new Map<string, number>();
-    const seenComponents = new Map<string, string>();
-
-    for (const [index, block] of blocks.entries()) {
-      const type = typeof block.type === 'string' ? block.type : '';
-      const where = `Artikel ${article.slug} (id ${article.id}) block ke-${index + 1}`;
-      if (!type) {
-        issues.push(`${where}: type wajib ada.`);
-        continue;
-      }
-      if (!validTypes.has(type)) {
-        issues.push(`${where}: type "${type}" tidak dikenal. Gunakan type yang terdaftar di article-block-contract.`);
-        continue;
-      }
-
-      const firstType = seenTypes.get(type);
-      if (firstType !== undefined) {
-        issues.push(`${where}: type "${type}" dipanggil berulang (pertama di block ke-${firstType}). Setiap block dalam satu artikel harus memakai type unik.`);
-      } else {
-        seenTypes.set(type, index + 1);
-      }
-
-      const group = componentGroup(type);
-      const firstComponent = seenComponents.get(group);
-      if (firstComponent !== undefined && firstComponent !== type) {
-        issues.push(`${where}: komponen "${group}" dipakai berulang lewat type "${type}" (sudah dipakai oleh "${firstComponent}"). Gunakan variasi komponen yang berbeda.`);
-      } else if (firstComponent === undefined) {
-        seenComponents.set(group, type);
-      }
-    }
-  }
-  return issues;
-}
-
 type UnknownBlock = Record<string, unknown>;
 
 function isText(value: unknown): value is string {
@@ -252,7 +214,6 @@ function validateBlockShape(type: string, block: UnknownBlock, where: string, is
   }
 }
 
-type ArticleRecord = { id: number; slug: string; title: string; blocks?: Record<string, unknown>[] };
 
 export function collectArticleBlockIssues(articles: ArticleRecord[]): string[] {
   const issues: string[] = [];
@@ -309,6 +270,6 @@ export function collectArticleBlockIssues(articles: ArticleRecord[]): string[] {
 export function assertArticleBlockContract(articles: ArticleRecord[]): void {
   const issues = collectArticleBlockIssues(articles);
   if (issues.length > 0) {
-    throw new Error(`Kontrak block artikel gagal (${issues.length} masalah):\\n- ${issues.join('\\n- ')}`);
+    throw new Error(`Kontrak block artikel gagal (${issues.length} masalah):\n- ${issues.join('\n- ')}`);
   }
 }
