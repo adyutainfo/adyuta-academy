@@ -14,10 +14,14 @@
 | [TemanK3 — Flow Chart Layanan K3](https://temank3.kemnaker.go.id/page/flowchart) | Portal resmi menampilkan SOP khusus **Perpanjangan Surat Keputusan Penunjukan Ahli K3 Umum**, terpisah dari SOP penerbitan SKP Ahli K3 Umum dan SOP penerbitan lisensi personel K3. | Ada bukti alur khusus SKP Ahli K3 Umum. Jangan menggeneralisasi SOP tersebut ke seluruh Ahli K3 spesialis. |
 | [TemanK3 — SOP Perpanjangan SKP Ahli K3 Umum (gambar alur)](https://temank3.kemnaker.go.id/public/media/flowchart/241202021703.jpg) | Gambar alur yang ditautkan portal bertajuk standar operasional prosedur penerbitan/perpanjangan SKP Ahli K3 Umum melalui aplikasi TemanK3. | Jalur layanan resmi melibatkan proses instansi/portal. Pendamping tidak mengambil alih kewenangan persetujuan atau penerbitan. Detail dokumen/PNBP perlu dikonfirmasi dari tampilan SOP terbaru sebelum dipublikasikan sebagai checklist. |
 | [TemanK3 — User Guide Perpanjangan Personel K3, versi 2.1](https://temank3.kemnaker.go.id/public/media/files/220720025302.pdf) | Panduan resmi ini menjelaskan alur akun personel mandiri, data lisensi, permohonan perpanjangan, unggah dokumen, serta monitoring. Panduan bertanggal/berversi lama (TemanK3 Ver. 2.1); di dalamnya terdapat pemeriksaan data e-Personel K3 dan dokumen yang berbeda menurut kategori personel. | Berguna untuk memahami konsep alur portal, tetapi **jangan menjadikan panduan lama sebagai satu-satunya sumber persyaratan 2026**. Minta konfirmasi daftar dokumen terbaru untuk setiap kategori dan akun pemohon. |
-| [JDIH Kemnaker — Permenaker 8 Tahun 2020 tentang K3 Pesawat Angkat dan Pesawat Angkut](https://jdih.kemnaker.go.id/peraturan/detail/1668/peraturan-menteri-nomor-8-tahun-2020) | Status JDIH **berlaku**. Regulasi mengatur K3 PAA, kualifikasi, dan persyaratan operator/petugas. JDIH menyatakan regulasi ini mencabut PER.09/MEN/VII/2010. | Untuk operator PAA (misalnya forklift/crane/rigger), jangan menggunakan PER.09/MEN/VII/2010 sebagai dasar hukum aktif. Periksa Permenaker 8/2020 dan ketentuan pelaksana/portal terkini. |
+| [JDIH Kemnaker — Permenaker 8 Tahun 2020 tentang K3 Pesawat Angkat dan Pesawat Angkut](https://jdih.kemnaker.go.id/peraturan/detail/1668/peraturan-menteri-nomor-8-tahun-2020) | Status JDIH **berlaku**. Pasal 162 membedakan masa berlaku SKP/kartu kewenangan Ahli K3 PAA (3 tahun) dari Lisensi K3 operator/teknisi/rigger (5 tahun). Perpanjangan lisensi operator/teknisi/rigger diajukan perusahaan/pengurus, dengan dokumen yang ditentukan Pasal 162 ayat (4), paling lambat 30 hari sebelum berakhir. Pasal 163 mengatur perubahan dokumen bila pindah perusahaan. Regulasi ini mencabut PER.09/MEN/VII/2010. | Untuk operator PAA (misalnya forklift/crane/rigger), gunakan Permenaker 8/2020. Jangan menggunakan checklist PER.09/2010 yang sudah dicabut. Bedakan lisensi operator 5 tahun dari SKP Ahli K3 PAA 3 tahun. |
 | [JDIH Kemnaker — Permenakertrans PER.09/MEN/VII/2010](https://jdih.kemnaker.go.id/peraturan/detail/159/peraturan-menakertrans-nomor-9-tahun-2010) | Status JDIH **tidak berlaku**, dicabut oleh Permenaker 8 Tahun 2020. Pasal 23 regulasi lama pernah mengatur lisensi dan buku kerja berlaku lima tahun beserta lampiran perpanjangan. | Jangan menyalin masa berlaku lima tahun atau checklist Pasal 23 dari regulasi yang telah dicabut ke halaman layanan operator PAA. |
 | [JDIH Kemnaker — Permenaker 4 Tahun 2025 tentang Operator Pesawat Uap](https://jdih.kemnaker.go.id/peraturan/detail/2684) | Status JDIH **berlaku**; mengatur kualifikasi, tugas, kewenangan, sertifikasi kompetensi, dan lisensi K3 operator pesawat uap. Regulasi ini mencabut PER.01/MEN/1988. | Operator boiler/pesawat uap perlu ditinjau menurut regulasi 2025 yang baru; jangan memakai persyaratan dari peraturan lama. |
 | [JDIH Kemnaker — Kepmenaker 46 Tahun 2025 tentang KKNI K3 Pesawat Angkat dan Pesawat Angkut](https://jdih.kemnaker.go.id/peraturan/detail/2645/keputusan-menteri-ketenagakerjaan-nomor-46-tahun-2025) | Status **berlaku**; menetapkan jenjang kualifikasi K3 PAA. | Nomenklatur kualifikasi/sertifikasi kompetensi berkembang; jangan menganggap kelas di materi promosi kompetitor otomatis sama dengan jenjang kualifikasi atau lisensi. |
+| [JDIH Kemnaker — Permenaker 38 Tahun 2016 tentang K3 Pesawat Tenaga dan Produksi](https://jdih.kemnaker.go.id/peraturan/detail/1430/peraturan-menteri-nomor-38-tahun-2016) | Status **berlaku**. Pasal 121 menetapkan lisensi K3 operator/teknisi berlaku 5 tahun, dapat diperpanjang untuk masa yang sama; permohonan diajukan paling lambat 30 hari sebelum berakhir. Lisensi hanya berlaku selama personel bekerja di perusahaan yang mengajukan. | Untuk operator/teknisi PTP, gunakan aturan bidang ini; jangan menggeneralisasi ke rumpun alat lain. |
+| [JDIH Kemnaker — Permenaker 6 Tahun 2017 tentang K3 Elevator dan Eskalator](https://jdih.kemnaker.go.id/peraturan/detail/1498/peraturan-menteri-ketenagakerjaan-nomor-6-tahun-2017) | Status **berlaku**. Pasal 60 menetapkan lisensi K3 operator/teknisi berlaku 5 tahun, dapat diperpanjang untuk masa yang sama, dan permohonan diajukan paling lambat 30 hari sebelum berakhir. | Pisahkan operator/teknisi elevator dan eskalator dari kategori PAA biasa. |
+| [JDIH Kemnaker — Permenaker 37 Tahun 2016 tentang K3 Bejana Tekanan dan Tangki Timbun](https://jdih.kemnaker.go.id/peraturan/detail/1429) | Status **berlaku**. Pasal 62 mengatur lisensi K3 teknisi bejana tekanan/tangki timbun berlaku 5 tahun dan dapat diperpanjang; permohonan diajukan paling lambat 30 hari sebelum berakhir. | Aturan yang diperiksa menyebut teknisi; jangan menjualnya sebagai perpanjangan SIO operator tanpa dasar. |
+| [JDIH Kemnaker — Permenaker 12 Tahun 2015 tentang K3 Listrik](https://jdih.kemnaker.go.id/peraturan/detail/610/peraturan-menteri-nomor-12-tahun-2015) dan [Permenaker 33 Tahun 2015](https://jdih.kemnaker.go.id/peraturan/detail/1156/) | Kedua halaman JDIH berstatus **berlaku**; Permenaker 33/2015 mengubah ketentuan pemeriksaan/pengujian pada Permenaker 12/2015. | Belum cukup dasar untuk menawarkan satu produk generik perpanjangan “SIO operator listrik”. |
 | [TemanK3 — Peraturan dan dokumen K3](https://temank3.kemnaker.go.id/page/perundangan) | Portal mengelompokkan referensi per rumpun, termasuk PAA, pesawat tenaga dan produksi, pesawat uap, bejana tekanan, elevator/eskalator, listrik, dan bidang lain. | Katalog SIO harus dikembangkan per rumpun dan diverifikasi satu per satu. |
 
 ## 2. Temuan SKP Ahli K3
@@ -41,19 +45,45 @@
 ### Pesawat Angkat dan Pesawat Angkut (PAA)
 
 - Permenaker 8 Tahun 2020 berstatus berlaku dan menggantikan PER.09/MEN/VII/2010.
-- Permenaker 8/2020 mengatur operator pesawat angkat dan operator pesawat angkut, kualifikasi, serta persyaratan personel. Juru ikat (rigger) juga diatur sebagai kategori tersendiri.
-- Karena aturan 2010 telah dicabut, ketentuan perpanjangan lima tahun dan daftar dokumen Pasal 23 PER.09/MEN/VII/2010 tidak boleh dipakai sebagai ketentuan aktif tanpa dasar baru.
-- User Guide TemanK3 versi 2.1 memperlihatkan kategori seperti Operator Forklift dan Juru Ikat (Rigger), klasifikasi dan kelas, serta proses permohonan perpanjangan. Namun, contoh layar tersebut tidak menggantikan konfirmasi peraturan dan prosedur portal terkini.
+- Pasal 162 membedakan **SKP dan kartu tanda kewenangan Ahli K3 PAA: 3 tahun** dari **Lisensi K3 Teknisi, Operator, dan/atau Juru Ikat (rigger): 5 tahun**; keduanya dapat diperpanjang untuk jangka waktu yang sama.
+- Untuk perpanjangan lisensi operator/teknisi/rigger, Pasal 162 ayat (4) menyebut asli lisensi, surat sehat dokter, fotokopi KTP, fotokopi sertifikat kompetensi sesuai jenis/kualifikasi, serta pas foto 2x3 dan 4x6. Pengajuan dilakukan oleh Pengurus dan/atau Pengusaha paling lambat 30 hari sebelum masa berlaku berakhir.
+- Pasal 163 menyatakan dokumen hanya berlaku selama personel bekerja di perusahaan yang mengajukan. Bila pindah perusahaan sebelum masa berlaku berakhir, perubahan dokumen dapat dimohonkan oleh perusahaan tempat bekerja yang baru.
+- Karena aturan 2010 telah dicabut, jangan gunakan checklist PER.09/MEN/VII/2010. Gunakan pasal dan persyaratan Permenaker 8/2020.
+- User Guide TemanK3 versi 2.1 memperlihatkan kategori seperti Operator Forklift dan Juru Ikat (Rigger), klasifikasi dan kelas, serta proses permohonan perpanjangan. Contoh layar tidak menggantikan konfirmasi prosedur portal terkini.
 
 ### Pesawat Uap
 
-- Permenaker 4 Tahun 2025 tentang Operator Pesawat Uap berstatus berlaku.
-- Regulasi ini mencabut PER.01/MEN/1988.
-- Setiap konsultasi operator boiler/pesawat uap harus menggunakan nomenklatur dan persyaratan menurut aturan 2025; jangan menggunakan checklist lama dari pemasaran kompetitor.
+- Permenaker 4 Tahun 2025 tentang Operator Pesawat Uap berstatus berlaku dan mencabut PER.01/MEN/1988.
+- Naskah final mengatur kualifikasi, tugas, kewenangan, sertifikasi kompetensi, dan lisensi K3. Detail pasal perpanjangan perlu dibaca langsung dari naskah final; berkas rancangan tidak boleh dipakai sebagai dasar persyaratan final.
+- Setiap konsultasi operator boiler/pesawat uap harus menggunakan nomenklatur dan persyaratan menurut aturan 2025.
+
+### Pesawat Tenaga dan Produksi (PTP)
+
+- Permenaker 38 Tahun 2016 berstatus berlaku.
+- Pasal 121 menetapkan lisensi K3 operator/teknisi berlaku 5 tahun dan dapat diperpanjang untuk jangka waktu yang sama.
+- Permohonan diajukan oleh Pengusaha dan/atau Pengurus paling lambat 30 hari sebelum masa berlaku berakhir, dengan persyaratan Pasal 120 ayat (1) dan lisensi K3 asli.
+- Pasal 122 membatasi keberlakuan lisensi selama personel bekerja di perusahaan yang mengajukan.
+
+### Elevator dan Eskalator
+
+- Permenaker 6 Tahun 2017 berstatus berlaku.
+- Pasal 60 menetapkan lisensi K3 operator/teknisi berlaku 5 tahun dan dapat diperpanjang untuk jangka waktu yang sama.
+- Permohonan diajukan oleh Pengusaha dan/atau Pengurus paling lambat 30 hari sebelum berakhir, dengan persyaratan Pasal 59 ayat (1) dan lisensi K3.
+
+### Bejana Tekanan dan Tangki Timbun
+
+- Permenaker 37 Tahun 2016 berstatus berlaku.
+- Pasal 62 mengatur lisensi K3 teknisi Bejana Tekanan dan Tangki Timbun berlaku 5 tahun dan dapat diperpanjang; permohonan diajukan paling lambat 30 hari sebelum berakhir.
+- Jangan mengubah kategori teknisi menjadi “operator” dalam katalog tanpa sumber yang menunjukkan nomenklatur tersebut.
+
+### Listrik
+
+- Permenaker 12 Tahun 2015 dan perubahannya melalui Permenaker 33 Tahun 2015 berstatus berlaku pada halaman JDIH yang diperiksa.
+- Aturan ini mengatur K3 listrik di tempat kerja dan pemeriksaan/pengujian instalasi; audit ini belum menemukan dasar yang cukup untuk menawarkan satu produk generik “perpanjangan SIO operator listrik”.
 
 ### Jenis operator lainnya
 
-Untuk pesawat tenaga dan produksi, bejana tekanan/tangki timbun, elevator/eskalator, listrik, dan rumpun lain, rujukan harus ditetapkan menurut peraturan bidang masing-masing. Temuan pada halaman perundangan TemanK3 menunjukkan tiap rumpun memiliki dasar aturan berbeda. Belum cukup bukti pada pemeriksaan ini untuk menerbitkan daftar perpanjangan dan persyaratan yang seragam bagi seluruh kategori tersebut.
+Untuk PTP, elevator/eskalator, dan teknisi bejana tekanan/tangki timbun sudah ditemukan pasal perpanjangan spesifik; rincian dicatat pada bagian masing-masing. Untuk listrik dan rumpun lain, dasar yang ditemukan belum cukup untuk membuat produk perpanjangan operator generik.
 
 ## 4. Matriks keputusan konten saat ini
 
@@ -61,7 +91,11 @@ Untuk pesawat tenaga dan produksi, bejana tekanan/tangki timbun, elevator/eskala
 |---|---|---|---|
 | SKP Ahli K3 Umum | PER-02/MEN/1992; SOP khusus perpanjangan di TemanK3 | Boleh dipasarkan sebagai konsultasi/pemeriksaan awal dan pendampingan administrasi dengan batas kewenangan jelas | Persetujuan, penerbitan, waktu pasti, atau persyaratan universal tanpa cek data |
 | SKP Ahli K3 spesialis | Perlu telaah aturan dan SOP bidang masing-masing | Konsultasi awal saja; status layanan dikonfirmasi per bidang | Prosedur yang sama dengan Ahli K3 Umum |
-| Lisensi/SIO operator PAA | Permenaker 8/2020; Kepmenaker 46/2025; alur portal TemanK3 | Konsultasi identifikasi dokumen, alat, klasifikasi, kelas, dan status | Checklist PER.09/2010, masa berlaku lima tahun dari aturan yang dicabut, atau jaminan semua jenis bisa diperpanjang |
+| Lisensi K3 operator/teknisi/rigger PAA | Permenaker 8/2020 Pasal 162–163; Kepmenaker 46/2025; alur portal TemanK3 | Boleh menjelaskan masa berlaku lisensi operator 5 tahun, SKP Ahli K3 PAA 3 tahun, tenggat 30 hari, dan dokumen Pasal 162(4) | Mengutip checklist PER.09/2010 yang dicabut; menyamakan masa berlaku lisensi operator dengan SKP Ahli K3 PAA |
+| Operator/teknisi PTP | Permenaker 38/2016 Pasal 120–122 | Konsultasi perpanjangan dapat dijelaskan dengan masa berlaku 5 tahun dan tenggat 30 hari | Menganggap semua mesin/jenis operator di luar cakupan regulasi memiliki prosedur sama |
+| Operator/teknisi elevator dan eskalator | Permenaker 6/2017 Pasal 59–61 | Konsultasi perpanjangan dapat dijelaskan dengan masa berlaku 5 tahun dan tenggat 30 hari | Mencampur kategori ini dengan PAA atau PTP |
+| Teknisi bejana tekanan/tangki timbun | Permenaker 37/2016 Pasal 61–64 | Hanya konsultasi untuk kategori teknisi sesuai nomenklatur aturan | Menjualnya sebagai perpanjangan SIO operator tanpa dasar |
+| Personel K3 listrik | Permenaker 12/2015 jo. 33/2015 | Konsultasi K3 listrik setelah jenis peran/dokumen diidentifikasi | Mengiklankan perpanjangan SIO operator listrik generik tanpa sumber yang tepat |
 | Operator pesawat uap/boiler | Permenaker 4/2025 | Konsultasi kasus per kasus setelah identifikasi dokumen | Menggunakan syarat PER.01/1988 atau menyamakan proses dengan PAA |
 | Operator rumpun lain | Peraturan bidang masing-masing belum ditelaah lengkap dalam audit ini | Belum menjadi item katalog spesifik | Menyatakan layanan tersedia atau mengutip syarat tanpa sumber |
 
@@ -70,7 +104,7 @@ Untuk pesawat tenaga dan produksi, bejana tekanan/tangki timbun, elevator/eskala
 1. Ganti penyebutan generik “perpanjangan SKP Ahli K3” pada materi yang menjelaskan prosedur menjadi “perpanjangan SKP Ahli K3 Umum” jika yang dirujuk adalah SOP TemanK3 yang ditemukan.
 2. Tetap izinkan pengunjung dengan bidang spesialis untuk berkonsultasi, tetapi nyatakan bahwa mekanisme harus diverifikasi secara terpisah.
 3. Pada halaman SIO, minta pengunjung menyebutkan jenis alat, klasifikasi, kelas, nama dokumen, tanggal berlaku, dan penerbit.
-4. Jangan menampilkan masa berlaku lima tahun untuk SIO operator PAA berdasarkan PER.09/MEN/VII/2010 karena peraturan tersebut sudah dicabut.
+4. Untuk PAA, gunakan masa berlaku 5 tahun bagi lisensi operator/teknisi/rigger dan 3 tahun bagi SKP/kartu kewenangan Ahli K3 PAA sesuai Pasal 162 Permenaker 8/2020. Jangan merujuk masa berlaku atau checklist PER.09/MEN/VII/2010 yang telah dicabut.
 5. Jangan memublikasikan daftar berkas final sampai SOP/portal versi terkini untuk jenis personel tersebut telah diperiksa.
 6. Tambahkan rujukan regulasi resmi pada halaman konten; tautkan sumber JDIH/TemanK3, bukan halaman kompetitor.
 7. Pastikan kontrak layanan internal menentukan apakah Adyuta Academy hanya memberi konsultasi atau melakukan pendampingan administrasi. Jangan menyebut diri sebagai PJK3 atau mitra resmi tanpa bukti penunjukan/kerja sama yang sah.
@@ -90,5 +124,5 @@ Hal-hal berikut tidak dapat dipastikan dari peraturan publik dan harus diputuska
 - Pemeriksaan dilakukan pada 13 Desember 2026 melalui halaman JDIH Kemnaker dan portal TemanK3 yang tersedia saat akses.
 - User Guide TemanK3 versi 2.1 adalah dokumen lama; dipakai untuk memahami alur aplikasi, bukan menetapkan persyaratan mutakhir.
 - Gambar SOP perpanjangan SKP Ahli K3 Umum tersedia pada portal, tetapi detail berkas dan biaya pada gambar perlu diverifikasi melalui tampilan resolusi penuh/konfirmasi instansi sebelum dikutip sebagai angka atau checklist final.
-- Audit ini belum mencakup seluruh peraturan operator dari semua rumpun alat.
+- Audit ini telah menemukan pasal perpanjangan untuk PAA, PTP, elevator/eskalator, dan teknisi bejana tekanan/tangki timbun. Operator pesawat uap perlu pemeriksaan naskah final lebih lanjut; listrik belum cukup untuk dipasarkan sebagai layanan perpanjangan SIO.
 - Bila ditemukan perubahan peraturan/fitur portal, konten harus diperbarui sebelum dipakai sebagai petunjuk administrasi.
