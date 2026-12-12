@@ -85,3 +85,5 @@ Kategori yang belum lolos gerbang tidak boleh ditampilkan sebagai layanan siap d
 
 
 - **Perpanjangan Lisensi Operator Pesawat Uap/Boiler:** draft internal dibuat pada `src/content/services/perpanjangan-sio-pesawat-uap.md` dengan `draft: true`. Halaman tidak dipublikasikan; Permenaker 4/2025 menyebut pemakai sebagai pengaju dan hak akses/mekanisme PJK3 masih perlu diverifikasi. Tidak ada harga di draft.
+
+- **Perpanjangan Lisensi K3 Pesawat Tenaga dan Produksi (PTP):** draft internal tersedia pada `src/content/services/perpanjangan-lisensi-ptp.md` dengan `draft: true`. Permenaker 38/2016 Pasal 121 mengatur masa berlaku 5 tahun, Pengusaha dan/atau Pengurus sebagai pengaju, dokumen Pasal 120 ayat (1) ditambah lisensi asli, dan batas pengajuan 30 hari sebelum berakhir. Tidak ada harga di draft; akses PJK3/SOP PTP masih diverifikasi.
