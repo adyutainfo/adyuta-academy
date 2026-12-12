@@ -7,8 +7,8 @@ slug: operator-boiler-kelas-i
 title: "Operator Boiler Kelas I"
 description: "Operator Boiler Kelas I adalah pelatihan yang membahas prinsip kerja pesawat uap, pemeriksaan perlengkapan keselamatan, pengoperasian boiler, pengendalian bahaya, serta pemantauan kondisi operasi. Materi mengacu pada pembinaan Operator Pesawat Uap kelas I dalam Permenaker Nomor 4 Tahun 2025. Kualifikasi, sertifikat kompetensi, dan Lisensi K3 merupakan persyaratan formal yang harus dipenuhi sesuai ketentuan."
 featuredImage:
-  src: "/images/hero/training-featured-fallback.webp"
-  alt: "Gambar utama program Operator Boiler Kelas I"
+  src: "/images/hero/05-operator-boiler-kelas-i-staff.webp"
+  alt: "Pelatihan Operator Boiler Kelas I adalah pembelajaran prinsip kerja pesawat uap, pemeriksaan keselamatan, pengoperasian boiler, dan pengendalian bahaya"
 categoryIds: []
 pubDate: '2026-12-11T00:00:00+07:00'
 updatedDate: '2026-12-11T00:00:00+07:00'
