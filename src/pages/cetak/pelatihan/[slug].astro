@@ -1,6 +1,6 @@
 ---
 import { getValidatedContent } from '@/lib/content';
-import { organization } from '@/lib/organization';
+import { organization, organizationLinks } from '@/lib/organization';
 
 type PdfItem = { label?: string; value?: string; title?: string; description?: string };
 type PdfBlock = { type?: string; id?: string; title?: string; description?: string; items?: PdfItem[] };
@@ -42,7 +42,7 @@ const audienceItems = audience?.items?.slice(0, 3) ?? [];
     <main class="pdf-page">
       <header class="pdf-header">
         <div class="brand"><img src={organization.logoMark} alt="" width="42" height="42" /><div><strong>{organization.academyName}</strong><span>{organization.legalName}</span></div></div>
-        <div class="contact"><span>INFORMASI PELATIHAN</span><strong>{organization.whatsappDisplay}</strong></div>
+        <div class="contact"><span>INFORMASI PELATIHAN</span><a class="contact-link" href={organizationLinks.whatsapp} target="_blank" rel="noreferrer">{organization.whatsappDisplay}</a></div>
       </header>
 
       <section class="pdf-heading">
@@ -75,7 +75,7 @@ const audienceItems = audience?.items?.slice(0, 3) ?? [];
       <section class="audience"><span class="section-label">SASARAN PESERTA</span><div>{audienceItems.map((item) => <p><strong>{item.title}</strong>{item.description}</p>)}</div></section>
 
       <footer class="pdf-footer">
-        <div><strong>Butuh informasi lebih lanjut?</strong><span>{organization.email} · WhatsApp {organization.whatsappDisplay}</span></div>
+        <div><strong>Butuh informasi lebih lanjut?</strong><span>{organization.email} · <a href={organizationLinks.whatsapp} target="_blank" rel="noreferrer">WhatsApp {organization.whatsappDisplay}</a></span></div>
         <span>{organization.address}</span>
       </footer>
     </main>
@@ -91,11 +91,11 @@ body { margin: 0; background: #e8e9e5; }
 .pdf-header, .brand, .contact, .pdf-heading, .summary-grid, .pdf-footer, .audience > div { display: flex; }
 .pdf-header { align-items: center; justify-content: space-between; padding-bottom: 7mm; border-bottom: 1px solid #d8dcd6; }
 .brand { align-items: center; gap: 9px; }.brand img { width: 42px; height: 42px; }.brand strong, .brand span { display: block; }.brand strong { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; }.brand span { margin-top: 3px; color: #718087; font-size: 8px; }
-.contact { flex-direction: column; align-items: flex-end; gap: 4px; }.contact span, .eyebrow, .section-label { color: #d86b2c; font-size: 8px; font-weight: 800; letter-spacing: .12em; }.contact strong { font-size: 11px; }
+.contact { flex-direction: column; align-items: flex-end; gap: 4px; }.contact span, .eyebrow, .section-label { color: #d86b2c; font-size: 8px; font-weight: 800; letter-spacing: .12em; }.contact-link { color: #14232d; font-size: 11px; font-weight: 800; text-decoration: none; }
 .pdf-heading { align-items: end; justify-content: space-between; gap: 10mm; padding: 9mm 0 7mm; }.pdf-heading > div { flex: 1; }.pdf-heading h1 { max-width: 125mm; margin: 4mm 0 4mm; font-size: 28px; line-height: 1.02; letter-spacing: -.045em; }.lead { max-width: 128mm; margin: 0; color: #52646c; font-size: 10px; line-height: 1.5; }.featured-image { width: 52mm; height: 29mm; object-fit: cover; }
 .summary-grid { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid #d8dcd6; border-bottom: 1px solid #d8dcd6; }.summary-grid div { min-height: 22mm; padding: 4mm 3mm 3mm 0; border-right: 1px solid #d8dcd6; }.summary-grid div:not(:first-child) { padding-left: 3mm; }.summary-grid div:last-child { border-right: 0; }.summary-grid span { display: block; margin-bottom: 2mm; color: #718087; font-size: 8px; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; }.summary-grid strong { display: block; font-size: 9px; line-height: 1.35; }
 .content-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; padding: 7mm 0 5mm; }.content-column { min-width: 0; }.content-column--dark { padding: 5mm; color: #fff; background: #14232d; }.content-column h2 { margin: 2mm 0 2mm; font-size: 15px; line-height: 1.08; letter-spacing: -.035em; }.section-description { margin: 0 0 3mm; color: #65757b; font-size: 8px; line-height: 1.4; }.content-column--dark .section-description { color: #c4d0d0; }.content-column ol { display: grid; gap: 2.5mm; margin: 3mm 0 0; padding: 0; list-style: none; counter-reset: item; }.content-column li { display: grid; grid-template-columns: 5mm 1fr; gap: 2mm; counter-increment: item; }.content-column li::before { grid-column: 1; grid-row: 1 / span 2; content: counter(item, decimal-leading-zero); color: #d86b2c; font-size: 9px; font-weight: 800; }.content-column li strong, .content-column li span { display: block; grid-column: 2; }.content-column li strong { font-size: 8.5px; line-height: 1.2; }.content-column li span { margin-top: 1mm; color: #64757b; font-size: 7.3px; line-height: 1.3; }.content-column--dark li span { color: #c4d0d0; }
 .audience { padding: 4mm 0 5mm; border-top: 1px solid #d8dcd6; }.audience > div { gap: 5mm; margin-top: 3mm; }.audience p { flex: 1; margin: 0; padding-right: 4mm; border-right: 1px solid #d8dcd6; color: #64757b; font-size: 7.5px; line-height: 1.35; }.audience p:last-child { border-right: 0; }.audience p strong { display: block; margin-bottom: 1mm; color: #14232d; font-size: 8.5px; }
-.pdf-footer { align-items: end; justify-content: space-between; gap: 8mm; padding-top: 5mm; border-top: 2px solid #14232d; color: #64757b; font-size: 7px; line-height: 1.35; }.pdf-footer strong, .pdf-footer span { display: block; }.pdf-footer strong { margin-bottom: 1mm; color: #14232d; font-size: 8.5px; }.pdf-footer > span { max-width: 70mm; text-align: right; }
+.pdf-footer { align-items: end; justify-content: space-between; gap: 8mm; padding-top: 5mm; border-top: 2px solid #14232d; color: #64757b; font-size: 7px; line-height: 1.35; }.pdf-footer strong, .pdf-footer span { display: block; }.pdf-footer strong { margin-bottom: 1mm; color: #14232d; font-size: 8.5px; }.pdf-footer a { color: inherit; text-decoration: underline; }.pdf-footer > span { max-width: 70mm; text-align: right; }
 @media print { body { background: #fff; }.pdf-page { margin: 0; } }
 </style>

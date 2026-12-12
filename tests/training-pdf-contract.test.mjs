@@ -1,5 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import { fileURLToPath } from 'node:url';
 import { trainingPdfFileName, trainingPdfUrl } from '../src/lib/training-pdf.ts';
 
 test('builds the canonical filename from a training slug', () => {
@@ -14,4 +16,10 @@ test('does not duplicate the pelatihan prefix', () => {
 
 test('builds the public URL from the canonical filename', () => {
   assert.equal(trainingPdfUrl('calon-ahli-k3-listrik'), '/downloads/pelatihan/pelatihan-calon-ahli-k3-listrik.pdf');
+});
+
+test('print template exposes the WhatsApp number as a clickable link', () => {
+  const template = fs.readFileSync(fileURLToPath(new URL('../src/pages/cetak/pelatihan/[slug].astro', import.meta.url)), 'utf8');
+  assert.match(template, /organizationLinks\.whatsapp/);
+  assert.match(template, /target="_blank"/);
 });
