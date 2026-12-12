@@ -1001,3 +1001,31 @@ Tidak ditemukan dampak teknis langsung dari diff yang hanya menghapus satu item 
 - [ ] QA visual manual belum dilakukan.
 
 **Kesimpulan:** draft layak dipertahankan sebagai materi internal non-publik. Belum ada dasar untuk mengaktifkan layanan PTP atau menampilkan tarif.
+
+
+---
+
+## Riset dan draft internal perpanjangan Lisensi K3 Elevator dan Eskalator (2026-12-13)
+
+**File baru:** `src/content/services/perpanjangan-lisensi-elevator-eskalator.md`  
+**Commit konten:** `0e159fd3005c19dd019ace89a4573f0067523b3a`
+
+### Hasil pemeriksaan
+
+- Draft memakai `draft: true`, tanpa harga, sehingga tidak tampil di katalog publik.
+- Konten membedakan Teknisi K3 dan Operator K3, ruang lingkup elevator/eskalator/travelator, dokumen, masa berlaku, tenggat, pihak pengaju, dan keterikatan lisensi pada perusahaan pengaju.
+- Dasar regulasi: Permenaker 6 Tahun 2017, terutama Pasal 5, 54, 57–62. JDIH Kemnaker mencantumkan status berlaku.
+- Pasal 60 menetapkan masa berlaku 5 tahun, perpanjangan oleh Pengusaha dan/atau Pengurus, dokumen Pasal 59 ayat (1) ditambah lisensi K3, dan tenggat paling lambat 30 hari sebelum berakhir.
+- Flow Chart TemanK3 yang diperiksa tidak menunjukkan SOP perpanjangan khusus kategori Elevator/Eskalator. Hak akses PJK3 tidak diasumsikan.
+- Tidak ada tarif jasa atau nominal PNBP yang ditetapkan dalam draft.
+
+### Status
+
+- [x] Dasar regulasi dan pasal perpanjangan diperiksa.
+- [x] Draft internal dibuat dan tidak dipublikasikan.
+- [x] Dokumentasi validasi dan roadmap diperbarui.
+- [ ] Workflow CI selesai.
+- [ ] Hak akses, SOP, dan cakupan pendampingan Adyuta dikonfirmasi.
+- [ ] QA visual manual belum dilakukan.
+
+**Kesimpulan:** draft layak dipertahankan sebagai materi internal non-publik. Belum ada dasar untuk mengaktifkan layanan atau menampilkan tarif.
