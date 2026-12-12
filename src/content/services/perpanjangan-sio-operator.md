@@ -15,6 +15,7 @@ pricing:
   includes:
     - "Konsultasi awal gratis bersama Rita pukul 09.00–17.00 WIB."
     - "Identifikasi jenis dokumen, rumpun alat, kelas, dan status masa berlaku."
+    - "Kategori yang dapat dikonsultasikan: forklift, crane, alat berat, rigger, operator pesawat uap/boiler, operator PTP, serta elevator/eskalator. Teknisi bejana tekanan/tangki timbun diperiksa tersendiri."
     - "Pendampingan administrasi dan pengajuan sesuai SOP serta akses resmi."
     - "Informasi perkembangan proses dan tindak lanjut administrasi."
   excludes:
