@@ -7,8 +7,8 @@ slug: teknisi-perancah
 title: "Teknisi Perancah"
 description: "Teknisi Perancah adalah tenaga kerja yang melaksanakan pekerjaan teknis perancah sesuai gambar kerja, prosedur, kompetensi, dan kewenangan yang dimiliki, mulai dari persiapan lokasi dan komponen, pemasangan, pemeliharaan, hingga pembongkaran dengan menerapkan persyaratan K3."
 featuredImage:
-  src: "/images/hero/training-featured-fallback.webp"
-  alt: "Teknisi melakukan pekerjaan pemasangan perancah dengan perlengkapan keselamatan di area konstruksi"
+  src: "/images/hero/24-teknisi-perancah-staff.webp"
+  alt: "Pelatihan Teknisi Perancah adalah pembelajaran pemeriksaan dan perakitan scaffold stabil dengan APD dan proteksi jatuh"
 categoryIds: []
 pubDate: '2026-12-11T00:00:00+07:00'
 updatedDate: '2026-12-11T00:00:00+07:00'
