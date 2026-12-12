@@ -127,9 +127,188 @@ export function collectArticleBlockIssues(articles: ArticleRecord[]): string[] {
   return issues;
 }
 
+type UnknownBlock = Record<string, unknown>;
+
+function isText(value: unknown): value is string {
+  return typeof value === 'string' && value.trim().length > 0;
+}
+
+function hasAnyText(block: UnknownBlock, keys: string[]): boolean {
+  return keys.some((key) => isText(block[key]));
+}
+
+function validateItems(
+  items: unknown,
+  where: string,
+  issues: string[],
+  fields: { primary: string[]; secondary: string[] },
+): void {
+  if (!Array.isArray(items) || items.length === 0) {
+    issues.push(`${where}: items wajib berupa array yang tidak kosong.`);
+    return;
+  }
+
+  items.forEach((item, itemIndex) => {
+    const itemWhere = `${where}, item ke-${itemIndex + 1}`;
+    if (!item || typeof item !== 'object' || Array.isArray(item)) {
+      issues.push(`${itemWhere}: item harus berupa object.`);
+      return;
+    }
+    const record = item as UnknownBlock;
+    if (!hasAnyText(record, fields.primary)) {
+      issues.push(`${itemWhere}: salah satu field ${fields.primary.join('/')} wajib diisi.`);
+    }
+    if (!hasAnyText(record, fields.secondary)) {
+      issues.push(`${itemWhere}: salah satu field ${fields.secondary.join('/')} wajib diisi.`);
+    }
+  });
+}
+
+function validateBlockShape(type: string, block: UnknownBlock, where: string, issues: string[]): void {
+  if (!isText(block.title)) {
+    issues.push(`${where}: title wajib diisi.`);
+  }
+
+  if (type === 'article-intro' || type === 'alt-article-intro') {
+    if (!Array.isArray(block.paragraphs) || block.paragraphs.length === 0 || !block.paragraphs.every(isText)) {
+      issues.push(`${where}: paragraphs wajib berupa array teks yang tidak kosong.`);
+    }
+    return;
+  }
+
+  if (type.endsWith('-definition') || type === 'base-article-definition') {
+    if (!hasAnyText(block, ['description', 'text'])) {
+      issues.push(`${where}: definition wajib memiliki description atau text.`);
+    }
+    if (block.paragraphs !== undefined &&
+      (!Array.isArray(block.paragraphs) || !block.paragraphs.every(isText))) {
+      issues.push(`${where}: paragraphs harus berupa array teks yang valid.`);
+    }
+    return;
+  }
+
+  if (type.endsWith('-facts') || type.endsWith('-section')) {
+    validateItems(block.items, where, issues, {
+      primary: ['label', 'title'],
+      secondary: ['value', 'description'],
+    });
+    return;
+  }
+
+  if (type.endsWith('-table')) {
+    const table = block.table;
+    if (!table || typeof table !== 'object' || Array.isArray(table)) {
+      issues.push(`${where}: table wajib berupa object.`);
+      return;
+    }
+    const { columns, rows } = table as { columns?: unknown; rows?: unknown };
+    if (!Array.isArray(columns) || columns.length < 2 || !columns.every(isText)) {
+      issues.push(`${where}: table.columns wajib berisi minimal dua kolom teks.`);
+    }
+    if (!Array.isArray(rows) || rows.length === 0) {
+      issues.push(`${where}: table.rows wajib berisi minimal satu baris.`);
+    } else if (Array.isArray(columns)) {
+      rows.forEach((row, rowIndex) => {
+        if (!Array.isArray(row) || row.length !== columns.length || !row.every(isText)) {
+          issues.push(`${where}: table.rows[${rowIndex}] harus memiliki jumlah sel sesuai kolom dan seluruh sel terisi.`);
+        }
+      });
+    }
+    return;
+  }
+
+  if (type.endsWith('-timeline') || type.endsWith('-process') ||
+      type.endsWith('-checklist') || type.endsWith('-risk')) {
+    validateItems(block.items, where, issues, {
+      primary: ['title'],
+      secondary: ['description'],
+    });
+    return;
+  }
+
+  if (type.endsWith('-faq')) {
+    validateItems(block.items, where, issues, {
+      primary: ['question', 'title'],
+      secondary: ['answer', 'description'],
+    });
+    return;
+  }
+
+  if (type.endsWith('-glossary')) {
+    validateItems(block.items, where, issues, {
+      primary: ['term', 'title'],
+      secondary: ['definition', 'description'],
+    });
+    return;
+  }
+
+  if (type.endsWith('-notice') && !hasAnyText(block, ['text', 'description'])) {
+    issues.push(`${where}: notice wajib memiliki text atau description.`);
+    return;
+  }
+
+  if (type.endsWith('-quote') && !hasAnyText(block, ['quote', 'text'])) {
+    issues.push(`${where}: quote wajib memiliki quote atau text.`);
+  }
+}
+
+type ArticleRecord = { id: number; slug: string; title: string; blocks?: Record<string, unknown>[] };
+
+export function collectArticleBlockIssues(articles: ArticleRecord[]): string[] {
+  const issues: string[] = [];
+  for (const article of articles) {
+    const blocks = article.blocks ?? [];
+    const seenTypes = new Map<string, number>();
+    const seenComponents = new Map<string, string>();
+    const seenIds = new Map<string, number>();
+
+    for (const [index, block] of blocks.entries()) {
+      const type = typeof block.type === 'string' ? block.type : '';
+      const where = `Artikel ${article.slug} (id ${article.id}) block ke-${index + 1}`;
+      if (!type) {
+        issues.push(`${where}: type wajib ada.`);
+        continue;
+      }
+      if (!validTypes.has(type)) {
+        issues.push(`${where}: type "${type}" tidak dikenal. Gunakan type yang terdaftar di article-block-contract.`);
+        continue;
+      }
+
+      if (!isText(block.id) || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(block.id)) {
+        issues.push(`${where}: id wajib berupa slug unik dengan huruf kecil, angka, dan tanda hubung.`);
+      } else {
+        const firstId = seenIds.get(block.id);
+        if (firstId !== undefined) {
+          issues.push(`${where}: id "${block.id}" berulang (pertama di block ke-${firstId}).`);
+        } else {
+          seenIds.set(block.id, index + 1);
+        }
+      }
+
+      validateBlockShape(type, block, where, issues);
+
+      const firstType = seenTypes.get(type);
+      if (firstType !== undefined) {
+        issues.push(`${where}: type "${type}" dipanggil berulang (pertama di block ke-${firstType}). Setiap block dalam satu artikel harus memakai type unik.`);
+      } else {
+        seenTypes.set(type, index + 1);
+      }
+
+      const group = componentGroup(type);
+      const firstComponent = seenComponents.get(group);
+      if (firstComponent !== undefined && firstComponent !== type) {
+        issues.push(`${where}: komponen "${group}" dipakai berulang lewat type "${type}" (sudah dipakai oleh "${firstComponent}"). Gunakan variasi komponen yang berbeda.`);
+      } else if (firstComponent === undefined) {
+        seenComponents.set(group, type);
+      }
+    }
+  }
+  return issues;
+}
+
 export function assertArticleBlockContract(articles: ArticleRecord[]): void {
   const issues = collectArticleBlockIssues(articles);
   if (issues.length > 0) {
-    throw new Error(`Kontrak block artikel gagal (${issues.length} masalah):\n- ${issues.join('\n- ')}`);
+    throw new Error(`Kontrak block artikel gagal (${issues.length} masalah):\\n- ${issues.join('\\n- ')}`);
   }
 }
