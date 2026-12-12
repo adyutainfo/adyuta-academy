@@ -10,9 +10,9 @@ pubDate: "2026-12-13T00:00:00Z"
 updatedDate: "2026-12-13T17:00:00+07:00"
 draft: false
 hero:
-  eyebrow: "Draft internal · Aktivasi menunggu verifikasi"
+  eyebrow: "Informasi layanan · Konsultasi awal gratis"
   title: "Konsultasi Perpanjangan Lisensi K3 Pesawat Tenaga dan Produksi"
-  description: "Halaman persiapan internal untuk konsultasi perpanjangan lisensi K3 operator dan teknisi pada rumpun Pesawat Tenaga dan Produksi (PTP). Kategori, jenis mesin, kelas, dan mekanisme layanan harus diverifikasi satu per satu."
+  description: "Informasi awal perpanjangan Lisensi K3 operator dan teknisi Pesawat Tenaga dan Produksi (PTP). Konsultasi awal gratis; kategori, jenis mesin, kelas, serta ruang lingkup pendampingan diperiksa sebelum kasus diterima."
   actionLabel: "Konsultasi awal"
   actionMessage: "Halo Adyuta Academy, saya ingin menanyakan informasi awal perpanjangan Lisensi K3 Pesawat Tenaga dan Produksi."
 references:
@@ -34,11 +34,11 @@ references:
 blocks:
   - type: "article-intro"
     id: "ringkasan-konsultasi-ptp"
-    eyebrow: "Persiapan layanan PTP"
+    eyebrow: "Informasi layanan PTP"
     title: "Identifikasi kategori operator atau teknisi dan jenis mesin"
     paragraphs:
       - "Permenaker 38 Tahun 2016 mengatur Pesawat Tenaga dan Produksi yang meliputi penggerak mula, mesin perkakas dan produksi, transmisi tenaga mekanik, serta tanur (furnace). Personel yang memerlukan lisensi K3 pada rumpun ini terdiri dari operator dan teknisi dengan fungsi serta persyaratan yang berbeda."
-      - "Halaman ini masih berupa draft internal. Adyuta Academy belum mengaktifkan penawaran pendampingan PTP di katalog publik sebelum ruang lingkup PJK3, hak akses dan SOP aktual, kategori yang dapat ditangani, serta kesiapan operasional dikonfirmasi."
+      - "Halaman ini merupakan informasi publik dan membuka konsultasi awal gratis. Sebelum pendampingan pada kasus tertentu ditawarkan, Adyuta akan memeriksa ruang lingkup PJK3 yang relevan, hak akses dan SOP aktual, kategori/kelas yang dapat ditangani, serta kesiapan operasional."
   - type: "article-facts"
     id: "fakta-lisensi-ptp"
     title: "Ketentuan utama perpanjangan"
@@ -78,7 +78,7 @@ blocks:
   - type: "article-process"
     id: "alur-verifikasi-ptp"
     title: "Pemeriksaan awal sebelum layanan ditawarkan"
-    description: "Tahapan ini merupakan alur verifikasi konsultasi internal, bukan pengganti proses resmi oleh Pengusaha/Pengurus dan instansi berwenang."
+    description: "Tahapan konsultasi awal untuk menilai apakah kasus dapat didampingi; bukan pengganti permohonan resmi oleh Pengusaha/Pengurus atau kewenangan instansi penerbit."
     items:
       - title: "Identifikasi fungsi personel"
         description: "Pastikan apakah pemegang lisensi merupakan operator atau teknisi K3 PTP."
@@ -94,8 +94,8 @@ blocks:
         description: "Jelaskan ruang lingkup bantuan, tarif yang disetujui, PNBP/pajak/biaya eksternal yang benar-benar berlaku, serta batas layanan sebelum pekerjaan dimulai."
   - type: "article-notice"
     id: "batas-aktivasi-ptp"
-    title: "Status layanan: belum diaktifkan untuk pemesanan publik"
-    text: "Halaman ini berstatus draft internal dan tidak ditampilkan dalam katalog publik. Jangan menganggap semua mesin, kategori operator, kelas, dan teknisi memiliki kualifikasi yang sama. Permenaker menyebut Pengusaha dan/atau Pengurus sebagai pihak pengaju perpanjangan. Lisensi hanya berlaku selama personel bekerja di perusahaan pengaju. Adyuta Academy bukan instansi penerbit dan tidak menjamin persetujuan maupun waktu terbit."
+    title: "Informasi layanan dan batas pendampingan"
+    text: "Halaman ini menyediakan informasi awal dan konsultasi gratis yang ditangani Rita pukul 09.00–17.00 WIB. Konsultasi tidak berarti semua kategori/kelas PTP otomatis dapat didampingi. Jenis mesin, kategori personel, ruang lingkup PJK3, akses, SOP, dan kesiapan operasional diperiksa terlebih dahulu. Permohonan resmi diajukan Pengusaha dan/atau Pengurus; Adyuta Academy bukan instansi penerbit dan tidak menjamin persetujuan maupun waktu terbit."
   - type: "article-faq"
     id: "faq-internal-ptp"
     title: "Pertanyaan regulasi"
@@ -110,6 +110,6 @@ blocks:
         answer: "Pasal 111 mengelompokkan operator menjadi operator penggerak mula, operator mesin perkakas dan produksi, serta operator tanur (furnace). Kelas dan kewenangan ditentukan lebih lanjut pada Pasal 113–119."
       - question: "Apakah lisensi tetap berlaku jika pindah perusahaan?"
         answer: "Pasal 122 menyatakan lisensi hanya berlaku selama operator atau teknisi PTP yang bersangkutan bekerja di perusahaan yang mengajukan permohonan. Kasus pindah perusahaan perlu diperiksa terpisah dan tidak boleh diasumsikan sebagai perpanjangan standar."
-      - question: "Apakah layanan PTP Adyuta sudah tersedia?"
-        answer: "Belum dinyatakan tersedia untuk pemesanan publik. Ruang lingkup PJK3, hak akses pengajuan aktual, SOP, kategori, kelas, dan kesiapan operasional masih harus dikonfirmasi."
+      - question: "Bagaimana memulai konsultasi perpanjangan PTP?"
+        answer: "Hubungi Adyuta untuk konsultasi awal gratis. Rita menangani konsultasi pukul 09.00–17.00 WIB. Jenis mesin, kategori/kelas lisensi, ruang lingkup PJK3, akses dan SOP aktual akan diperiksa sebelum Adyuta menyampaikan apakah kasus dapat didampingi."
 ---
