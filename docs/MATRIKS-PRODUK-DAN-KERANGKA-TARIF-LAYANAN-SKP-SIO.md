@@ -12,7 +12,7 @@
 3. Tidak ada jaminan permohonan disetujui, dokumen diterbitkan, atau selesai pada tanggal tertentu.
 4. Setiap kategori dipetakan ke regulasi dan SOP sendiri. Jangan menganggap semua operator memiliki persyaratan atau masa berlaku sama.
 5. Harga disampaikan dalam penawaran tertulis sebelum dokumen sensitif dikumpulkan dan sebelum pekerjaan berbayar dimulai.
-6. Biaya resmi pemerintah (jika ada) dipisahkan dari jasa Adyuta, berdasarkan bukti/ketentuan resmi. Jangan menyamarkan pungutan tidak resmi sebagai biaya proses.
+6. Tarif publik standar untuk halaman SKP Ahli K3 Umum dan SIO Operator sudah mencakup biaya resmi pemerintah/PNBP yang berlaku pada proses standar. Jangan menagih komponen PNBP tersebut lagi secara terpisah. Pajak dan biaya eksternal lain yang memang timbul dan disetujui dapat dijelaskan terpisah. Jangan menyamarkan pungutan tidak resmi sebagai biaya proses.
 7. Jangan menggunakan dokumen, laporan kegiatan, pengalaman, atau bukti kerja yang tidak benar.
 
 ## 2. Matriks produk
@@ -71,11 +71,11 @@ Tidak otomatis masuk paket standar:
 
 ## 4. Kerangka perhitungan harga internal
 
-**Total tagihan = biaya resmi yang terverifikasi (jika ada) + jasa pendampingan Adyuta + biaya tambahan yang disetujui + pajak yang berlaku.**
+**Total tagihan standar publik = tarif layanan per orang (sudah termasuk biaya resmi pemerintah/PNBP yang berlaku untuk proses standar) + pajak/biaya eksternal lain yang memang berlaku dan telah disetujui.** Kasus kompleks atau biaya eksternal khusus harus dirinci dalam penawaran tertulis sebelum pekerjaan dimulai.
 
 | Komponen | Cara menentukan | Ketentuan |
 |---|---|---|
-| Biaya resmi/PNBP | Hanya berdasarkan tarif resmi yang berlaku dan dapat dibuktikan | Jika tidak ada dasar resmi atau pungutan, jangan menambahkan biaya berlabel biaya pemerintah |
+| Biaya resmi/PNBP | Untuk tarif publik standar SKP Ahli K3 Umum dan SIO Operator, komponen resmi/PNBP yang berlaku sudah termasuk | Jangan menagih PNBP yang sama sekali lagi; verifikasi dasar dan nominal resmi untuk proses terkait. Jika tidak ada pungutan resmi, jangan mengarang komponen biaya pemerintah |
 | Jasa pendampingan | Berdasarkan waktu kerja, kompleksitas kategori, jumlah tahap, dan tanggung jawab petugas | Pendapatan jasa Adyuta; pisahkan jelas dari biaya resmi |
 | Pemeriksaan dokumen | Berdasarkan jumlah/variasi dokumen dan kebutuhan verifikasi | Jelaskan apakah termasuk paket atau dihitung terpisah |
 | Koordinasi perusahaan | Berdasarkan kebutuhan koordinasi HR/pengurus, jumlah personel, dan pelaporan | Dapat menjadi komponen paket kolektif |
@@ -175,7 +175,7 @@ Sebelum suatu kategori ditampilkan sebagai layanan siap dipesan:
 - Tanggal benchmark tambahan: 13 Desember 2026.
 - Status: **usulan tarif untuk persetujuan pemilik usaha; belum menjadi daftar harga publik**.
 - Prinsip harga pemilik usaha: Adyuta Academy tidak menetapkan harga di bawah pola harga kompetitor yang relevan. Posisi yang dipilih adalah setara dengan pembanding kelas atas atau sedikit di atasnya, dengan mengutamakan kualitas dan transparansi layanan, bukan perang harga.
-- Angka berikut merupakan **jasa pendampingan Adyuta Academy per orang**, bukan otomatis biaya resmi pemerintah atau total biaya eksternal.
+- Angka berikut merupakan **tarif layanan publik per orang** untuk kategori yang telah diaktifkan. Tarif yang ditampilkan pada halaman SKP Ahli K3 Umum dan SIO Operator sudah mencakup biaya resmi pemerintah/PNBP yang berlaku pada proses standar; pajak dan biaya eksternal lain dijelaskan terpisah bila memang timbul.
 
 ### 11.1 Ringkasan benchmark publik
 
@@ -211,7 +211,7 @@ Harga kompetitor adalah informasi komersial yang dipublikasikan penyedia masing-
 ### 11.3 Ketentuan komersial yang menyertai usulan tarif
 
 1. Tarif di atas adalah jasa pendampingan Adyuta Academy per orang untuk kasus standar dengan dokumen yang wajar dan lengkap.
-2. Biaya resmi pemerintah/PNBP, bila memang berlaku dan dapat dibuktikan, ditampilkan sebagai komponen terpisah; jangan menyebutnya termasuk dalam jasa Adyuta tanpa dasar.
+2. Untuk tarif publik standar SKP Ahli K3 Umum dan SIO Operator, biaya resmi pemerintah/PNBP yang berlaku sudah termasuk dalam tarif layanan. Jangan menagih ulang komponen tersebut. Pastikan nominal dan dasar pungutan sesuai ketentuan resmi kategori yang diproses.
 3. Pajak, ongkir, perjalanan, dan biaya eksternal yang benar-benar timbul ditampilkan terpisah sesuai kondisi dan status perpajakan usaha.
 4. Kasus khusus tidak otomatis mengikuti tarif standar; pelanggan harus menerima penawaran tertulis dan menyetujuinya sebelum pekerjaan dimulai.
 5. Harga kolektif/perusahaan tidak boleh menurunkan harga satuan di bawah tarif standar hanya untuk mengejar volume. Diskon hanya dapat dipertimbangkan bila efisiensi pekerjaan nyata dan disetujui pemilik usaha, serta tetap menjaga prinsip harga minimum.
@@ -250,10 +250,30 @@ Tarif jasa pendampingan yang disahkan:
 - Kasus kompleks: mulai **Rp2.200.000**, berdasarkan pemeriksaan dan penawaran tertulis.
 
 Implementasi publik awal:
-- Halaman layanan SKP Ahli K3 Umum menampilkan Rp2.300.000.
-- Halaman layanan Lisensi K3/SIO Operator menampilkan Rp1.900.000 sebagai tarif standar untuk kategori yang dapat ditangani setelah verifikasi dokumen dan cakupan.
-- Harga tidak menyatakan biaya resmi pemerintah/PNBP termasuk. Pajak dan biaya eksternal yang berlaku dijelaskan terpisah.
+- Halaman layanan SKP Ahli K3 Umum menampilkan tarif layanan Rp2.650.000 per orang, termasuk biaya resmi pemerintah/PNBP yang berlaku untuk proses standar.
+- Halaman layanan Lisensi K3/SIO Operator menampilkan tarif layanan Rp2.250.000 per orang, termasuk biaya resmi pemerintah/PNBP yang berlaku untuk proses standar, untuk kategori yang dapat ditangani setelah verifikasi dokumen dan cakupan.
+- Tarif layanan publik sudah termasuk biaya resmi pemerintah/PNBP yang berlaku untuk proses standar. Pajak dan biaya eksternal lain yang memang timbul dijelaskan terpisah.
 - Konsultasi awal gratis oleh Rita pukul 09.00–17.00 WIB.
 - Tidak ada jaminan persetujuan atau penerbitan.
 
 Komitmen harga: Adyuta tidak melakukan perang harga dan tidak menurunkan harga satuan di bawah tarif standar yang disetujui tanpa evaluasi biaya serta persetujuan pemilik usaha.
+
+
+## 13. Penyesuaian tarif layanan publik dan konfirmasi PNBP (13 Desember 2026)
+
+Pemilik usaha mengonfirmasi bahwa **biaya resmi pemerintah/PNBP sudah termasuk** dalam tarif publik standar. Ketentuan ini menggantikan rumusan lama yang memisahkan PNBP dari tarif layanan pada bagian 1, 4, dan 11.3.
+
+Tarif publik yang saat ini diterapkan:
+- SKP Ahli K3 Umum: **Rp2.650.000 per orang**, termasuk biaya resmi pemerintah/PNBP yang berlaku untuk proses standar.
+- SIO Operator: **Rp2.250.000 per orang**, termasuk biaya resmi pemerintah/PNBP yang berlaku untuk proses standar.
+
+Perubahan terhadap tarif dasar yang sebelumnya disetujui:
+- SKP Ahli K3 Umum: Rp2.300.000 + penyesuaian/surcharge Rp350.000 = Rp2.650.000.
+- SIO Operator: Rp1.900.000 + penyesuaian/surcharge Rp350.000 = Rp2.250.000.
+
+Catatan:
+1. Nilai akhir yang ditampilkan kepada pelanggan adalah tarif layanan di atas; PNBP yang berlaku untuk proses standar tidak ditagihkan lagi sebagai item tambahan.
+2. Pajak dan biaya eksternal lain yang memang timbul dan telah disetujui tetap dapat dijelaskan terpisah dalam penawaran.
+3. Kasus kompleks (kedaluwarsa, mutasi, kehilangan dokumen, koreksi data, atau ketidaksesuaian portal) tetap memerlukan pemeriksaan dan penawaran khusus.
+4. SKP spesialis/PAA Rp2.800.000 dan kategori lain yang belum diaktifkan tidak otomatis mengikuti tarif publik SKP Umum/SIO Operator; aktivasi tetap menunggu verifikasi SOP, nomenklatur, cakupan PJK3, dan akses.
+5. Penawaran harus tetap menjelaskan ruang lingkup, tarif, hal di luar tarif, serta bahwa persetujuan dan penerbitan merupakan kewenangan instansi berwenang.
