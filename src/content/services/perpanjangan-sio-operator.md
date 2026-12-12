@@ -10,8 +10,8 @@ pubDate: "2026-12-13T00:00:00Z"
 updatedDate: "2026-12-13T13:00:00+07:00"
 pricing:
   amount: 2250000
-  label: "Jasa pendampingan per orang"
-  description: "Tarif standar untuk kategori lisensi operator/teknisi yang telah diverifikasi dapat ditangani. Nominal jasa sama untuk kategori yang tercantum; kelayakan tiap dokumen tetap diperiksa sebelum penawaran."
+  label: "Tarif layanan per orang"
+  description: "Tarif layanan standar per orang untuk kategori lisensi operator/teknisi yang telah diverifikasi dapat ditangani, sudah termasuk biaya resmi pemerintah/PNBP yang berlaku untuk proses standar. Kelayakan tiap dokumen tetap diperiksa sebelum penawaran."
   includes:
     - "Konsultasi awal gratis bersama Rita pukul 09.00–17.00 WIB."
     - "Sudah termasuk biaya resmi pemerintah/PNBP."
@@ -113,7 +113,7 @@ blocks:
       - title: "Penjelasan hasil konsultasi"
         description: "Tim menjelaskan rujukan regulasi yang relevan, hal yang belum dapat dipastikan, dan batas layanan konsultasi yang tersedia."
       - title: "Penawaran pendampingan"
-        description: "Jika kebutuhan dapat ditangani, Adyuta menyampaikan ruang lingkup, dokumen, biaya jasa/biaya resmi, dan kanal penanganan secara tertulis sebelum pelanggan menyetujui proses."
+        description: "Jika kebutuhan dapat ditangani, Adyuta menyampaikan ruang lingkup, dokumen, tarif layanan yang sudah mencakup PNBP untuk proses standar, pajak atau biaya eksternal di luar tarif (jika ada), serta kanal penanganan secara tertulis sebelum pelanggan menyetujui proses."
       - title: "Penutupan konsultasi"
         description: "Hasil konsultasi dan hal yang masih perlu dikonfirmasi dirangkum. Permohonan hanya dinyatakan diajukan setelah proses resmi dilakukan dan bukti pengajuan tersedia."
   - type: "article-notice"
@@ -149,7 +149,7 @@ blocks:
       - question: "Apakah perusahaan dapat mengurus beberapa operator sekaligus?"
         answer: "Perusahaan dapat menyampaikan daftar kebutuhan untuk pemeriksaan awal. Kelayakan proses kolektif, persyaratan tiap operator, dan ruang lingkup layanan akan dikonfirmasi sebelum penawaran."
       - question: "Berapa biaya dan lama perpanjangan SIO?"
-        answer: "Konsultasi awal gratis dan ditangani Rita pukul 09.00–17.00 WIB. Jika diperlukan pendampingan pengajuan, biaya jasa dan biaya resmi (jika ada) dijelaskan dalam penawaran tertulis sebelum proses dimulai. Waktu keputusan/penerbitan mengikuti instansi berwenang."
+        answer: "Konsultasi awal gratis dan ditangani Rita pukul 09.00–17.00 WIB. Tarif layanan standar adalah Rp2.250.000 per orang dan sudah termasuk biaya resmi pemerintah/PNBP yang berlaku untuk proses standar. Pajak dan biaya eksternal lain (jika ada), serta penanganan kasus khusus, dijelaskan terpisah dalam penawaran tertulis sebelum proses dimulai. Waktu keputusan/penerbitan mengikuti instansi berwenang."
       - question: "Apakah Adyuta Academy menerbitkan SIO?"
         answer: "Adyuta Academy bukan penerbit SIO. Sebagai PJK3 Pembinaan, Adyuta Academy menyediakan pendampingan proses pengajuan sesuai akses dan ketentuan resmi. Persetujuan serta penerbitan tetap menjadi kewenangan instansi berwenang."
   - type: "article-quote"
