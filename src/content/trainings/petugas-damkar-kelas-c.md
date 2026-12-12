@@ -7,8 +7,8 @@ slug: petugas-damkar-kelas-c
 title: "Petugas Damkar Kelas C"
 description: "Petugas Damkar Kelas C adalah program pembinaan teknis penanggulangan kebakaran tingkat Dasar II yang menyiapkan tenaga kerja untuk menjalankan fungsi anggota Regu Penanggulangan Kebakaran di tempat kerja. Pembelajaran mencakup pencegahan, sistem deteksi dan pemadaman, evakuasi, pemeliharaan proteksi, rencana tanggap darurat, pertolongan gawat darurat, serta praktik pemadaman dan penyelamatan."
 featuredImage:
-  src: "/images/hero/training-featured-fallback.webp"
-  alt: "Ilustrasi pembinaan anggota Regu Penanggulangan Kebakaran Kelas C"
+  src: "/images/hero/17-petugas-damkar-kelas-c-staff.webp"
+  alt: "Pelatihan Petugas Damkar Kelas C adalah pembelajaran pemadaman kebakaran pada instalasi listrik yang dinonaktifkan dan diamankan"
 categoryIds: []
 pubDate: '2026-12-11T00:00:00+07:00'
 updatedDate: '2026-12-11T00:00:00+07:00'
