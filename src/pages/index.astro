@@ -4,9 +4,28 @@ import SectionHeading from '@/components/SectionHeading.astro';
 ---
 <SiteLayout
   title="Adyuta Academy — Informasi dan Program Pelatihan Profesional"
-  description="Jelajahi informasi program pelatihan dan pengembangan kompetensi profesional melalui Adyuta Academy."
+  description="Adyuta Academy adalah lembaga pelatihan dan pengembangan kompetensi profesional dan keselamatan kerja."
 >
+  <Fragment slot="head">
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Adyuta Academy" />
+    <meta property="og:locale" content="id_ID" />
+    <meta property="og:title" content="Adyuta Academy — Informasi dan Program Pelatihan Profesional" />
+    <meta property="og:description" content="Adyuta Academy adalah lembaga pelatihan dan pengembangan kompetensi profesional dan keselamatan kerja." />
+    <meta property="og:url" content="https://www.adyuta-academy.id/" />
+    <meta property="og:image" content="https://www.adyuta-academy.id/images/hero/adyuta-academy-home-hero.webp" />
+    <meta property="og:image:alt" content="Adyuta Academy adalah lembaga pelatihan dan pengembangan kompetensi profesional dan keselamatan kerja" />
+    <meta property="og:image:type" content="image/webp" />
+    <meta property="og:image:width" content="1752" />
+    <meta property="og:image:height" content="897" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Adyuta Academy — Informasi dan Program Pelatihan Profesional" />
+    <meta name="twitter:description" content="Adyuta Academy adalah lembaga pelatihan dan pengembangan kompetensi profesional dan keselamatan kerja." />
+    <meta name="twitter:image" content="https://www.adyuta-academy.id/images/hero/adyuta-academy-home-hero.webp" />
+    <meta name="twitter:image:alt" content="Adyuta Academy adalah lembaga pelatihan dan pengembangan kompetensi profesional dan keselamatan kerja" />
+  </Fragment>
   <section class="hero">
+    <img class="hero-background-image" src="/images/hero/adyuta-academy-home-hero.webp" alt="Adyuta Academy adalah lembaga pelatihan dan pengembangan kompetensi profesional dan keselamatan kerja" width="1752" height="897" fetchpriority="high" />
     <div class="container hero-grid">
       <div class="hero-copy">
         <span class="eyebrow">Adyuta Academy / Learning directory</span>
@@ -20,16 +39,6 @@ import SectionHeading from '@/components/SectionHeading.astro';
           <label for="program-search">Apa yang ingin Anda pelajari?</label>
           <div><span aria-hidden="true">⌕</span><input id="program-search" name="q" type="search" placeholder="Cari nama atau bidang pelatihan" /><button type="submit" aria-label="Cari program">Cari <span aria-hidden="true">→</span></button></div>
         </form>
-      </div>
-      <div class="hero-visual" aria-label="Ilustrasi geometris bertema kompetensi profesional" role="img">
-        <div class="visual-grid"></div>
-        <div class="visual-number">01<span> / EXPLORE</span></div>
-        <div class="visual-panel">
-          <span class="panel-label">LEARN / DEVELOP / APPLY</span>
-          <div class="panel-symbol">A<span>.</span></div>
-          <p>Build knowledge.<br /><strong>Strengthen capability.</strong></p>
-        </div>
-        <div class="visual-caption">ADYUTA ACADEMY <span>EST. / LEARNING</span></div>
       </div>
     </div>
     <div class="hero-bottom"><div class="container"><span>01 — DISCOVER</span><span>02 — UNDERSTAND</span><span>03 — TAKE ACTION</span></div></div>
@@ -74,9 +83,11 @@ import SectionHeading from '@/components/SectionHeading.astro';
 </SiteLayout>
 
 <style>
-.hero { position: relative; overflow: hidden; background: #eeece5; }
-.hero-grid { min-height: 620px; display: grid; grid-template-columns: 1.08fr .92fr; align-items: center; gap: 55px; padding-top: 62px; padding-bottom: 72px; }
-.hero-copy { position: relative; z-index: 2; }
+.hero { position: relative; overflow: hidden; background: #eeece5 url('/images/hero/adyuta-academy-home-hero.webp') center / cover no-repeat; }
+.hero::before { position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, rgb(238 236 229 / 97%) 0%, rgb(238 236 229 / 88%) 38%, rgb(238 236 229 / 30%) 70%, rgb(238 236 229 / 5%) 100%); content: ''; }
+.hero-background-image { position: absolute; inset: 0; z-index: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; }
+.hero-grid { position: relative; z-index: 2; min-height: 620px; display: flex; align-items: center; padding-top: 62px; padding-bottom: 72px; }
+.hero-copy { position: relative; max-width: 680px; }
 .hero-copy .display-title { max-width: 690px; }
 .display-title em { color: var(--color-orange); font-style: normal; }
 .hero-lead { max-width: 570px; color: #58676d; font-size: 1.12rem; }
@@ -89,18 +100,6 @@ import SectionHeading from '@/components/SectionHeading.astro';
 .hero-search div > span { color: var(--color-orange); font-size: 1.5rem; }
 .hero-search input { width: 100%; min-width: 0; border: 0; outline: 0; font-size: .85rem; }
 .hero-search button { flex-shrink: 0; padding: 11px 16px; color: white; background: var(--color-ink); border: 0; cursor: pointer; font-size: .82rem; font-weight: 750; }
-.hero-visual { position: relative; min-height: 440px; overflow: hidden; background: var(--color-ink); color: white; }
-.visual-grid { position: absolute; inset: 0; opacity: .2; background-image: linear-gradient(#ffffff20 1px, transparent 1px), linear-gradient(90deg, #ffffff20 1px, transparent 1px); background-size: 42px 42px; }
-.visual-number { position: absolute; top: 25px; left: 28px; font-size: .72rem; letter-spacing: .12em; }
-.visual-number span { color: #9aabad; }
-.visual-panel { position: absolute; inset: 78px 38px 62px; display: flex; flex-direction: column; justify-content: center; padding: 30px; border: 1px solid #ffffff45; background: linear-gradient(145deg, #ffffff0b, #ffffff02); transform: rotate(-3deg); }
-.panel-label { color: #f49a6f; font-size: .62rem; letter-spacing: .18em; }
-.panel-symbol { margin-top: 22px; font-size: clamp(6rem, 12vw, 10rem); line-height: .9; font-weight: 900; letter-spacing: -.1em; }
-.panel-symbol span { color: var(--color-orange); }
-.visual-panel p { margin: 25px 0 0; color: #b6c2c2; font-size: 1rem; }
-.visual-panel strong { color: white; }
-.visual-caption { position: absolute; right: 24px; bottom: 18px; left: 24px; display: flex; justify-content: space-between; color: #d9e0de; font-size: .62rem; letter-spacing: .14em; }
-.visual-caption span { color: #8d9d9e; }
 .hero-bottom { border-top: 1px solid #000; background: #000; }
 .hero-bottom .container { display: flex; justify-content: space-between; padding-block: 16px; color: #f1efe8; font-size: .65rem; font-weight: 800; letter-spacing: .12em; }
 .intro-grid { display: grid; grid-template-columns: 1fr .8fr; gap: 100px; align-items: end; }
@@ -135,6 +134,5 @@ import SectionHeading from '@/components/SectionHeading.astro';
 .closing-inner { display: flex; align-items: center; justify-content: space-between; gap: 40px; }
 .closing h2 { margin: 12px 0 5px; font-size: clamp(1.8rem, 3.5vw, 2.7rem); line-height: 1.1; letter-spacing: -.04em; }
 .closing p { margin: 0; color: #b6c3c4; }
-@media(max-width: 900px) { .hero-grid { grid-template-columns: 1fr .8fr; gap: 28px; } .hero-visual { min-height: 390px; } .intro-grid { gap: 45px; } }
-@media(max-width: 700px) { .hero-grid { grid-template-columns: 1fr; padding-top: 52px; } .hero-visual { min-height: 360px; } .hero-bottom .container { gap: 12px; flex-wrap: wrap; } .intro-grid { grid-template-columns: 1fr; display: grid; gap: 18px; } .catalogue-grid { grid-template-columns: 1fr; gap: 34px; } .catalogue-cover { width: min(100%, 330px); justify-self: start; box-shadow: 12px 12px 0 #dfe2dc; } .explore-grid { grid-template-columns: 1fr; } .explore-card { min-height: 240px; } .closing-inner { align-items: flex-start; flex-direction: column; } }
+@media(max-width: 700px) { .hero { background-position: 64% center; } .hero-background-image { object-position: 64% center; } .hero::before { background: linear-gradient(90deg, rgb(238 236 229 / 97%) 0%, rgb(238 236 229 / 78%) 55%, rgb(238 236 229 / 24%) 100%); } .hero-grid { min-height: 680px; padding-top: 52px; } .hero-bottom .container { gap: 12px; flex-wrap: wrap; } .intro-grid { grid-template-columns: 1fr; display: grid; gap: 18px; } .catalogue-grid { grid-template-columns: 1fr; gap: 34px; } .catalogue-cover { width: min(100%, 330px); justify-self: start; box-shadow: 12px 12px 0 #dfe2dc; } .explore-grid { grid-template-columns: 1fr; } .explore-card { min-height: 240px; } .closing-inner { align-items: flex-start; flex-direction: column; } }
 </style>
