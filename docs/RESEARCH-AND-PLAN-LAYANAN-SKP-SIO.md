@@ -225,7 +225,7 @@ Status awal semua tahap: belum dikerjakan, kecuali riset awal yang dicatat di do
 
 ### Tahap 3 — Definisi produk dan model layanan Adyuta Academy
 - [x] Putuskan layanan prioritas: konsultasi awal gratis dan pendampingan proses pengajuan perpanjangan SKP/lisensi K3/SIO sesuai cakupan resmi.
-- [x] Susun rekomendasi model konservatif: konsultasi dan identifikasi informasi non-sensitif saja pada tahap awal.
+- [x] Susun rekomendasi model konservatif sebagai draf awal; rekomendasi ini telah digantikan oleh keputusan pemilik usaha pada 13 Desember 2026: konsultasi gratis dan pendampingan pengajuan resmi sesuai cakupan PJK3.
 - [x] Pemilik usaha menyetujui konsultasi awal gratis dan pendampingan proses pengajuan resmi melalui kapasitas Adyuta Academy sebagai PJK3 Pembinaan.
 - [x] Pemilik usaha mengonfirmasi Adyuta Academy sebagai PJK3 Pembinaan memiliki akses untuk melakukan proses pengajuan perpanjangan lisensi K3/SIO/SKP ke Kemnaker; ruang lingkup per kategori dan hak akses operasional tetap perlu dicocokkan dengan SOP.
 - [ ] Tentukan wilayah layanan dan kanal penanganan.
