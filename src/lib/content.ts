@@ -3,6 +3,7 @@ import { assertContentRelations } from '@/lib/content-relations';
 import { assertApprovedTrainingScope } from '@/lib/approved-training-programs';
 import { assertTrainingBlockContract } from '@/lib/training-block-contract';
 import { assertArticleBlockContract } from '@/lib/article-block-contract';
+import { assertServiceBlockContract } from '@/lib/service-block-contract';
 
 export async function getValidatedContent() {
   const [pages, trainings, schedules, articles, services] = await Promise.all([
@@ -16,6 +17,7 @@ export async function getValidatedContent() {
   assertApprovedTrainingScope(trainings.map(({ data }) => data.trainingSlug));
   assertTrainingBlockContract(trainings.map(({ data }) => data));
   assertArticleBlockContract(articles.map(({ data }) => data));
+  assertServiceBlockContract(services.map(({ data }) => data));
 
   assertContentRelations({
     pages: pages.map(({ data }) => data),
