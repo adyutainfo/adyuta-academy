@@ -84,7 +84,7 @@ Kategori yang belum lolos gerbang tidak boleh ditampilkan sebagai layanan siap d
 - Satu run sebelumnya pada commit integrasi halaman (#562) gagal saat komponen harga belum masuk pada commit tersebut; rangkaian commit sesudahnya dan run terbaru berhasil. Gunakan hasil run terbaru sebagai status branch saat ini, bukan kegagalan sementara dari commit antara.
 
 
-- **Perpanjangan Lisensi Operator Pesawat Uap/Boiler:** draft internal dibuat pada `src/content/services/perpanjangan-sio-pesawat-uap.md` dengan `draft: true`. Halaman tidak dipublikasikan; Permenaker 4/2025 menyebut pemakai sebagai pengaju dan hak akses/mekanisme PJK3 masih perlu diverifikasi. Tidak ada harga di draft.
+- **Perpanjangan Lisensi Operator Pesawat Uap/Boiler:** halaman informasi publik tersedia pada `src/content/services/perpanjangan-sio-pesawat-uap.md` dengan `draft: false`; konsultasi awal gratis, tanpa harga. Permenaker 4/2025 menyebut pemakai sebagai pengaju. Mekanisme portal, ruang lingkup PJK3, dan hak akses tetap diverifikasi sebelum pendampingan kasus diterima.
 
 - **Perpanjangan Lisensi K3 Pesawat Tenaga dan Produksi (PTP):** halaman informasi publik tersedia pada `src/content/services/perpanjangan-lisensi-ptp.md` dengan `draft: false`; konsultasi awal gratis, tanpa harga. Permenaker 38/2016 Pasal 121 mengatur masa berlaku 5 tahun, Pengusaha dan/atau Pengurus sebagai pengaju, dokumen Pasal 120 ayat (1) ditambah lisensi asli, dan batas pengajuan 30 hari sebelum berakhir. Akses PJK3/SOP PTP dan kategori/kelas yang dapat didampingi tetap diverifikasi per kasus.
 
