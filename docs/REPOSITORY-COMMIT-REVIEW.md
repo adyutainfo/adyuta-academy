@@ -1029,3 +1029,33 @@ Tidak ditemukan dampak teknis langsung dari diff yang hanya menghapus satu item 
 - [ ] QA visual manual belum dilakukan.
 
 **Kesimpulan:** draft layak dipertahankan sebagai materi internal non-publik. Belum ada dasar untuk mengaktifkan layanan atau menampilkan tarif.
+
+
+---
+
+## Riset dan draft internal Lisensi K3 Teknisi Bejana Tekanan dan Tangki Timbun (2026-12-13)
+
+**File baru:** `src/content/services/perpanjangan-lisensi-teknisi-bejana-tekanan.md`  
+**Commit konten:** `99dfa2d197d44e95ba378b120f9b357b1535ee0f`
+
+### Hasil pemeriksaan
+
+- Draft menggunakan `draft: true`, tanpa harga, dan tidak ditampilkan di katalog publik.
+- Konten dibatasi untuk Teknisi K3 Bejana Tekanan dan Tangki Timbun; Operator K3 dan juru las tidak dicampur sebagai kategori layanan.
+- Dasar ketentuan personel dan lisensi adalah Permenaker 37 Tahun 2016 Pasal 59–64.
+- Permenaker 37/2016 dicatat JDIH sebagai berlaku, namun sebagian ketentuannya telah dicabut oleh Permenaker 11/2026. Daftar pencabutan sebagian yang ditemukan (Pasal 1 angka 9, Pasal 7 ayat (5), Pasal 79, Pasal 80 ayat (1), dan Pasal 86) tidak mencakup Pasal 59–64. Permenaker 11/2026 kemudian diubah oleh Permenaker 15/2026.
+- Pasal 62 menetapkan lisensi berlaku 5 tahun; perpanjangan diajukan Pengusaha atau Pengurus, melampirkan dokumen Pasal 61 ayat (1) dan lisensi asli, paling lambat 30 hari sebelum lisensi berakhir.
+- Pasal 63 mengaitkan keberlakuan lisensi dengan hubungan kerja pada perusahaan pengaju; Pasal 64 menyediakan alternatif surat keterangan pembinaan K3 jika sertifikat kompetensi belum dapat dilaksanakan.
+- Formulir PJK3 TemanK3 memisahkan bidang Bejana Tekanan dan Tangki Timbun; ruang lingkup Adyuta tidak diasumsikan dari status PJK3 Pembinaan.
+- Tidak ada harga atau nominal PNBP yang diasumsikan.
+
+### Status
+
+- [x] Regulasi utama dan catatan pencabutan sebagian ditelaah.
+- [x] Draft internal dibuat dan tidak dipublikasikan.
+- [x] Roadmap dan dokumentasi validasi diperbarui.
+- [ ] Workflow CI selesai.
+- [ ] Ruang lingkup PJK3, hak akses, SOP, dan kesiapan operasional dikonfirmasi.
+- [ ] QA visual manual belum dilakukan.
+
+**Kesimpulan:** draft layak disimpan sebagai materi internal non-publik. Tidak ada dasar yang cukup untuk mengaktifkan layanan atau menampilkan tarif sebelum verifikasi operasional.
