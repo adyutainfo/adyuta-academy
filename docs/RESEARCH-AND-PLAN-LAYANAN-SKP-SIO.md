@@ -204,12 +204,12 @@ Status awal semua tahap: belum dikerjakan, kecuali riset awal yang dicatat di do
 
 ### Tahap 1 — Validasi regulasi dan nomenklatur
 - [x] Kumpulkan sumber resmi untuk SKP Ahli K3 Umum: PER-02/MEN/1992 dan SOP perpanjangan khusus pada portal TemanK3. Cakupan Ahli K3 spesialis masih perlu verifikasi terpisah.
-- [x] Kumpulkan sumber resmi awal untuk operator PAA (Permenaker 8/2020) dan operator pesawat uap (Permenaker 4/2025). Jenis operator lain belum selesai ditelaah.
-- [x] Buat matriks awal status regulasi, nomenklatur, dan batas klaim untuk SKP Ahli K3 Umum, PAA, dan pesawat uap; matriks lengkap per jenis/kelas masih terbuka.
+- [x] Kumpulkan sumber resmi untuk operator PAA (Permenaker 8/2020), PTP (Permenaker 38/2016), elevator/eskalator (Permenaker 6/2017), teknisi bejana tekanan/tangki timbun (Permenaker 37/2016), dan operator pesawat uap (Permenaker 4/2025). Untuk listrik, dasar K3 bidang ditemukan tetapi belum cukup untuk menetapkan produk perpanjangan SIO generik.
+- [x] Buat matriks awal status regulasi, nomenklatur, masa berlaku, tenggat pengajuan, dan batas klaim untuk SKP Ahli K3 Umum, PAA, PTP, elevator/eskalator, teknisi bejana tekanan/tangki timbun, dan operator pesawat uap.
 - [x] Tandai batas peran pendamping: konsultasi/pemeriksaan awal; keputusan dan penerbitan tetap oleh instansi berwenang.
 - [x] Persempit konten SKP ke Ahli K3 Umum sebagai layanan prioritas; spesialis diperiksa terpisah.
 - [x] Koreksi konten SIO: PER.09/MEN/VII/2010 berstatus tidak berlaku dan dicabut oleh Permenaker 8/2020; pesawat uap memakai aturan bidang tersendiri (Permenaker 4/2025).
-- [ ] Konfirmasi prosedur/daftar dokumen portal terkini dan perluas audit ke seluruh rumpun operator.
+- [ ] Konfirmasi prosedur/daftar dokumen portal terkini, telaah naskah final Permenaker 4/2025 secara penuh, dan pastikan kategori listrik/rumpun lain sebelum dijadikan produk.
 - **Kriteria selesai:** tidak ada klaim persyaratan/prosedur publik yang hanya bersumber dari situs kompetitor; semua rumpun yang ditawarkan telah diverifikasi.
 
 ### Tahap 2 — Riset kompetitor terverifikasi
@@ -282,7 +282,7 @@ Status awal semua tahap: belum dikerjakan, kecuali riset awal yang dicatat di do
 |---|---|---|---|---|
 | 2026-12-13 | Tahap 0 | Riset awal sepuluh situs, pemetaan produk, sampel harga, rekomendasi kategori dan struktur halaman dicatat dalam dokumen ini. | Sedang — verifikasi ulang belum dilakukan | `e91b1de` |
 | 2026-12-13 | Tahap 4–7 | Audit kontrak komponen, dua konten layanan, direktori `/layanan/`, route dinamis, renderer reuse komponen artikel, CTA WhatsApp, kontrak block layanan, dan QA CI. GitHub Actions run #501 lulus: unit tests, `npm run check`, build, rendered HTML tests, dan smoke test. | Implementasi awal dan CI selesai; visual QA manual dan validasi regulasi masih terbuka | Rentang commit dimulai `86e0c0c`; QA lulus pada `c437616` |
-| 2026-12-13 | Tahap 1 | Telaah JDIH Kemnaker dan TemanK3: PER-02/MEN/1992, SOP perpanjangan SKP Ahli K3 Umum, Permenaker 8/2020 (PAA; mencabut PER.09/2010), Permenaker 4/2025 (operator pesawat uap), dan Kepmenaker 46/2025. Dibuat matriks awal dan konten layanan dikoreksi agar tidak menggeneralisasi prosedur. | Validasi awal selesai untuk Ahli K3 Umum, PAA, dan pesawat uap; audit rumpun operator lain, detail SOP/berkas portal terbaru, dan konfirmasi operasional masih terbuka | `ef9212d`, `685747c`, `31de3f9` |
+| 2026-12-13 | Tahap 1 | Telaah JDIH Kemnaker dan TemanK3: PER-02/MEN/1992 dan SOP SKP Ahli K3 Umum; Permenaker 8/2020 (PAA: lisensi operator 5 tahun, SKP Ahli K3 PAA 3 tahun, tenggat 30 hari); Permenaker 38/2016 (PTP: lisensi 5 tahun); Permenaker 6/2017 (elevator/eskalator: 5 tahun); Permenaker 37/2016 (teknisi bejana tekanan/tangki timbun: 5 tahun); Permenaker 4/2025 (operator pesawat uap); Permenaker 12/2015 jo. 33/2015 (listrik). Dibuat matriks per kategori, konten SIO ditambah FAQ khusus PAA, dan konten SKP dipersempit ke Ahli K3 Umum. | Validasi awal beberapa rumpun selesai; naskah final pesawat uap, SOP/berkas portal terbaru, Ahli K3 spesialis, listrik sebagai layanan spesifik, dan konfirmasi operasional masih terbuka | `ef9212d`, `685747c`, `31de3f9`, `1978e7c`, `2800283` |
 
 ## 11. Aturan pembaruan dokumen
 
