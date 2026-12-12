@@ -4,8 +4,13 @@ const PDF_DIRECTORY = '/downloads/pelatihan';
 const SITE_ORIGIN = 'https://www.adyuta-academy.id';
 export const TRAINING_PDF_YEAR = 2027;
 
+const PDF_SLUG_ALIASES: Record<string, string> = {
+  'petugas-k3-penyelamat-ruang-terbatas': 'petugas-k3-penyelamat-ruang-terbatas-rescuer',
+};
+
 function normalizedTrainingSlug(slug: string) {
-  return slug.trim().toLowerCase().replace(/^pelatihan-+/, '');
+  const normalizedSlug = slug.trim().toLowerCase().replace(/^pelatihan-+/, '');
+  return PDF_SLUG_ALIASES[normalizedSlug] ?? normalizedSlug;
 }
 
 export function trainingPdfFileName(slug: string) {
