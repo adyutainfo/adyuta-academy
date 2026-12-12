@@ -17,7 +17,7 @@ hero:
   actionMessage: "Halo Adyuta Academy, saya ingin menanyakan kelayakan konsultasi perpanjangan Lisensi K3 PAA."
 references:
   - title: "Permenaker 8 Tahun 2020 — K3 Pesawat Angkat dan Pesawat Angkut"
-    url: "https://jdih.kemnaker.go.id/peraturan/detail/1668/peraturan-menteri-nomor-8-tahun-2020"
+    url: "https://jdih.kemnaker.go.id/peraturan/detail/1668/peraturan-menteri-ketenagakerjaan-nomor-8-tahun-2020"
     note: "Rujukan utama; khususnya Pasal 162–163 untuk masa berlaku, pengajuan perpanjangan, dokumen, dan perubahan karena pindah perusahaan."
   - title: "TemanK3 — Portal Personel K3"
     url: "https://temank3.kemnaker.go.id/page/personel"
