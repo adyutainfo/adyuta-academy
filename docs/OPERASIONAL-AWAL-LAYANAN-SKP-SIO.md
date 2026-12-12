@@ -1,152 +1,148 @@
-# Model Operasional Awal Layanan SKP dan SIO
+# Model Operasional Layanan SKP dan SIO
 
-- **Status:** Usulan operasional sementara — menunggu persetujuan pemilik usaha.
-- **Tanggal:** 13 Desember 2026.
-- **Ruang lingkup:** Konsultasi SKP Ahli K3 Umum dan identifikasi kebutuhan lisensi K3/SIO operator.
-- **Prinsip:** Jangan mengklaim kemitraan, akses sistem, kewenangan pengajuan, atau kemampuan penerbitan yang belum dibuktikan.
+- **Status:** Keputusan operasional pemilik usaha telah diterima; rincian teknis per kategori tetap mengikuti SOP dan verifikasi instansi.
+- **Tanggal keputusan:** 13 Desember 2026.
+- **Ruang lingkup prioritas:** Perpanjangan SKP Ahli K3 Umum dan lisensi K3/SIO Operator.
+- **Konsultasi awal:** Gratis.
+- **Petugas konsultasi:** Rita.
+- **Jam operasional konsultasi:** Setiap hari kerja operasional, pukul 09.00–17.00 WIB (hari kerja/libur perlu mengikuti kebijakan internal yang berlaku).
+- **Kapasitas pengajuan:** Pemilik usaha menyatakan Adyuta Academy merupakan PJK3 Pembinaan dan karena status tersebut memiliki akses untuk melakukan proses pengajuan perpanjangan lisensi K3, SIO, dan SKP kepada Kemnaker.
 
-> Dokumen ini sengaja menetapkan cakupan awal yang konservatif. Sampai ada keputusan bisnis dan bukti mitra/akses resmi, layanan publik dibatasi pada konsultasi, identifikasi dokumen, dan informasi awal. Pendampingan pengajuan, pengiriman berkas atas nama pelanggan, penerimaan dokumen sensitif, dan layanan kolektif belum dianggap tersedia.
+> Catatan pembuktian dan batas klaim: status PJK3 Pembinaan serta akses pengajuan dicatat sebagai informasi operasional yang dikonfirmasi pemilik usaha. Sebelum menampilkan klaim yang lebih spesifik, pastikan status/ruang lingkup PJK3, akun petugas, hak akses, dan alur pengajuan yang berlaku memang mencakup jenis SKP/lisensi yang ditawarkan. Adyuta Academy tetap bukan instansi penerbit dan tidak dapat menjamin keputusan atau waktu penerbitan.
 
-## 1. Keputusan sementara yang direkomendasikan
+## 1. Keputusan operasional yang telah ditetapkan
 
-| Elemen | Cakupan tahap awal |
+| Elemen | Keputusan |
 |---|---|
-| Produk 1 | Konsultasi kebutuhan perpanjangan SKP Ahli K3 Umum |
-| Produk 2 | Konsultasi identifikasi kebutuhan perpanjangan lisensi K3/SIO operator |
-| Bentuk layanan | Konsultasi awal, identifikasi jenis dokumen, status masa berlaku, kategori/rumpun, dan penjelasan sumber resmi yang relevan |
-| Pengajuan ke instansi | Tidak termasuk sampai kewenangan, akses, mitra, dan prosedurnya diverifikasi serta disetujui |
-| Penerbitan/persetujuan | Sepenuhnya kewenangan instansi/pihak berwenang; tidak dijanjikan |
-| Pemeriksaan dokumen | Tahap awal cukup menggunakan informasi non-sensitif; salinan dokumen lengkap tidak diminta pada kontak pertama |
-| Harga | Belum ditampilkan. Penawaran biaya hanya setelah ruang lingkup dan komponen biaya diputuskan |
-| Estimasi | Tidak menjanjikan waktu keputusan/penerbitan |
-| Wilayah | Belum mengiklankan cakupan nasional sebelum kemampuan layanan dan alur jarak jauh/luring diputuskan |
-| Mitra | Tidak menyebut mitra/afiliasi sebelum ada bukti dan persetujuan penggunaan nama |
-| Layanan kolektif perusahaan | Belum ditawarkan sebagai produk sampai SOP, penanggung jawab, otorisasi pemohon, dan perlindungan data ditetapkan |
+| Konsultasi awal | Gratis |
+| Petugas konsultasi | Rita |
+| Jam konsultasi | 09.00–17.00 WIB |
+| Model layanan | Konsultasi awal gratis; kebutuhan yang memenuhi cakupan dapat dilanjutkan dengan pendampingan administrasi dan proses pengajuan resmi |
+| Kapasitas pengajuan | Adyuta Academy menyatakan berstatus PJK3 Pembinaan dan memiliki akses pengajuan perpanjangan lisensi K3/SIO/SKP ke Kemnaker |
+| Harga pendampingan | Belum ditetapkan dalam dokumen ini; wajib disampaikan melalui penawaran tertulis sebelum pekerjaan berbayar dimulai |
+| Keputusan/penerbitan | Tetap menjadi kewenangan Kemnaker/instansi berwenang |
+| Cakupan kategori | Harus diklasifikasikan per jenis SKP/lisensi, alat, kelas, dan regulasi; jangan menyamaratakan seluruh operator |
+| Kanal dokumen | Gunakan kanal resmi yang disetujui dan jelaskan tujuan, akses, serta penyimpanan sebelum menerima dokumen lengkap |
 
-## 2. Batas produk yang boleh dikomunikasikan
+## 2. Produk dan cakupan layanan
 
-### A. Konsultasi SKP Ahli K3 Umum
+### A. Konsultasi perpanjangan SKP Ahli K3
 
-**Termasuk:**
-- Mengidentifikasi bahwa dokumen yang dibahas adalah SKP Ahli K3 Umum.
-- Mencatat status masa berlaku berdasarkan informasi pelanggan.
-- Menjelaskan bahwa TemanK3 memiliki SOP khusus perpanjangan SKP Ahli K3 Umum.
-- Menunjukkan rujukan resmi yang relevan.
-- Menjelaskan bahwa daftar persyaratan final perlu dicocokkan dengan SOP/portal terbaru.
+**Konsultasi awal gratis meliputi:**
+- Identifikasi jenis SKP dan bidang Ahli K3.
+- Pencatatan status masa berlaku dan kondisi dokumen.
+- Penjelasan informasi awal dan rujukan SOP/portal resmi.
+- Penjelasan apakah kebutuhan masuk cakupan layanan yang dapat ditangani.
 
-**Belum termasuk:**
-- Mengakses akun TemanK3 milik pelanggan.
-- Mengajukan permohonan atas nama pelanggan.
-- Menjamin kelayakan, persetujuan, atau penerbitan SKP.
-- Membuat/merekayasa laporan kegiatan, surat penunjukan, bukti kerja, atau dokumen pendukung.
+**Pendampingan lanjutan dapat meliputi, setelah kategori dan persyaratan diverifikasi:**
+- Pemeriksaan dokumen sesuai checklist resmi terbaru.
+- Penjelasan dan koordinasi pemenuhan persyaratan.
+- Proses administrasi/pengajuan melalui akses resmi Adyuta Academy sebagai PJK3 Pembinaan, sepanjang jenis permohonan tersebut tercakup dalam hak akses dan ketentuan yang berlaku.
+- Pemantauan status proses dan penyampaian pembaruan kepada pelanggan.
 
-### B. Konsultasi lisensi K3/SIO operator
+Tidak termasuk: menjamin permohonan disetujui, menjamin tanggal terbit, memalsukan/merekayasa laporan kegiatan, surat penunjukan, bukti kerja, atau dokumen pendukung.
 
-**Termasuk:**
-- Mengidentifikasi nama dokumen, jenis alat, kelas/kualifikasi, penerbit, dan masa berlaku berdasarkan informasi awal.
-- Memetakan rumpun regulasi yang mungkin relevan.
-- Menjelaskan perbedaan prosedur antar rumpun berdasarkan sumber resmi yang telah diperiksa.
-- Menandai kasus yang perlu dikonfirmasi lebih lanjut kepada instansi berwenang.
+### B. Konsultasi dan perpanjangan lisensi K3/SIO operator
 
-**Belum termasuk:**
-- Menganggap semua jenis operator memiliki masa berlaku atau persyaratan yang sama.
-- Menawarkan semua jenis alat/kelas sebagai produk yang sudah tersedia.
-- Mengajukan atau mengubah lisensi atas nama pelanggan.
-- Menjamin perpanjangan untuk dokumen kedaluwarsa, hilang, rusak, atau kasus mutasi.
+**Konsultasi awal gratis meliputi:**
+- Identifikasi nama dokumen, jenis alat, kelas/kualifikasi, penerbit, dan masa berlaku.
+- Pemetaan rumpun regulasi yang relevan.
+- Pemeriksaan awal apakah kasus merupakan perpanjangan, mutasi, dokumen kedaluwarsa, hilang/rusak, atau perubahan data.
+
+**Pendampingan lanjutan dapat meliputi, setelah kategori dan persyaratan diverifikasi:**
+- Pemeriksaan dokumen berdasarkan ketentuan khusus bidang/alat.
+- Koordinasi pemenuhan persyaratan.
+- Proses administrasi/pengajuan perpanjangan melalui akses resmi Adyuta Academy sebagai PJK3 Pembinaan, jika jenis lisensi tersebut tercakup.
+- Pemantauan status dan penyampaian pembaruan.
+
+Jangan menganggap semua SIO memiliki masa berlaku, persyaratan, atau jalur pengajuan yang sama. Mutasi, dokumen kedaluwarsa, hilang/rusak, dan perubahan data harus diklasifikasikan terpisah.
 
 ## 3. Informasi minimum pada kontak pertama
 
-Jangan meminta pelanggan mengirim scan KTP, foto identitas, nomor identitas lengkap, sertifikat lengkap, atau dokumen personal lain pada pesan WhatsApp pertama.
+Konsultasi pertama cukup menggunakan informasi non-sensitif. Jangan meminta pelanggan mengirim scan KTP, nomor identitas lengkap, kata sandi, OTP, atau dokumen personal melalui WhatsApp pribadi.
 
-### SKP Ahli K3 Umum
-Cukup tanyakan:
-1. Apakah dokumen yang dimiliki adalah SKP Ahli K3 Umum?
-2. Bulan/tahun masa berlaku berakhir (tidak perlu nomor dokumen).
-3. Status umum: masih berlaku, mendekati berakhir, kedaluwarsa, hilang/rusak, atau ada perubahan data.
-4. Apakah konsultasi untuk diri sendiri atau sebagai perwakilan perusahaan.
+### SKP Ahli K3
+1. Jenis/bidang SKP (misalnya Ahli K3 Umum).
+2. Bulan/tahun masa berlaku berakhir.
+3. Status umum: masih berlaku, mendekati berakhir, kedaluwarsa, hilang/rusak, atau perubahan data.
+4. Konsultasi pribadi atau mewakili perusahaan.
 
 ### Lisensi K3/SIO operator
-Cukup tanyakan:
-1. Jenis alat dan kelas/kualifikasi yang tertulis pada dokumen.
-2. Nama umum dokumen (SIO/lisensi K3/buku kerja/sertifikat) jika diketahui.
+1. Jenis alat dan kelas/kualifikasi.
+2. Nama umum dokumen yang dimiliki.
 3. Bulan/tahun masa berlaku berakhir.
-4. Status umum: masih berlaku, mendekati berakhir, kedaluwarsa, hilang/rusak, atau mutasi.
-5. Apakah konsultasi untuk diri sendiri atau perusahaan.
+4. Status umum dokumen.
+5. Konsultasi pribadi atau perusahaan.
 
-Jika informasi tersebut belum cukup, jelaskan terlebih dahulu data tambahan apa yang dibutuhkan, untuk tujuan apa, siapa yang akan mengaksesnya, dan kanal aman apa yang tersedia. Jangan meminta data sensitif sebelum mekanisme ini siap.
+Jika kasus memenuhi cakupan dan dokumen lengkap dibutuhkan, petugas menjelaskan daftar dokumen, tujuan pemrosesan, pihak yang mengakses, kanal penyerahan, masa penyimpanan, dan biaya pendampingan sebelum pelanggan menyetujui proses lanjutan.
 
-## 4. Alur layanan minimum
+## 4. Alur layanan
 
-1. **Kontak awal** — pelanggan mengirim informasi non-sensitif melalui kanal kontak resmi.
-2. **Klasifikasi kebutuhan** — tim mengelompokkan SKP Ahli K3 Umum atau jenis lisensi/operator tertentu.
-3. **Pemeriksaan sumber** — tim memeriksa regulasi dan SOP resmi yang relevan; jika belum tervalidasi, kasus ditandai untuk konfirmasi dan tidak diberi kepastian.
-4. **Penjelasan hasil awal** — pelanggan menerima ringkasan kebutuhan, hal yang belum pasti, serta batas layanan yang tersedia.
-5. **Penawaran tertulis** — hanya jika ada pekerjaan lanjutan yang memang dapat dilakukan dan telah disetujui secara internal; cantumkan lingkup, biaya, pengecualian, dan tanggung jawab.
-6. **Persetujuan pelanggan** — pekerjaan tidak dimulai sebelum ruang lingkup dan biaya disetujui.
-7. **Penutupan konsultasi** — catat hasil konsultasi dan tindak lanjut; jangan menyimpan dokumen lebih lama dari kebutuhan yang sah.
+1. **Kontak awal:** pelanggan menghubungi Adyuta Academy melalui kanal resmi.
+2. **Konsultasi gratis dengan Rita:** berlangsung pada jam operasional 09.00–17.00 WIB.
+3. **Klasifikasi kebutuhan:** petugas mengidentifikasi jenis SKP/lisensi, bidang, alat/kelas, masa berlaku, dan status dokumen.
+4. **Verifikasi ketentuan:** tim mencocokkan kategori dengan regulasi, SOP, dan persyaratan resmi terbaru.
+5. **Penjelasan hasil konsultasi:** pelanggan menerima penjelasan cakupan, persyaratan awal, dan apakah proses dapat ditangani.
+6. **Penawaran pendampingan:** jika ada pekerjaan lanjutan berbayar, Adyuta menyampaikan ruang lingkup, rincian biaya, komponen biaya resmi/jasa, pengecualian, dan ketentuan pembatalan secara tertulis.
+7. **Persetujuan dan dokumen:** proses hanya dimulai setelah pelanggan menyetujui penawaran dan menyerahkan dokumen melalui kanal yang disetujui.
+8. **Pengajuan resmi:** petugas yang berwenang menjalankan proses melalui akses resmi yang tersedia bagi Adyuta Academy sebagai PJK3 Pembinaan, sesuai kategori dan prosedur.
+9. **Pemantauan:** pelanggan diberi pembaruan status. Waktu keputusan tetap bergantung pada instansi.
+10. **Penutupan:** hasil dan dokumen/keputusan dari instansi disampaikan kepada pelanggan melalui kanal yang aman.
 
-## 5. Aturan data pribadi dan keamanan dokumen
+## 5. Petugas dan standar komunikasi
+
+- **Petugas konsultasi awal:** Rita.
+- **Jam layanan konsultasi:** 09.00–17.00 WIB.
+- Di luar jam tersebut, pesan dapat diterima tetapi tidak boleh dijanjikan akan dijawab saat itu juga.
+- Rita mengumpulkan informasi minimum dan meneruskan kasus yang memerlukan verifikasi teknis/regulasi.
+- Hanya petugas yang diberi kewenangan internal yang boleh mengakses sistem pengajuan dan dokumen pelanggan.
+- Jangan pernah meminta kata sandi, OTP, PIN, atau mengambil alih akun personal pelanggan.
+- Jangan menyatakan permohonan telah diajukan sebelum ada bukti pengajuan/nomor registrasi dari sistem resmi.
+
+## 6. Perlindungan data dan keamanan dokumen
 
 - Kontak pertama menggunakan informasi minimum dan non-sensitif.
-- Jangan meminta pelanggan mengirim scan KTP atau dokumen lengkap ke WhatsApp pribadi.
-- Jangan meminta kata sandi, OTP, PIN, atau mengambil alih akun TemanK3 pelanggan.
-- Jangan mengunggah atau meneruskan dokumen ke pihak lain tanpa dasar, tujuan, dan persetujuan yang jelas.
-- Jika kelak diperlukan pemeriksaan dokumen lengkap, sediakan kanal yang disetujui, pembatasan akses, pemberitahuan tujuan pemrosesan, jangka penyimpanan, dan prosedur penghapusan.
+- Hindari pengiriman dokumen sensitif melalui WhatsApp pribadi.
+- Terangkan tujuan pengumpulan, dasar pemrosesan, pihak yang dapat mengakses, kanal, dan masa simpan.
+- Minta persetujuan pelanggan sebelum dokumen diteruskan atau diunggah ke sistem resmi.
 - Batasi akses internal hanya kepada petugas yang menangani kasus.
-- Jangan memasukkan nomor identitas, alamat rumah, nomor lisensi lengkap, atau dokumen personal ke catatan CRM/log publik.
-- Jika belum tersedia kanal aman dan kebijakan privasi operasional, cukup lakukan konsultasi berbasis informasi non-sensitif.
+- Jangan mencatat nomor identitas lengkap, alamat rumah, atau dokumen personal ke log publik/CRM yang tidak dibatasi.
+- Sediakan prosedur retensi dan penghapusan dokumen setelah tujuan pemrosesan selesai sesuai kewajiban yang berlaku.
 
-## 6. Standar komunikasi dan klaim yang dilarang
+## 7. Klaim publik yang diperbolehkan dan batasnya
 
-Gunakan:
-- “konsultasi awal”
-- “identifikasi dokumen dan kategori”
-- “pemeriksaan informasi awal”
-- “persyaratan final mengikuti ketentuan dan petunjuk instansi berwenang”
-- “ketersediaan pendampingan lanjutan dikonfirmasi setelah pemeriksaan”
+Dapat digunakan setelah pemeriksaan internal atas bukti status dan akses:
+- “Konsultasi awal gratis.”
+- “Konsultasi ditangani Rita pukul 09.00–17.00 WIB.”
+- “Adyuta Academy merupakan PJK3 Pembinaan dan menyediakan pendampingan proses pengajuan perpanjangan SKP/lisensi K3/SIO sesuai cakupan dan ketentuan yang berlaku.”
 
-Hindari:
-- “pasti terbit”, “dijamin jadi”, “jalur cepat”, “tanpa proses resmi”, “tanpa syarat”
-- klaim sebagai penerbit atau perwakilan resmi tanpa bukti
-- mengklaim mitra/akses TemanK3 tanpa otorisasi yang dapat dibuktikan
-- mengklaim semua kategori operator dapat diperpanjang
-- mengiklankan harga atau waktu penerbitan yang belum diputuskan
-- menjanjikan surat sementara sebagai pengganti lisensi/SKP resmi
-- menawarkan pembuatan laporan kegiatan, surat kerja, surat penunjukan, atau bukti lain yang tidak sesuai fakta.
+Tetap wajib dihindari:
+- “Pasti terbit”, “dijamin disetujui”, “pasti selesai dalam X hari”, “tanpa syarat”, atau “jalur belakang”.
+- Klaim bahwa Adyuta Academy menerbitkan SKP/SIO atau menentukan persetujuan.
+- Klaim bahwa semua kategori/jenis operator memiliki prosedur identik.
+- Menjanjikan proses pada kategori yang belum dipastikan tercakup dalam akses/otorisasi.
+- Membuat atau merekayasa laporan kegiatan, surat penunjukan, bukti pengalaman, atau dokumen yang tidak sesuai fakta.
 
-## 7. SLA internal yang dapat dipertimbangkan
+## 8. Hal yang masih perlu ditetapkan internal
 
-SLA berikut belum menjadi janji publik. Pemilik usaha perlu menyetujui kapasitas tim sebelum angka dipublikasikan.
+- [ ] Nama kanal resmi konsultasi dan kanal aman penyerahan dokumen.
+- [ ] Tarif pendampingan per kategori serta pemisahan biaya jasa dan biaya resmi.
+- [ ] Ketentuan pembatalan/pengembalian dana.
+- [ ] Daftar petugas yang berwenang mengakses sistem pengajuan.
+- [ ] Bukti status PJK3 Pembinaan, ruang lingkup kegiatan, akun, dan hak akses yang dapat digunakan.
+- [ ] Matriks kategori SKP/lisensi/SIO yang benar-benar dapat diajukan melalui akses Adyuta.
+- [ ] SLA internal respons, pemeriksaan dokumen, dan pembaruan status.
+- [ ] Hari operasional (termasuk Sabtu/Minggu/libur) dan kanal eskalasi.
+- [ ] Pemberitahuan privasi, masa simpan, akses, dan penghapusan data.
 
-| Tahapan | Usulan standar internal | Catatan |
-|---|---|---|
-| Konfirmasi pesan masuk | Pada jam operasional yang diumumkan | Jangan menjanjikan respons 24/7 tanpa petugas |
-| Klasifikasi awal | Setelah informasi minimum diterima | Kasus tidak jelas masuk antrean klarifikasi |
-| Pemeriksaan regulasi | Berdasarkan kompleksitas dan sumber yang tersedia | Jangan memberi jawaban pasti jika aturan/SOP belum jelas |
-| Penawaran layanan | Setelah ruang lingkup dapat ditentukan | Biaya resmi dan biaya jasa harus dipisahkan |
-| Pembaruan status | Hanya untuk pekerjaan yang telah disepakati | Tidak mengontrol waktu instansi |
+## 9. Kriteria sebelum mengaktifkan setiap kategori layanan
 
-## 8. Keputusan pemilik usaha yang masih dibutuhkan
+1. Nomenklatur dan regulasi kategori telah diverifikasi.
+2. SOP/daftar dokumen terbaru telah diperiksa.
+3. Cakupan PJK3 dan hak akses pengajuan untuk kategori tersebut telah dikonfirmasi.
+4. Penanggung jawab internal dan pembagian tanggung jawab jelas.
+5. Biaya jasa dan biaya resmi dipisahkan dalam penawaran.
+6. Kanal aman, persetujuan pemrosesan data, dan retensi dokumen tersedia.
+7. Materi publik tidak menjanjikan hasil atau waktu keputusan instansi.
 
-- [ ] Setujui apakah tahap awal memang hanya konsultasi dan pemeriksaan informasi non-sensitif.
-- [ ] Tentukan jam operasional, petugas, dan kanal komunikasi resmi.
-- [ ] Tentukan apakah konsultasi awal gratis atau berbayar.
-- [ ] Jika berbayar, setujui tarif dan apa yang diterima pelanggan.
-- [ ] Tentukan kanal aman untuk dokumen jika kelak dibutuhkan.
-- [ ] Tentukan apakah ada mitra yang sah/terverifikasi untuk layanan lanjutan.
-- [ ] Jika ada mitra, periksa perjanjian, kewenangan, tanggung jawab, dan izin penggunaan nama/logo.
-- [ ] Setujui wilayah layanan dan apakah layanan kolektif perusahaan tersedia.
-- [ ] Setujui SLA internal dan prosedur eskalasi kasus yang tidak jelas.
-- [ ] Setujui pemberitahuan privasi, masa simpan, akses, dan penghapusan data.
-
-## 9. Kriteria sebelum memperluas produk
-
-Layanan pengajuan/pendampingan lanjutan baru boleh dipublikasikan bila:
-1. Ada bukti kewenangan, akses, atau mitra yang sah untuk proses terkait.
-2. Prosedur dan daftar dokumen telah dicocokkan dengan sumber resmi terbaru.
-3. Penanggung jawab dan pembagian tanggung jawab tertulis.
-4. Biaya resmi, biaya jasa, pajak, dan kebijakan pengembalian dijelaskan.
-5. Ada kanal aman dan prosedur perlindungan data pribadi.
-6. Ada persetujuan pemilik usaha atas klaim dan materi publik.
-
-**Kesimpulan:** model paling aman untuk memulai adalah konsultasi awal berbasis informasi minimum. Layanan yang melibatkan pengajuan, pengiriman dokumen, atau perwakilan pelanggan ditahan sampai kapabilitas dan kewenangannya benar-benar dikonfirmasi.
+**Kesimpulan:** konsultasi awal diberikan gratis oleh Rita pada pukul 09.00–17.00 WIB. Adyuta Academy menyatakan memiliki kapasitas pendampingan pengajuan resmi sebagai PJK3 Pembinaan. Pelaksanaan tetap dilakukan per kategori sesuai ruang lingkup, hak akses, SOP, dan ketentuan instansi; keputusan dan penerbitan tetap berada pada pihak berwenang.
