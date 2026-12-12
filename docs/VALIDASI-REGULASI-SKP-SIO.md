@@ -185,3 +185,45 @@ Pemeriksaan ulang dilakukan terhadap halaman JDIH Permenaker 8 Tahun 2020, halam
 - TemanK3 — Flow Chart Layanan K3: https://temank3.kemnaker.go.id/page/flowchart
 - TemanK3 — Personel: https://temank3.kemnaker.go.id/page/personel
 - TemanK3 — User Guide lama versi 2.1: https://temank3.kemnaker.go.id/public/media/files/220720025302.pdf (referensi historis alur portal; bukan sumber tunggal persyaratan terkini).
+
+
+## 8. Validasi rumpun Operator Pesawat Uap/Boiler (13 Desember 2026)
+
+### Sumber resmi dan status
+
+- **Permenaker 4 Tahun 2025 tentang Operator Pesawat Uap** pada JDIH Kemnaker berstatus **berlaku**. Regulasi ditetapkan 19 Mei 2025 dan diundangkan 21 Mei 2025. Regulasi ini mencabut PER.01/MEN/1988.
+- Naskah resmi: https://jdih.kemnaker.go.id/asset/data_puu/2025pmnaker004.pdf
+- Halaman peraturan JDIH: https://jdih.kemnaker.go.id/peraturan/detail/2684/peraturan-menteri-nomor-4-tahun-2025
+- TemanK3 mencantumkan Permenaker 4/2025 pada NSPK K3 bidang Uap dan juga menyediakan halaman Personel serta halaman Flow Chart layanan K3. Flow Chart publik yang diperiksa menampilkan SOP penerbitan Lisensi Personel K3 secara umum, tetapi tidak menampilkan SOP khusus perpanjangan Operator Pesawat Uap yang dapat dipastikan dari daftar publik.
+
+### Ketentuan yang dapat dipastikan dari naskah
+
+1. **Pasal 5:** kompetensi operator dibuktikan dengan Sertifikat Kompetensi Kerja; kewenangan dibuktikan dengan Lisensi K3.
+2. **Pasal 7:** jenis peralatan yang disebut meliputi ketel uap, sterilizer, pemanas minyak (oil heater), dan peralatan lain sejenis yang ditetapkan Direktur Jenderal. Kualifikasi operator terdiri dari kelas I dan kelas II.
+3. **Pasal 8:** menetapkan persyaratan dasar berbeda untuk kelas I dan II. Kelas I minimal berusia 20 tahun; kelas II minimal 19 tahun. Persyaratan pengalaman/pendidikan, kesehatan, kompetensi, dan lisensi juga harus diperiksa sesuai kelas. Ini adalah persyaratan operator, bukan daftar dokumen perpanjangan.
+4. **Pasal 10 ayat (1):** Lisensi K3 Operator Pesawat Uap kelas I dan kelas II berlaku 5 tahun dan dapat diperpanjang untuk jangka waktu yang sama.
+5. **Pasal 10 ayat (2):** permohonan perpanjangan diajukan oleh **pemakai** dengan mengunggah dokumen secara daring kepada Direktur Jenderal. Dokumen yang disebut: surat permohonan; lisensi yang akan diperpanjang; surat keterangan bekerja di perusahaan yang sama (kecuali pemakai perorangan khusus untuk keperluan rumah tangga); surat keterangan sehat untuk bekerja dari dokter; KTP; Sertifikat Kompetensi Kerja sesuai jenis dan kualifikasi; dan pas foto berlatar belakang merah.
+6. **Pasal 10 ayat (3):** permohonan diajukan paling lambat 30 hari sebelum masa berlaku lisensi berakhir.
+7. **Pasal 12 ayat (2):** jika operator pindah tempat kerja sebelum lisensi berakhir, perubahan lisensi dapat diajukan oleh tempat kerja baru dengan melampirkan surat keterangan pindah kerja dari perusahaan sebelumnya.
+
+### Batas interpretasi dan implikasi layanan
+
+- Istilah pemasaran “boiler” perlu dicocokkan dengan definisi dan jenis pesawat uap yang tercantum dalam regulasi serta dokumen personel. Jangan otomatis memasukkan semua peralatan pemanas ke kategori ini.
+- Jangan menyamakan kelas I/II dengan kelas pada rumpun PAA atau PTP.
+- Permenaker menyebut **pemakai** sebagai pihak pengaju perpanjangan. Belum ada dasar dari sumber publik yang diperiksa untuk menyatakan PJK3 otomatis menjadi pemohon atau bahwa mekanisme akses PJK3 pada rumpun lain berlaku di sini.
+- Flow Chart TemanK3 yang tersedia secara publik belum cukup untuk mengonfirmasi SOP khusus perpanjangan Operator Pesawat Uap. Mekanisme portal terkini dan hak akses perlu dikonfirmasi.
+- Pemeriksaan sumber ini belum menetapkan komponen PNBP spesifik untuk perpanjangan lisensi Operator Pesawat Uap. Jangan menambahkan pungutan atau menjanjikan nominal PNBP tanpa dasar tarif resmi yang relevan.
+- Tarif layanan tidak ditetapkan dalam draft. Tarif SIO Operator umum Rp2.250.000 tidak otomatis berlaku untuk kategori Pesawat Uap sebelum cakupan, mekanisme, dan biaya yang relevan diverifikasi.
+
+### Status aktivasi
+
+- [x] Regulasi utama dan status berlakunya diperiksa.
+- [x] Masa berlaku, batas waktu, pemohon, dan dokumen perpanjangan diekstrak dari Pasal 10.
+- [x] Ketentuan perubahan lisensi akibat pindah tempat kerja diperiksa pada Pasal 12.
+- [x] Draft internal dibuat dengan `draft: true`, tanpa harga, dan tidak masuk katalog publik.
+- [ ] Konfirmasi tertulis/operasional mengenai mekanisme portal dan hak akses yang dapat digunakan Adyuta.
+- [ ] Konfirmasi apakah ruang lingkup PJK3 Adyuta mencakup pendampingan kategori ini dan batas perannya terhadap pemakai sebagai pemohon.
+- [ ] Konfirmasi petugas internal, alur dokumen aman, dan biaya yang benar-benar berlaku sebelum penawaran.
+- [ ] CI untuk commit draft dan QA teknis selesai; QA visual manual belum dilakukan.
+
+**Kesimpulan:** dasar regulasi perpanjangan sudah cukup untuk menyusun konten edukasi dan draft internal, tetapi belum cukup untuk mengaktifkan layanan publik. Pertahankan draft sebagai non-publik sampai mekanisme pengajuan dan ruang lingkup operasional Adyuta dikonfirmasi.
