@@ -19,8 +19,9 @@ const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site) : undefin
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={description} />
     <meta name="theme-color" content="#14232d" />
-    <link rel="icon" type="image/png" href="/images/adyuta-buana-mandiri-logo-mark.png" />
-    <link rel="apple-touch-icon" href="/images/adyuta-buana-mandiri-logo-mark.png" />
+    <link rel="icon" type="image/webp" href="/images/adyuta-buana-mandiri-logo-mark-96.webp" />
+    <link rel="icon" type="image/png" sizes="180x180" href="/images/adyuta-buana-mandiri-logo-mark-180.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/adyuta-buana-mandiri-logo-mark-180.png" />
     <title>{title}</title>
     {canonical && <link rel="canonical" href={canonical} />}
     <slot name="head" />

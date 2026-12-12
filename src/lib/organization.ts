@@ -1,7 +1,7 @@
 export const organization = {
   academyName: 'Adyuta Academy',
   legalName: 'PT. Adyuta Buana Mandiri',
-  logoMark: '/images/adyuta-buana-mandiri-logo-mark.png',
+  logoMark: '/images/adyuta-buana-mandiri-logo-mark-96.webp',
   email: 'adyutainfo@gmail.com',
   whatsappDisplay: '+62 858-8358-3090',
   whatsappNumber: '6285883583090',
