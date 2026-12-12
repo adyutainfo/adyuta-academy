@@ -9,20 +9,20 @@ const publishedServices = services
   .filter(({ data }) => !data.draft)
   .sort((a, b) => a.data.title.localeCompare(b.data.title, 'id'));
 ---
-<SiteLayout title="Layanan | Adyuta Academy" description="Konsultasi awal dan identifikasi informasi administrasi K3 untuk kebutuhan SKP Ahli K3 Umum dan lisensi K3/SIO operator.">
+<SiteLayout title="Layanan | Adyuta Academy" description="Konsultasi awal gratis pukul 09.00–17.00 WIB bersama Rita serta pendampingan perpanjangan SKP Ahli K3 dan lisensi K3/SIO operator melalui Adyuta Academy sebagai PJK3 Pembinaan.">
   <Breadcrumb items={[{ label: 'Beranda', href: '/' }, { label: 'Layanan' }]} />
   <PageHero
-    eyebrow="Konsultasi awal administrasi K3"
+    eyebrow="Konsultasi gratis · 09.00–17.00 WIB"
     title="Layanan pendukung kebutuhan administrasi K3"
-    description="Temukan layanan konsultasi awal untuk kebutuhan SKP Ahli K3 Umum dan lisensi K3/SIO operator. Setiap kebutuhan diidentifikasi berdasarkan jenis dokumen, status, dan rujukan pihak berwenang."
+    description="Konsultasikan kebutuhan perpanjangan SKP Ahli K3 Umum atau lisensi K3/SIO operator. Konsultasi awal gratis ditangani Rita pukul 09.00–17.00 WIB. Adyuta Academy merupakan PJK3 Pembinaan yang menyediakan pendampingan proses pengajuan sesuai cakupan dan ketentuan resmi."
     fullBleed
     featuredImage={{ src: '/images/hero/katalog-layanan-pelatihan-k3-adyuta-academy.webp', alt: 'Layanan konsultasi dan pendampingan administrasi K3 Adyuta Academy' }}
   />
   <section class="container services-content">
     <header class="section-heading">
       <span class="eyebrow">Direktori layanan</span>
-      <h2>Pilih kebutuhan yang ingin dikonsultasikan.</h2>
-      <p>Mulai dari informasi dokumen yang Anda miliki. Informasi awal disampaikan berdasarkan data non-sensitif. Pengajuan kepada instansi, pemeriksaan berkas lengkap, dan layanan lanjutan belum termasuk dalam konsultasi awal.</p>
+      <h2>Pilih layanan perpanjangan yang Anda butuhkan.</h2>
+      <p>Mulai dengan konsultasi gratis bersama Rita pada pukul 09.00–17.00 WIB. Sampaikan jenis dokumen, bidang/jenis alat, kelas, dan masa berlaku. Jika kebutuhan termasuk cakupan layanan, Adyuta Academy dapat mendampingi proses pengajuan melalui akses resmi sebagai PJK3 Pembinaan. Biaya pendampingan dijelaskan sebelum proses dimulai.</p>
     </header>
     {publishedServices.length > 0 ? (
       <div class="service-grid">
