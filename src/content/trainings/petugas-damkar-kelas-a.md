@@ -7,8 +7,8 @@ slug: petugas-damkar-kelas-a
 title: "Petugas Damkar Kelas A"
 description: "Petugas Damkar Kelas A adalah program pembinaan tingkat Ahli Madya dalam penanggulangan kebakaran di tempat kerja. Pembelajaran berfokus pada pengembangan program K3 kebakaran, penilaian risiko, perancangan sistem proteksi berbasis kinerja, pengendalian asap, pemodelan kebakaran, serta audit dan evaluasi. Program ini mengacu pada Kepmenaker KEP.186/MEN/1999; persyaratan penunjukan Ahli K3 Spesialis mengikuti ketentuan yang berlaku."
 featuredImage:
-  src: "/images/hero/training-featured-fallback.webp"
-  alt: "Ilustrasi program pembinaan Ahli K3 Spesialis Penanggulangan Kebakaran Kelas A"
+  src: "/images/hero/15-petugas-damkar-kelas-a-staff.webp"
+  alt: "Pelatihan Petugas Damkar Kelas A adalah pembelajaran penanggulangan kebakaran dan penggunaan APAR dalam simulasi terkendali"
 categoryIds: []
 pubDate: '2026-12-11T00:00:00+07:00'
 updatedDate: '2026-12-11T00:00:00+07:00'
