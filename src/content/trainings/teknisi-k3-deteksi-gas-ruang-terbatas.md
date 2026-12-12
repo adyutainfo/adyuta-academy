@@ -7,8 +7,8 @@ slug: teknisi-k3-deteksi-gas-ruang-terbatas
 title: "Teknisi K3 Deteksi Gas Ruang Terbatas"
 description: "Teknisi K3 Deteksi Gas Ruang Terbatas adalah program pembinaan bagi personel yang ditugaskan melakukan pengukuran dan pemantauan gas atmosfer berbahaya di ruang terbatas. Pembelajaran berfokus pada identifikasi bahaya atmosfer, pemilihan dan pemeriksaan alat uji, teknik pengambilan sampel, interpretasi hasil, pemantauan selama pekerjaan, serta dokumentasi dan rekomendasi keselamatan."
 featuredImage:
-  src: "/images/hero/training-featured-fallback.webp"
-  alt: "Ilustrasi teknisi melakukan pengujian atmosfer ruang terbatas menggunakan gas detector"
+  src: "/images/hero/21-teknisi-k3-deteksi-gas-ruang-terbatas-staff.webp"
+  alt: "Pelatihan Teknisi K3 Deteksi Gas Ruang Terbatas adalah pembelajaran pemeriksaan gas detector, bump test, kalibrasi, dan sampling atmosfer"
 categoryIds: []
 pubDate: '2026-12-11T00:00:00+07:00'
 updatedDate: '2026-12-11T00:00:00+07:00'
