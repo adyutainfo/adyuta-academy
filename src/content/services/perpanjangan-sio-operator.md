@@ -8,20 +8,6 @@ title: "Perpanjangan Lisensi K3 / SIO Operator"
 description: "Konsultasi awal gratis dan pendampingan proses perpanjangan lisensi K3/SIO operator melalui Adyuta Academy sebagai PJK3 Pembinaan, dengan klasifikasi jenis alat, kelas, dan aturan bidang yang relevan."
 pubDate: "2026-12-13T00:00:00Z"
 updatedDate: "2026-12-13T13:00:00+07:00"
-pricing:
-  amount: 2250000
-  label: "Tarif layanan per orang"
-  description: "Tarif layanan standar per orang untuk kategori lisensi operator/teknisi yang telah diverifikasi dapat ditangani, sudah termasuk biaya resmi pemerintah/PNBP yang berlaku untuk proses standar. Kelayakan tiap dokumen tetap diperiksa sebelum penawaran."
-  includes:
-    - "Konsultasi awal gratis bersama Rita pukul 09.00–17.00 WIB."
-    - "Sudah termasuk biaya resmi pemerintah/PNBP."
-    - "Identifikasi jenis dokumen, rumpun alat, kelas, dan status masa berlaku."
-    - "Kategori yang dapat dikonsultasikan: forklift, crane, alat berat, rigger, operator pesawat uap/boiler, operator PTP, serta elevator/eskalator. Teknisi bejana tekanan/tangki timbun diperiksa tersendiri."
-    - "Pendampingan administrasi dan pengajuan sesuai SOP serta akses resmi."
-    - "Informasi perkembangan proses dan tindak lanjut administrasi."
-  excludes:
-    - "Pajak yang berlaku dan biaya eksternal yang disetujui."
-    - "Kasus kedaluwarsa, mutasi, kehilangan dokumen, atau koreksi data kompleks; dikenakan penawaran terpisah."
 draft: false
 hero:
   eyebrow: "Konsultasi gratis · Pendampingan PJK3"
