@@ -1,7 +1,7 @@
 # Tahap 13/14 — Inventarisasi dan Klasifikasi Kategori SIO PAA Lain dan Alat Berat
 
 - Tanggal pencatatan: 13 Desember 2026
-- Status: **Sub-tahap 1/4, 2/4, dan 3/4 selesai — inventaris dan audit tumpang tindih kategori/halaman telah terdokumentasi; Tahap 13 masih berjalan.**
+- Status: **Tahap 13/14 selesai — seluruh sub-tahap 1/4 sampai 4/4 ditutup.** Inventaris, klasifikasi regulasi, audit tumpang tindih, dan sinkronisasi matriks/roadmap selesai. Verifikasi SOP transaksi TemanK3 dan kesiapan menerima kasus tetap menjadi gerbang operasional Tahap 14/14, bukan pekerjaan klasifikasi Tahap 13.
 - Repository: `adyutainfo/adyuta-academy`
 - Dokumen induk status produk/checklist: `docs/MATRIKS-PRODUK-DAN-KERANGKA-TARIF-LAYANAN-SKP-SIO.md`
 - Roadmap: `docs/ROADMAP-HALAMAN-PERPANJANGAN-SKP-SIO.md`
@@ -110,14 +110,14 @@ Urutan dapat disesuaikan jika hasil klasifikasi regulasi menunjukkan rumpun tert
 
 Tahap 13 baru dapat dinyatakan selesai setelah:
 
-- [ ] Seluruh kategori awal telah diinventarisasi dan diklasifikasikan.
-- [ ] Nomenklatur resmi dan dasar hukum dicatat per kategori.
-- [ ] Status kewajiban Lisensi K3/SIO dan kemungkinan perpanjangan diputuskan berdasarkan bukti.
-- [ ] Kelas/kualifikasi, masa berlaku, pihak pengaju, dan persyaratan dicatat jika memang diatur.
-- [ ] Kategori yang dapat diperpanjang dipisahkan dari kategori yang bukan produk perpanjangan.
-- [ ] Keputusan kelayakan halaman layanan dan status komersial dicatat.
-- [ ] Matriks induk Bagian 14 dan roadmap diperbarui berdasarkan hasil penelitian.
-- [ ] Tidak ada klaim layanan publik atau harga yang melampaui hasil verifikasi.
+- [x] Seluruh kategori awal telah diinventarisasi dan diklasifikasikan.
+- [x] Nomenklatur resmi dan dasar hukum dicatat per kategori.
+- [x] Status kewajiban Lisensi K3/SIO dan kemungkinan perpanjangan diputuskan berdasarkan bukti.
+- [x] Kelas/kualifikasi, masa berlaku, pihak pengaju, dan persyaratan dicatat jika memang diatur.
+- [x] Kategori yang dapat diperpanjang dipisahkan dari kategori yang bukan produk perpanjangan.
+- [x] Keputusan kelayakan halaman layanan dan status komersial dicatat.
+- [x] Matriks induk Bagian 14 dan roadmap diperbarui berdasarkan hasil penelitian.
+- [x] Tidak ada klaim layanan publik atau harga yang melampaui hasil verifikasi.
 
 **Kesimpulan ruang lingkup:** Tahap 13 bukan sekadar menambah jumlah halaman, melainkan memastikan katalog Adyuta Academy mencakup kategori perpanjangan yang benar dan tidak menawarkan layanan dengan nomenklatur yang keliru.
 
@@ -161,15 +161,11 @@ Kedua slug telah didaftarkan pada `src/data/service-manifest.ts` dengan:
 - `tariffId: 'sioOperator'` sebagai relasi tarif acuan internal.
 - `showTariff: false`, sehingga nominal tidak dipublikasikan sebelum gerbang aktivasi dan SOP kategori ditutup.
 
-### 9.4 Batas penelitian yang masih terbuka
+### 9.4 Penyelesaian ruang lingkup yang semula terbuka
 
-- Klasifikasi personal basket: manlift/boomlift, scissor lift, hydraulic stairs (Pasal 151 huruf c).
-- Operator kereta dan peralatan sejenis (Pasal 151 huruf b).
-- Operator robotik dan konveyor (Pasal 151 huruf e).
-- Jenis Pesawat Angkat di luar crane yang sudah dibuat, termasuk dongkrak, alat angkat pengatur posisi benda kerja, dan kategori khusus lainnya.
-- Pemetaan SOP/menu transaksi TemanK3 aktual untuk setiap kategori dan pemeriksaan kasus nyata.
+Seluruh rumpun yang sebelumnya tercatat terbuka telah dipetakan pada Bagian 10–13: personal basket, kereta/wahana, robotik dan konveyor, dongkrak/lier, alat angkat pengatur posisi benda kerja, personal platform/passenger hoist, serta hydraulic drilling rig/piling crane. Keputusan halaman dan pembedaan dasar hukumnya telah dicatat; audit tumpang tindih dan manifest diselesaikan pada Sub-tahap 3/4.
 
-Tahap 13 **belum ditutup** sampai kategori awal lainnya memperoleh keputusan apakah memerlukan halaman terpisah, dapat digabungkan sebagai subkategori, atau tidak layak menjadi produk perpanjangan. Status halaman publik tetap berarti informasi dan konsultasi awal, bukan jaminan penerimaan kasus atau persetujuan lisensi.
+Yang tetap belum dapat ditutup hanya verifikasi operasional berbasis akun dan kasus nyata: menu/flow transaksi TemanK3 per kategori, kecocokan dokumen aktual, pembagian peran pada pengajuan kasus, dan validasi biaya resmi yang benar-benar timbul. Item tersebut dipindahkan menjadi gerbang kesiapan operasional Tahap 14/14. Status halaman yang tersedia tetap informasi/konsultasi awal, bukan jaminan penerimaan kasus atau persetujuan lisensi.
 
 
 ## 10. Hasil klasifikasi rumpun Operator PAA lainnya
@@ -211,7 +207,7 @@ Semua halaman merupakan informasi/konsultasi awal, tidak menampilkan tarif, dan 
 
 ### 10.5 Status keberlakuan regulasi setelah Permenaker 11 Tahun 2026
 
-Permenaker 11 Tahun 2026 Pasal 53 huruf i mencabut sebagian Permenaker 8 Tahun 2020, yaitu Pasal 1 angka 5, Pasal 141 ayat (4), dan Pasal 173 ayat (3). Pencabutan tersebut berkaitan dengan ketentuan Pengawas Ketenagakerjaan spesialis bidang K3. Pasal 145–156 yang mengatur klasifikasi dan persyaratan Operator serta Pasal 162–163 yang mengatur perpanjangan dan perubahan lisensi tidak termasuk daftar pencabutan tersebut. Oleh karena itu, dasar pemetaan Operator di bagian ini tetap merujuk pasal-pasal tersebut, dengan catatan status regulasi harus diperiksa kembali sebelum publikasi/penanganan kasus.
+Permenaker 11 Tahun 2026 Pasal 53 huruf i mencabut sebagian Permenaker 8 Tahun 2020, yaitu Pasal 1 angka 5, Pasal 141 ayat (4), dan Pasal 173 ayat (3), yang terkait ketentuan Pengawas Ketenagakerjaan spesialis bidang K3. Pasal 145–156 tentang klasifikasi/persyaratan Operator serta Pasal 162–163 tentang perpanjangan/perubahan Lisensi K3 tidak tercantum dalam daftar pencabutan itu. Permenaker 15 Tahun 2026 kemudian mengubah beberapa ketentuan Permenaker 11 Tahun 2026, antara lain Pasal 17, 31, 33, 34, 37, menyisipkan Pasal 46A, dan mengubah lampiran; naskah perubahan tersebut tidak mengubah daftar pencabutan pada Pasal 53. Catatan status: metadata JDIH BPK untuk Permenaker 8/2020 menampilkan label “Tidak Berlaku”, tetapi riwayatnya merinci pencabutan sebagian pada pasal-pasal tertentu. Untuk keputusan hukum, gunakan bunyi pasal pencabutan dan teks pasal yang dirujuk, bukan label status ringkas semata. Dasar pemetaan Operator di bagian ini tetap merujuk Pasal 145–156 dan 162–163 dengan pemeriksaan regulasi terbaru sebelum penanganan kasus.
 
 Sumber primer:
 - JDIH Kemnaker, Permenaker 8 Tahun 2020: https://jdih.kemnaker.go.id/peraturan/detail/1668/peraturan-menteri-nomor-8-tahun-2020
@@ -388,3 +384,40 @@ Sumber primer:
 - Permenaker 8 Tahun 2020, Pasal 21 dan Pasal 57–58 (definisi dan komponen personal platform): https://jdih.kemnaker.go.id/asset/data_puu/Permen_8_Tahun_2020.pdf
 - Permenaker 8 Tahun 2020, Pasal 145–156 (kelompok Operator dan persyaratan): https://peraturan.bpk.go.id/Download/156000/Permen_8_Tahun_2020_1.pdf
 - Lampiran Permenaker 8 Tahun 2020, klasifikasi Operator: https://peraturan.bpk.go.id/Download/156001/Permen_8_Tahun_2020_2.pdf
+
+
+## 14. Sub-tahap 4/4 — Sinkronisasi matriks induk dan roadmap (selesai)
+
+### 14.1 Sinkronisasi status dan keputusan
+
+- Matriks induk Bagian 14.9 telah diperbarui: Tahap 13/14 berstatus selesai; Tahap 14/14 menjadi pekerjaan berikutnya untuk penutupan alur mutasi/perubahan data dan kesiapan operasional lintas kategori.
+- Matriks induk Bagian 14.12 memuat keputusan final Tahap 13, termasuk sembilan halaman informasi/konsultasi tambahan yang terkait langsung dengan inventaris PAA/alat berat.
+- Roadmap telah diperbarui agar tidak lagi menyebut Tahap 13 “belum dikerjakan” atau masih menunggu inventaris subkategori PAA.
+- src/data/service-manifest.ts tidak diubah karena audit Sub-tahap 2/4 dan 3/4 tidak menemukan entri yang perlu diaktifkan atau tarif yang boleh dipublikasikan. Kategori spesifik tetap consultation dan showTariff: false; relasi tariffId adalah acuan internal saja.
+
+### 14.2 Hasil akhir inventaris dan keputusan katalog
+
+Inventaris awal dan subkategori PAA telah memperoleh keputusan terdokumentasi. Kategori yang secara eksplisit tercantum dalam Pasal 145 dan Pasal 151 dipetakan ke kelompok hukum dan halaman payung yang tepat; jenis “peralatan lain yang sejenis” tetap melalui verifikasi kasus, bukan dibuat sebagai produk/kelas baru hanya berdasarkan nama pasar. Tidak ditemukan kebutuhan membuat halaman duplikat untuk setiap tipe alat.
+
+Halaman tambahan Tahap 13:
+1. perpanjangan-sio-operator-alat-berat
+2. perpanjangan-sio-operator-dump-truck
+3. perpanjangan-sio-operator-personal-basket
+4. perpanjangan-sio-operator-kereta
+5. perpanjangan-sio-operator-robotik-konveyor
+6. perpanjangan-sio-operator-dongkrak-lier
+7. perpanjangan-sio-operator-alat-angkat-pengatur-posisi
+8. perpanjangan-sio-operator-passenger-hoist
+9. perpanjangan-sio-operator-hydraulic-drilling-piling
+
+### 14.3 Batas penutupan
+
+Tahap 13 ditutup sebagai tahap inventarisasi, klasifikasi, dan tata kelola katalog. Penutupan ini bukan pernyataan bahwa seluruh sembilan kategori telah siap transaksi. Verifikasi menu/flow TemanK3 per kategori, dokumen kasus nyata, pembagian peran Pengusaha/Pengurus dan pendamping, kanal aman dokumen, biaya aktual, serta QA operasional tetap menjadi gerbang Tahap 14/14. Sampai gerbang tersebut diselesaikan, seluruh halaman tambahan tetap konsultasi dan tidak menampilkan tarif.
+
+**Status: selesai — Tahap 13/14, seluruh 4 sub-tahap ditutup.**
+
+Sumber status regulasi diperiksa kembali pada 13 Desember 2026:
+- Permenaker 8 Tahun 2020 — JDIH Kemnaker: https://jdih.kemnaker.go.id/peraturan/detail/1668/peraturan-menteri-nomor-8-tahun-2020
+- Permenaker 11 Tahun 2026 — JDIH Kemnaker: https://jdih.kemnaker.go.id/peraturan/baca_digital/3070
+- Permenaker 15 Tahun 2026 — JDIH Kemnaker: https://jdih.kemnaker.go.id/peraturan/baca_digital/3109
+- Riwayat status Permenaker 8 Tahun 2020 — JDIH BPK: https://peraturan.bpk.go.id/Details/163270/permenaker-no-8-tahun-2020
