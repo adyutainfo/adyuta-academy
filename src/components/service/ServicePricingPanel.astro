@@ -4,8 +4,8 @@ interface Props {
     amount: number;
     label: string;
     description: string;
-    includes?: string[];
-    excludes?: string[];
+    includes?: readonly string[];
+    excludes?: readonly string[];
   };
 }
 const { pricing } = Astro.props;
