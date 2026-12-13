@@ -74,7 +74,8 @@ blocks:
   - type: "article-process"
     id: "process-sio-juru-ikat-rigger"
     title: "Alur konsultasi dan pendampingan"
-    steps:
+    description: "Tahapan konsultasi awal dan pendampingan; pengajuan resmi tetap mengikuti ketentuan instansi berwenang."
+    items:
       - title: "Konsultasi awal gratis"
         description: "Rita menerima konsultasi awal pada pukul 09.00–17.00 WIB."
       - title: "Verifikasi dokumen"
@@ -86,11 +87,7 @@ blocks:
   - type: "article-notice"
     id: "notice-sio-juru-ikat-rigger"
     title: "Catatan penting"
-    paragraphs:
-      - "Lisensi K3 hanya berlaku selama rigger bekerja di perusahaan yang mengajukan permohonan. Jika pindah perusahaan sebelum masa berlaku berakhir, Pasal 163 ayat (2) menyediakan mekanisme perubahan melalui permohonan perusahaan tempat bekerja yang baru; kasus ini bukan otomatis perpanjangan biasa."
-      - "Pengusaha/Pengurus wajib menyediakan buku kerja dan memeriksanya setiap 3 bulan sesuai Pasal 171. Buku kerja perlu diperiksa sebagai bagian dari verifikasi administrasi internal, meskipun tidak tercantum sebagai lampiran Pasal 162 ayat (4)."
-      - "Adyuta Academy membantu pemeriksaan administrasi dan pengajuan sesuai akses serta prosedur yang berlaku. Adyuta bukan penerbit lisensi dan tidak menjamin persetujuan atau tanggal terbit."
-      - "Tarif khusus perpanjangan rigger belum ditetapkan. Biaya dan PNBP yang berlaku akan dijelaskan melalui penawaran tertulis setelah pemeriksaan kasus."
+    text: "Lisensi K3 hanya berlaku selama rigger bekerja di perusahaan yang mengajukan permohonan. Jika pindah perusahaan sebelum masa berlaku berakhir, Pasal 163 ayat (2) menyediakan mekanisme perubahan melalui permohonan perusahaan tempat bekerja yang baru; kasus ini bukan otomatis perpanjangan biasa. Pengusaha/Pengurus wajib menyediakan buku kerja dan memeriksanya setiap 3 bulan sesuai Pasal 171. Buku kerja perlu diperiksa sebagai bagian dari verifikasi administrasi internal, meskipun tidak tercantum sebagai lampiran Pasal 162 ayat (4). Adyuta Academy membantu pemeriksaan administrasi dan pengajuan sesuai akses serta prosedur yang berlaku. Adyuta bukan penerbit lisensi dan tidak menjamin persetujuan atau tanggal terbit. Tarif khusus perpanjangan rigger belum ditetapkan. Biaya dan PNBP yang berlaku akan dijelaskan melalui penawaran tertulis setelah pemeriksaan kasus."
   - type: "article-faq"
     id: "faq-sio-juru-ikat-rigger"
     title: "Pertanyaan umum"
