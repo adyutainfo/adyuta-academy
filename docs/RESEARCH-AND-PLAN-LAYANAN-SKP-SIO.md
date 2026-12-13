@@ -671,3 +671,110 @@ Sebelum kasus pertama diproses, petugas Adyuta perlu:
 - Naskah Pasal 7 PER-02/MEN/1992: https://jdih.kemnaker.go.id/asset/data_puu/PER_02_1992.pdf
 - TemanK3 — NSPK bidang Penanggulangan Kebakaran: https://temank3.kemnaker.go.id/page/perundangan/1000
 - TemanK3 — layanan personel dan User Guide Perpanjangan Personel V 2.1: https://temank3.kemnaker.go.id/page/perundangan
+
+
+## Tahap 5/14 — Riset Perpanjangan SKP Ahli K3 Bidang Pesawat Uap dan Bejana Tekanan (13 Desember 2026)
+
+### Kesimpulan utama
+
+Nomenklatur yang didukung regulasi adalah **Ahli K3 Bidang Pesawat Uap dan Bejana Tekanan**. Permenaker 37 Tahun 2016 menggunakan nama tersebut dan menyatakan Ahli K3 bidang ini merupakan tenaga teknis berkeahlian khusus dari luar instansi ketenagakerjaan yang ditunjuk Menteri. Pasal 79–81 mengatur peran dalam pemeriksaan/pengujian dan kompetensi yang harus dimiliki. JDIH Kemnaker menandai Permenaker 37/2016 masih berlaku.
+
+Kategori ini layak dipetakan sebagai calon produk **Perpanjangan SKP Ahli K3 Bidang Pesawat Uap dan Bejana Tekanan**. Jangan memecahnya menjadi dua produk Ahli K3 terpisah tanpa bukti nomenklatur resmi yang berbeda. Di sisi lain, jangan menyamakan Ahli K3 dengan Operator Pesawat Uap: operator memiliki Lisensi K3 tersendiri dan aturan perpanjangan khusus.
+
+### 1. Nomenklatur dan pembedaan kategori
+
+| Personel/dokumen | Dasar/rujukan | Perlakuan katalog |
+|---|---|---|
+| **Ahli K3 Bidang Pesawat Uap dan Bejana Tekanan** | Permenaker 37/2016 Pasal 1 angka 10 dan Pasal 79–81; penunjukan oleh Menteri | Objek Tahap 5/14: calon produk perpanjangan SKP |
+| Pengawas Ketenagakerjaan Spesialis K3 Pesawat Uap dan Bejana Tekanan | Permenaker 37/2016 Pasal 1 angka 9; pejabat pengawas ketenagakerjaan | Bukan produk layanan perpanjangan SKP personel eksternal |
+| Operator Pesawat Uap | Permenaker 4/2025; kewenangan dibuktikan dengan Lisensi K3 | Produk berbeda: perpanjangan Lisensi K3 Operator, bukan SKP Ahli K3 |
+| Petugas Pemeriksa/Penguji Pesawat Uap atau Bejana Tekanan | Perlu ditentukan dari dokumen dan dasar penunjukan aktual | Jangan otomatis disamakan dengan Ahli K3; periksa nomenklatur sertifikat/lisensinya |
+
+**Catatan ruang lingkup teknis:** Permenaker 37/2016 mendefinisikan Bejana Tekanan sebagai bejana selain Pesawat Uap (Pasal 1 angka 1). Namun nomenklatur Ahli K3 dalam Pasal 1 angka 10 dan Pasal 79–81 secara eksplisit menggabungkan Pesawat Uap dan Bejana Tekanan. Jadi cakupan keahlian satu kategori mencakup dua rumpun teknis, walaupun definisi alatnya dibedakan.
+
+### 2. Dasar hukum dan kompetensi khusus
+
+1. **Permenaker 37 Tahun 2016 tentang K3 Bejana Tekanan dan Tangki Timbun** — JDIH Kemnaker dan TemanK3 mencatat status berlaku.
+2. **Pasal 1 angka 9–10** — membedakan Pengawas Ketenagakerjaan Spesialis (pejabat pengawas) dan Ahli K3 Bidang Pesawat Uap dan Bejana Tekanan (tenaga teknis khusus dari luar instansi ketenagakerjaan yang ditunjuk Menteri).
+3. **Pasal 79** — pemeriksaan/pengujian yang diatur pada Pasal 70 dilakukan oleh Pengawas Ketenagakerjaan Spesialis atau Ahli K3 Bidang Pesawat Uap dan Bejana Tekanan.
+4. **Pasal 80 ayat (2)–(3)** — Ahli K3 bidang tersebut harus ditunjuk Menteri dan harus memiliki kompetensi sesuai ketentuan peraturan perundang-undangan.
+5. **Pasal 81** — kompetensi meliputi pengetahuan teknik, keterampilan teknik, dan perilaku. Ruang lingkup pengetahuan/keterampilan meliputi regulasi pesawat uap dan bejana tekanan, jenis/perlengkapan, perhitungan kekuatan konstruksi, pipa penyalur, bahan, pengelasan dan NDT, air pengisi ketel, pembuatan/pemasangan/perbaikan, pemeriksaan/pengujian, korosi, kelistrikan/kontrol otomatis, fondasi/dudukan, serta penyusunan laporan pemeriksaan/pengujian.
+6. **PER-02/MEN/1992** — dasar umum penunjukan Ahli K3, masa penunjukan 3 tahun, dan prosedur perpanjangan. JDIH Kemnaker mencatat peraturan ini masih berlaku.
+
+**Perhatian atas pedoman lama:** Pasal 88 Permenaker 37/2016 secara eksplisit mencabut Kepdirjen KEP.75/PPK/XII/2013, khusus bagian yang mengatur pembinaan calon Ahli K3 Bidang Pesawat Uap dan Bejana Tekan. Karena itu, materi/persyaratan calon yang disalin dari Kepdirjen 75/2013 tidak boleh diperlakukan sebagai dasar aktif tanpa menemukan pengganti atau konfirmasi resmi yang berlaku. Ini juga alasan mengapa checklist pembinaan awal tidak boleh direka dari materi promosi pelatihan.
+
+### 3. Masa penunjukan dan checklist umum perpanjangan
+
+Berdasarkan Pasal 7 ayat (1)–(3) PER-02/MEN/1992, keputusan penunjukan Ahli K3 berlaku **3 (tiga) tahun** dan dapat dimintakan perpanjangan kepada Menteri atau pejabat yang ditunjuk. Permohonan perpanjangan mengikuti prosedur Pasal 4 ayat (1) dengan melampirkan seluruh dokumen permohonan awal, ditambah:
+
+- daftar riwayat hidup;
+- surat keterangan pengalaman kerja di bidang K3;
+- surat keterangan sehat dari dokter;
+- surat keterangan pemeriksaan psikologi yang menyatakan sesuai untuk melaksanakan tugas Ahli K3;
+- surat keterangan berkelakuan baik dari Kepolisian;
+- surat keterangan/pernyataan bekerja penuh dari perusahaan/instansi;
+- fotokopi ijazah/STTB terakhir;
+- sertifikat pendidikan khusus K3 jika dimiliki;
+- salinan keputusan penunjukan Ahli K3 yang lama;
+- surat pernyataan Pengurus/pimpinan instansi mengenai prestasi Ahli K3; dan
+- rekapitulasi laporan kegiatan selama menjalankan tugas.
+
+Pasal 7 ayat (4) memungkinkan Tim Penilai menguji kembali kemampuan teknis K3. Daftar ini merupakan dasar umum PER-02/MEN/1992, bukan klaim bahwa semua berkas tersebut pasti diminta ulang dengan format identik oleh portal TemanK3. Bentuk dan unggahan aktual harus diverifikasi saat transaksi.
+
+**Tidak ditemukan tenggat H-30 khusus perpanjangan SKP Ahli K3 Bidang Pesawat Uap dan Bejana Tekanan** pada dasar yang ditelaah. H-30 dalam Permenaker 4/2025 adalah untuk perpanjangan Lisensi K3 Operator Pesawat Uap, bukan SKP Ahli K3. Jangan memindahkan tenggat itu ke produk SKP.
+
+### 4. Pihak pengaju, keterikatan perusahaan, dan peran Adyuta
+
+Pasal 4 ayat (1) PER-02/MEN/1992 menyebut permohonan penunjukan diajukan tertulis oleh Pengurus atau pimpinan instansi. Karena Pasal 7 ayat (3) merujuk prosedur tersebut untuk perpanjangan, Pengurus/pimpinan instansi/perusahaan yang menaungi personel perlu disiapkan sebagai pemohon formal, mengikuti validasi portal.
+
+Ada implikasi penting untuk intake: **Pasal 8 ayat (1) huruf a PER-02/MEN/1992 menyatakan keputusan penunjukan tidak berlaku apabila personel pindah tugas ke perusahaan/instansi lain.** Jadi pindah perusahaan bukan otomatis perpanjangan biasa atau mutasi administratif. Kasus tersebut harus diperiksa sebagai perubahan dasar penunjukan dan dikonsultasikan dengan alur resmi sebelum menerima janji layanan perpanjangan.
+
+Adyuta Academy memiliki SKP Pembinaan dan pemilik usaha telah menegaskan bahwa Adyuta memiliki akses umum untuk mengajukan perpanjangan seluruh SKP/SIO Kemnaker. Adyuta mendampingi proses administrasi/pengajuan; Adyuta bukan penerbit SKP, bukan pemutus persetujuan, dan tidak menjamin persetujuan maupun tanggal terbit.
+
+### 5. SOP TemanK3 dan batas validasi operasional
+
+TemanK3 menyediakan User Guide “Tata Cara Perpanjangan Personel V 2.1” (20 Juli 2022) dan halaman Flow Chart Layanan K3. Flow chart publik yang ditemukan secara eksplisit menampilkan SOP perpanjangan SKP Ahli K3 Umum, tetapi tidak menampilkan SOP khusus Ahli K3 Bidang Pesawat Uap dan Bejana Tekanan. Dokumen publik tersebut belum cukup untuk memastikan format unggahan dan jalur transaksi kategori ini.
+
+Sebelum kasus pertama diproses, petugas Adyuta perlu:
+
+- memastikan pilihan kategori Ahli K3 Bidang Pesawat Uap dan Bejana Tekanan tersedia pada menu perpanjangan akun yang digunakan;
+- mencatat nama transaksi/jenis permohonan dan pemohon formal yang diminta portal;
+- mencocokkan keputusan penunjukan lama, kartu tanda kewenangan bila diterbitkan, dokumen umum Pasal 4 dan Pasal 7 PER-02/MEN/1992, serta bukti kegiatan;
+- memastikan prosedur bila masa penunjukan telah berakhir atau personel telah pindah perusahaan;
+- memastikan apakah portal meminta bukti kompetensi/sertifikat teknis tertentu sebagai dokumen tambahan; dan
+- menyimpan bukti menu, format unggahan, serta tanggal pemeriksaan sebagai SOP internal.
+
+### 6. Keputusan katalog Adyuta
+
+- **Layak dicantumkan sebagai calon produk tersendiri:** “Perpanjangan SKP Ahli K3 Bidang Pesawat Uap dan Bejana Tekanan”.
+- Pisahkan dari “Perpanjangan Lisensi K3 Operator Pesawat Uap”; jangan mencampur tarif, dokumen, tenggat H-30, dan pemohon formal kedua layanan.
+- Jangan menggunakan Kepdirjen 75/2013 sebagai dasar aktif pembinaan calon karena ketentuan khususnya telah dicabut oleh Pasal 88 Permenaker 37/2016.
+- Jangan menjanjikan layanan perpanjangan biasa untuk personel yang pindah perusahaan sebelum status penunjukan dan prosedur resminya dipastikan.
+- Aktivasi halaman/penawaran final menunggu validasi menu TemanK3, dokumen unggahan aktual, alur SKP kedaluwarsa/pindah perusahaan, serta keputusan tarif.
+- Tidak menetapkan harga, PNBP, SLA penerbitan, atau jaminan persetujuan pada tahap riset ini.
+
+### 7. Checklist Tahap 5/14
+
+- [x] Memverifikasi Permenaker 37/2016 berstatus berlaku pada JDIH Kemnaker dan TemanK3.
+- [x] Memastikan nomenklatur Ahli K3 Bidang Pesawat Uap dan Bejana Tekanan pada Pasal 1 angka 10.
+- [x] Memisahkan Ahli K3 dari Pengawas Ketenagakerjaan Spesialis dan Operator Pesawat Uap.
+- [x] Menelaah Pasal 79–81 mengenai peran dan kompetensi Ahli K3 bidang ini.
+- [x] Mengidentifikasi Pasal 88 yang mencabut Kepdirjen 75/2013 khusus pembinaan calon Ahli K3 bidang Pesawat Uap dan Bejana Tekan.
+- [x] Memverifikasi PER-02/MEN/1992 berstatus berlaku, masa penunjukan 3 tahun, dan checklist umum perpanjangan Pasal 7 jo. Pasal 4.
+- [x] Mengidentifikasi konsekuensi pindah perusahaan berdasarkan Pasal 8 ayat (1) huruf a PER-02/MEN/1992.
+- [ ] Memastikan menu/jenis transaksi perpanjangan kategori ini pada akun TemanK3 yang digunakan Adyuta.
+- [ ] Memastikan format unggahan, kebutuhan kartu kewenangan/bukti kompetensi tambahan, dan alur SKP kedaluwarsa/pindah perusahaan.
+- [ ] Menyetujui tarif, termin, dan ketentuan komersial khusus sebelum halaman layanan diaktifkan.
+
+**Status Tahap 5:** riset regulasi, nomenklatur, kompetensi, dan checklist umum perpanjangan selesai. Validasi SOP portal dan berkas aktual serta keputusan komersial masih terbuka. Tahap berikutnya adalah **Tahap 6/14 — SKP Ahli K3 Pesawat Tenaga dan Produksi (PTP)**.
+
+### Sumber resmi
+
+- JDIH Kemnaker — Permenaker 37 Tahun 2016 (status berlaku): https://jdih.kemnaker.go.id/peraturan/detail/1429
+- Naskah Permenaker 37/2016, khusus Pasal 1 angka 9–10 dan Pasal 79–81: https://jdih.kemnaker.go.id/asset/data_puu/Permen_37_2016.pdf
+- TemanK3 — Permenaker 37/2016 (status berlaku): https://temank3.kemnaker.go.id/page/perundangan_detail/5/62e5d2b779e51361bec18520e075af19
+- JDIH Kemnaker — PER-02/MEN/1992 (status berlaku): https://jdih.kemnaker.go.id/peraturan/detail/242/peraturan-menteri-tenaga-kerja-nomor-2-tahun-1992
+- Naskah PER-02/MEN/1992, Pasal 4, 7, dan 8: https://jdih.kemnaker.go.id/asset/data_puu/PER_02_1992.pdf
+- TemanK3 — Flow Chart Layanan K3: https://temank3.kemnaker.go.id/page/flowchart
+- TemanK3 — Tata Cara Perpanjangan Personel V 2.1: https://temank3.kemnaker.go.id/page/perundangan_detail/85/22abeaca7676f3ae0b3860ee54c8fd2d
+- JDIH Kemnaker — Permenaker 4 Tahun 2025 (Operator Pesawat Uap, sebagai pembeda kategori): https://jdih.kemnaker.go.id/peraturan/detail/2684/peraturan-menteri-nomor-4-tahun-2025
