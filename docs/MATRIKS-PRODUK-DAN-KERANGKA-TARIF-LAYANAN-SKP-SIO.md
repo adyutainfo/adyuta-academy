@@ -426,7 +426,7 @@ Nomor tahap berikut menjadi acuan pelaporan agar sisa pekerjaan selalu terukur. 
 | 9/14 | Lisensi K3/SIO Operator Mobile Crane | Riset regulasi, klasifikasi kapasitas/kelas, checklist perpanjangan, dan halaman informasi selesai; validasi transaksi TemanK3 dan tarif masih terbuka. |
 | 10/14 | Lisensi K3/SIO Operator Tower Crane | Riset regulasi, klasifikasi tinggi menara/kelas, checklist perpanjangan, dan halaman informasi selesai; validasi transaksi TemanK3 dan tarif masih terbuka. |
 | 11/14 | Lisensi K3/SIO Operator Overhead Crane | Riset regulasi, klasifikasi kapasitas/kelas, checklist perpanjangan, dan halaman informasi selesai; validasi transaksi TemanK3 dan tarif masih terbuka. |
-| 12/14 | SIO Operator Gondola | Belum dikerjakan; klasifikasi alat dan nomenklatur harus dipastikan |
+| 12/14 | Lisensi K3/SIO Operator Gondola | Riset regulasi, kategori personal platform/non-kelas, persyaratan, checklist perpanjangan, dan halaman informasi selesai; validasi transaksi TemanK3 dan tarif masih terbuka. |
 | 13/14 | Klasifikasi kategori SIO PAA lain dan alat berat yang belum dipetakan | Belum dikerjakan; termasuk verifikasi jenis alat, kelas, dan dasar lisensi |
 | 14/14 | Penutupan alur mutasi/perubahan data dan kesiapan operasional lintas kategori | Belum dikerjakan; SOP, pihak pengaju, petugas/SLA, kanal aman, pembayaran/refund, dan QA |
 
