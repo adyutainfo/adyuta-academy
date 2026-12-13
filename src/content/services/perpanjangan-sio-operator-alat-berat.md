@@ -4,15 +4,15 @@ id: 927
 ulid: "01KCVZJQ7M0000000000000927"
 serviceSlug: "perpanjangan-sio-operator-alat-berat"
 slug: "perpanjangan-sio-operator-alat-berat"
-title: "Konsultasi Perpanjangan Lisensi K3 Operator Alat Berat"
-description: "Informasi awal perpanjangan Lisensi K3 Operator Excavator, Bulldozer, Wheel Loader, Backhoe, Tractor, dan Grader berdasarkan Permenaker 8 Tahun 2020."
+title: "Perpanjangan Lisensi K3 Operator Alat Berat"
+description: "Perpanjangan Lisensi K3 Operator Alat Berat adalah layanan informasi dan konsultasi awal untuk memeriksa kategori dokumen, persyaratan, masa berlaku, dan kelayakan pendampingan perpanjangan sesuai ketentuan yang berlaku."
 pubDate: "2026-12-13T00:00:00Z"
 updatedDate: "2026-12-13T17:00:00+07:00"
 draft: false
 hero:
   eyebrow: "Layanan konsultasi perpanjangan Lisensi K3"
-  title: "Konsultasi Perpanjangan Lisensi K3 Operator Alat Berat"
-  description: "Informasi konsultasi untuk operator Excavator, Bulldozer/Dozer, Wheel Loader/Loader, Backhoe, Tractor, Grader, dan alat berat sejenis. Nomenklatur dokumen, jenis alat, kompetensi, masa berlaku, serta perusahaan pengaju diperiksa sebelum lingkup pendampingan dikonfirmasi."
+  title: "Perpanjangan Lisensi K3 Operator Alat Berat"
+  description: "Perpanjangan Lisensi K3 Operator Alat Berat adalah layanan informasi dan konsultasi awal untuk memeriksa kategori dokumen, persyaratan, masa berlaku, dan kelayakan pendampingan perpanjangan sesuai ketentuan yang berlaku."
   actionLabel: "Konsultasi awal"
   actionMessage: "Halo Adyuta Academy, saya ingin berkonsultasi mengenai perpanjangan Lisensi K3 Operator alat berat."
 references:
