@@ -485,3 +485,95 @@ TemanK3 mencantumkan user guide “Tata Cara Perpanjangan Personel V 2.1” (20 
 - TemanK3 — daftar NSPK K3 Listrik dan Penyalur Petir: https://temank3.kemnaker.go.id/page/perundangan/1000
 - TemanK3 — Tata Cara Perpanjangan Personel V 2.1: https://temank3.kemnaker.go.id/page/perundangan_detail/85/22abeaca7676f3ae0b3860ee54c8fd2d
 - Contoh keputusan perpanjangan (dokumen pemindaian pihak ketiga; hanya ilustrasi nomenklatur): https://sertifikasik3indonesia.co.id/wp-content/uploads/2026/04/RIKSA-UJI-K3-INDONESIA-GROUP.pdf
+
+
+## Tahap 3/14 — Riset Perpanjangan SKP Ahli K3 Kimia (13 Desember 2026)
+
+### Kesimpulan utama
+
+**Ahli K3 Kimia merupakan kategori Ahli K3 yang ditunjuk, bukan Petugas K3 Kimia. Penunjukan Ahli K3 Kimia secara eksplisit dirujuk pada ketentuan peraturan perundang-undangan yang berlaku dalam Pasal 23 ayat (2) Kepmenaker KEP.187/MEN/1999.** JDIH Kemnaker menandai Kepmenaker 187/1999 dan PER-02/MEN/1992 berstatus berlaku. PER-02/MEN/1992 memberi dasar umum masa penunjukan 3 tahun dan prosedur perpanjangan Ahli K3. Kategori ini secara hukum layak dimasukkan ke kelompok riset perpanjangan SKP, tetapi SOP TemanK3 khusus Ahli K3 Kimia belum ditemukan secara terbuka.
+
+### 1. Pembedaan nomenklatur
+
+| Personel/dokumen | Dasar | Perbedaan penting |
+|---|---|---|
+| **Ahli K3 Kimia** | Kepmenaker KEP.187/MEN/1999 Pasal 16 ayat (1) huruf b dan Pasal 23 | Perusahaan potensi bahaya besar wajib mempekerjakan sekurang-kurangnya satu Ahli K3 Kimia. Penunjukannya mengikuti ketentuan penunjukan Ahli K3 yang berlaku. Ini objek riset SKP. |
+| **Petugas K3 Kimia** | Kepmenaker KEP.187/MEN/1999 Pasal 16–17 dan Pasal 22–24 | Petugas operasional dengan persyaratan kerja pada perusahaan, bukan masa percobaan, bukan PKWT, dan telah mengikuti kursus teknis K3 Kimia. Permohonan penunjukan Petugas diajukan Pengusaha/Pengurus dengan dokumen Pasal 24. Jangan disamakan dengan SKP Ahli K3. |
+
+Pasal 16 menetapkan kewajiban mempekerjakan Ahli K3 Kimia untuk perusahaan dengan potensi bahaya besar. Pasal 17 untuk potensi bahaya menengah mengatur kewajiban Petugas K3 Kimia, tanpa mewajibkan Ahli K3 Kimia pada pasal tersebut. Klasifikasi potensi bahaya mengikuti NAK dan kriteria bahan kimia pada Pasal 8–15. Karena itu, tidak semua perusahaan yang menggunakan bahan kimia otomatis wajib mempekerjakan Ahli K3 Kimia.
+
+### 2. Regulasi dan pasal kunci
+
+1. **Kepmenaker KEP.187/MEN/1999 tentang Pengendalian Bahan Kimia Berbahaya di Tempat Kerja** — JDIH Kemnaker menyatakan status berlaku. Pasal 3 huruf b menyebut penunjukan Petugas K3 Kimia dan Ahli K3 Kimia sebagai bagian pengendalian bahan kimia berbahaya.
+2. **Pasal 16 ayat (1) huruf b** — perusahaan dengan potensi bahaya besar wajib mempekerjakan sekurang-kurangnya satu Ahli K3 Kimia.
+3. **Pasal 22** — mengatur kewajiban dan syarat Petugas K3 Kimia, termasuk telah mengikuti kursus teknis K3 Kimia dan persyaratan hubungan kerja.
+4. **Pasal 23** — mengatur kewajiban Ahli K3 Kimia, yaitu membantu mengawasi peraturan K3 bahan kimia berbahaya, melaporkan tugas, menjaga rahasia perusahaan, menyusun program pengendalian bahan kimia berbahaya, melakukan identifikasi bahaya/penilaian/pengendalian risiko, serta mengusulkan prosedur kerja aman dan tanggap darurat. Ayat (2) menyatakan penunjukan Ahli K3 Kimia mengikuti peraturan perundang-undangan yang berlaku.
+5. **PER-02/MEN/1992** — JDIH Kemnaker menyatakan berlaku. Pasal 7 mengatur masa penunjukan Ahli K3 selama 3 tahun dan dapat diperpanjang. Pasal 7 ayat (3) mengatur dokumen permohonan perpanjangan; Pasal 7 ayat (4) memungkinkan Tim Penilai melakukan pengujian kembali kemampuan teknis K3.
+
+### 3. Masa berlaku dan checklist perpanjangan
+
+Berdasarkan Pasal 7 PER-02/MEN/1992, masa berlaku keputusan penunjukan Ahli K3 adalah **3 (tiga) tahun**. Perpanjangan dapat dimohonkan kepada Menteri atau pejabat yang ditunjuk.
+
+Pasal 7 ayat (3) mengharuskan permohonan perpanjangan mengikuti prosedur permohonan penunjukan dalam Pasal 4 ayat (1), dengan melampirkan:
+
+- seluruh lampiran permohonan awal menurut Pasal 4 ayat (2), yaitu daftar riwayat hidup;
+- surat keterangan pengalaman kerja di bidang K3;
+- surat keterangan sehat dari dokter;
+- surat keterangan pemeriksaan psikologi yang menyatakan sesuai untuk melaksanakan tugas sebagai Ahli K3;
+- surat keterangan berkelakuan baik dari Kepolisian;
+- surat keterangan/pernyataan bekerja penuh dari perusahaan/instansi yang bersangkutan;
+- fotokopi ijazah atau STTB terakhir;
+- sertifikat pendidikan khusus K3, apabila dimiliki;
+- salinan keputusan penunjukan Ahli K3 yang lama;
+- surat pernyataan Pengurus/pimpinan instansi mengenai prestasi Ahli K3 yang bersangkutan; dan
+- rekapitulasi laporan kegiatan selama menjalankan tugas.
+
+Pasal 7 ayat (4) memberi kewenangan kepada Tim Penilai untuk menguji kembali kemampuan pengetahuan teknis K3 dalam proses perpanjangan. Checklist ini adalah ketentuan umum PER-02/MEN/1992; portal dapat meminta bentuk/format unggahan tambahan yang perlu dicocokkan sebelum kasus diajukan.
+
+**Tidak ditemukan tenggat H-30 khusus perpanjangan SKP Ahli K3 Kimia dalam ketentuan yang ditelaah.** Jangan menyalin tenggat perpanjangan lisensi SIO atau SKP PAA dari regulasi kategori lain. Praktik pengajuan sebelum habis masa berlaku tetap disarankan, tetapi jangan mengiklankan tenggat legal tertentu tanpa dasar khusus.
+
+### 4. Pihak pengaju dan peran Adyuta
+
+Pasal 4 ayat (1) PER-02/MEN/1992 menyatakan penunjukan Ahli K3 ditetapkan berdasarkan permohonan tertulis dari Pengurus atau pimpinan instansi kepada Menteri/pejabat yang ditunjuk. Pasal 7 ayat (3) menyatakan perpanjangan mengikuti prosedur Pasal 4 ayat (1). Dengan demikian, pihak pemohon formal yang perlu disiapkan adalah Pengurus/pimpinan instansi/perusahaan yang menaungi Ahli K3, sesuai kondisi aktual dan petunjuk portal.
+
+Adyuta Academy memiliki SKP Pembinaan dan, berdasarkan penegasan pemilik usaha, memiliki akses umum untuk mengajukan perpanjangan seluruh SKP/SIO Kemnaker. Adyuta dapat mendampingi administrasi dan pengajuan, tetapi tidak menggantikan pemohon formal, tidak menerbitkan SKP, dan tidak menentukan persetujuan.
+
+### 5. SOP TemanK3 dan batas validasi
+
+TemanK3 menyediakan akses layanan personel untuk perpanjangan Lisensi/SKP Personel K3 dan akun personel mandiri. Halaman flow chart publik yang ditemukan menampilkan SOP perpanjangan SKP Ahli K3 Umum, tetapi belum menampilkan SOP terpisah yang secara eksplisit bernama perpanjangan SKP Ahli K3 Kimia. Karena itu:
+
+- jangan menyatakan bahwa SOP Ahli K3 Umum pasti identik untuk Ahli K3 Kimia;
+- petugas Adyuta perlu masuk ke akun/portal yang tersedia dan memastikan kategori Ahli K3 Kimia dapat dipilih pada transaksi perpanjangan;
+- cocokkan format unggahan, validasi status, penanganan SKP kedaluwarsa, dan kebutuhan laporan kegiatan;
+- simpan bukti menu/flow aktual dan tanggal pemeriksaan pada SOP internal.
+
+### 6. Keputusan katalog Adyuta
+
+- **Kategori layak dicantumkan sebagai calon produk “Perpanjangan SKP Ahli K3 Kimia”** karena nomenklatur dan jalur penunjukan memiliki dasar hukum.
+- Pisahkan secara tegas dari “Petugas K3 Kimia”; Petugas K3 Kimia bukan produk perpanjangan SKP Ahli K3.
+- Sebelum halaman komersial diaktifkan, pastikan portal menerima transaksi perpanjangan kategori ini, pihak pemohon formal, format checklist, dan kondisi SKP yang telah kedaluwarsa.
+- Jangan menjadikan Pasal 24 Kepmenaker 187/1999 sebagai checklist perpanjangan Ahli K3 Kimia; Pasal 24 adalah untuk penunjukan Petugas K3 Kimia.
+- Tidak menetapkan harga, PNBP, SLA penerbitan, atau jaminan persetujuan pada tahap riset ini.
+
+### 7. Checklist Tahap 3/14
+
+- [x] Memverifikasi status berlaku Kepmenaker KEP.187/MEN/1999 di JDIH Kemnaker.
+- [x] Menemukan kewajiban perusahaan potensi bahaya besar mempekerjakan Ahli K3 Kimia (Pasal 16).
+- [x] Memisahkan Ahli K3 Kimia dan Petugas K3 Kimia berdasarkan Pasal 22–24.
+- [x] Mengidentifikasi kewajiban Ahli K3 Kimia berdasarkan Pasal 23.
+- [x] Memverifikasi PER-02/MEN/1992 masih berstatus berlaku dan masa penunjukan 3 tahun.
+- [x] Mengambil daftar umum berkas perpanjangan dari Pasal 4 dan Pasal 7 PER-02/MEN/1992.
+- [ ] Memastikan menu/jenis transaksi perpanjangan Ahli K3 Kimia pada akun TemanK3 yang digunakan Adyuta.
+- [ ] Memastikan bentuk unggahan, penanganan SKP kedaluwarsa, dan dokumen tambahan yang diminta portal.
+- [ ] Menyetujui tarif, termin, dan ketentuan komersial khusus sebelum halaman layanan diaktifkan.
+
+**Status Tahap 3:** riset regulasi dan checklist umum perpanjangan selesai. Validasi SOP portal dan administrasi aktual masih terbuka. Tahap berikutnya adalah **Tahap 4/14 — SKP Ahli K3 Kebakaran**.
+
+### Sumber resmi
+
+- JDIH Kemnaker — Kepmenaker KEP.187/MEN/1999 (status berlaku): https://jdih.kemnaker.go.id/peraturan/detail/2608/keputusan-menteri-ketenagakerjaan-nomor-187-tahun-1999
+- Naskah Kepmenaker KEP.187/MEN/1999, khususnya Pasal 16–24: https://jdih.kemnaker.go.id/download.php?id=2608
+- JDIH Kemnaker — PER-02/MEN/1992 (status berlaku): https://jdih.kemnaker.go.id/peraturan/detail/242/peraturan-menteri-tenaga-kerja-nomor-2-tahun-1992
+- Naskah PER-02/MEN/1992: https://jdih.kemnaker.go.id/asset/data_puu/PER_02_1992.pdf
+- TemanK3 — layanan personel/perpanjangan Lisensi-SKP: https://temank3.kemnaker.go.id/page/personel
+- TemanK3 — flow chart layanan K3 (termasuk SOP perpanjangan SKP Ahli K3 Umum): https://temank3.kemnaker.go.id/page/flowchart
