@@ -510,3 +510,35 @@ Kedua halaman tidak menampilkan tarif; relasi tarif acuan SIO Operator pada mani
 Sumber primer: [Permenaker 8 Tahun 2020 pada JDIH Kemnaker](https://jdih.kemnaker.go.id/peraturan/detail/1668/peraturan-menteri-nomor-8-tahun-2020) dan [naskah PDF resmi](https://jdih.kemnaker.go.id/asset/data_puu/Permen_8_Tahun_2020.pdf).
 
 Kategori Pasal 151 huruf b (kereta), huruf c (personal basket/manlift/boomlift/scissor lift/hydraulic stairs), huruf e (robotik/konveyor), serta Pesawat Angkat non-crane masih perlu dipetakan sebelum diputuskan perlu halaman terpisah atau cukup menjadi subkategori.
+
+
+### 14.11 Pembaruan Tahap 13 — klasifikasi rumpun Operator PAA lain (13 Desember 2026)
+
+Dasar utama klasifikasi adalah Permenaker 8 Tahun 2020 Pasal 145–156, Pasal 159, Pasal 162–163, dan Lampiran kualifikasi Operator. Permenaker 8/2020 dicabut sebagian oleh Permenaker 11/2026; berdasarkan daftar pencabutan pada Pasal 53 huruf i Permenaker 11/2026, pasal yang dicabut dari Permenaker 8/2020 adalah Pasal 1 angka 5, Pasal 141 ayat (4), dan Pasal 173 ayat (3). Pasal klasifikasi Operator (145–156) dan perpanjangan Lisensi K3 (162–163) yang dipakai pada pemetaan ini tidak termasuk daftar tersebut. Tetap periksa perubahan resmi terbaru sebelum menerima kasus.
+
+| Rumpun/personel | Dasar kategori | Persyaratan awal | Keputusan halaman |
+|---|---|---|---|
+| Operator Manlift/Boomlift, Scissor Lift, Hydraulic Stairs | Pasal 151 huruf c, Pasal 155 | SMP/sederajat; pengalaman 1 tahun; sehat; usia 19 tahun; sertifikat kompetensi; Lisensi K3 | Halaman konsultasi Personal Basket |
+| Operator kereta gantung, komidi putar, roller coaster, kereta ayun, lokomotif dan rangkaiannya | Pasal 151 huruf b, Pasal 156 | SMA/sederajat; pengalaman 2 tahun; sehat; usia 20 tahun; sertifikat kompetensi; Lisensi K3 | Halaman konsultasi Operator Kereta dan Wahana |
+| Operator AGV, sabuk berjalan, ban berjalan, rantai berjalan | Pasal 151 huruf e, Pasal 156 | SMA/sederajat; pengalaman 2 tahun; sehat; usia 20 tahun; sertifikat kompetensi; Lisensi K3 | Halaman konsultasi Robotik dan Konveyor |
+| Operator lier/winch, dongkrak hidraulik/pneumatik, post lift, truck/car lift | Pasal 145 huruf a, Pasal 146 | SMP/sederajat; pengalaman 1 tahun; sehat; usia 19 tahun; sertifikat kompetensi; Lisensi K3 | Halaman konsultasi Dongkrak dan Lier |
+| Operator rotator, robotik, takel (alat angkat pengatur posisi benda kerja) | Pasal 145 huruf c, Pasal 150 | SMA/sederajat; pengalaman 2 tahun; sehat; usia 20 tahun; sertifikat kompetensi; Lisensi K3 | Halaman konsultasi Alat Angkat Pengatur Posisi |
+| Operator passenger hoist | Pasal 145 huruf d, Pasal 146 | SMP/sederajat; pengalaman 1 tahun; sehat; usia 19 tahun; sertifikat kompetensi; Lisensi K3 | Halaman konsultasi Passenger Hoist; Gondola tetap halaman tersendiri |
+| Operator hydraulic drilling rig dan piling crane/mesin pancang | Pasal 145 huruf b, Pasal 147 ayat (2), Pasal 148 ayat (1) | SMP/sederajat; pengalaman 1 tahun; sehat; usia 19 tahun; sertifikat kompetensi; Lisensi K3 | Halaman konsultasi khusus; tidak menggunakan kelas I/II/III |
+
+Pembedaan penting: “robotik” pada Pasal 145 huruf c adalah alat angkat pengatur posisi benda kerja (persyaratan Pasal 150), sedangkan robotik dan AGV pada Pasal 151 huruf e adalah Pesawat Angkut (persyaratan Pasal 156). Keduanya tidak boleh digabung dalam satu persyaratan. Demikian pula personal basket pada Pasal 151 huruf c berbeda dari personal platform (Gondola/Passenger Hoist) pada Pasal 145 huruf d.
+
+Lisensi K3 Operator berlaku 5 tahun dan dapat diperpanjang untuk jangka waktu yang sama. Pengurus dan/atau Pengusaha mengajukan permohonan paling lambat 30 hari sebelum masa berlaku berakhir, melampirkan Lisensi K3 asli, surat sehat kerja, KTP, sertifikat kompetensi sesuai jenis/kualifikasi, serta pas foto sesuai Pasal 162 ayat (2), (4), dan (5). Lisensi hanya berlaku selama personel bekerja di perusahaan pengaju; perubahan akibat pindah perusahaan mengikuti Pasal 163.
+
+Halaman konsultasi baru yang didaftarkan di manifest:
+- perpanjangan-sio-operator-personal-basket
+- perpanjangan-sio-operator-kereta
+- perpanjangan-sio-operator-robotik-konveyor
+- perpanjangan-sio-operator-dongkrak-lier
+- perpanjangan-sio-operator-alat-angkat-pengatur-posisi
+- perpanjangan-sio-operator-passenger-hoist
+- perpanjangan-sio-operator-hydraulic-drilling-piling
+
+Semua entri berstatus consultation, tarif tidak ditampilkan (showTariff: false), dan belum diaktifkan sebagai produk transaksi sampai SOP TemanK3, kecocokan dokumen, dan kelayakan kasus diverifikasi.
+
+Sumber primer: [Permenaker 8 Tahun 2020 — JDIH Kemnaker](https://jdih.kemnaker.go.id/peraturan/detail/1668/peraturan-menteri-nomor-8-tahun-2020), [naskah PDF resmi](https://jdih.kemnaker.go.id/asset/data_puu/Permen_8_Tahun_2020.pdf), dan [Permenaker 11 Tahun 2026 — JDIH BPK](https://peraturan.bpk.go.id/Details/351282/permenaker-no-11-tahun-2026).
