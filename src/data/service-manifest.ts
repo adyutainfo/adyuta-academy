@@ -218,6 +218,20 @@ export const serviceManifest: Record<string, ServiceManifestEntry> = {
     activation: 'guide',
     showTariff: false,
   },
+  'perpanjangan-sio-operator-alat-berat': {
+    category: 'Lisensi K3 Operator Alat Berat',
+    productName: 'Perpanjangan Lisensi K3 Operator Alat Berat',
+    activation: 'consultation',
+    tariffId: 'sioOperator',
+    showTariff: false,
+  },
+  'perpanjangan-sio-operator-dump-truck': {
+    category: 'Lisensi K3 Operator Truk/Dump Truck',
+    productName: 'Perpanjangan Lisensi K3 Operator Dump Truck',
+    activation: 'consultation',
+    tariffId: 'sioOperator',
+    showTariff: false,
+  },
 };
 
 export function getServiceManifestEntry(serviceSlug: string): ServiceManifestEntry {
