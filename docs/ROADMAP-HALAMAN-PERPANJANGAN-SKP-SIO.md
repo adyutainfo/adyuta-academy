@@ -175,4 +175,15 @@ Seluruh halaman baru berstatus konsultasi, tarif tidak ditampilkan, dan pemetaan
 
 Pembaruan status regulasi: Permenaker 8 Tahun 2020 dicabut sebagian oleh Permenaker 11 Tahun 2026, tetapi daftar pencabutan yang ditemukan hanya Pasal 1 angka 5, Pasal 141 ayat (4), dan Pasal 173 ayat (3). Pasal 145–156 dan Pasal 162–163 yang menjadi dasar kategori dan perpanjangan di atas tidak termasuk daftar pasal yang dicabut. Rujuk JDIH BPK dan JDIH Kemnaker sebelum ada perubahan berikutnya.
 
-Masih terbuka untuk keputusan lanjutan: apakah beberapa rumpun perlu dipecah lebih jauh berdasarkan jenis dan kompetensi pada SKKNI/TemanK3, serta verifikasi SOP transaksi untuk setiap kategori. Tahap 13 tetap berjalan sampai seluruh inventaris awal, termasuk subkategori PAA khusus, mendapat keputusan terdokumentasi.
+**Penutupan Tahap 13/14 — selesai (4/4 sub-tahap).** Seluruh inventaris awal dan subkategori PAA khusus telah memperoleh keputusan klasifikasi serta pemetaan halaman. Tidak ada halaman duplikat yang perlu dibuat untuk setiap nama alat. Sembilan halaman informasi/konsultasi tambahan dicatat pada matriks induk Bagian 14.12.
+
+Sisa yang masih harus dikerjakan bukan lagi inventaris Tahap 13, melainkan kesiapan operasional Tahap 14/14: verifikasi menu/flow transaksi TemanK3 aktual, dokumen kasus nyata, pembagian peran Pengusaha/Pengurus dan pendamping, kanal aman dokumen, biaya eksternal, mutasi/perubahan data, pembayaran/refund, petugas/SLA, serta QA. Semua halaman Tahap 13 tetap konsultasi tanpa tarif publik sampai gerbang operasional tersebut lulus.
+
+
+### Penutupan Tahap 13/14 — 13 Desember 2026
+
+**Selesai: seluruh 4 sub-tahap.** Klasifikasi alat berat dan PAA, keputusan halaman, audit tumpang tindih, audit manifest, serta sinkronisasi matriks/roadmap telah ditutup. Terdapat 27 file Markdown layanan di src/content/services/ pada saat pemeriksaan repository; angka ini menunjukkan jumlah source content, bukan jumlah route yang telah diverifikasi live di production.
+
+Sembilan halaman tambahan Tahap 13 semuanya merupakan informasi/konsultasi awal. Tidak ada perubahan harga atau aktivasi: activation consultation, showTariff false. Manifest tetap menjadi single source of truth tarif dan status publikasi.
+
+**Tahap berikutnya: 14/14 — Penutupan alur mutasi/perubahan data dan kesiapan operasional lintas kategori.** Fokusnya adalah SOP/flow TemanK3 aktual, pihak pengaju formal, verifikasi dokumen kasus, petugas dan SLA, kanal aman, biaya/pembayaran/refund, serta QA. Kategori Tahap 13 tidak boleh dipromosikan menjadi siap transaksi hanya karena halaman informasinya sudah tersedia.
