@@ -191,7 +191,7 @@ Sembilan halaman tambahan Tahap 13 semuanya merupakan informasi/konsultasi awal.
 
 ## 9. Tahap 14/14 — Penutupan alur mutasi/perubahan data dan kesiapan operasional
 
-**Status: sebagian selesai — kerangka SOP telah disusun, tetapi go-live operasional belum dapat dinyatakan selesai.**
+**Status: sebagian besar kerangka Tahap 14 telah disusun dan akses TemanK3 rutin serta penugasan internal telah dikonfirmasi pemilik usaha. Penutupan akhir tinggal audit kebijakan administrasi/data, template, dan QA; bukan validasi akun TemanK3.**
 
 Dokumen kerja: `docs/SOP-MUTASI-DAN-KESIAPAN-OPERASIONAL-LAYANAN-SKP-SIO.md`.
 
@@ -202,12 +202,11 @@ Dokumen kerja: `docs/SOP-MUTASI-DAN-KESIAPAN-OPERASIONAL-LAYANAN-SKP-SIO.md`.
 - Menyusun alur kasus, status tracker, pembagian peran, kontrol data/dokumen, penawaran, pembayaran/refund, dan QA.
 - Menetapkan batas tegas: belum ada aktivasi kategori atau tarif baru.
 
-### Gerbang yang masih harus ditutup
-1. Pemeriksaan akun dan menu/flow TemanK3 aktual untuk setiap kategori/transaksi.
-2. Penetapan nama petugas pemeriksa, operator portal, pengelola data, dan keuangan.
-3. Penetapan serta pengujian kanal aman, pemberitahuan privasi, persetujuan, retensi, penghapusan, dan prosedur insiden.
-4. Persetujuan pemilik usaha atas SLA, termin pembayaran, masa berlaku penawaran, invoice/pajak, pembatalan, dan refund.
-5. Template penawaran, otorisasi, checklist, bukti submit, dan laporan status.
-6. Uji kasus nyata yang sah/terkontrol dan QA.
+### Pekerjaan yang masih perlu dituntaskan
+1. Rapikan dokumentasi kanal aman, pemberitahuan privasi, persetujuan, retensi/penghapusan, dan penanganan insiden sesuai kebijakan Adyuta yang berlaku.
+2. Cocokkan SLA, termin pembayaran, masa berlaku penawaran, invoice/pajak, pembatalan, dan refund dengan keputusan internal yang sudah ada; jangan menganggap belum diputuskan tanpa memeriksa sumber internal.
+3. Lengkapi template penawaran, otorisasi, checklist kategori, bukti submit, dan laporan status bila belum tersedia.
+4. Catat prosedur khusus mutasi/koreksi/penggantian dokumen berdasarkan kasus nyata; jangan menguji transaksi produksi dengan data fiktif.
+5. Jalankan QA dokumen, tautan, manifest, build, dan halaman production.
 
 Tahap 14 tidak boleh ditandai selesai penuh sebelum seluruh gerbang tersebut memiliki bukti. Halaman publik yang sudah ada tetap dapat digunakan untuk konsultasi awal gratis; status halaman tidak berarti semua mutasi/kategori siap diterima sebagai transaksi.
