@@ -33,7 +33,7 @@ Catatan:
 - Kasus kedaluwarsa, pindah perusahaan, perubahan data, hilang/rusak, atau perubahan kualifikasi harus diklasifikasikan terpisah.
 - Untuk SKP Ahli K3 Umum, jangan menggeneralisasi SOP ke Ahli K3 spesialis.
 - Untuk Bejana Tekanan/Tangki Timbun, aturan yang diperiksa menyebut teknisi; jangan menjualnya sebagai perpanjangan SIO operator tanpa dasar.
-- Listrik belum boleh dipasarkan sebagai layanan perpanjangan SIO generik sampai jenis personel, nomenklatur, SOP, dan hak akses diverifikasi.
+- Listrik belum boleh dipasarkan sebagai layanan perpanjangan SIO generik sampai jenis personel, nomenklatur, dan SOP perpanjangannya teridentifikasi.
 
 ## 3. Segmentasi penawaran
 
@@ -197,7 +197,7 @@ Harga kompetitor adalah informasi komersial yang dipublikasikan penyedia masing-
 | Kode | Kategori | Usulan tarif awal per orang | Dasar posisi |
 |---|---|---:|---|
 | SKP-UMUM | Perpanjangan SKP Ahli K3 Umum | **Rp2.300.000** | Setara benchmark kelas atas Betracom; di atas harga BSAFE, Kiamori, dan 4Life |
-| SKP-SPESIALIS-PAA | SKP Ahli K3 spesialis/PAA | **Rp2.800.000** | Mengikuti benchmark Betracom untuk kelompok SKP spesialis/PAA; hanya setelah SOP dan akses diverifikasi |
+| SKP-SPESIALIS-PAA | SKP Ahli K3 spesialis/PAA | **Rp2.800.000** | Mengikuti benchmark Betracom untuk kelompok SKP spesialis/PAA; hanya setelah SOP dan persyaratan kategori dipetakan |
 | SIO-PAA | Lisensi Operator PAA: Forklift, Crane, dan alat berat | **Rp1.900.000** | Di atas benchmark Rp1,5–1,8 juta untuk perpanjangan operator |
 | SIO-UAP | Lisensi Operator Pesawat Uap/Boiler | **Rp1.900.000** | Di atas benchmark kelompok operator Rp1,7–1,8 juta |
 | SIO-PTP | Lisensi Operator/teknisi PTP | **Rp1.900.000** | Di atas benchmark kelompok lisensi operator/teknisi Rp1,7 juta |
@@ -245,7 +245,7 @@ Harga kompetitor adalah informasi komersial yang dipublikasikan penyedia masing-
 
 Tarif jasa pendampingan yang disahkan:
 - SKP Ahli K3 Umum: tarif dasar Rp2.300.000 ditambah penyesuaian Rp350.000; tarif layanan publik final **Rp2.650.000 per orang**, termasuk PNBP yang berlaku untuk proses standar.
-- SKP Ahli K3 spesialis/PAA: **Rp2.800.000 per orang**, tetapi belum ditampilkan sebagai produk publik tersendiri sebelum SOP, nomenklatur, dan akses kategori tersebut diverifikasi.
+- SKP Ahli K3 spesialis/PAA: **Rp2.800.000 per orang**, tetapi belum ditampilkan sebagai produk publik tersendiri sebelum SOP, nomenklatur, dan persyaratan kategori tersebut dipetakan.
 - SIO Operator: tarif dasar kelompok standar Rp1.900.000 ditambah penyesuaian Rp350.000; tarif layanan publik final **Rp2.250.000 per orang**, termasuk PNBP yang berlaku untuk proses standar, untuk kategori yang telah diverifikasi dapat ditangani.
 - Kasus kompleks: mulai **Rp2.200.000**, berdasarkan pemeriksaan dan penawaran tertulis.
 
@@ -309,12 +309,12 @@ Cakupan awal mengikuti sembilan kelompok yang telah dipetakan dalam rencana kata
 | 3 | Ahli K3 Listrik | Regulasi bidang K3 listrik telah ditemukan, tetapi mekanisme perpanjangan SKP dan nomenklatur produk belum cukup diverifikasi. | Belum ada | Tetap **belum aktif**. Validasi jenis personel/dokumen dan jalur perpanjangan; jangan menawarkan sebagai perpanjangan generik. |
 | 4 | Ahli K3 Kimia | **Belum divalidasi secara khusus**. | Belum ada | Identifikasi nama resmi bidang dan dokumen, dasar pengangkatan/kewenangan, masa berlaku, dokumen, SOP, dan hak akses. |
 | 5 | Ahli K3 Kebakaran | **Belum divalidasi secara khusus**. | Belum ada | Pastikan apakah yang dimaksud SKP Ahli K3, kompetensi/spesialisasi lain, atau sertifikat berbeda; jangan menyamakan nomenklatur. |
-| 6 | Ahli K3 Pesawat Angkat dan Pesawat Angkut (PAA) | Riset Permenaker 8/2020 menemukan pembedaan SKP/kartu kewenangan Ahli K3 PAA (3 tahun) dari lisensi Operator/Teknisi/Rigger (5 tahun). SOP dan hak akses khusus SKP PAA belum terkonfirmasi. | Belum ada halaman khusus SKP PAA | **Riset sebagian.** Lanjutkan verifikasi nomenklatur, SOP perpanjangan, dokumen, pengaju, cakupan PJK3, dan akses. Jangan arahkan ke halaman SIO PAA. |
+| 6 | Ahli K3 Pesawat Angkat dan Pesawat Angkut (PAA) | Riset Permenaker 8/2020 menemukan pembedaan SKP/kartu kewenangan Ahli K3 PAA (3 tahun) dari lisensi Operator/Teknisi/Rigger (5 tahun). SOP khusus SKP PAA belum dipetakan. | Belum ada halaman khusus SKP PAA | **Riset sebagian.** Lanjutkan riset nomenklatur, SOP perpanjangan, dokumen, dan pihak pengaju. Jangan arahkan ke halaman SIO PAA. |
 | 7 | Ahli K3 Pesawat Uap dan Bejana Tekan | **Belum divalidasi sebagai kategori SKP tersendiri** dalam matriks ini. | Belum ada | Pastikan nomenklatur resmi dan apakah satu atau beberapa bidang/dokumen. Jangan memakai aturan Operator Pesawat Uap atau Teknisi Bejana sebagai dasar perpanjangan SKP Ahli K3. |
 | 8 | Ahli K3 Pesawat Tenaga dan Produksi (PTP) | Regulasi lisensi Operator/Teknisi PTP telah ditelaah; itu **bukan** validasi otomatis untuk SKP Ahli K3 PTP. | Belum ada | **Belum divalidasi untuk SKP.** Telusuri dasar, dokumen, masa berlaku, SOP, pemohon, dan akses khusus Ahli K3. |
 | 9 | Ahli K3 Lift dan Eskalator | Regulasi lisensi Operator/Teknisi Elevator dan Eskalator telah ditelaah; itu **bukan** validasi otomatis untuk SKP Ahli K3 bidang ini. | Belum ada | **Belum divalidasi untuk SKP.** Verifikasi nomenklatur dan jalur SKP tersendiri sebelum membuat halaman. |
 
-**Catatan penting SKP:** tarif usulan Rp2.800.000 untuk SKP spesialis/PAA pada bagian 12–13 bukan persetujuan aktivasi semua bidang spesialis. Tarif itu tidak boleh ditampilkan atau ditawarkan sebagai harga final kategori lain sebelum produk, akses, SOP, dan cakupan benar-benar dikonfirmasi.
+**Catatan penting SKP:** tarif usulan Rp2.800.000 untuk SKP spesialis/PAA pada bagian 12–13 bukan persetujuan aktivasi semua bidang spesialis. Tarif itu tidak boleh ditampilkan atau ditawarkan sebagai harga final kategori lain sebelum produk, SOP, persyaratan, dan pihak pengaju benar-benar dipetakan.
 
 ### 14.3 Checklist induk — Perpanjangan SIO/Lisensi K3 Operator dan personel terkait
 
@@ -322,14 +322,14 @@ Kelompok di bawah sengaja dipisah berdasarkan rumpun regulasi dan jenis personel
 
 | No. | Rumpun/kategori | Subkategori yang perlu dipetakan | Status riset dan halaman saat ini | Pekerjaan sebelum aktivasi komersial |
 |---:|---|---|---|---|
-| 1 | **PAA — Operator forklift/lifttruck** | Forklift/lifttruck; kelas/kualifikasi sesuai ketentuan | Regulasi Permenaker 8/2020 telah ditelaah. Halaman khusus **publik** tersedia: `perpanjangan-lisensi-operator-forklift`. | Periksa kelas, dokumen aktual, pihak pengaju, keterikatan perusahaan, SOP TemanK3, ruang lingkup PJK3, dan akses untuk setiap kasus. |
-| 2 | **PAA — Operator crane/keran angkat** | Crane sesuai jenis dan kelas; jangan menyatukan mobile/tower/overhead crane tanpa klasifikasi | Regulasi Permenaker 8/2020 telah ditelaah. Halaman khusus **publik** tersedia: `perpanjangan-lisensi-operator-crane`. | Periksa jenis crane, kelas/kualifikasi, dokumen, pihak pengaju, SOP, ruang lingkup PJK3, dan akses per kasus. |
-| 3 | **PAA — Rigger/Juru Ikat** | Kualifikasi Juru Ikat/Rigger | Termasuk rumpun PAA; aturan perpanjangan umum Pasal 162 telah ditelaah, tetapi halaman dan kesiapan operasional khusus belum ditetapkan. | Verifikasi nomenklatur/tingkat kualifikasi, dokumen kompetensi, SOP, hak akses, dan petugas. Jangan menganggap lisensi rigger sama dengan lisensi operator crane/forklift. |
+| 1 | **PAA — Operator forklift/lifttruck** | Forklift/lifttruck; kelas/kualifikasi sesuai ketentuan | Regulasi Permenaker 8/2020 telah ditelaah. Halaman khusus **publik** tersedia: `perpanjangan-lisensi-operator-forklift`. | Periksa kelas, dokumen aktual, pihak pengaju, keterikatan perusahaan, dan SOP TemanK3 untuk setiap kasus. |
+| 2 | **PAA — Operator crane/keran angkat** | Crane sesuai jenis dan kelas; jangan menyatukan mobile/tower/overhead crane tanpa klasifikasi | Regulasi Permenaker 8/2020 telah ditelaah. Halaman khusus **publik** tersedia: `perpanjangan-lisensi-operator-crane`. | Periksa jenis crane, kelas/kualifikasi, dokumen, pihak pengaju, dan SOP per kasus. |
+| 3 | **PAA — Rigger/Juru Ikat** | Kualifikasi Juru Ikat/Rigger | Termasuk rumpun PAA; aturan perpanjangan umum Pasal 162 telah ditelaah, tetapi halaman dan kesiapan operasional khusus belum ditetapkan. | Verifikasi nomenklatur/tingkat kualifikasi, dokumen kompetensi, SOP, dan petugas. Jangan menganggap lisensi rigger sama dengan lisensi operator crane/forklift. |
 | 4 | **PAA — Operator alat PAA lainnya** | Mobile Crane, Tower Crane, Overhead Crane, Gondola, dan jenis lain yang benar-benar tercakup | Rumpun regulasi telah dipetakan; setiap jenis alat/kelas belum seluruhnya ditelaah secara individual. Halaman `perpanjangan-sio-paa` sekarang **publik sebagai informasi/konsultasi**, bukan halaman siap menerima seluruh kategori PAA. | Inventarisasi per jenis alat dan kelas; verifikasi apakah masuk PAA, nomenklatur lisensi, dokumen, SOP, akses, dan cakupan PJK3. Jangan mengaktifkan satu klaim untuk seluruh alat. |
 | 5 | **PTP — Operator** | Operator mesin/instalasi PTP menurut kelompok penggerak mula, mesin perkakas/produksi, transmisi tenaga mekanik, dan tanur | Permenaker 38/2016 telah ditelaah. Halaman informasi **publik** tersedia: `perpanjangan-lisensi-ptp`. | Identifikasi jenis pesawat, jabatan/kualifikasi, kelas jika berlaku, dokumen, pihak pengaju, SOP, ruang lingkup, dan akses per kasus. |
 | 6 | **PTP — Teknisi** | Teknisi PTP menurut ruang lingkup pekerjaan dan kualifikasi | Regulasi PTP telah ditelaah; halaman PTP publik membahas rumpun Operator/Teknisi secara terpisah. | Verifikasi kualifikasi teknisi dan dokumen khusus; jangan menganggap seluruh persyaratan Operator identik dengan Teknisi. |
-| 7 | **Pesawat Uap — Operator Boiler/Pesawat Uap** | Operator kelas I/II; boiler dan pesawat uap lain yang masuk cakupan Permenaker 4/2025 | Regulasi dan Pasal 10 telah ditelaah. Halaman informasi **publik** tersedia: `perpanjangan-sio-pesawat-uap`. | Periksa kelas/jenis pesawat, status pemakai, dokumen, permohonan daring oleh pemakai, dan pembagian peran. Akses PJK3 tidak boleh disimpulkan hanya dari status PJK3. |
-| 8 | **Bejana Tekanan/Tangki Timbun — Teknisi** | Teknisi K3 Bejana Tekanan dan Tangki Timbun | Permenaker 37/2016 Pasal 59–64 telah ditelaah untuk teknisi. Halaman informasi **publik** tersedia: `perpanjangan-lisensi-teknisi-bejana-tekanan`. | Verifikasi ruang lingkup PJK3 yang relevan, SOP, akses, pihak pengaju, dan dokumen aktual sebelum menerima kasus. Ini bukan halaman Operator. |
+| 7 | **Pesawat Uap — Operator Boiler/Pesawat Uap** | Operator kelas I/II; boiler dan pesawat uap lain yang masuk cakupan Permenaker 4/2025 | Regulasi dan Pasal 10 telah ditelaah. Halaman informasi **publik** tersedia: `perpanjangan-sio-pesawat-uap`. | Periksa kelas/jenis pesawat, status pemakai, dokumen, permohonan daring oleh pemakai, dan pembagian peran. Periksa SOP, dokumen, dan pembagian peran pengajuan oleh pemakai. |
+| 8 | **Bejana Tekanan/Tangki Timbun — Teknisi** | Teknisi K3 Bejana Tekanan dan Tangki Timbun | Permenaker 37/2016 Pasal 59–64 telah ditelaah untuk teknisi. Halaman informasi **publik** tersedia: `perpanjangan-lisensi-teknisi-bejana-tekanan`. | Verifikasi SOP, pihak pengaju, dan dokumen aktual sebelum menerima kasus. Ini bukan halaman Operator. |
 | 9 | **Bejana Tekanan/Tangki Timbun — Operator** | Fungsi Operator menurut Pasal 59; identifikasi dokumen/kewenangan aktual | Belum ditemukan dasar yang cukup untuk menyatakan adanya lisensi Operator Bejana/Tangki dengan prosedur perpanjangan tersendiri. | **Jangan membuat produk “Perpanjangan SIO Operator Bejana/Tangki”** sebelum nomenklatur dan dasar kewenangannya dikonfirmasi. Jika pekerjaan menggunakan forklift/crane/kendaraan, klasifikasikan lisensi berdasarkan alat yang dioperasikan. |
 | 10 | **Alat berat di luar contoh yang sudah dipetakan** | Excavator, Bulldozer, Wheel Loader, Motor Grader, Dump Truck, dan jenis lain | Belum tervalidasi satu per satu sebagai kategori lisensi/perpanjangan tersendiri. Sebagian alat dapat masuk klasifikasi PAA atau rezim lain sesuai definisi dan penggunaannya. | Jangan menjanjikan bahwa semua alat berat memiliki SIO atau mekanisme perpanjangan yang sama. Verifikasi jenis alat, fungsi, nomenklatur lisensi, dasar regulasi, kelas, SOP, dan akses sebelum menambah subproduk. |
 
@@ -344,7 +344,7 @@ Mutasi dipisahkan dari perpanjangan. Istilah “mutasi” juga perlu dipecah men
 | 1 | Mutasi/pindah perusahaan SKP Ahli K3 Umum | Keterikatan SKP dengan perusahaan, perubahan penunjukan/pencatatan, pihak pengaju, dokumen dan portal | Belum ada matriks prosedur mutasi yang tervalidasi. | Telusuri aturan dan SOP TemanK3 khusus SKP Ahli K3 Umum; pastikan apakah prosesnya disebut mutasi, perubahan data, atau penerbitan/pencatatan ulang. |
 | 2 | Mutasi/pindah perusahaan SKP Ahli K3 spesialis | Verifikasi terpisah per bidang dan jenis dokumen | Belum divalidasi. | Jangan menganggap prosedur Ahli K3 Umum berlaku untuk semua spesialis. |
 | 3 | Perubahan perusahaan pada Lisensi K3 Operator PAA | Perubahan dokumen akibat pindah perusahaan sesuai ketentuan PAA, termasuk hubungan lisensi dengan perusahaan pengaju | Dasar perubahan dokumen terdapat pada Permenaker 8/2020 Pasal 163; alur portal dan berkas terkini belum divalidasi sebagai layanan Adyuta. | Periksa SOP TemanK3, pihak pengaju, dokumen, kondisi lisensi, serta akses aktual. |
-| 4 | Perubahan tempat kerja Operator Pesawat Uap | Perubahan lisensi akibat pindah tempat kerja | Permenaker 4/2025 Pasal 12 telah diidentifikasi; prosedur operasional dan akses belum dikonfirmasi. | Verifikasi langkah, pemohon, dokumen, portal, dan pembagian peran dengan pemakai. |
+| 4 | Perubahan tempat kerja Operator Pesawat Uap | Perubahan lisensi akibat pindah tempat kerja | Permenaker 4/2025 Pasal 12 telah diidentifikasi; prosedur operasional belum dipetakan. | Verifikasi langkah, pemohon, dokumen, portal, dan pembagian peran dengan pemakai. |
 | 5 | Mutasi/perubahan perusahaan lisensi PTP | Hubungan lisensi dengan perusahaan pengaju dan perubahan data | Regulasi PTP telah ditelaah untuk keterikatan lisensi; SOP mutasi khusus belum dipetakan. | Periksa pasal terkait dan SOP resmi; jangan menganggap perpanjangan 30 hari sebagai prosedur mutasi. |
 | 6 | Mutasi/perubahan perusahaan lisensi Elevator/Eskalator | Keterikatan lisensi dan perubahan data personel/perusahaan | Belum dipetakan sebagai alur mutasi terpisah. | Telusuri aturan, SOP portal, pemohon, dokumen, dan akses. |
 | 7 | Mutasi/perubahan data Teknisi Bejana Tekanan/Tangki Timbun | Perubahan perusahaan, identitas, atau data lisensi teknisi | Belum dipetakan sebagai alur mutasi terpisah. | Verifikasi ketentuan yang berlaku dan dampak perubahan regulasi terbaru terhadap prosedur. |
@@ -381,7 +381,7 @@ Gunakan checklist berikut untuk **setiap baris kategori**, bukan sekali untuk se
 
 ### 14.7 Bukti publik production
 
-Pada 13 Desember 2026, URL berikut diverifikasi mengembalikan HTTP `200 OK` di production `www.adyuta-academy.id`. Status HTTP ini membuktikan route tersedia secara publik; tidak dengan sendirinya membuktikan akses PJK3 atau kesiapan menerima seluruh kasus.
+Pada 13 Desember 2026, URL berikut diverifikasi mengembalikan HTTP `200 OK` di production `www.adyuta-academy.id`. Status HTTP ini membuktikan route tersedia secara publik; tidak dengan sendirinya membuktikan kelengkapan SOP, persyaratan, atau kesiapan menangani seluruh variasi kasus.
 
 - [Direktori layanan](https://www.adyuta-academy.id/layanan/)
 - [SKP Ahli K3 Umum](https://www.adyuta-academy.id/layanan/perpanjangan-skp-ahli-k3/)
