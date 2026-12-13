@@ -342,3 +342,60 @@ Pemilik usaha menegaskan bahwa Adyuta Academy memiliki SKP Pembinaan yang member
 
 ### Keputusan tarif SKP Ahli K3 PAA — 13 Desember 2026
 Pemilik usaha menetapkan tarif layanan standar perpanjangan SKP Ahli K3 Bidang Pesawat Angkat dan Pesawat Angkut sebesar **Rp2.800.000 per orang, sudah termasuk PNBP yang berlaku**. Konsultasi awal gratis. Kondisi khusus di luar proses standar diperiksa dan ditawarkan secara tertulis sebelum pekerjaan dimulai. Keputusan tarif ini menggantikan status sebelumnya yang belum menetapkan nominal harga. Halaman layanan publik dan matriks produk/tarif telah diselaraskan.
+
+
+## Tahap 1/14 — Perpanjangan Ahli K3 Konstruksi (13 Desember 2026)
+
+### Ringkasan temuan
+
+**Status: riset awal selesai; keputusan produk masih perlu pembuktian dokumen pemegang. Jangan dahulu membuat halaman berjudul “Perpanjangan SKP Ahli K3 Konstruksi” seolah-olah semua pemegang memiliki SKP Kemnaker yang sama.** Istilah Ahli K3 Konstruksi dipakai pada lebih dari satu rezim dokumen/kompetensi yang perlu dibedakan:
+
+1. **Ahli K3 Konstruksi** tercantum sebagai jabatan kerja konstruksi dengan jenjang Ahli Muda, Ahli Madya, dan Ahli Utama pada daftar resmi Direktorat Jenderal Bina Konstruksi. Daftar tersebut mengaitkannya dengan SKKNI 350-2014.
+2. **Ahli Keselamatan Konstruksi** merupakan jabatan kerja berbeda dalam daftar yang sama, dengan jenjang Ahli Muda/Madya/Utama dan acuan SKKNI 60-2022.
+3. Sertifikat Kompetensi Kerja Konstruksi (SKK) merupakan bukti kompetensi kerja konstruksi yang diperoleh melalui uji kompetensi dan diregistrasi menurut rezim jasa konstruksi. Ini tidak otomatis sama dengan Surat Keputusan Penunjukan (SKP) Ahli K3 yang diterbitkan Kemnaker.
+4. PER-02/MEN/1992 tentang tata cara penunjukan, kewajiban, dan wewenang Ahli K3 berstatus berlaku pada JDIH Kemnaker; ringkasan JDIH menyebut masa penunjukan Ahli K3 3 tahun dan prosedur perpanjangan. Namun sumber yang diperiksa belum membuktikan bahwa dokumen yang biasa disebut “Ahli K3 Konstruksi” oleh pelanggan Adyuta adalah SKP Kemnaker berdasarkan peraturan tersebut, bukan SKK Konstruksi/sertifikat kompetensi atau sertifikat pelatihan.
+
+### Pemetaan dokumen dan istilah
+
+| Istilah yang mungkin dibawa pelanggan | Rezim/penerbit yang perlu diperiksa | Makna untuk layanan |
+|---|---|---|
+| SKP Ahli K3 (Surat Keputusan Penunjukan) | Kemnaker; PER-02/MEN/1992 dan aturan bidang terkait | Berpotensi menjadi layanan perpanjangan SKP jika dokumen aktual memang SKP Kemnaker dan memenuhi syarat. |
+| SKK Ahli K3 Konstruksi Muda/Madya/Utama | Rezim jasa konstruksi; LSP/LPJK dan sistem registrasi tenaga kerja konstruksi | Bukan otomatis SKP Kemnaker. Kebutuhan perpanjangan/sertifikasi ulang harus mengikuti aturan SKK dan masa berlaku sertifikat yang tercantum. |
+| SKK Ahli Keselamatan Konstruksi Muda/Madya/Utama | Rezim jasa konstruksi; SKKNI 60-2022 | Jabatan berbeda dari Ahli K3 Konstruksi; jangan satukan nomenklatur atau checklist. |
+| Sertifikat pelatihan Ahli K3 Konstruksi | Lembaga pelatihan/penyelenggara sesuai program | Sertifikat pelatihan tidak otomatis memberi kewenangan sebagai Ahli K3 yang ditunjuk Menteri. |
+
+### Regulasi dan sumber resmi yang diperiksa
+
+- JDIH Kemnaker, **PER-02/MEN/1992**, status berlaku; ringkasan menyebut penunjukan Ahli K3 berlaku 3 tahun dan dapat diperpanjang: https://jdih.kemnaker.go.id/peraturan/detail/242/peraturan-menteri-ketenagakerjaan-nomor-2-tahun-1992
+- TemanK3, FAQ peluncuran portal (13 Juni 2020), menegaskan Ahli K3 Umum memiliki kewenangan setelah memperoleh SKP; halaman ini juga menjelaskan layanan yang belum tercakup portal diarahkan melalui PTSA/email. Ini referensi historis untuk membedakan sertifikat pembinaan dari SKP, bukan SOP terkini perpanjangan Ahli K3 Konstruksi: https://temank3.kemnaker.go.id/page/detail_news/6/e79f0bf3ed54c46e5114a00128b409d9
+- Ditjen Bina Konstruksi, daftar jabatan kerja dan jenjang: Ahli K3 Konstruksi (SKKNI 350-2014) serta Ahli Keselamatan Konstruksi (SKKNI 60-2022) ditampilkan sebagai dua jabatan terpisah: https://binakonstruksi.pu.go.id/dokumen-skkni/
+- Kepmenaker 60 Tahun 2022 menetapkan SKKNI jabatan Ahli Keselamatan Konstruksi: https://jdih.kemnaker.go.id/peraturan/detail/2250/keputusan-menaker-nomor-60-tahun-2022
+- Kepmenaker 350 Tahun 2014 tercatat pada inventarisasi JDIH Kemnaker sebagai SKKNI bidang K3 Konstruksi: https://jdih.kemnaker.go.id/inventarisasi?tahun=2014
+- UU 2 Tahun 2017 tentang Jasa Konstruksi, Pasal 70, mengatur kewajiban tenaga kerja konstruksi memiliki Sertifikat Kompetensi Kerja dan mekanisme uji kompetensi/registrasi: https://jdih.pu.go.id/internal/assets/assets/produk/UU/2017/01/UU02-2017.pdf
+- Permen PUPR 5/2014 (sumber BPK) menyebut pekerjaan konstruksi dengan potensi bahaya tinggi wajib melibatkan Ahli K3 Konstruksi; sumber ini menjelaskan konteks fungsi, bukan prosedur perpanjangan dokumen: https://peraturan.bpk.go.id/Download/119198/PermenPU05-2014.pdf
+
+### Persyaratan dan alur perpanjangan
+
+Belum aman menerbitkan checklist final untuk pelanggan. Peraturan PER-02/MEN/1992 hanya dapat diterapkan setelah dipastikan dokumen yang dimiliki pelanggan benar-benar SKP Ahli K3 Kemnaker. Sumber publik yang diperiksa belum menyediakan SOP TemanK3 terkini yang secara eksplisit memetakan transaksi perpanjangan SKP untuk Ahli K3 Konstruksi.
+
+Jika dokumen pelanggan adalah SKK Konstruksi, prosesnya bukan perpanjangan SKP Kemnaker; harus diperiksa melalui aturan sertifikasi kompetensi konstruksi, masa berlaku sertifikat, registrasi, dan LSP/LPJK yang relevan. Jangan menjanjikan bahwa akses SKP Pembinaan Adyuta mencakup pembaruan SKK konstruksi—penegasan pemilik usaha tentang akses seluruh pengajuan perpanjangan SKP/SIO berlaku pada pengajuan SKP/SIO Kemnaker, bukan otomatis sertifikasi kompetensi di rezim lain.
+
+### Keputusan sementara untuk katalog Adyuta
+
+- **Jangan aktifkan** produk publik “Perpanjangan SKP Ahli K3 Konstruksi” dulu.
+- Konsultasi awal gratis tetap dapat menerima pertanyaan, tetapi petugas harus meminta pelanggan menyebutkan jenis dokumen dan penerbitnya tanpa mengumpulkan dokumen sensitif melalui kanal umum.
+- Sebelum menentukan jalur, verifikasi apakah dokumen tertulis “Surat Keputusan Penunjukan Ahli K3” dari Kemnaker, “Sertifikat Kompetensi Kerja Konstruksi/SKK”, atau sertifikat pelatihan.
+- Jika SKP Kemnaker: lanjutkan pemeriksaan perpanjangan menurut PER-02/MEN/1992 dan SOP/petunjuk transaksi Kemnaker yang berlaku saat pengajuan.
+- Jika SKK konstruksi: arahkan ke proses pembaruan/sertifikasi ulang SKK pada rezim jasa konstruksi; jangan menjualnya sebagai perpanjangan SKP.
+- Tidak menetapkan harga, PNBP, masa berlaku, dokumen checklist final, atau estimasi waktu untuk produk sebelum tipe dokumen dipastikan.
+
+### Checklist tahap
+
+- [x] Menemukan regulasi umum penunjukan Ahli K3 Kemnaker dan status berlakunya.
+- [x] Memastikan jabatan Ahli K3 Konstruksi dan Ahli Keselamatan Konstruksi terdaftar sebagai dua jabatan berbeda pada daftar jabatan konstruksi resmi.
+- [x] Mengidentifikasi bahwa SKK konstruksi dan SKP Kemnaker adalah dua jenis dokumen/rejim yang tidak boleh dicampur.
+- [ ] Memeriksa contoh dokumen aktual yang biasa dimiliki pelanggan Adyuta untuk memastikan nomenklatur dan penerbit yang dimaksud.
+- [ ] Memetakan SOP transaksi perpanjangan SKP Kemnaker untuk kategori konstruksi, jika memang tersedia dan relevan.
+- [ ] Jika yang dimaksud SKK konstruksi, meneliti masa berlaku, pembaruan/sertifikasi ulang, dan kanal resmi LPJK/LSP.
+
+**Status tahap:** riset awal kategori selesai; tahap belum dapat ditandai tuntas penuh sampai contoh dokumen pelanggan dan jalur transaksi yang tepat dipastikan. Untuk menjaga hitungan, tahap 1/14 tetap berjalan; tahap 2 belum dimulai.
