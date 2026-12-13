@@ -419,7 +419,7 @@ Nomor tahap berikut menjadi acuan pelaporan agar sisa pekerjaan selalu terukur. 
 | 2/14 | SKP Ahli K3 Listrik | Riset regulasi dan nomenklatur selesai; SOP perpanjangan TemanK3, checklist berkas aktual, dan alur transaksi kategori masih perlu dipetakan sebelum halaman/penawaran diaktifkan. |
 | 3/14 | SKP Ahli K3 Kimia | Dasar penunjukan/perpanjangan dan checklist umum PER-02/MEN/1992 teridentifikasi; SOP portal khusus Ahli K3 Kimia dan validasi berkas aktual masih diperlukan. |
 | 4/14 | SKP Ahli K3 Spesialis Penanggulangan Kebakaran | Riset regulasi, nomenklatur, kualifikasi, dan checklist umum selesai; SOP portal, berkas aktual, serta keputusan komersial masih perlu divalidasi. |
-| 5/14 | SKP Ahli K3 Pesawat Uap/Bejana Tekan | Belum dikerjakan |
+| 5/14 | SKP Ahli K3 Bidang Pesawat Uap dan Bejana Tekanan | Riset regulasi/nomenklatur dan checklist umum perpanjangan selesai; validasi menu TemanK3, dokumen unggahan aktual, dan alur operasional khusus masih terbuka. |
 | 6/14 | SKP Ahli K3 Pesawat Tenaga dan Produksi (PTP) | Belum dikerjakan |
 | 7/14 | SKP Ahli K3 Elevator/Eskalator | Belum dikerjakan |
 | 8/14 | SIO Juru Ikat (Rigger) | Belum dikerjakan |
