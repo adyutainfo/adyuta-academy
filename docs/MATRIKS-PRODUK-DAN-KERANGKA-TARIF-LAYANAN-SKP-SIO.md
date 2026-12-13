@@ -400,3 +400,10 @@ Pada 13 Desember 2026, URL berikut diverifikasi mengembalikan HTTP `200 OK` di p
 - Setiap perubahan status harus mencatat tanggal, sumber resmi/SOP yang diperiksa, hasil akses aktual, halaman/slug terkait, dan commit implementasi bila ada.
 - Ubah status menjadi “siap ditawarkan” hanya jika semua gerbang yang relevan telah ditutup. “Halaman publik” tidak sama dengan “akses pengajuan terverifikasi”.
 - Jangan menyalin harga Rp2.650.000 SKP Ahli K3 Umum atau Rp2.250.000 SIO Operator ke kategori lain tanpa keputusan pemilik usaha.
+
+
+### Keputusan tarif — Perpanjangan SKP Ahli K3 PAA (13 Desember 2026)
+- **Tarif publik standar: Rp2.800.000 per orang, sudah termasuk PNBP yang berlaku.**
+- Konsultasi awal gratis. Tarif tersebut berlaku untuk proses standar setelah pemeriksaan awal kelengkapan dan kelayakan dokumen.
+- Jika ditemukan kondisi khusus di luar ruang lingkup standar, Adyuta menjelaskan ruang lingkup dan biaya tambahan melalui penawaran tertulis sebelum pekerjaan dimulai.
+- Harga kompetitor yang ditemukan menjadi pembanding pasar, bukan dasar untuk mengubah tarif yang telah diputuskan pemilik usaha.
