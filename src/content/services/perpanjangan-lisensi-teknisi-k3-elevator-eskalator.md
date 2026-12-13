@@ -5,15 +5,15 @@ ulid: "01KCVZJQ7M0000000000000912"
 serviceSlug: "perpanjangan-lisensi-teknisi-k3-elevator-eskalator"
 parentSlug: "perpanjangan-lisensi-elevator-eskalator"
 slug: "perpanjangan-lisensi-teknisi-k3-elevator-eskalator"
-title: "Konsultasi Perpanjangan Lisensi Teknisi K3 Elevator dan Eskalator"
-description: "Informasi konsultasi perpanjangan Lisensi K3 Teknisi Elevator dan Eskalator berdasarkan Permenaker 6 Tahun 2017."
+title: "Perpanjangan Lisensi Teknisi K3 Elevator dan Eskalator"
+description: "Perpanjangan Lisensi Teknisi K3 Elevator dan Eskalator adalah layanan informasi dan konsultasi awal untuk memeriksa kategori dokumen, persyaratan, masa berlaku, dan kelayakan pendampingan perpanjangan sesuai ketentuan yang berlaku."
 pubDate: "2026-12-13T00:00:00Z"
 updatedDate: "2026-12-13T17:00:00+07:00"
 draft: false
 hero:
   eyebrow: "Informasi layanan · Konsultasi awal gratis"
   title: "Perpanjangan Lisensi Teknisi K3 Elevator dan Eskalator"
-  description: "Konsultasi awal gratis untuk pemeriksaan kategori, masa berlaku lisensi, hubungan kerja, dan persyaratan perpanjangan Teknisi K3 Elevator dan Eskalator."
+  description: "Perpanjangan Lisensi Teknisi K3 Elevator dan Eskalator adalah layanan informasi dan konsultasi awal untuk memeriksa kategori dokumen, persyaratan, masa berlaku, dan kelayakan pendampingan perpanjangan sesuai ketentuan yang berlaku."
   actionLabel: "Konsultasikan kebutuhan"
   actionMessage: "Halo Adyuta Academy, saya ingin konsultasi perpanjangan Lisensi Teknisi K3 Elevator dan Eskalator."
 references:
