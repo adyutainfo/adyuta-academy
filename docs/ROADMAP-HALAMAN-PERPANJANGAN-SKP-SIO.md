@@ -1,7 +1,7 @@
 # Roadmap Halaman Khusus Perpanjangan SKP dan Lisensi K3
 
 - Tanggal: 13 Desember 2026
-- Status: 20 halaman layanan publik tersedia sebagai produk prioritas atau informasi/konsultasi; kesiapan pendampingan komersial tetap diverifikasi per kategori.
+- Status: 27 halaman layanan tersedia di source content sebagai produk prioritas atau informasi/konsultasi; deployment dan verifikasi production mengikuti CI; kesiapan pendampingan komersial tetap diverifikasi per kategori.
 - Repository: `adyutainfo/adyuta-academy`
 
 ## 1. Keputusan arsitektur
@@ -150,3 +150,29 @@ Dua halaman informasi/konsultasi baru telah ditambahkan berdasarkan Permenaker 8
 - `perpanjangan-sio-operator-dump-truck`: mencakup Operator dump truck dalam kelompok Operator truk pada Pasal 151 huruf d; persyaratan mengacu Pasal 155.
 
 Kedua halaman merupakan informasi/konsultasi awal, bukan aktivasi otomatis untuk menerima seluruh kasus. Keduanya belum menampilkan tarif; manifest memetakan tarif acuan SIO Operator tetapi `showTariff: false`. Masa berlaku Lisensi K3 Operator 5 tahun, permohonan perpanjangan oleh Pengusaha dan/atau Pengurus paling lambat 30 hari sebelum berakhir, dengan dokumen Pasal 162 ayat (4). SOP/menu transaksi TemanK3 dan kelayakan kasus tetap diperiksa sebelum pendampingan diterima.
+
+
+### Pembaruan Tahap 13/14 — batch klasifikasi kategori PAA berikutnya (13 Desember 2026)
+
+Tujuh halaman konsultasi baru ditambahkan setelah memeriksa kelompok Operator pada Permenaker 8 Tahun 2020:
+
+- perpanjangan-sio-operator-personal-basket: Manlift/Boomlift, Scissor Lift, Hydraulic Stairs — Pasal 151 huruf c dan Pasal 155.
+- perpanjangan-sio-operator-kereta: kereta gantung, komidi putar, roller coaster, kereta ayun, lokomotif beserta rangkaiannya — Pasal 151 huruf b dan Pasal 156.
+- perpanjangan-sio-operator-robotik-konveyor: AGV, sabuk berjalan, ban berjalan, rantai berjalan — Pasal 151 huruf e dan Pasal 156.
+- perpanjangan-sio-operator-dongkrak-lier: lier/winch, dongkrak hidraulik/pneumatik, post lift, truck/car lift — Pasal 145 huruf a dan Pasal 146.
+- perpanjangan-sio-operator-alat-angkat-pengatur-posisi: rotator, robotik, takel — Pasal 145 huruf c dan Pasal 150.
+- perpanjangan-sio-operator-passenger-hoist: passenger hoist sebagai personal platform — Pasal 145 huruf d dan Pasal 146. Operator Gondola tetap di halaman khusus yang sudah ada.
+- perpanjangan-sio-operator-hydraulic-drilling-piling: hydraulic drilling rig dan piling crane/mesin pancang — Pasal 145 huruf b, Pasal 147 ayat (2), dan Pasal 148 ayat (1); kategori ini dikecualikan dari kelas III, II, dan I.
+
+Pembedaan persyaratan:
+- Pasal 146 (Operator dongkrak dan personal platform): SMP/sederajat, pengalaman 1 tahun, sehat, usia minimal 19 tahun, sertifikat kompetensi, Lisensi K3.
+- Pasal 150 (Operator alat angkat pengatur posisi benda kerja): SMA/sederajat, pengalaman 2 tahun, sehat, usia minimal 20 tahun, sertifikat kompetensi, Lisensi K3.
+- Pasal 155 (personal basket, truk, dan kelompok alat berat tertentu): SMP/sederajat, pengalaman 1 tahun, sehat, usia minimal 19 tahun, sertifikat kompetensi, Lisensi K3.
+- Pasal 156 (kereta serta robotik/konveyor Pesawat Angkut): SMA/sederajat, pengalaman 2 tahun, sehat, usia minimal 20 tahun, sertifikat kompetensi, Lisensi K3.
+- Pasal 148 ayat (1) (hydraulic drilling rig dan piling crane/mesin pancang): SMP/sederajat, pengalaman 1 tahun, sehat, usia minimal 19 tahun, sertifikat kompetensi, Lisensi K3.
+
+Seluruh halaman baru berstatus konsultasi, tarif tidak ditampilkan, dan pemetaan tarif acuan SIO Operator di manifest hanya relasi internal (showTariff: false). Jumlah source content kini 27 halaman. Ini bukan klaim bahwa 27 halaman sudah terbit di production; route live harus diverifikasi setelah CI/deployment.
+
+Pembaruan status regulasi: Permenaker 8 Tahun 2020 dicabut sebagian oleh Permenaker 11 Tahun 2026, tetapi daftar pencabutan yang ditemukan hanya Pasal 1 angka 5, Pasal 141 ayat (4), dan Pasal 173 ayat (3). Pasal 145–156 dan Pasal 162–163 yang menjadi dasar kategori dan perpanjangan di atas tidak termasuk daftar pasal yang dicabut. Rujuk JDIH BPK dan JDIH Kemnaker sebelum ada perubahan berikutnya.
+
+Masih terbuka untuk keputusan lanjutan: apakah beberapa rumpun perlu dipecah lebih jauh berdasarkan jenis dan kompetensi pada SKKNI/TemanK3, serta verifikasi SOP transaksi untuk setiap kategori. Tahap 13 tetap berjalan sampai seluruh inventaris awal, termasuk subkategori PAA khusus, mendapat keputusan terdokumentasi.
