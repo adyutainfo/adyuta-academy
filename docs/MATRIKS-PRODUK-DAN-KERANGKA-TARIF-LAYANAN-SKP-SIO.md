@@ -475,3 +475,19 @@ Pemilik usaha memutuskan menggunakan nilai tertinggi pada rentang “titik harga
 - Pertahankan pricing.amount 2250000 pada halaman SIO Operator.
 - Jangan mengubah harga pada kedua halaman prioritas sebagai dampak keputusan benchmark ini.
 - Jangan menambahkan harga publik ke halaman kategori spesialis, teknisi, atau rigger sebelum status aktivasi, SOP, dan persyaratan masing-masing telah dinyatakan siap.
+
+
+## 16. Sumber tunggal data tarif dan katalog website
+
+Mulai implementasi manifest, **`src/data/service-manifest.ts` menjadi single source of truth runtime** untuk katalog layanan perpanjangan, pemetaan kategori, status aktivasi, relasi tarif, nominal, komponen termasuk/tidak termasuk, dan pengaturan apakah tarif boleh ditampilkan secara publik.
+
+Ketentuan implementasi:
+
+1. Frontmatter berkas Markdown layanan hanya menyimpan identitas, slug, metadata editorial, dan konten penjelasan. Frontmatter tidak boleh memiliki objek `pricing` atau nominal tarif.
+2. Konten Markdown layanan tidak boleh menyalin nominal tarif. Jika tarif ditampilkan, halaman mengambilnya dari manifest melalui `serviceSlug`.
+3. Tarif kategori internal/menunggu verifikasi tetap tercatat di manifest dengan `showTariff: false`; keberadaan tarif tidak berarti produk sudah aktif atau boleh ditawarkan secara publik.
+4. Halaman publik hanya menampilkan tarif jika entri manifest mengizinkan `showTariff: true`.
+5. Perubahan harga, status aktivasi, atau kebijakan penayangan website dilakukan di manifest. Jangan mengubah angka harga di file konten atau komponen presentasi.
+6. Dokumen matriks ini tetap menjadi catatan keputusan, dasar tata kelola, dan riwayat validasi. Untuk nilai yang dipakai aplikasi saat build/render, manifest adalah rujukan teknis yang otoritatif.
+
+Kontrak otomatis tersedia pada `tests/service-manifest-contract.test.mjs`: seluruh layanan harus terdaftar di manifest, dan konten layanan tidak boleh mengandung harga hardcoded atau frontmatter `pricing`.
