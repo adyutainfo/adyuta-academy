@@ -213,8 +213,8 @@ export const serviceManifest: Record<string, ServiceManifestEntry> = {
     showTariff: false,
   },
   'perpanjangan-lisensi-elevator-eskalator': {
-    category: 'Panduan Layanan K3 Elevator dan Eskalator',
-    productName: 'Panduan Layanan K3 Elevator dan Eskalator',
+    category: 'Perpanjangan SIO dan SKP K3 Elevator dan Eskalator',
+    productName: 'Perpanjangan SIO dan SKP K3 Elevator dan Eskalator',
     activation: 'guide',
     showTariff: false,
   },
