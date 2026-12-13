@@ -88,6 +88,7 @@ export interface ServiceManifestEntry {
   productName: string;
   activation: 'active' | 'consultation' | 'guide';
   tariffId?: ServiceTariffId;
+  tariffIds?: ServiceTariffId[];
   showTariff: boolean;
 }
 
@@ -145,7 +146,7 @@ export const serviceManifest: Record<string, ServiceManifestEntry> = {
     category: 'Lisensi Operator/Teknisi PTP',
     productName: 'Perpanjangan Lisensi PTP',
     activation: 'consultation',
-    tariffId: 'lisensiTeknisiPetugas',
+    tariffIds: ['sioOperator', 'lisensiTeknisiPetugas'],
     showTariff: false,
   },
   'perpanjangan-sio-paa': {
