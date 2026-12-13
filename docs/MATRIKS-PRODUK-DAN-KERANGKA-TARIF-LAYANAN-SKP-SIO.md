@@ -325,7 +325,7 @@ Kelompok di bawah sengaja dipisah berdasarkan rumpun regulasi dan jenis personel
 | 1 | **PAA — Operator forklift/lifttruck** | Forklift/lifttruck; kelas/kualifikasi sesuai ketentuan | Regulasi Permenaker 8/2020 telah ditelaah. Halaman khusus **publik** tersedia: `perpanjangan-lisensi-operator-forklift`. | Periksa kelas, dokumen aktual, pihak pengaju, keterikatan perusahaan, SOP TemanK3, ruang lingkup PJK3, dan akses untuk setiap kasus. |
 | 2 | **PAA — Operator crane/keran angkat** | Crane sesuai jenis dan kelas; jangan menyatukan mobile/tower/overhead crane tanpa klasifikasi | Regulasi Permenaker 8/2020 telah ditelaah. Halaman khusus **publik** tersedia: `perpanjangan-lisensi-operator-crane`. | Periksa jenis crane, kelas/kualifikasi, dokumen, pihak pengaju, SOP, ruang lingkup PJK3, dan akses per kasus. |
 | 3 | **PAA — Rigger/Juru Ikat** | Kualifikasi Juru Ikat/Rigger | Termasuk rumpun PAA; aturan perpanjangan umum Pasal 162 telah ditelaah, tetapi halaman dan kesiapan operasional khusus belum ditetapkan. | Verifikasi nomenklatur/tingkat kualifikasi, dokumen kompetensi, SOP, hak akses, dan petugas. Jangan menganggap lisensi rigger sama dengan lisensi operator crane/forklift. |
-| 4 | **PAA — Operator alat PAA lainnya** | Mobile Crane, Tower Crane, Overhead Crane, Gondola, dan jenis lain yang benar-benar tercakup | Rumpun regulasi telah dipetakan; setiap jenis alat/kelas belum seluruhnya ditelaah secara individual. Halaman `perpanjangan-sio-paa` berstatus **draft internal**, bukan halaman publik. | Inventarisasi per jenis alat dan kelas; verifikasi apakah masuk PAA, nomenklatur lisensi, dokumen, SOP, akses, dan cakupan PJK3. Jangan mengaktifkan satu klaim untuk seluruh alat. |
+| 4 | **PAA — Operator alat PAA lainnya** | Mobile Crane, Tower Crane, Overhead Crane, Gondola, dan jenis lain yang benar-benar tercakup | Rumpun regulasi telah dipetakan; setiap jenis alat/kelas belum seluruhnya ditelaah secara individual. Halaman `perpanjangan-sio-paa` sekarang **publik sebagai informasi/konsultasi**, bukan halaman siap menerima seluruh kategori PAA. | Inventarisasi per jenis alat dan kelas; verifikasi apakah masuk PAA, nomenklatur lisensi, dokumen, SOP, akses, dan cakupan PJK3. Jangan mengaktifkan satu klaim untuk seluruh alat. |
 | 5 | **PTP — Operator** | Operator mesin/instalasi PTP menurut kelompok penggerak mula, mesin perkakas/produksi, transmisi tenaga mekanik, dan tanur | Permenaker 38/2016 telah ditelaah. Halaman informasi **publik** tersedia: `perpanjangan-lisensi-ptp`. | Identifikasi jenis pesawat, jabatan/kualifikasi, kelas jika berlaku, dokumen, pihak pengaju, SOP, ruang lingkup, dan akses per kasus. |
 | 6 | **PTP — Teknisi** | Teknisi PTP menurut ruang lingkup pekerjaan dan kualifikasi | Regulasi PTP telah ditelaah; halaman PTP publik membahas rumpun Operator/Teknisi secara terpisah. | Verifikasi kualifikasi teknisi dan dokumen khusus; jangan menganggap seluruh persyaratan Operator identik dengan Teknisi. |
 | 7 | **Pesawat Uap — Operator Boiler/Pesawat Uap** | Operator kelas I/II; boiler dan pesawat uap lain yang masuk cakupan Permenaker 4/2025 | Regulasi dan Pasal 10 telah ditelaah. Halaman informasi **publik** tersedia: `perpanjangan-sio-pesawat-uap`. | Periksa kelas/jenis pesawat, status pemakai, dokumen, permohonan daring oleh pemakai, dan pembagian peran. Akses PJK3 tidak boleh disimpulkan hanya dari status PJK3. |
@@ -378,6 +378,21 @@ Gunakan checklist berikut untuk **setiap baris kategori**, bukan sekali untuk se
 4. **Lakukan riset SKP spesialis satu per satu**: Konstruksi, Listrik, Kimia, Kebakaran, Pesawat Uap/Bejana Tekan, PTP, dan Lift/Eskalator. Jangan membuat halaman massal sebelum nomenklatur dan jalur resminya jelas.
 5. **Riset mutasi sebagai alur terpisah**: mulai dari perubahan perusahaan PAA dan Pesawat Uap yang sudah memiliki petunjuk regulasi, lalu kategori lain.
 6. **Aktifkan penawaran komersial hanya setelah gerbang per kategori terpenuhi**. Halaman informasi publik untuk konsultasi awal dapat tetap tersedia dengan batas klaim yang jelas.
+
+### 14.7 Bukti publik production
+
+Pada 13 Desember 2026, URL berikut diverifikasi mengembalikan HTTP `200 OK` di production `www.adyuta-academy.id`. Status HTTP ini membuktikan route tersedia secara publik; tidak dengan sendirinya membuktikan akses PJK3 atau kesiapan menerima seluruh kasus.
+
+- [Direktori layanan](https://www.adyuta-academy.id/layanan/)
+- [SKP Ahli K3 Umum](https://www.adyuta-academy.id/layanan/perpanjangan-skp-ahli-k3/)
+- [SIO Operator](https://www.adyuta-academy.id/layanan/perpanjangan-sio-operator/)
+- [SIO PAA](https://www.adyuta-academy.id/layanan/perpanjangan-sio-paa/)
+- [Operator Crane](https://www.adyuta-academy.id/layanan/perpanjangan-lisensi-operator-crane/)
+- [Operator Forklift](https://www.adyuta-academy.id/layanan/perpanjangan-lisensi-operator-forklift/)
+- [Operator Pesawat Uap](https://www.adyuta-academy.id/layanan/perpanjangan-sio-pesawat-uap/)
+- [PTP](https://www.adyuta-academy.id/layanan/perpanjangan-lisensi-ptp/)
+- [Elevator dan Eskalator](https://www.adyuta-academy.id/layanan/perpanjangan-lisensi-elevator-eskalator/)
+- [Teknisi Bejana Tekanan](https://www.adyuta-academy.id/layanan/perpanjangan-lisensi-teknisi-bejana-tekanan/)
 
 ### 14.7 Aturan pemeliharaan checklist
 

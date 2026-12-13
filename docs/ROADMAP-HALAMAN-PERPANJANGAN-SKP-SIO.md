@@ -1,7 +1,7 @@
 # Roadmap Halaman Khusus Perpanjangan SKP dan Lisensi K3
 
 - Tanggal: 13 Desember 2026
-- Status: rancangan arsitektur konten; halaman kategori baru dipublikasikan setelah gerbang aktivasi kategori terpenuhi.
+- Status: 9 halaman layanan publik tersedia sebagai produk prioritas atau informasi/konsultasi; kesiapan pendampingan komersial tetap diverifikasi per kategori.
 - Repository: `adyutainfo/adyuta-academy`
 
 ## 1. Keputusan arsitektur
@@ -22,7 +22,7 @@ Pola implementasi:
 | Prioritas | Halaman/rumpun | Slug usulan | Status publik | Catatan |
 |---|---|---|---|---|
 | 1 | Perpanjangan SKP Ahli K3 Umum | `perpanjangan-skp-ahli-k3` | Aktif — produk prioritas | Slug sesuai file aktual `perpanjangan-skp-ahli-k3.md`; tarif layanan Rp2.650.000/orang termasuk PNBP yang berlaku untuk proses standar. |
-| 2 | Perpanjangan Lisensi K3/SIO Pesawat Angkat dan Angkut (PAA) | `perpanjangan-sio-paa` | Draft internal untuk rumpun umum; halaman Forklift dan Crane sudah publik sebagai informasi/konsultasi | File generik `perpanjangan-sio-paa.md` tetap `draft: true`. Halaman khusus `perpanjangan-lisensi-operator-forklift` dan `perpanjangan-lisensi-operator-crane` berstatus publik. Rigger dan alat PAA lainnya belum otomatis tercakup. Tarif SIO Operator Rp2.250.000/orang tidak berlaku otomatis untuk semua kategori; penawaran hanya setelah verifikasi kategori, akses, dan cakupan.
+| 2 | Perpanjangan Lisensi K3/SIO Pesawat Angkat dan Angkut (PAA) | `perpanjangan-sio-paa` | Publik sebagai informasi/konsultasi; halaman Forklift dan Crane juga publik | File generik `perpanjangan-sio-paa.md` sekarang `draft: false`. Rigger dan alat PAA lainnya belum otomatis tercakup. Tarif SIO Operator Rp2.250.000/orang tidak berlaku otomatis untuk semua kategori; penawaran hanya setelah verifikasi kategori, akses, dan cakupan.
 | 3 | Perpanjangan Lisensi Operator Pesawat Uap/Boiler | `perpanjangan-sio-pesawat-uap` | Publik sebagai informasi dan konsultasi awal | Permenaker 4/2025 Pasal 10: lisensi 5 tahun; pemakai mengajukan secara daring paling lambat 30 hari sebelum berakhir. Konsultasi gratis; ruang lingkup pendampingan dan akses PJK3 diverifikasi per kasus. |
 | 4 | Perpanjangan Lisensi K3 Pesawat Tenaga dan Produksi (PTP) | `perpanjangan-lisensi-ptp` | Publik sebagai informasi dan konsultasi awal | Operator dan teknisi mengikuti rumpun aturan PTP; jenis mesin, kelas, akses, dan ruang lingkup pendampingan diperiksa per kasus. |
 | 5 | Perpanjangan Lisensi K3 Elevator dan Eskalator | `perpanjangan-lisensi-elevator-eskalator` | Publik sebagai informasi dan konsultasi awal | Pisahkan operator dan teknisi; hak akses, SOP, dan ruang lingkup pendampingan diperiksa per kasus. |
@@ -62,8 +62,8 @@ Kategori yang belum lolos gerbang tidak boleh ditampilkan sebagai layanan siap d
 ## 5. Urutan implementasi teknis
 
 1. Pertahankan halaman SKP Ahli K3 Umum sebagai halaman produk aktif.
-2. Pertahankan halaman SIO Operator sebagai halaman konsultasi umum dengan penegasan bahwa kategori dan kelas diverifikasi satu per satu; siapkan halaman rumpun PAA terpisah sebagai draft hingga gerbang aktivasi terpenuhi.
-3. Draft internal PAA telah disiapkan pada `src/content/services/perpanjangan-sio-paa.md` dengan `draft: true`; halaman tidak tampil di katalog publik sampai gerbang aktivasi PAA terpenuhi. Buat halaman detail rumpun lain setelah verifikasi masing-masing.
+2. Pertahankan halaman SIO Operator sebagai halaman konsultasi umum dengan penegasan bahwa kategori dan kelas diverifikasi satu per satu; halaman rumpun PAA tersedia sebagai informasi publik, sementara gerbang aktivasi pendampingan tetap berlaku.
+3. `src/content/services/perpanjangan-sio-paa.md` berstatus `draft: false` dan tampil sebagai informasi/konsultasi publik. Jangan menganggap status publik tersebut sebagai aktivasi seluruh kategori PAA; buat atau aktifkan penawaran spesifik hanya setelah verifikasi masing-masing.
 4. Buat halaman SKP Ahli K3 PAA setelah verifikasi terpisah selesai; jangan mewarisi SOP SKP Ahli K3 Umum.
 5. Tambahkan tautan silang antarhalaman berdasarkan rumpun dan jenis dokumen, serta breadcrumb konsisten.
 6. Tambahkan pengujian untuk memastikan hanya layanan non-draft yang dirender dan setiap halaman menampilkan harga hanya jika field pricing tersedia.
@@ -82,8 +82,8 @@ Kategori yang belum lolos gerbang tidak boleh ditampilkan sebagai layanan siap d
 Bagian ini menggantikan snapshot awal pada saat roadmap pertama disusun. Status rinci dan checklist per kategori tetap merujuk Bagian 14 pada dokumen matriks induk.
 
 - Sistem dynamic route `/layanan/[slug]/` tersedia.
-- Halaman publik yang sudah tersedia mencakup SKP Ahli K3 Umum, SIO Operator umum, Operator Forklift, Operator Crane, Operator Pesawat Uap, PTP, Elevator/Eskalator, dan Teknisi Bejana Tekanan/Tangki Timbun. Halaman selain produk prioritas berfungsi sebagai informasi dan konsultasi awal; publikasi tidak berarti akses pendampingan/pengajuan telah terverifikasi untuk setiap kasus.
-- `perpanjangan-sio-paa.md` adalah draft internal untuk rumpun PAA umum. Halaman Forklift dan Crane merupakan halaman khusus yang sudah publik; jangan menyimpulkan seluruh kategori PAA sudah aktif.
+- Halaman publik yang sudah tersedia mencakup 9 route: SKP Ahli K3 Umum, SIO Operator umum, SIO PAA, Operator Forklift, Operator Crane, Operator Pesawat Uap, PTP, Elevator/Eskalator, dan Teknisi Bejana Tekanan/Tangki Timbun. Halaman selain produk prioritas berfungsi sebagai informasi dan konsultasi awal; publikasi tidak berarti akses pendampingan/pengajuan telah terverifikasi untuk setiap kasus.
+- `perpanjangan-sio-paa.md` sekarang publik sebagai informasi/konsultasi untuk rumpun PAA umum. Halaman Forklift dan Crane merupakan halaman khusus yang juga publik; jangan menyimpulkan seluruh kategori PAA sudah aktif.
 - Belum tersedia halaman khusus SKP Ahli K3 PAA maupun SKP spesialis lainnya. SKP PAA harus diteliti terpisah dari SIO Operator/Teknisi/Rigger PAA.
 - Tarif publik Rp2.650.000/orang untuk SKP Ahli K3 Umum dan Rp2.250.000/orang untuk SIO Operator mencakup PNBP yang berlaku pada proses standar. Tarif SIO Operator hanya diterapkan pada kategori yang telah diverifikasi dapat ditangani; jangan menggeneralisasikannya ke seluruh rumpun.
 - Status CI harus diperiksa berdasarkan workflow run pada commit terbaru; catatan nomor run historis tidak digunakan sebagai bukti status branch saat ini.
@@ -107,3 +107,18 @@ Bagian ini menggantikan snapshot awal pada saat roadmap pertama disusun. Status 
 
 
 - **Operator Pesawat Uap/Boiler — halaman informasi layanan konsultasi (13 Desember 2026):** `src/content/services/perpanjangan-sio-pesawat-uap.md` dipertahankan publik (`draft: false`) sebagai halaman informasi dan konsultasi awal, bukan klaim bahwa pengajuan otomatis dilakukan Adyuta. Permenaker 4/2025 berstatus berlaku pada JDIH Kemnaker. Pasal 7 membagi Operator Pesawat Uap menjadi kelas I dan II; cakupan mencakup ketel uap, sterilizer, oil heater, dan peralatan sejenis yang ditetapkan Dirjen. Pasal 10 menetapkan lisensi berlaku 5 tahun dan dapat diperpanjang; permohonan diajukan oleh pemakai secara daring kepada Direktur Jenderal paling lambat 30 hari sebelum berakhir, dengan dokumen: surat permohonan, lisensi yang diperpanjang, keterangan bekerja di perusahaan yang sama (kecuali pemakai perorangan untuk rumah tangga), surat sehat dokter, KTP, Sertifikat Kompetensi Kerja sesuai jenis/kualifikasi, dan pas foto latar merah. Pasal 12 mengatur perubahan lisensi jika pindah tempat kerja. Konsultasi awal gratis ditangani Rita pukul 09.00–17.00 WIB. Tidak ada harga/PNBP yang ditampilkan; jangan menyamakan pemakai sebagai pengaju dengan akses pengajuan PJK3. Sebelum menawarkan pendampingan, periksa prosedur portal terkini, ruang lingkup PJK3, akses yang benar-benar tersedia, SOP, dan pembagian peran. Jangan menjanjikan persetujuan atau waktu terbit.
+
+## 8. Bukti publik production
+
+Pada 13 Desember 2026, indeks layanan dan seluruh 9 route di bawah diverifikasi melalui HTTP `200 OK` pada production `www.adyuta-academy.id`:
+
+- [Direktori layanan](https://www.adyuta-academy.id/layanan/)
+- [Perpanjangan SKP Ahli K3 Umum](https://www.adyuta-academy.id/layanan/perpanjangan-skp-ahli-k3/)
+- [Perpanjangan Lisensi K3 / SIO Operator](https://www.adyuta-academy.id/layanan/perpanjangan-sio-operator/)
+- [Perpanjangan Lisensi K3 PAA](https://www.adyuta-academy.id/layanan/perpanjangan-sio-paa/)
+- [Perpanjangan Lisensi Operator Crane](https://www.adyuta-academy.id/layanan/perpanjangan-lisensi-operator-crane/)
+- [Perpanjangan Lisensi Operator Forklift](https://www.adyuta-academy.id/layanan/perpanjangan-lisensi-operator-forklift/)
+- [Perpanjangan Lisensi Operator Pesawat Uap](https://www.adyuta-academy.id/layanan/perpanjangan-sio-pesawat-uap/)
+- [Perpanjangan Lisensi PTP](https://www.adyuta-academy.id/layanan/perpanjangan-lisensi-ptp/)
+- [Perpanjangan Lisensi Elevator dan Eskalator](https://www.adyuta-academy.id/layanan/perpanjangan-lisensi-elevator-eskalator/)
+- [Perpanjangan Lisensi Teknisi Bejana Tekanan](https://www.adyuta-academy.id/layanan/perpanjangan-lisensi-teknisi-bejana-tekanan/)

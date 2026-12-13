@@ -3,7 +3,7 @@
 - **Proyek:** Adyuta Academy
 - **Repository:** `adyutainfo/adyuta-academy`
 - **Tanggal pencatatan:** 2026-12-13
-- **Status:** Riset kompetitor dan implementasi awal selesai; model layanan dan tarif publik SKP Ahli K3 Umum/SIO Operator telah diputuskan; checklist induk katalog SKP, SIO, dan mutasi dipelihara pada matriks produk.
+- **Status:** Riset kompetitor dan implementasi awal selesai; 9 route layanan sudah tersedia di production sebagai produk prioritas atau informasi/konsultasi; model layanan dan tarif publik SKP Ahli K3 Umum/SIO Operator telah diputuskan; checklist induk katalog SKP, SIO, dan mutasi dipelihara pada matriks produk.
 - **Halaman sasaran:** `/layanan/`
 - **Prioritas bisnis:** Perpanjangan SKP Tenaga Ahli K3 dan SIO Operator K3
 
@@ -307,6 +307,23 @@ Status awal semua tahap: belum dikerjakan, kecuali riset awal yang dicatat di do
 - Simpan harga kompetitor sebagai data bertanggal; jangan menyalinnya menjadi harga Adyuta Academy tanpa keputusan bisnis.
 - Jika pekerjaan dihentikan, biarkan status dan “langkah berikutnya” tetap eksplisit agar dapat dilanjutkan tanpa mengulang riset.
 - Pisahkan perubahan dokumentasi, data konten, dan implementasi bila memungkinkan agar riwayat commit mudah ditinjau.
+
+## 11. Bukti publik production
+
+Pada 13 Desember 2026, indeks layanan dan 9 route layanan berikut diverifikasi mengembalikan HTTP `200 OK` pada production `www.adyuta-academy.id`:
+
+- [Direktori layanan](https://www.adyuta-academy.id/layanan/)
+- [Perpanjangan SKP Ahli K3 Umum](https://www.adyuta-academy.id/layanan/perpanjangan-skp-ahli-k3/)
+- [Perpanjangan Lisensi K3 / SIO Operator](https://www.adyuta-academy.id/layanan/perpanjangan-sio-operator/)
+- [Perpanjangan Lisensi K3 PAA](https://www.adyuta-academy.id/layanan/perpanjangan-sio-paa/)
+- [Perpanjangan Lisensi Operator Crane](https://www.adyuta-academy.id/layanan/perpanjangan-lisensi-operator-crane/)
+- [Perpanjangan Lisensi Operator Forklift](https://www.adyuta-academy.id/layanan/perpanjangan-lisensi-operator-forklift/)
+- [Perpanjangan Lisensi Operator Pesawat Uap](https://www.adyuta-academy.id/layanan/perpanjangan-sio-pesawat-uap/)
+- [Perpanjangan Lisensi PTP](https://www.adyuta-academy.id/layanan/perpanjangan-lisensi-ptp/)
+- [Perpanjangan Lisensi Elevator dan Eskalator](https://www.adyuta-academy.id/layanan/perpanjangan-lisensi-elevator-eskalator/)
+- [Perpanjangan Lisensi Teknisi Bejana Tekanan](https://www.adyuta-academy.id/layanan/perpanjangan-lisensi-teknisi-bejana-tekanan/)
+
+HTTP `200 OK` adalah bukti route production tersedia. Bukti ini tidak menggantikan verifikasi akses PJK3, SOP, kelayakan dokumen, atau kesiapan menerima setiap kategori kasus.
 
 ## 12. Titik mulai saat pekerjaan dilanjutkan
 
