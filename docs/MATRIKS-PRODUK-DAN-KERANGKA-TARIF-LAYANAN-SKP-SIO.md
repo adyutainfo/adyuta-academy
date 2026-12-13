@@ -445,78 +445,6 @@ Nomor tahap berikut menjadi acuan pelaporan agar sisa pekerjaan selalu terukur. 
 
 **Perhitungan sisa:** setelah Tahap 1 selesai, tersisa 13 tahap. Daftar ini adalah 14 paket pekerjaan riset/validasi, bukan 14 halaman yang pasti akan diterbitkan. Jika hasil hukum menunjukkan suatu nama bukan SKP/SIO Kemnaker yang dapat diperpanjang, tahap tetap dapat ditutup dengan keputusan “bukan produk perpanjangan” dan rekomendasi pengalihan yang benar.
 
-
-### 14.13 Pelaksanaan Tahap 14/14 — kerangka SOP dan batas kesiapan operasional (13 Desember 2026)
-
-SOP pendukung telah dibuat pada `docs/SOP-MUTASI-DAN-KESIAPAN-OPERASIONAL-LAYANAN-SKP-SIO.md`. Hasil yang sudah dikerjakan:
-- Klasifikasi permintaan REN (perpanjangan), MUT (mutasi), COR (koreksi data), REP (penggantian dokumen), EXP (kedaluwarsa), CAT (salah kategori/kelas), dan SYS (gangguan sistem).
-- Dasar mutasi PAA pada Permenaker 8/2020 Pasal 163 ayat (1)–(2): perubahan sebelum masa berlaku berakhir melalui permohonan perusahaan tempat personel bekerja.
-- Dasar perubahan Lisensi Operator Pesawat Uap pada Permenaker 4/2025 Pasal 12 ayat (1)–(2): permohonan tempat kerja baru, mengikuti Pasal 9, dengan surat keterangan pindah kerja dari perusahaan sebelumnya.
-- PTP, Elevator/Eskalator, dan Teknisi Bejana memiliki ketentuan keterikatan lisensi pada perusahaan pengaju (masing-masing Pasal 122, Pasal 61, dan Pasal 63), tetapi belum ditemukan prosedur mutasi eksplisit dalam pasal yang diperiksa. Kategori ini tidak boleh diproses dengan asumsi prosedur PAA/Pesawat Uap.
-- Alur kasus, status tracker, pembagian peran berbasis jabatan (nama petugas selain Rita belum ditetapkan), perlindungan dokumen, kontrol penawaran/pembayaran, dan QA disusun sebagai rancangan.
-
-**Yang belum selesai dan tidak boleh dianggap selesai secara administratif:**
-1. Uji akun/hak akses/menu/flow TemanK3 aktual untuk tiap kategori dan jenis transaksi.
-2. Penunjukan pemeriksa regulasi, operator portal, pengelola dokumen/data, serta petugas keuangan.
-3. Penetapan dan pengujian kanal aman, pemberitahuan privasi, persetujuan, retensi, penghapusan, serta penanganan insiden.
-4. Persetujuan pemilik usaha atas SLA, uang muka, termin, masa berlaku penawaran, pajak/invoice, pembatalan, dan refund.
-5. Template penawaran/otorisasi/checklist kategori dan bukti submit.
-6. Uji kasus nyata yang sah/terkontrol dan QA hasilnya.
-
-**Status Tahap 14/14: sebagian selesai — kerangka SOP dan klasifikasi telah disusun; go-live mutasi/kesiapan lintas kategori menunggu bukti portal aktual dan keputusan internal.** Status ini sengaja tidak ditandai selesai penuh karena data yang dibutuhkan tidak dapat digantikan dengan asumsi.
-
-Tarif, aktivasi, dan halaman website tidak diubah. `src/data/service-manifest.ts` tetap menjadi sumber tunggal runtime; tidak ada harga baru atau kategori konsultasi yang diaktifkan.
-
-
-## 15. Keputusan tarif kategori lain berdasarkan benchmark (13 Desember 2026)
-
-Pemilik usaha memutuskan menggunakan nilai tertinggi pada rentang “titik harga yang paling sering muncul” untuk kelompok kategori yang belum memiliki tarif final, dengan pengecualian dua tarif prioritas yang tetap dipertahankan sebagaimana Bagian 12–13.
-
-### 15.1 Matriks tarif keputusan
-
-| Kelompok layanan | Tarif acuan per orang | Ketentuan status |
-|---|---:|---|
-| SKP Ahli K3 Umum | **Rp2.650.000** | Tarif final yang sudah berlaku; tidak diganti oleh benchmark baru. |
-| SIO Operator (forklift, crane, boiler, dan operator lain yang terverifikasi) | **Rp2.250.000** | Tarif final yang sudah berlaku; tidak diganti menjadi Rp1.700.000. |
-| SKP Ahli K3 spesialis, termasuk PAA | **Rp2.800.000** | Acuan tarif kategori spesialis. PAA sudah memiliki keputusan harga; bidang spesialis lain tetap memerlukan verifikasi nomenklatur, SOP, persyaratan, dan kelayakan sebelum penawaran/publikasi. |
-| Lisensi Teknisi K3/Petugas K3 | **Rp1.700.000** | Acuan untuk kategori teknisi/petugas yang nomenklatur, dasar, SOP, dan kelayakannya telah diverifikasi. |
-| Lisensi Juru Ikat/Rigger | **Rp1.700.000** | Acuan tarif rigger; tetap periksa kualifikasi, dokumen kompetensi, SOP, dan pihak pengaju. |
-| Kasus khusus/kompleks | Penawaran tertulis setelah pemeriksaan | Tidak otomatis mengikuti tarif standar; jangan menjanjikan harga mulai tertentu tanpa klasifikasi dan persetujuan. |
-
-### 15.2 Batas penerapan
-
-1. Tarif **SIO Operator Rp2.250.000** tetap menjadi satu-satunya tarif publik untuk kelompok operator yang telah diaktifkan; jangan menggantinya dengan benchmark Rp1.700.000 yang berasal dari kelompok harga kompetitor dan tidak menjadi keputusan pengganti tarif SIO Adyuta.
-2. Tarif **Rp1.700.000** hanya berlaku sebagai acuan bagi kelompok Teknisi/Petugas K3 dan Rigger yang telah diidentifikasi secara tepat. Jangan menerapkannya ke Operator hanya karena penyedia kompetitor mengelompokkan operator, teknisi, dan rigger dalam satu daftar harga.
-3. Tarif **SKP spesialis Rp2.800.000** bukan persetujuan otomatis untuk mengaktifkan seluruh bidang Ahli K3 spesialis. Setiap bidang harus memiliki nomenklatur, dasar regulasi, SOP, persyaratan, dan pihak pengaju yang dipetakan.
-4. Tarif pada bagian ini merupakan tarif layanan per orang. PNBP hanya dinyatakan termasuk apabila memang berlaku untuk proses standar dan telah dikonfirmasi untuk kategori terkait; jangan menampilkan atau menagih komponen PNBP tanpa dasar.
-5. Pajak dan biaya eksternal yang benar-benar timbul dijelaskan terpisah dalam penawaran tertulis.
-6. Tarif ini tidak mengubah status aktivasi produk pada Bagian 14. Halaman informasi/konsultasi tidak otomatis menjadi produk siap transaksi.
-7. Kasus kedaluwarsa, mutasi, koreksi data, dokumen hilang/rusak, dan ketidaksesuaian portal tetap diperiksa serta ditawarkan terpisah.
-
-### 15.3 Catatan implementasi situs
-
-- Pertahankan pricing.amount 2650000 pada halaman SKP Ahli K3 Umum.
-- Pertahankan pricing.amount 2250000 pada halaman SIO Operator.
-- Jangan mengubah harga pada kedua halaman prioritas sebagai dampak keputusan benchmark ini.
-- Jangan menambahkan harga publik ke halaman kategori spesialis, teknisi, atau rigger sebelum status aktivasi, SOP, dan persyaratan masing-masing telah dinyatakan siap.
-
-
-## 16. Sumber tunggal data tarif dan katalog website
-
-Mulai implementasi manifest, **`src/data/service-manifest.ts` menjadi single source of truth runtime** untuk katalog layanan perpanjangan, pemetaan kategori, status aktivasi, relasi tarif, nominal, komponen termasuk/tidak termasuk, dan pengaturan apakah tarif boleh ditampilkan secara publik.
-
-Ketentuan implementasi:
-
-1. Frontmatter berkas Markdown layanan hanya menyimpan identitas, slug, metadata editorial, dan konten penjelasan. Frontmatter tidak boleh memiliki objek `pricing` atau nominal tarif.
-2. Konten Markdown layanan tidak boleh menyalin nominal tarif. Jika tarif ditampilkan, halaman mengambilnya dari manifest melalui `serviceSlug`.
-3. Tarif kategori internal/menunggu verifikasi tetap tercatat di manifest dengan `showTariff: false`; keberadaan tarif tidak berarti produk sudah aktif atau boleh ditawarkan secara publik.
-4. Halaman publik hanya menampilkan tarif jika entri manifest mengizinkan `showTariff: true`.
-5. Perubahan harga, status aktivasi, atau kebijakan penayangan website dilakukan di manifest. Jangan mengubah angka harga di file konten atau komponen presentasi.
-6. Dokumen matriks ini tetap menjadi catatan keputusan, dasar tata kelola, dan riwayat validasi. Untuk nilai yang dipakai aplikasi saat build/render, manifest adalah rujukan teknis yang otoritatif.
-
-Kontrak otomatis tersedia pada `tests/service-manifest-contract.test.mjs`: seluruh layanan harus terdaftar di manifest, dan konten layanan tidak boleh mengandung harga hardcoded atau frontmatter `pricing`.
-
-
 ### 14.10 Pembaruan Tahap 13 — klasifikasi Operator Alat Berat dan Dump Truck (13 Desember 2026)
 
 JDIH Kemnaker mencantumkan Permenaker 8 Tahun 2020 berstatus Berlaku. Pasal 151 huruf a secara eksplisit mengelompokkan excavator, excavator grapple, backhoe, loader, dozer, traktor, grader, concrete paver, asphalt paver, asphalt sprayer, asphalt finisher, serta compactor/vibrator roller sebagai Operator alat berat. Pasal 151 huruf d memasukkan dump truck dan jenis kendaraan truk lain yang disebutkan ke kelompok Operator truk. Wheel Loader dan Motor Grader adalah istilah pasar yang perlu dicocokkan dengan nomenklatur “loader” dan “grader” pada dokumen aktual.
@@ -623,3 +551,51 @@ SOP pendukung telah dibuat pada `docs/SOP-MUTASI-DAN-KESIAPAN-OPERASIONAL-LAYANA
 **Status Tahap 14/14: sebagian selesai — kerangka SOP dan klasifikasi telah disusun; go-live mutasi/kesiapan lintas kategori menunggu bukti portal aktual dan keputusan internal.** Status ini sengaja tidak ditandai selesai penuh karena data yang dibutuhkan tidak dapat digantikan dengan asumsi.
 
 Tarif, aktivasi, dan halaman website tidak diubah. `src/data/service-manifest.ts` tetap menjadi sumber tunggal runtime; tidak ada harga baru atau kategori konsultasi yang diaktifkan.
+
+## 15. Keputusan tarif kategori lain berdasarkan benchmark (13 Desember 2026)
+
+Pemilik usaha memutuskan menggunakan nilai tertinggi pada rentang “titik harga yang paling sering muncul” untuk kelompok kategori yang belum memiliki tarif final, dengan pengecualian dua tarif prioritas yang tetap dipertahankan sebagaimana Bagian 12–13.
+
+### 15.1 Matriks tarif keputusan
+
+| Kelompok layanan | Tarif acuan per orang | Ketentuan status |
+|---|---:|---|
+| SKP Ahli K3 Umum | **Rp2.650.000** | Tarif final yang sudah berlaku; tidak diganti oleh benchmark baru. |
+| SIO Operator (forklift, crane, boiler, dan operator lain yang terverifikasi) | **Rp2.250.000** | Tarif final yang sudah berlaku; tidak diganti menjadi Rp1.700.000. |
+| SKP Ahli K3 spesialis, termasuk PAA | **Rp2.800.000** | Acuan tarif kategori spesialis. PAA sudah memiliki keputusan harga; bidang spesialis lain tetap memerlukan verifikasi nomenklatur, SOP, persyaratan, dan kelayakan sebelum penawaran/publikasi. |
+| Lisensi Teknisi K3/Petugas K3 | **Rp1.700.000** | Acuan untuk kategori teknisi/petugas yang nomenklatur, dasar, SOP, dan kelayakannya telah diverifikasi. |
+| Lisensi Juru Ikat/Rigger | **Rp1.700.000** | Acuan tarif rigger; tetap periksa kualifikasi, dokumen kompetensi, SOP, dan pihak pengaju. |
+| Kasus khusus/kompleks | Penawaran tertulis setelah pemeriksaan | Tidak otomatis mengikuti tarif standar; jangan menjanjikan harga mulai tertentu tanpa klasifikasi dan persetujuan. |
+
+### 15.2 Batas penerapan
+
+1. Tarif **SIO Operator Rp2.250.000** tetap menjadi satu-satunya tarif publik untuk kelompok operator yang telah diaktifkan; jangan menggantinya dengan benchmark Rp1.700.000 yang berasal dari kelompok harga kompetitor dan tidak menjadi keputusan pengganti tarif SIO Adyuta.
+2. Tarif **Rp1.700.000** hanya berlaku sebagai acuan bagi kelompok Teknisi/Petugas K3 dan Rigger yang telah diidentifikasi secara tepat. Jangan menerapkannya ke Operator hanya karena penyedia kompetitor mengelompokkan operator, teknisi, dan rigger dalam satu daftar harga.
+3. Tarif **SKP spesialis Rp2.800.000** bukan persetujuan otomatis untuk mengaktifkan seluruh bidang Ahli K3 spesialis. Setiap bidang harus memiliki nomenklatur, dasar regulasi, SOP, persyaratan, dan pihak pengaju yang dipetakan.
+4. Tarif pada bagian ini merupakan tarif layanan per orang. PNBP hanya dinyatakan termasuk apabila memang berlaku untuk proses standar dan telah dikonfirmasi untuk kategori terkait; jangan menampilkan atau menagih komponen PNBP tanpa dasar.
+5. Pajak dan biaya eksternal yang benar-benar timbul dijelaskan terpisah dalam penawaran tertulis.
+6. Tarif ini tidak mengubah status aktivasi produk pada Bagian 14. Halaman informasi/konsultasi tidak otomatis menjadi produk siap transaksi.
+7. Kasus kedaluwarsa, mutasi, koreksi data, dokumen hilang/rusak, dan ketidaksesuaian portal tetap diperiksa serta ditawarkan terpisah.
+
+### 15.3 Catatan implementasi situs
+
+- Pertahankan pricing.amount 2650000 pada halaman SKP Ahli K3 Umum.
+- Pertahankan pricing.amount 2250000 pada halaman SIO Operator.
+- Jangan mengubah harga pada kedua halaman prioritas sebagai dampak keputusan benchmark ini.
+- Jangan menambahkan harga publik ke halaman kategori spesialis, teknisi, atau rigger sebelum status aktivasi, SOP, dan persyaratan masing-masing telah dinyatakan siap.
+
+
+## 16. Sumber tunggal data tarif dan katalog website
+
+Mulai implementasi manifest, **`src/data/service-manifest.ts` menjadi single source of truth runtime** untuk katalog layanan perpanjangan, pemetaan kategori, status aktivasi, relasi tarif, nominal, komponen termasuk/tidak termasuk, dan pengaturan apakah tarif boleh ditampilkan secara publik.
+
+Ketentuan implementasi:
+
+1. Frontmatter berkas Markdown layanan hanya menyimpan identitas, slug, metadata editorial, dan konten penjelasan. Frontmatter tidak boleh memiliki objek `pricing` atau nominal tarif.
+2. Konten Markdown layanan tidak boleh menyalin nominal tarif. Jika tarif ditampilkan, halaman mengambilnya dari manifest melalui `serviceSlug`.
+3. Tarif kategori internal/menunggu verifikasi tetap tercatat di manifest dengan `showTariff: false`; keberadaan tarif tidak berarti produk sudah aktif atau boleh ditawarkan secara publik.
+4. Halaman publik hanya menampilkan tarif jika entri manifest mengizinkan `showTariff: true`.
+5. Perubahan harga, status aktivasi, atau kebijakan penayangan website dilakukan di manifest. Jangan mengubah angka harga di file konten atau komponen presentasi.
+6. Dokumen matriks ini tetap menjadi catatan keputusan, dasar tata kelola, dan riwayat validasi. Untuk nilai yang dipakai aplikasi saat build/render, manifest adalah rujukan teknis yang otoritatif.
+
+Kontrak otomatis tersedia pada `tests/service-manifest-contract.test.mjs`: seluruh layanan harus terdaftar di manifest, dan konten layanan tidak boleh mengandung harga hardcoded atau frontmatter `pricing`.
