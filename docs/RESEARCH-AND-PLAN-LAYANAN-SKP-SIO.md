@@ -1356,3 +1356,92 @@ Akses umum Adyuta untuk pengajuan perpanjangan SKP/SIO telah dikonfirmasi pemili
 - TemanK3 — Tata Cara Perpanjangan Personel V 2.1: https://temank3.kemnaker.go.id/page/perundangan_detail/85/22abeaca7676f3ae0b3860ee54c8fd2d
 - User Guide TemanK3 V2.1: https://temank3.kemnaker.go.id/public/media/files/220720025302.pdf
 - TemanK3 — Portal Personel K3: https://temank3.kemnaker.go.id/page/personel
+
+
+## Tahap 12/14 — Riset Perpanjangan Lisensi K3 Operator Gondola (13 Desember 2026)
+
+### Kesimpulan nomenklatur dan klasifikasi
+
+Permenaker 8 Tahun 2020 Pasal 145 huruf d menggolongkan **Operator Gondola** sebagai **personal platform**, bersama Operator passenger hoist. Gondola bukan kelompok keran angkat (crane). Lampiran bagian I kelompok 1.4 mencantumkan passenger hoist dan gondola dalam kelompok **non-kelas**. Dengan demikian, Operator Gondola tidak diklasifikasikan sebagai Kelas I, II, atau III. Halaman layanan harus menegaskan perbedaan ini agar tidak memakai tabel kelas Mobile Crane, Tower Crane, atau Overhead Crane.
+
+Lisensi K3 adalah bukti kewenangan Operator menurut Pasal 140 ayat (4) dan definisi Pasal 1 angka 18. Istilah komersial “SIO Operator Gondola” dapat membantu pencarian pelanggan, tetapi nama regulatif yang dipakai pada konten adalah Lisensi K3 Operator Gondola.
+
+### 1. Persyaratan Operator Gondola
+
+Pasal 146 Permenaker 8/2020 mengatur Operator dongkrak dan Operator personal platform (termasuk Gondola) dengan persyaratan:
+- Pendidikan paling rendah SMP atau sederajat.
+- Pengalaman paling singkat 1 tahun membantu pelayanan di bidangnya.
+- Surat keterangan sehat untuk bekerja dari dokter.
+- Usia paling rendah 19 tahun.
+- Sertifikat kompetensi sesuai bidangnya.
+- Lisensi K3.
+
+Tidak ada klasifikasi kelas Operator Gondola dalam pasal ini. Jangan menambahkan persyaratan kelas crane ke kategori Gondola.
+
+### 2. Ketentuan keselamatan pengoperasian Gondola
+
+Pasal 65 antara lain mewajibkan pengoperasian Gondola:
+- Tidak melebihi beban maksimum yang diizinkan.
+- Dilakukan oleh Operator Gondola yang menggunakan body harness dan terpasang/terikat pada life line Gondola.
+- Dinaikkan atau diturunkan perlahan dan tidak menimbulkan beban kejut.
+- Bebas dari rintangan/hambatan pada tali baja penggantung.
+
+Ketentuan ini merupakan konteks keselamatan operasi peralatan, bukan dokumen tambahan perpanjangan Lisensi K3. Jangan mengubahnya menjadi checklist administrasi perpanjangan tanpa dasar portal/SOP.
+
+### 3. Masa berlaku dan checklist perpanjangan
+
+Pasal 162 ayat (2): Lisensi K3 Teknisi, Operator, dan/atau Juru Ikat (rigger) berlaku **5 tahun** dan dapat diperpanjang untuk jangka waktu yang sama.
+
+Pasal 162 ayat (4): permohonan perpanjangan Lisensi K3 Operator diajukan oleh **Pengurus dan/atau Pengusaha kepada Direktur Jenderal** dengan:
+1. asli Lisensi K3 yang akan diperpanjang;
+2. surat keterangan sehat untuk bekerja dari dokter;
+3. fotokopi KTP;
+4. fotokopi sertifikat kompetensi sesuai jenis dan kualifikasi;
+5. pas foto berwarna ukuran 2 x 3 cm sebanyak 3 lembar dan 4 x 6 cm sebanyak 2 lembar.
+
+Pasal 162 ayat (5): permohonan diajukan paling lambat **30 hari sebelum masa berlaku berakhir**. Dokumen di atas adalah daftar normatif; format file, ukuran unggahan, dan alur portal harus diperiksa pada TemanK3 aktual.
+
+### 4. Keterikatan perusahaan dan pindah kerja
+
+Pasal 163 ayat (1): Lisensi K3 hanya berlaku selama personel bekerja di perusahaan yang mengajukan permohonan. Pasal 163 ayat (2): jika Operator pindah tempat bekerja sebelum masa berlaku berakhir, perubahan lisensi dapat diajukan oleh perusahaan tempat bekerja yang baru. Kasus pindah perusahaan bukan otomatis perpanjangan biasa.
+
+### 5. SOP TemanK3 dan batas validasi operasional
+
+TemanK3 mempublikasikan User Guide **Tata Cara Perpanjangan Personel V 2.1** (20 Juli 2022). Panduan umum ini menjadi petunjuk awal pemeriksaan personel pada modul e-Personel dan penyiapan berkas. Namun, panduan publik tidak memberikan checklist khusus Operator Gondola yang menggantikan Pasal 162 ayat (4). Verifikasi kategori Gondola/non-kelas, pilihan transaksi, data personel, format/ukuran unggahan, dan perlakuan lisensi kedaluwarsa pada akun Adyuta sebelum transaksi aktual.
+
+Akses umum Adyuta untuk pengajuan perpanjangan SKP/SIO telah dikonfirmasi pemilik usaha berdasarkan SKP Pembinaan. Pengusaha/Pengurus tetap menjadi pemohon formal sesuai Pasal 162 ayat (4); Adyuta membantu administrasi/pengajuan dan bukan penerbit lisensi atau pengambil keputusan.
+
+### 6. Keputusan katalog dan halaman
+
+- **Layak menjadi halaman informasi/konsultasi tersendiri:** “Perpanjangan Lisensi K3 Operator Gondola”.
+- Slug: `/layanan/perpanjangan-sio-operator-gondola/`.
+- Halaman menegaskan Gondola adalah personal platform, non-kelas, persyaratan Pasal 146, masa berlaku 5 tahun, tenggat H-30, dokumen Pasal 162 ayat (4), dan perubahan perusahaan menurut Pasal 163.
+- Pisahkan Operator Gondola dari Teknisi Gondola dan Operator Passenger Hoist jika katalog kelak menargetkan layanan personel tersebut; jangan menganggapnya satu produk tanpa pemeriksaan dokumen aktual.
+- Tidak menampilkan tarif/PNBP karena belum ada keputusan tarif khusus Gondola. Jangan menyalin tarif kategori crane atau SIO Operator umum.
+- Konsultasi awal gratis ditangani Rita pukul 09.00–17.00 WIB. Dokumen pribadi dikumpulkan hanya melalui kanal aman setelah konsultasi.
+- Tidak menjanjikan persetujuan atau tanggal terbit.
+
+### 7. Checklist Tahap 12/14
+
+- [x] Memeriksa dasar hukum dan ketentuan Gondola dalam Permenaker 8/2020.
+- [x] Memastikan Gondola termasuk personal platform (Pasal 145 huruf d).
+- [x] Memastikan kategori non-kelas pada Lampiran bagian I kelompok 1.4.
+- [x] Memetakan persyaratan Operator Gondola (Pasal 146).
+- [x] Memeriksa konteks keselamatan operasi Gondola (Pasal 65).
+- [x] Memastikan masa berlaku 5 tahun dan tenggat H-30 (Pasal 162 ayat (2) dan ayat (5)).
+- [x] Menyusun checklist dokumen sesuai Pasal 162 ayat (4).
+- [x] Memetakan pihak pengaju dan perubahan perusahaan (Pasal 162 ayat (4) dan Pasal 163).
+- [x] Menelaah panduan umum TemanK3 dan menandai kebutuhan verifikasi akun aktual.
+- [x] Membuat halaman informasi/konsultasi khusus Operator Gondola.
+- [ ] Memvalidasi menu transaksi dan format unggahan Gondola pada akun TemanK3 Adyuta.
+- [ ] Menetapkan tarif dan ketentuan komersial khusus sebelum tarif dipublikasikan.
+
+**Status Tahap 12:** riset regulasi, nomenklatur, kategori non-kelas, persyaratan Operator, checklist, tenggat, perubahan perusahaan, dan halaman informasi selesai. Validasi transaksi portal dan tarif masih terbuka. Berikutnya **Tahap 13/14 — Klasifikasi kategori SIO PAA lain dan alat berat yang belum dipetakan**.
+
+### Sumber
+
+- JDIH Kemnaker — Permenaker 8 Tahun 2020: https://jdih.kemnaker.go.id/peraturan/detail/1668/peraturan-menteri-nomor-8-tahun-2020
+- Naskah resmi Permenaker 8/2020, Pasal 65, 145–146, 162–163 dan Lampiran bagian I kelompok 1.4: https://jdih.kemnaker.go.id/asset/data_puu/Permen_8_Tahun_2020.pdf
+- JDIH BPK — Permenaker 11 Tahun 2026: https://peraturan.bpk.go.id/Details/351282/permenaker-no-11-tahun-2026
+- TemanK3 — Tata Cara Perpanjangan Personel V 2.1: https://temank3.kemnaker.go.id/page/perundangan_detail/85/22abeaca7676f3ae0b3860ee54c8fd2d
+- TemanK3 — Portal Personel K3: https://temank3.kemnaker.go.id/page/personel
