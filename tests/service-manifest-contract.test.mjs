@@ -29,8 +29,8 @@ test('service content IDs and ULIDs are unique', () => {
   for (const name of serviceFiles) {
     const content = readFileSync(resolve(servicesDir, name), 'utf8');
     const frontmatter = content.split('---')[1] ?? '';
-    const id = frontmatter.match(/^id:\\s*(\\d+)\\s*$/m)?.[1];
-    const ulid = frontmatter.match(/^ulid:\\s*["']([^"']+)["']\\s*$/m)?.[1];
+    const id = frontmatter.match(/^id:\s*(\d+)\s*$/m)?.[1];
+    const ulid = frontmatter.match(/^ulid:\s*["']([^"']+)["']\s*$/m)?.[1];
     assert.ok(id, `id missing in ${name}`);
     assert.ok(ulid, `ulid missing in ${name}`);
     ids.push(id);
