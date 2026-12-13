@@ -1,7 +1,7 @@
 # Roadmap Halaman Khusus Perpanjangan SKP dan Lisensi K3
 
 - Tanggal: 13 Desember 2026
-- Status: 18 halaman layanan publik tersedia sebagai produk prioritas atau informasi/konsultasi; kesiapan pendampingan komersial tetap diverifikasi per kategori.
+- Status: 20 halaman layanan publik tersedia sebagai produk prioritas atau informasi/konsultasi; kesiapan pendampingan komersial tetap diverifikasi per kategori.
 - Repository: `adyutainfo/adyuta-academy`
 
 ## 1. Keputusan arsitektur
@@ -91,7 +91,7 @@ Kategori yang belum lolos gerbang tidak boleh ditampilkan sebagai layanan siap d
 Bagian ini menggantikan snapshot awal pada saat roadmap pertama disusun. Status rinci dan checklist per kategori tetap merujuk Bagian 14 pada dokumen matriks induk.
 
 - Sistem dynamic route `/layanan/[slug]/` tersedia.
-- Halaman publik yang sudah tersedia mencakup 18 route: SKP Ahli K3 Umum, SIO Operator umum, SIO PAA, Operator Forklift, Operator Crane, Operator Pesawat Uap, PTP, Elevator/Eskalator, Teknisi Bejana Tekanan/Tangki Timbun, SKP Ahli K3 PAA, Rigger, Gondola, Mobile Crane, Overhead Crane, Tower Crane, Operator K3 Elevator/Eskalator, Teknisi K3 Elevator/Eskalator, dan SKP Ahli K3 Elevator/Eskalator. Hanya SKP Ahli K3 Umum dan SIO Operator yang berstatus produk prioritas; 16 route lainnya berfungsi sebagai informasi dan konsultasi awal. Akses umum pengajuan seluruh perpanjangan SKP/SIO telah ditegaskan pemilik usaha, sedangkan kelayakan dan prosedur setiap kasus tetap mengikuti kategori dan SOP.
+- Halaman publik yang sudah tersedia mencakup 20 route: SKP Ahli K3 Umum, SIO Operator umum, SIO PAA, Operator Forklift, Operator Crane, Operator Pesawat Uap, PTP, Elevator/Eskalator, Teknisi Bejana Tekanan/Tangki Timbun, SKP Ahli K3 PAA, Rigger, Gondola, Mobile Crane, Overhead Crane, Tower Crane, Operator K3 Elevator/Eskalator, Teknisi K3 Elevator/Eskalator, SKP Ahli K3 Elevator/Eskalator, Operator Alat Berat, dan Operator Dump Truck. Hanya SKP Ahli K3 Umum dan SIO Operator yang berstatus produk prioritas; 16 route lainnya berfungsi sebagai informasi dan konsultasi awal. Akses umum pengajuan seluruh perpanjangan SKP/SIO telah ditegaskan pemilik usaha, sedangkan kelayakan dan prosedur setiap kasus tetap mengikuti kategori dan SOP.
 - `perpanjangan-sio-paa.md` sekarang publik sebagai informasi/konsultasi untuk rumpun PAA umum. Halaman Forklift dan Crane merupakan halaman khusus yang juga publik; jangan menyimpulkan seluruh kategori PAA sudah aktif.
 - Halaman khusus SKP Ahli K3 PAA tersedia pada `perpanjangan-skp-ahli-k3-paa` sebagai informasi dan konsultasi awal. SKP PAA tetap dibedakan dari SIO Operator/Teknisi/Rigger PAA. SKP spesialis lain belum tersedia.
 - Tarif publik Rp2.650.000/orang untuk SKP Ahli K3 Umum dan Rp2.250.000/orang untuk SIO Operator mencakup PNBP yang berlaku pada proses standar. Tarif SIO Operator hanya diterapkan pada kategori yang telah diverifikasi dapat ditangani; jangan menggeneralisasikannya ke seluruh rumpun.
@@ -140,3 +140,13 @@ Pada 13 Desember 2026, indeks layanan dan seluruh 18 route di bawah diverifikasi
 - [Perpanjangan Lisensi Operator K3 Elevator dan Eskalator](https://www.adyuta-academy.id/layanan/perpanjangan-lisensi-operator-k3-elevator-eskalator/)
 - [Perpanjangan Lisensi Teknisi K3 Elevator dan Eskalator](https://www.adyuta-academy.id/layanan/perpanjangan-lisensi-teknisi-k3-elevator-eskalator/)
 - [Perpanjangan SKP Ahli K3 Elevator dan Eskalator](https://www.adyuta-academy.id/layanan/perpanjangan-skp-ahli-k3-elevator-eskalator/)
+
+
+### Pembaruan Tahap 13/14 — 13 Desember 2026
+
+Dua halaman informasi/konsultasi baru telah ditambahkan berdasarkan Permenaker 8 Tahun 2020:
+
+- `perpanjangan-sio-operator-alat-berat`: mencakup Excavator, Excavator Grapple, Backhoe, Loader (termasuk pemeriksaan nomenklatur Wheel Loader), Dozer/Bulldozer, Tractor, Grader/Motor Grader, Concrete Paver, Asphalt Paver, Asphalt Sprayer, Asphalt Finisher, dan Compactor Roller/Vibrator Roller sesuai Pasal 151 huruf a. Pasal 152 ayat (2) mengecualikan sebagian besar kategori tersebut dari pembagian kelas I/II forklift/telehandler; persyaratan Operator mengacu Pasal 155.
+- `perpanjangan-sio-operator-dump-truck`: mencakup Operator dump truck dalam kelompok Operator truk pada Pasal 151 huruf d; persyaratan mengacu Pasal 155.
+
+Kedua halaman merupakan informasi/konsultasi awal, bukan aktivasi otomatis untuk menerima seluruh kasus. Keduanya belum menampilkan tarif; manifest memetakan tarif acuan SIO Operator tetapi `showTariff: false`. Masa berlaku Lisensi K3 Operator 5 tahun, permohonan perpanjangan oleh Pengusaha dan/atau Pengurus paling lambat 30 hari sebelum berakhir, dengan dokumen Pasal 162 ayat (4). SOP/menu transaksi TemanK3 dan kelayakan kasus tetap diperiksa sebelum pendampingan diterima.
