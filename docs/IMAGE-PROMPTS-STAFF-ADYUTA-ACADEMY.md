@@ -2,6 +2,15 @@
 
 Dokumen ini berisi prompt untuk membuat aset foto ilustratif-realistik empat staf tetap Adyuta Academy untuk halaman Kontak. **Dokumen ini hanya berisi prompt; tidak ada gambar yang dibuat dalam tahap ini.**
 
+## 0. Batasan data dan penggunaan
+
+- Nama dan jabatan pada dokumen ini adalah data operasional yang harus dikonfirmasi kepada pemilik bisnis sebelum ditampilkan sebagai profil resmi.
+- Pembagian jabatan yang telah dikonfirmasi untuk empat staf ini adalah: Amel sebagai staf administrasi, Rita sebagai staf pemasaran, serta Bambang dan Galih sebagai staf operasional.
+- Deskripsi wajah, usia visual, warna kulit, gaya rambut, dan ekspresi adalah arahan konsistensi visual untuk karakter generatif. Deskripsi tersebut bukan klaim identitas, usia, kepribadian, atau kondisi fisik orang nyata.
+- Jika aset dimaksudkan untuk merepresentasikan staf nyata, gunakan foto referensi yang telah disetujui oleh orang yang bersangkutan. Jangan menyimpulkan ciri personal dari ekspresi foto.
+- Jangan menampilkan jabatan, sertifikasi, pengalaman, atau tanggung jawab seseorang hanya berdasarkan tampilan visual. Ambil data tersebut dari profil yang telah diverifikasi.
+- File karakter ini adalah sumber arahan visual. Data profil yang tampil di halaman harus memiliki sumber data terpisah dan tidak boleh diturunkan otomatis dari prompt.
+
 ## 1. Tujuan dan aturan produksi
 
 - Empat staf tetap yang ditampilkan:
@@ -17,7 +26,7 @@ Dokumen ini berisi prompt untuk membuat aset foto ilustratif-realistik empat sta
 
 ## 2. Kunci identitas empat karakter
 
-Bagian ini adalah *character bible*. Pertahankan ciri-ciri berikut secara konsisten pada semua generasi. Jangan mengubah bentuk wajah, proporsi, warna kulit, gaya rambut, atau perkiraan usia antarpose.
+Bagian ini adalah *character bible*. Pertahankan ciri-ciri berikut secara konsisten pada semua generasi. Jangan mengubah bentuk wajah, proporsi, warna kulit, gaya rambut atau penutup kepala, atau perkiraan usia antarpose.
 
 ### AMEL — Administrasi
 
@@ -37,9 +46,9 @@ Bagian ini adalah *character bible*. Pertahankan ciri-ciri berikut secara konsis
 - Kulit medium tan dengan undertone netral-hangat.
 - Mata cokelat gelap ekspresif, alis tegas tetapi natural.
 - Hidung proporsional; senyum percaya diri dan komunikatif.
-- Rambut hitam panjang sedikit bergelombang, melewati bahu, belah tengah atau sedikit ke samping.
-- Ciri pembeda: wajah lebih panjang dan rambut hitam panjang bergelombang.
-- Busana dasar: atasan smart-casual warna putih hangat atau beige dengan blazer navy; boleh aksen oranye kecil yang elegan. Tampilan komunikatif, modern, dan profesional.
+- Menggunakan jilbab hitam yang membingkai wajah dan menutup rambut serta leher.
+- Ciri pembeda: wajah oval agak panjang dan jilbab hitam dengan lilitan rapi.
+- Busana dasar: seragam atau atasan kerja navy dengan aksen oranye yang konsisten dengan foto master. Tampilan komunikatif, modern, dan profesional.
 
 ### BAMBANG — Operasional
 
@@ -63,7 +72,7 @@ Bagian ini adalah *character bible*. Pertahankan ciri-ciri berikut secara konsis
 - Ciri pembeda: wajah lebih oval/ramping dan rambut pendek bertekstur.
 - Busana dasar: polo shirt atau kemeja kasual rapi warna navy/abu-abu dengan detail aksen oranye kecil. Tampilan praktis, aktif, dan profesional.
 
-**Pemisahan identitas wajib:** Amel bukan Rita; Bambang bukan Galih. Jangan menukar gender, peran, wajah, rambut, warna kulit, atau busana dasar karakter. Jangan membuat keempat wajah terlalu mirip satu sama lain.
+**Pemisahan identitas wajib:** Amel bukan Rita; Bambang bukan Galih. Jangan menukar gender, peran, wajah, rambut atau penutup kepala, warna kulit, atau busana dasar karakter. Rita wajib tetap menggunakan jilbab hitam pada setiap pose dan foto tim. Jangan membuat keempat wajah terlalu mirip satu sama lain.
 
 ## 3. Tahap pertama — membuat lembar referensi karakter
 
@@ -92,10 +101,10 @@ This image establishes Amel's canonical face identity. Make the face clearly rec
 Create a photorealistic character identity reference portrait of Rita, a fictional adult Indonesian woman working in marketing at a modern professional training company.
 
 IDENTITY LOCK:
-An adult Indonesian woman, visual age 27–34, slightly elongated oval face, softly defined cheekbones, naturally defined chin, medium tan skin with a neutral-warm undertone, expressive dark brown eyes, defined but natural eyebrows, proportionate nose, confident communicative smile. Long black hair with gentle natural waves, falling past the shoulders, middle or slightly off-center part. Her elongated face and long softly wavy hair are distinctive and must remain unchanged.
+An adult Indonesian woman, visual age 27–34, slightly elongated oval face, softly defined cheekbones, naturally defined chin, medium tan skin with a neutral-warm undertone, expressive dark brown eyes, defined but natural eyebrows, proportionate nose, confident communicative smile. She wears a neat black hijab that frames the face and covers the hair and neck. Her elongated face and black hijab silhouette are distinctive and must remain unchanged.
 
 WARDROBE:
-Warm-white or beige smart-casual top with a deep navy blazer, one very subtle safety-orange accent, minimal accessories.
+Deep navy professional uniform or work top with restrained safety-orange accents, matching the approved master reference. Keep the black hijab neat and consistent.
 
 STYLE AND COMPOSITION:
 Premium realistic corporate editorial photography, natural skin texture and realistic facial anatomy, soft window light, warm neutral modern office background with a very subtle navy and safety-orange design accent, chest-up portrait, camera at eye level, relaxed confident posture, looking toward camera. Authentic Indonesian appearance, modern, articulate, and approachable.
@@ -154,7 +163,7 @@ POSE:
 SCENE:
 [SCENE]
 
-Keep the character's canonical wardrobe and professional role. Photorealistic premium corporate editorial photography, authentic Indonesian adult appearance, natural skin texture, realistic hands and body proportions, relaxed genuine expression, soft natural office lighting, warm neutral office environment, restrained deep navy and safety-orange visual accents. Clean composition with useful negative space, no exaggerated posing.
+Keep the character's canonical wardrobe, professional role, identity-specific head covering, and body proportions from the master reference. Do not make the character heavier, slimmer, broader, shorter, taller, or more muscular. Rita must wear the same neat black hijab as her master reference in every pose, with no exposed hair. Photorealistic premium corporate editorial photography, authentic Indonesian adult appearance, natural skin texture, realistic hands and body proportions, relaxed genuine expression, soft natural office lighting, warm neutral office environment, restrained deep navy and safety-orange visual accents. Clean composition with useful negative space, no exaggerated posing.
 
 Do not redesign the face, do not change hairstyle or skin tone, do not blend identities, do not create a lookalike, do not add another person, do not add text, captions, name labels, logos, badges with invented writing, or watermark. Vertical 4:5 portrait, high detail, suitable for a professional website contact card. Export final image as WEBP, quality 90–95.
 ```
@@ -194,7 +203,7 @@ Create a premium photorealistic corporate team photograph featuring exactly four
 
 CHARACTER ORDER AND ROLES:
 - Amel: Indonesian woman, administration staff, shoulder-length straight black hair, softly rounded oval face, ivory blouse and navy blazer.
-- Rita: Indonesian woman, marketing staff, long softly wavy black hair, elongated oval face, warm-white/beige top and navy blazer.
+- Rita: Indonesian woman, marketing staff, black hijab, elongated oval face, navy professional uniform with restrained orange accents.
 - Bambang: Indonesian man, operations staff, broad square face, classic short black hair, light-blue/light-gray work shirt.
 - Galih: Indonesian man, operations staff, slimmer oval face, textured short black hair, navy/charcoal polo or neat work shirt.
 
@@ -212,7 +221,7 @@ Exactly four people: two women and two men. Preserve all four individual identit
 Tambahkan negative prompt ini jika generator menyediakan kolom khusus:
 
 ```text
-different person, face drift, identity mismatch, face morphing, merged faces, swapped identities, inconsistent hairstyle, inconsistent skin tone, altered age, western fashion model appearance, exaggerated beauty filter, plastic skin, over-smoothed face, cartoon, anime, illustration, CGI look, uncanny face, asymmetrical eyes, distorted facial anatomy, deformed hands, extra fingers, missing fingers, extra limbs, duplicate person, extra people, crowd, people in background, mirror reflection faces, cropped head, cropped hands, awkward pose, stiff expression, forced smile, overexposed skin, oversaturated colors, cluttered office, random safety equipment, random hard hat, random high-visibility vest, text, typography, misspelled words, fake logo, watermark, collage, contact sheet
+different person, face drift, identity mismatch, face morphing, merged faces, swapped identities, inconsistent hairstyle, inconsistent head covering, Rita without hijab, Rita with exposed hair, Rita with a different hijab color, inconsistent body proportions, overweight body, heavier body, slimmer body, broader body, muscular body, altered skin tone, altered age, western fashion model appearance, exaggerated beauty filter, plastic skin, over-smoothed face, cartoon, anime, illustration, CGI look, uncanny face, asymmetrical eyes, distorted facial anatomy, deformed hands, extra fingers, missing fingers, extra limbs, duplicate person, extra people, crowd, people in background, mirror reflection faces, cropped head, cropped hands, awkward pose, stiff expression, forced smile, overexposed skin, oversaturated colors, cluttered office, random safety equipment, random hard hat, random high-visibility vest, text, typography, misspelled words, fake logo, watermark, collage, contact sheet
 ```
 
 ## 7. Aturan konsistensi dan penamaan file
@@ -223,6 +232,23 @@ different person, face drift, identity mismatch, face morphing, merged faces, sw
 4. Buat foto tim sebagai aset terpisah setelah keempat referensi individu tersedia.
 5. Tinjau hasil pada ukuran kartu kecil dan ukuran desktop. Tolak gambar jika identitas wajah berubah, tangan cacat, ekspresi tidak natural, atau pakaian/peran tertukar.
 6. Simpan master hasil akhir dalam format WEBP. Jika generator hanya menghasilkan PNG/JPEG, lakukan konversi ke WEBP setelah gambar disetujui; instruksi prompt saja tidak menjamin semua generator mengeluarkan format file WEBP secara native.
+7. Sebelum dipakai di situs, periksa setiap aset pada ukuran kartu kecil dan ukuran desktop. Tolak aset yang membuat wajah sulit dikenali, mengubah identitas karakter, menampilkan tangan cacat, memiliki teks acak, atau menggunakan latar yang terlalu ramai.
+8. Simpan satu catatan persetujuan untuk aset yang merepresentasikan orang nyata. Catatan tersebut minimal memuat nama aset, orang yang direpresentasikan, tujuan penggunaan, dan tanggal persetujuan.
+
+### Status aset saat ini
+
+- Foto staf yang sudah tersedia di repositori saat ini menggunakan format PNG: `public/images/staff/adyuta-staff-amel.png`, `adyuta-staff-rita.png`, `adyuta-staff-bambang.png`, dan `adyuta-staff-galih.png`.
+- Format PNG tersebut tidak boleh disebut WEBP hanya karena prompt meminta WEBP. Konversi ke WEBP harus dilakukan melalui pipeline aset dan hasilnya perlu diperiksa sebelum referensi file diubah.
+- Nama file dan urutan karakter harus tetap stabil agar halaman yang sudah merujuk aset tidak rusak.
+
+### Kriteria penerimaan aset
+
+- Identitas wajah setiap karakter tetap konsisten dengan lembar referensi kanonis.
+- Empat karakter dapat dibedakan pada tampilan kartu kecil tanpa bergantung pada teks nama.
+- Proporsi tubuh setiap karakter tetap wajar dan konsisten dengan master. Jangan menambah atau mengurangi berat badan secara visual.
+- Crop, rasio, arah cahaya, dan tingkat ketajaman cukup seragam ketika foto ditampilkan berdampingan.
+- Tidak ada watermark, logo palsu, tulisan acak, wajah tambahan, artefak tangan, atau properti keselamatan yang tidak relevan.
+- Metadata halaman, termasuk nama, jabatan, dan alt text, berasal dari data yang telah diverifikasi, bukan dari prompt generatif.
 
 Usulan nama file:
 

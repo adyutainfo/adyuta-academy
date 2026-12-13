@@ -15,7 +15,7 @@ const currentPath = Astro.url.pathname;
 <header class="site-header">
   <div class="container header-inner">
     <a class="brand" href="/" aria-label="Adyuta Academy, beranda">
-      <img class="brand-mark" src={organization.logoMark} alt="" width="42" height="42" />
+      <img class="brand-mark" src={organization.logoMark} alt="" width="48" height="48" />
       <span class="brand-name">
         <span class="brand-line">{brandName.map((letter) => <span>{letter}</span>)}</span>
         <span class="brand-line brand-line--academy">{brandAcademy.map((letter) => <span>{letter}</span>)}</span>
@@ -51,7 +51,7 @@ const currentPath = Astro.url.pathname;
 .site-header { position: relative; z-index: 20; background: var(--color-paper); border-bottom: 1px solid var(--color-line); }
 .header-inner { min-height: 82px; display: flex; align-items: center; justify-content: space-between; gap: 28px; }
 .brand { display: inline-flex; align-items: center; gap: 11px; flex-shrink: 0; }
-.brand-mark { display: block; width: 42px; height: 42px; }
+.brand-mark { display: block; width: 48px; height: 48px; }
 .brand-name { display: grid; width: 92px; color: var(--color-ink); font-size: .9rem; font-weight: 900; line-height: 1.05; }
 .brand-line { display: flex; justify-content: space-between; width: 100%; }
 .brand-line--academy { margin-top: 4px; color: #f28a5a; font-size: .62rem; }
