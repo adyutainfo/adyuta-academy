@@ -14,11 +14,17 @@ export async function getStaticPaths() {
     .filter(({ data }) => !data.draft)
     .map(({ data }) => ({
       params: { slug: data.slug },
-      props: { service: data, pricing: getPublicServiceTariff(data.serviceSlug) },
+      props: {
+        service: data,
+        parentService: data.parentSlug
+          ? services.find(({ data: candidate }) => candidate.slug === data.parentSlug)?.data ?? null
+          : null,
+        pricing: getPublicServiceTariff(data.serviceSlug),
+      },
     }));
 }
 
-const { service, pricing } = Astro.props;
+const { service, parentService, pricing } = Astro.props;
 const hero = service.hero ?? {};
 const heroTitle = typeof hero.title === 'string' ? hero.title : service.title;
 const heroDescription = typeof hero.description === 'string' ? hero.description : service.description;
@@ -35,7 +41,16 @@ const references = Array.isArray(service.references)
   : [];
 ---
 <SiteLayout title={service.title + ' | Layanan Adyuta Academy'} description={service.description}>
-  <Breadcrumb items={[{ label: 'Beranda', href: '/' }, { label: 'Layanan', href: '/layanan/' }, { label: service.title }]} />
+  <Breadcrumb
+    items={[
+      { label: 'Beranda', href: '/' },
+      { label: 'Layanan', href: '/layanan/' },
+      ...(parentService
+        ? [{ label: parentService.title, href: '/layanan/' + parentService.slug + '/' }]
+        : []),
+      { label: service.title },
+    ]}
+  />
   <PageHero eyebrow={heroEyebrow} title={heroTitle} description={heroDescription} />
   <section class="container service-content">
     {pricing && <ServicePricingPanel pricing={pricing} />}
