@@ -1,7 +1,7 @@
 # Tahap 13/14 — Inventarisasi dan Klasifikasi Kategori SIO PAA Lain dan Alat Berat
 
 - Tanggal pencatatan: 13 Desember 2026
-- Status: **Penelitian regulasi awal dan dua halaman konsultasi telah dibuat; Tahap 13 masih berjalan untuk kategori PAA lainnya.**
+- Status: **Sub-tahap 1/4 selesai — inventaris alat berat tambahan dan keputusan tanpa duplikasi terdokumentasi; Tahap 13 masih berjalan.**
 - Repository: `adyutainfo/adyuta-academy`
 - Dokumen induk status produk/checklist: `docs/MATRIKS-PRODUK-DAN-KERANGKA-TARIF-LAYANAN-SKP-SIO.md`
 - Roadmap: `docs/ROADMAP-HALAMAN-PERPANJANGAN-SKP-SIO.md`
@@ -25,12 +25,12 @@ Tujuannya bukan langsung membuat semua halaman layanan, tetapi memastikan:
 
 | No. | Kategori | Status awal pemetaan |
 |---:|---|---|
-| 1 | Operator Excavator | Belum dipetakan khusus |
-| 2 | Operator Bulldozer | Belum dipetakan khusus |
-| 3 | Operator Wheel Loader | Belum dipetakan khusus |
-| 4 | Operator Motor Grader | Belum dipetakan khusus |
-| 5 | Operator Dump Truck | Perlu pemeriksaan nomenklatur dan klasifikasi |
-| 6 | Operator Alat Berat lainnya | Perlu inventarisasi |
+| 1 | Operator Excavator | Sudah tercakup dalam halaman gabungan Operator Alat Berat |
+| 2 | Operator Bulldozer | Sudah tercakup dalam halaman gabungan Operator Alat Berat |
+| 3 | Operator Wheel Loader | Sudah tercakup sebagai Loader; identitas alat tetap diverifikasi |
+| 4 | Operator Motor Grader | Sudah tercakup sebagai Grader dalam halaman gabungan Operator Alat Berat |
+| 5 | Operator Dump Truck | Sudah memiliki halaman konsultasi khusus; kategori Operator truk Pasal 151 huruf d |
+| 6 | Operator Alat Berat lainnya | Inventaris regulasi Pasal 151 huruf a selesai untuk alat yang disebut eksplisit; alat lain sejenis perlu verifikasi kasus |
 | 7 | Operator Pesawat Angkut selain kategori yang sudah dibuat | Perlu inventarisasi |
 | 8 | Operator Pesawat Angkat selain kategori Crane yang sudah dipetakan | Perlu inventarisasi |
 | 9 | Operator alat angkat dan angkut khusus | Perlu pemeriksaan regulasi |
@@ -126,7 +126,7 @@ Tahap 13 baru dapat dinyatakan selesai setelah:
 
 ### 9.1 Dasar hukum yang digunakan
 
-JDIH Kemnaker mencantumkan Permenaker Nomor 8 Tahun 2020 tentang K3 Pesawat Angkat dan Pesawat Angkut dengan status **Berlaku**. Naskah resmi mengatur:
+JDIH Kemnaker menampilkan Permenaker Nomor 8 Tahun 2020 tentang K3 Pesawat Angkat dan Pesawat Angkut berstatus **Berlaku**. JDIH BPK menampilkan label status **Tidak Berlaku**, tetapi rincian riwayatnya menjelaskan pencabutan sebagian oleh Permenaker 11 Tahun 2026 pada pasal-pasal tertentu. Untuk penggunaan operasional, periksa teks pencabutan dan pasal yang menjadi dasar kasus; jangan hanya mengandalkan label status ringkas. Naskah resmi Permenaker 8/2020 mengatur:
 - Pasal 1 angka 16–18: definisi Operator, Juru Ikat (rigger), dan Lisensi K3.
 - Pasal 151 huruf a: kelompok Operator alat berat, termasuk excavator, excavator grapple, backhoe, loader, dozer, traktor, grader, concrete paver, asphalt paver, asphalt sprayer, asphalt finisher, dan compactor roller/vibrator roller.
 - Pasal 151 huruf d: kelompok Operator truk, termasuk tractor, truk pengangkut bahan berbahaya, dump truck, cargo truck lift, trailer, side loader truck, module transporter, axle transport, dan car towing.
@@ -217,3 +217,62 @@ Sumber primer:
 - JDIH Kemnaker, Permenaker 8 Tahun 2020: https://jdih.kemnaker.go.id/peraturan/detail/1668/peraturan-menteri-nomor-8-tahun-2020
 - PDF resmi Permenaker 8 Tahun 2020: https://jdih.kemnaker.go.id/asset/data_puu/Permen_8_Tahun_2020.pdf
 - JDIH BPK, Permenaker 11 Tahun 2026: https://peraturan.bpk.go.id/Details/351282/permenaker-no-11-tahun-2026
+
+## 11. Sub-tahap 1/4 — Inventaris alat berat lainnya (selesai)
+
+### 11.1 Hasil pemeriksaan daftar eksplisit Pasal 151 huruf a
+
+Pasal 151 huruf a Permenaker 8 Tahun 2020 tidak hanya menyebut excavator, dozer, loader, dan grader. Daftar eksplisit kelompok Operator alat berat juga mencakup:
+
+| Nama dalam regulasi | Padanan/penjelasan operasional | Keputusan katalog |
+|---|---|---|
+| Excavator dan excavator grapple | Excavator standar dan attachment grapple | Sudah tercakup di halaman Operator Alat Berat |
+| Backhoe | Backhoe; identifikasi konfigurasi alat perlu dicocokkan dengan dokumen | Sudah tercakup |
+| Loader | Termasuk penyebutan pasar Wheel Loader bila identitas alat/dokumen sesuai | Sudah tercakup; jangan mengubah nama dokumen menjadi Wheel Loader tanpa bukti |
+| Dozer | Bulldozer/dozer | Sudah tercakup |
+| Traktor | Tractor pada kelompok alat berat | Sudah tercakup; wajib dibedakan dari tractor yang berfungsi sebagai kendaraan penarik dalam kelompok truk |
+| Grader | Motor grader | Sudah tercakup |
+| Concrete paver | Mesin penghampar beton | Sudah tercakup dalam cakupan halaman |
+| Asphalt paver | Mesin penghampar aspal | Sudah tercakup |
+| Asphalt sprayer | Mesin penyemprot aspal | Sudah tercakup |
+| Asphalt finisher | Mesin penghampar/finisher aspal | Sudah tercakup |
+| Compactor roller/vibrator roller | Roller pemadat, termasuk tipe vibratory roller sesuai identitas alat | Sudah tercakup |
+
+Rujukan: Pasal 151 huruf a dan Pasal 152 ayat (2) Permenaker 8 Tahun 2020. Pasal 152 ayat (2) secara khusus mengecualikan daftar alat yang disebut di sana dari skema kelas I/II pada Pasal 152 ayat (1). Jangan menggeneralisasi pengecualian tersebut ke forklift, lifttruck, reach stacker, telehandler, atau alat lain yang tidak tercantum.
+
+### 11.2 Alat yang belum disebut satu per satu
+
+Permenaker 8 Tahun 2020 menutup daftar Pasal 151 huruf a dengan frasa “peralatan lain yang sejenis”. Frasa ini tidak menyediakan daftar nama universal untuk setiap mesin konstruksi atau pertambangan. Karena itu, kategori seperti motor scraper, skid-steer loader, articulated dump truck, scraper, trenching machine, drilling machine, atau mesin khusus proyek tidak boleh otomatis dipublikasikan sebagai jenis SIO tersendiri hanya berdasarkan nama pasar atau pemakaian di lapangan.
+
+Keputusan untuk alat yang tidak disebut eksplisit:
+1. Minta foto nameplate/identitas alat dan tipe/model.
+2. Periksa fungsi dominan alat (mengangkat/memindahkan material, menggali, meratakan, menghampar, memadatkan, atau mengangkut).
+3. Cocokkan sertifikat kompetensi dan Lisensi K3 yang sudah dimiliki operator.
+4. Cocokkan klasifikasi pada sistem/flow TemanK3 dan arahan teknis resmi yang berlaku.
+5. Catat dasar keputusan sebelum menyatakan alat tersebut masuk kategori “alat berat sejenis” Pasal 151 huruf a atau kategori lain.
+6. Bila bukti belum cukup, statusnya konsultasi/verifikasi kasus, bukan produk perpanjangan dengan janji kategori atau tarif.
+
+### 11.3 Pembedaan penting: tractor dan dump truck
+
+Kata “tractor” muncul pada dua kelompok Pasal 151:
+- Pasal 151 huruf a: tractor sebagai bagian dari kelompok Operator alat berat.
+- Pasal 151 huruf d: tractor sebagai bagian dari kelompok Operator truk.
+
+Ini bukan alasan untuk membuat satu halaman SIO Tractor generik. Klasifikasi harus mengikuti jenis kendaraan, fungsi aktual, nomenklatur pada sertifikat kompetensi, dan Lisensi K3. Halaman Operator Alat Berat tidak boleh mengklaim mencakup tractor penarik/truk tanpa pemeriksaan. Dump truck tetap pada halaman konsultasi Operator Truk/Dump Truck.
+
+### 11.4 Keputusan produk dan status
+
+- Tidak dibuat halaman baru untuk Excavator, Bulldozer, Wheel Loader, Motor Grader, Concrete Paver, Asphalt Paver, Asphalt Sprayer, Asphalt Finisher, atau Compactor/Vibrator Roller karena seluruhnya sudah tercakup pada halaman gabungan Operator Alat Berat.
+- Tidak dibuat halaman khusus per nama mesin tambahan yang belum disebut eksplisit. Istilah “peralatan lain yang sejenis” memerlukan pemeriksaan identitas alat dan bukti kompetensi.
+- Halaman Operator Alat Berat tetap berstatus konsultasi; tidak ada tarif publik. showTariff: false pada manifest dipertahankan.
+- Dump Truck tetap dipisahkan karena berada pada kelompok Operator truk Pasal 151 huruf d dan sudah memiliki halaman konsultasi sendiri.
+
+### 11.5 Status sub-tahap
+
+**Selesai — 1/4.** Inventaris alat berat yang disebut eksplisit dalam regulasi telah dicocokkan dengan halaman katalog. Tidak ditemukan kebutuhan membuat halaman duplikat. Alat yang hanya dapat dipertimbangkan melalui frasa “peralatan lain yang sejenis” masuk jalur verifikasi kasus.
+
+Sumber primer:
+- JDIH Kemnaker — Permenaker 8 Tahun 2020: https://jdih.kemnaker.go.id/peraturan/detail/1668/peraturan-menteri-nomor-8-tahun-2020
+- PDF resmi Permenaker 8 Tahun 2020: https://jdih.kemnaker.go.id/asset/data_puu/Permen_8_Tahun_2020.pdf
+- JDIH BPK — Permenaker 8 Tahun 2020 dan riwayat pencabutan sebagian: https://peraturan.bpk.go.id/Details/163270/permenaker-no-8-tahun-2020
+- JDIH BPK — Permenaker 11 Tahun 2026: https://peraturan.bpk.go.id/Details/351282/permenaker-no-11-tahun-2026
