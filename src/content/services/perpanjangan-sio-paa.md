@@ -10,9 +10,9 @@ pubDate: "2026-12-13T00:00:00Z"
 updatedDate: "2026-12-13T17:00:00+07:00"
 draft: false
 hero:
-  eyebrow: "Draft internal · Aktivasi menunggu verifikasi"
+  eyebrow: "Informasi publik · Konsultasi awal"
   title: "Konsultasi Perpanjangan Lisensi K3 PAA"
-  description: "Halaman persiapan internal untuk konsultasi perpanjangan lisensi K3 operator, teknisi, dan juru ikat/rigger Pesawat Angkat dan Pesawat Angkut. Ketersediaan pendampingan per kategori dan kelas masih harus dikonfirmasi."
+  description: "Informasi awal untuk membantu mengidentifikasi kebutuhan perpanjangan lisensi K3 operator, teknisi, dan juru ikat/rigger Pesawat Angkat dan Pesawat Angkut. Konsultasi awal tersedia; pendampingan pengajuan dikonfirmasi terlebih dahulu untuk setiap kategori dan kelas."
   actionLabel: "Konsultasi awal"
   actionMessage: "Halo Adyuta Academy, saya ingin menanyakan kelayakan konsultasi perpanjangan Lisensi K3 PAA."
 references:
@@ -28,11 +28,11 @@ references:
 blocks:
   - type: "article-intro"
     id: "ringkasan-konsultasi-paa"
-    eyebrow: "Persiapan layanan PAA"
+    eyebrow: "Informasi layanan PAA"
     title: "Pastikan jenis lisensi, alat, kelas, dan status masa berlaku"
     paragraphs:
       - "PAA adalah rumpun Pesawat Angkat dan Pesawat Angkut. Kategori personel yang diatur mencakup operator, teknisi, dan juru ikat (rigger). Nama alat dan kelas/kualifikasi pada dokumen harus diperiksa sebelum menentukan ketentuan yang relevan."
-      - "Halaman ini masih berupa draft internal. Adyuta Academy belum mengaktifkan penawaran pendampingan PAA pada halaman publik sampai ruang lingkup PJK3, hak akses pengajuan, SOP aktual, dan kesiapan operasional untuk kategori yang ditawarkan dikonfirmasi."
+      - "Halaman ini merupakan informasi publik untuk konsultasi awal, bukan pernyataan bahwa seluruh kategori PAA sudah tersedia untuk pendampingan pengajuan. Ketersediaan layanan harus dikonfirmasi per jenis alat, kategori personel, kelas/kualifikasi, ruang lingkup PJK3, hak akses pengajuan yang benar-benar tersedia, SOP terbaru, dan kesiapan petugas."
   - type: "article-facts"
     id: "fakta-regulasi-paa"
     title: "Ringkasan ketentuan regulasi"
@@ -77,8 +77,8 @@ blocks:
         description: "Jika seluruh pemeriksaan terpenuhi, sampaikan ruang lingkup, tarif yang disetujui, perlakuan PNBP/pajak/biaya eksternal, dan ketentuan layanan sebelum pekerjaan dimulai."
   - type: "article-notice"
     id: "batas-aktivasi-paa"
-    title: "Status layanan: belum diaktifkan untuk pemesanan publik"
-    text: "Halaman ini berstatus draft internal dan tidak ditampilkan dalam katalog publik. Jangan menganggap semua forklift, crane, alat berat, teknisi, dan rigger otomatis dapat diproses melalui satu jalur. Adyuta Academy bukan instansi penerbit; keputusan dan penerbitan tetap menjadi kewenangan instansi berwenang. Tidak ada jaminan persetujuan atau waktu terbit."
+    title: "Status layanan: konsultasi awal tersedia; pendampingan diverifikasi per kategori"
+    text: "Halaman ini tersedia untuk informasi dan konsultasi awal. Ketersediaan pendampingan pengajuan belum dapat dianggap berlaku untuk seluruh forklift, crane, alat berat, teknisi, dan rigger; setiap jenis alat, kategori personel, serta kelas/kualifikasi harus diverifikasi terlebih dahulu, termasuk ruang lingkup PJK3, akses portal, SOP terbaru, dan kesiapan operasional. Adyuta Academy bukan instansi penerbit; keputusan dan penerbitan tetap menjadi kewenangan instansi berwenang. Tidak ada jaminan persetujuan atau waktu terbit."
   - type: "article-faq"
     id: "faq-internal-paa"
     title: "Catatan ketentuan PAA"
@@ -92,5 +92,5 @@ blocks:
       - question: "Bagaimana jika personel pindah perusahaan?"
         answer: "Pasal 163 mengatur perubahan dokumen ketika personel pindah perusahaan. Kasus tersebut perlu diklasifikasikan terpisah dan tidak boleh diperlakukan sebagai perpanjangan standar."
       - question: "Apakah layanan Adyuta sudah tersedia untuk semua kategori PAA?"
-        answer: "Belum dinyatakan tersedia. Ruang lingkup PJK3, hak akses pengajuan aktual, SOP, kategori, dan kelas yang dapat ditangani masih harus dikonfirmasi sebelum halaman diaktifkan."
+        answer: "Konsultasi awal tersedia melalui halaman ini. Namun, pendampingan pengajuan belum dapat dianggap tersedia untuk semua kategori. Ruang lingkup PJK3, hak akses pengajuan aktual, SOP, kategori, kelas, dan kesiapan petugas harus dikonfirmasi untuk setiap kasus sebelum penawaran diberikan."
 ---
