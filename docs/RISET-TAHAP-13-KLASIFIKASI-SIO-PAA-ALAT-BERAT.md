@@ -1,7 +1,7 @@
 # Tahap 13/14 — Inventarisasi dan Klasifikasi Kategori SIO PAA Lain dan Alat Berat
 
 - Tanggal pencatatan: 13 Desember 2026
-- Status: **Sub-tahap 1/4 dan 2/4 selesai — inventaris alat berat serta alat angkat/angkut khusus dan audit awal manifest terdokumentasi; Tahap 13 masih berjalan.**
+- Status: **Sub-tahap 1/4, 2/4, dan 3/4 selesai — inventaris dan audit tumpang tindih kategori/halaman telah terdokumentasi; Tahap 13 masih berjalan.**
 - Repository: `adyutainfo/adyuta-academy`
 - Dokumen induk status produk/checklist: `docs/MATRIKS-PRODUK-DAN-KERANGKA-TARIF-LAYANAN-SKP-SIO.md`
 - Roadmap: `docs/ROADMAP-HALAMAN-PERPANJANGAN-SKP-SIO.md`
@@ -341,3 +341,50 @@ Sumber primer:
 - Permenaker 8 Tahun 2020 — JDIH Kemnaker: https://jdih.kemnaker.go.id/peraturan/detail/1668/peraturan-menteri-nomor-8-tahun-2020
 - Naskah resmi Permenaker 8 Tahun 2020 (Pasal 145–156 dan Lampiran): https://jdih.kemnaker.go.id/asset/data_puu/Permen_8_Tahun_2020.pdf
 - Permenaker 11 Tahun 2026 — Pasal 53 huruf i hanya mencabut Pasal 1 angka 5, Pasal 141 ayat (4), dan Pasal 173 ayat (3) Permenaker 8/2020: https://jdih.kemnaker.go.id/peraturan/baca_digital/3070
+
+## 13. Sub-tahap 3/4 — Audit tumpang tindih kategori dan halaman (selesai)
+
+### 13.1 Metode audit
+
+Audit dilakukan dengan membaca frontmatter dan isi halaman kategori terkait, membandingkan pasal/kelompok regulasi yang disebut, lalu mencocokkan `serviceSlug` setiap halaman dengan key pada `src/data/service-manifest.ts`. Audit ini menilai tumpang tindih substansi dan klasifikasi; halaman yang sengaja dipisah untuk pencarian tidak otomatis dianggap duplikat produk.
+
+### 13.2 Matriks tumpang tindih
+
+| Pasangan/kelompok halaman | Hubungan sebenarnya | Keputusan |
+|---|---|---|
+| Gondola ↔ Passenger Hoist | Dua jenis peralatan berbeda, tetapi satu rumpun hukum: personal platform, Pesawat Angkat Pasal 145 huruf d. Pasal 57–58 menjelaskan komponen pembeda keduanya. | Pertahankan dua halaman untuk intent pencarian dan identifikasi unit. Tegaskan bahwa keduanya satu rumpun regulasi dan bukan dua kelas Operator yang berbeda. Verifikasi nameplate/fungsi; jangan menyamakan passenger hoist dengan material hoist atau lift gedung. |
+| Personal Basket ↔ Personal Platform (Gondola/Passenger Hoist) | Personal basket adalah Pesawat Angkut Pasal 151 huruf c; personal platform adalah Pesawat Angkat Pasal 145 huruf d. | Bukan duplikat. Pertahankan pemisahan dan pemeriksaan nomenklatur. Jangan menggabungkan karena sama-sama dapat mengangkat orang atau memakai istilah basket. |
+| Robotik/konveyor ↔ Alat angkat pengatur posisi benda kerja | AGV/sabuk/ban/rantai berjalan adalah Pesawat Angkut Pasal 151 huruf e; rotator/robotik/takel pengatur posisi benda kerja adalah Pesawat Angkat Pasal 145 huruf c. | Bukan duplikat. Fungsi alat dan pasal menentukan kategori. Persyaratan Pasal 150 tidak boleh ditukar dengan Pasal 156. |
+| Mobile Crane ↔ Overhead Crane ↔ Tower Crane | Sama-sama subjenis Operator keran angkat Pasal 145 huruf b, tetapi klasifikasi lampiran memakai parameter yang berbeda menurut jenis alat (kapasitas atau tinggi menara). | Halaman terpisah dapat dipertahankan karena parameter kelas, data teknis, dan intent pencarian berbeda. Tidak boleh membuat satu aturan kelas generik untuk semua crane. |
+| Hydraulic Drilling Rig/Piling Crane ↔ Crane lainnya | Masuk rumpun keran angkat Pasal 145 huruf b, tetapi Pasal 147 ayat (2) mengecualikannya dari kelas III/II/I. | Pertahankan halaman khusus sebagai kategori konsultasi non-kelas; jangan gabungkan aturan kelas crane biasa. |
+| Dongkrak/Lier ↔ Crane | Dongkrak/lier berada pada Pasal 145 huruf a, sedangkan crane pada Pasal 145 huruf b. | Bukan duplikat. Truck/car lift dan post lift yang masuk kelompok dongkrak tidak boleh otomatis dimasukkan ke kelompok crane. |
+| Kereta/wahana | Kereta gantung, komidi putar, roller coaster, kereta ayun, lokomotif beserta rangkaiannya berada pada satu kelompok Pesawat Angkut Pasal 151 huruf b. | Satu halaman payung sudah tepat; jangan membuat satu halaman produk untuk setiap wahana tanpa kebutuhan dan bukti kategori tersendiri. |
+
+### 13.3 Temuan koreksi dan penguatan
+
+1. Halaman Gondola dan Passenger Hoist bukan duplikat kategori hukum. Keduanya satu rumpun personal platform, tetapi merupakan jenis peralatan yang dibedakan oleh Permenaker 8/2020 Pasal 57–58. Pemisahan halaman dapat dipertahankan untuk memudahkan pengguna mengenali unit dan lisensinya.
+2. Perlu menjaga konsistensi istilah: gunakan “personal platform” untuk Gondola/Passenger Hoist (Pesawat Angkat) dan “personal basket” untuk Manlift/Boomlift, Scissor Lift, dan Hydraulic Stairs (Pesawat Angkut).
+3. Dua halaman robotik perlu tetap saling membedakan berdasarkan fungsi, bukan hanya kata “robotik”. Halaman Pasal 145 huruf c mengatur pengatur posisi benda kerja; halaman Pasal 151 huruf e mengatur pemindahan/pengangkutan.
+4. Mobile Crane, Overhead Crane, dan Tower Crane tetap halaman tersendiri karena parameter klasifikasinya tidak seragam. Jenis crane lain yang tercantum dalam Pasal 145 huruf b tidak otomatis memerlukan halaman khusus.
+5. Hydraulic Drilling Rig/Piling Crane tidak boleh diberi kelas I/II/III. Pengecualian Pasal 147 ayat (2) harus dipertahankan pada seluruh materi terkait.
+6. Halaman Gondola dan Passenger Hoist sudah saling menyebut jenis lain dalam rumpun personal platform. Halaman Personal Basket dan dua halaman robotik juga sudah menegaskan pembedaan kategori masing-masing. Tidak ditemukan kontradiksi substansial yang mengharuskan pengubahan isi halaman pada audit ini.
+
+### 13.4 Hasil audit manifest dan cakupan halaman
+
+Sebelas halaman kategori yang menjadi fokus audit ditemukan di `src/content/services/` dan masing-masing mempunyai key yang sama dengan `serviceSlug` pada `src/data/service-manifest.ts`: Gondola, Passenger Hoist, Personal Basket, Robotik dan Konveyor, Alat Angkat Pengatur Posisi, Hydraulic Drilling Rig/Piling Crane, Mobile Crane, Overhead Crane, Tower Crane, Dongkrak dan Lier, serta Kereta dan Wahana.
+
+Seluruh 11 entri tersebut mempunyai `activation: 'consultation'`, `tariffId: 'sioOperator'`, dan `showTariff: false`. Tidak ditemukan halaman tanpa entri manifest, key manifest tanpa halaman dalam kelompok yang diperiksa, atau pengaktifan tarif yang tidak semestinya. `service-manifest.ts` tidak perlu diubah.
+
+### 13.5 Keputusan sub-tahap
+
+- Tidak ada halaman yang perlu dihapus atau digabung pada audit ini.
+- Pemisahan halaman Gondola/Passenger Hoist, Personal Basket/Personal Platform, dua kelompok Robotik, serta subjenis crane dipertahankan karena perbedaan unit, fungsi, atau parameter klasifikasi.
+- Satu rumpun hukum tidak selalu berarti satu halaman SEO, tetapi tetap tidak boleh diperlakukan sebagai dua kategori tarif/kelas yang berbeda tanpa dasar.
+- Semua kategori tetap konsultasi tanpa tarif publik. Tidak ada perubahan aktivasi atau harga.
+
+**Selesai — Sub-tahap 3/4.**
+
+Sumber primer:
+- Permenaker 8 Tahun 2020, Pasal 21 dan Pasal 57–58 (definisi dan komponen personal platform): https://jdih.kemnaker.go.id/asset/data_puu/Permen_8_Tahun_2020.pdf
+- Permenaker 8 Tahun 2020, Pasal 145–156 (kelompok Operator dan persyaratan): https://peraturan.bpk.go.id/Download/156000/Permen_8_Tahun_2020_1.pdf
+- Lampiran Permenaker 8 Tahun 2020, klasifikasi Operator: https://peraturan.bpk.go.id/Download/156001/Permen_8_Tahun_2020_2.pdf
