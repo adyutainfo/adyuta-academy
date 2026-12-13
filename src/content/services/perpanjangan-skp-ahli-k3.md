@@ -105,7 +105,7 @@ blocks:
       - question: "Apakah laporan kegiatan Ahli K3 harus disiapkan?"
         answer: "Panduan TemanK3 versi 2.1 mencantumkan rekapitulasi laporan kegiatan bagi kategori tertentu, termasuk Ahli K3. Karena panduan tersebut merupakan versi lama, daftar dan format terbaru harus dikonfirmasi pada portal/instansi. Isi laporan wajib berdasarkan kegiatan nyata."
       - question: "Berapa biaya dan berapa lama prosesnya?"
-        answer: "Konsultasi awal gratis dan ditangani Rita pukul 09.00–17.00 WIB. Tarif layanan standar adalah Rp2.650.000 per orang dan sudah termasuk biaya resmi pemerintah/PNBP yang berlaku untuk proses standar. Pajak dan biaya eksternal lain (jika ada), serta penanganan kasus khusus, dijelaskan terpisah dalam penawaran tertulis sebelum proses dimulai. Waktu keputusan/penerbitan mengikuti instansi berwenang."
+        answer: "Konsultasi awal gratis dan ditangani Rita pukul 09.00–17.00 WIB. Tarif layanan standar ditampilkan pada panel tarif halaman ini dan sudah termasuk biaya resmi pemerintah/PNBP yang berlaku untuk proses standar. Pajak dan biaya eksternal lain (jika ada), serta penanganan kasus khusus, dijelaskan terpisah dalam penawaran tertulis sebelum proses dimulai. Waktu keputusan/penerbitan mengikuti instansi berwenang."
       - question: "Apakah Adyuta Academy menerbitkan SKP?"
         answer: "Adyuta Academy bukan penerbit SKP. Sebagai PJK3 Pembinaan, Adyuta Academy menyediakan pendampingan proses pengajuan sesuai akses dan ketentuan resmi. Persetujuan serta penerbitan tetap menjadi kewenangan Kemnaker/instansi berwenang."
   - type: "article-quote"
