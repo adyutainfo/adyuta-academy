@@ -416,7 +416,7 @@ Nomor tahap berikut menjadi acuan pelaporan agar sisa pekerjaan selalu terukur. 
 | Tahap | Pekerjaan | Status |
 |---:|---|---|
 | 1/14 | SKP Ahli K3 Konstruksi | Sedang dikerjakan; hasil awal: perlu membedakan SKP penunjukan Ahli K3 Kemnaker dengan SKK Konstruksi/sertifikat kompetensi LPJK. |
-| 2/14 | SKP Ahli K3 Listrik | Belum dikerjakan |
+| 2/14 | SKP Ahli K3 Listrik | Riset regulasi dan nomenklatur selesai; SOP perpanjangan TemanK3, checklist berkas aktual, dan alur transaksi kategori masih perlu dipetakan sebelum halaman/penawaran diaktifkan. |
 | 3/14 | SKP Ahli K3 Kimia | Belum dikerjakan |
 | 4/14 | SKP Ahli K3 Kebakaran | Belum dikerjakan |
 | 5/14 | SKP Ahli K3 Pesawat Uap/Bejana Tekan | Belum dikerjakan |
