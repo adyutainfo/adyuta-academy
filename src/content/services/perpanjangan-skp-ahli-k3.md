@@ -5,14 +5,14 @@ ulid: "01KCVZJQ7M0000000000000901"
 serviceSlug: "perpanjangan-skp-ahli-k3"
 slug: "perpanjangan-skp-ahli-k3"
 title: "Perpanjangan SKP Ahli K3 Umum"
-description: "Konsultasi awal gratis dan pendampingan proses perpanjangan Surat Keputusan Penunjukan (SKP) Ahli K3 Umum melalui layanan Adyuta Academy sebagai PJK3 Pembinaan. Kebutuhan Ahli K3 spesialis diperiksa terpisah."
+description: "Perpanjangan SKP Ahli K3 Umum adalah layanan informasi, konsultasi awal, dan pendampingan proses pengajuan melalui Adyuta Academy sebagai PJK3 Pembinaan. Kebutuhan Ahli K3 spesialis diperiksa terpisah."
 pubDate: "2026-12-13T00:00:00Z"
 updatedDate: "2026-12-13T13:00:00+07:00"
 draft: false
 hero:
   eyebrow: "Konsultasi gratis · Pendampingan PJK3"
   title: "Perpanjangan SKP Ahli K3 Umum"
-  description: "Konsultasi awal gratis bersama Rita pukul 09.00–17.00 WIB. Adyuta Academy membantu pendampingan dan proses pengajuan perpanjangan SKP Ahli K3 Umum sesuai ketentuan serta cakupan akses resmi."
+  description: "Perpanjangan SKP Ahli K3 Umum adalah layanan informasi, konsultasi awal, dan pendampingan proses pengajuan melalui Adyuta Academy sebagai PJK3 Pembinaan. Ketentuan dan cakupan akses resmi diperiksa sebelum pengajuan."
   actionLabel: "Konsultasikan kebutuhan"
   actionMessage: "Halo Adyuta Academy, saya ingin konsultasi awal terkait SKP Ahli K3 Umum."
 references:

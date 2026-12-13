@@ -5,14 +5,14 @@ ulid: "01KCVZJQ7M0000000000000910"
 serviceSlug: "perpanjangan-skp-ahli-k3-paa"
 slug: "perpanjangan-skp-ahli-k3-paa"
 title: "Perpanjangan SKP Ahli K3 Bidang Pesawat Angkat dan Pesawat Angkut"
-description: "Informasi dan konsultasi perpanjangan Surat Keputusan Penunjukan (SKP) serta Kartu Tanda Kewenangan Ahli K3 Bidang Pesawat Angkat dan Pesawat Angkut berdasarkan Permenaker 8 Tahun 2020."
+description: "Perpanjangan SKP Ahli K3 Bidang Pesawat Angkat dan Pesawat Angkut adalah layanan informasi, konsultasi, dan pendampingan administrasi untuk pengajuan SKP serta Kartu Tanda Kewenangan sesuai ketentuan yang berlaku."
 pubDate: "2026-12-13T00:00:00Z"
 updatedDate: "2026-12-13T10:00:00+07:00"
 draft: false
 hero:
   eyebrow: "Konsultasi awal gratis · SKP Ahli K3 PAA"
   title: "Perpanjangan SKP Ahli K3 Bidang Pesawat Angkat dan Pesawat Angkut"
-  description: "Adyuta Academy membantu konsultasi dan pendampingan administrasi pengajuan perpanjangan SKP serta Kartu Tanda Kewenangan Ahli K3 PAA. Masa berlaku dokumen ini 3 tahun; persyaratan dan kelengkapan kasus diperiksa sebelum pengajuan."
+  description: "Perpanjangan SKP Ahli K3 Bidang Pesawat Angkat dan Pesawat Angkut adalah layanan informasi, konsultasi, dan pendampingan administrasi untuk pengajuan SKP serta Kartu Tanda Kewenangan sesuai ketentuan yang berlaku. Masa berlaku dan kelengkapan dokumen diperiksa sebelum pengajuan."
   actionLabel: "Konsultasikan perpanjangan SKP PAA"
   actionMessage: "Halo Adyuta Academy, saya ingin konsultasi perpanjangan SKP dan Kartu Tanda Kewenangan Ahli K3 Bidang PAA."
 references:

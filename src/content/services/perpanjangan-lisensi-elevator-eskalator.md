@@ -5,14 +5,14 @@ ulid: "01KCVZJQ7M0000000000000906"
 serviceSlug: "perpanjangan-lisensi-elevator-eskalator"
 slug: "perpanjangan-lisensi-elevator-eskalator"
 title: "Panduan Layanan K3 Elevator dan Eskalator"
-description: "Panduan untuk memilih layanan SKP Ahli K3, Lisensi Teknisi K3, atau Lisensi Operator K3 Elevator dan Eskalator."
+description: "Panduan Layanan K3 Elevator dan Eskalator adalah halaman untuk memilih layanan SKP Ahli K3, Lisensi Teknisi K3, atau Lisensi Operator K3 sesuai dokumen personel yang dibutuhkan."
 pubDate: "2026-12-13T00:00:00Z"
 updatedDate: "2026-12-13T17:00:00+07:00"
 draft: false
 hero:
   eyebrow: "Informasi layanan · Konsultasi awal gratis"
   title: "Pilih Layanan K3 Elevator dan Eskalator"
-  description: "Halaman panduan untuk membedakan SKP Ahli K3 dari Lisensi Teknisi dan Operator K3 Elevator dan Eskalator. Pilih halaman layanan sesuai dokumen personel."
+  description: "Pilih Layanan K3 Elevator dan Eskalator adalah panduan untuk membedakan SKP Ahli K3 dari Lisensi Teknisi dan Operator K3, lalu memilih halaman layanan sesuai dokumen personel."
   actionLabel: "Konsultasi awal"
   actionMessage: "Halo Adyuta Academy, saya ingin menanyakan informasi awal perpanjangan Lisensi K3 Elevator atau Eskalator."
 references:

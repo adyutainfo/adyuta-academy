@@ -12,7 +12,7 @@ draft: false
 hero:
   eyebrow: "Layanan konsultasi perpanjangan Lisensi K3"
   title: "Perpanjangan Lisensi K3 Operator Crane"
-  description: "Perpanjangan Lisensi K3 Operator Keran Angkat (Crane) adalah layanan informasi dan konsultasi awal untuk memeriksa kategori dokumen, persyaratan, masa berlaku, dan kelayakan pendampingan perpanjangan sesuai ketentuan yang berlaku."
+  description: "Perpanjangan Lisensi K3 Operator Crane adalah layanan informasi dan konsultasi awal untuk memeriksa kategori dokumen, persyaratan, masa berlaku, dan kelayakan pendampingan perpanjangan sesuai ketentuan yang berlaku."
   actionLabel: "Konsultasi awal"
   actionMessage: "Halo Adyuta Academy, saya ingin berkonsultasi mengenai perpanjangan Lisensi K3 Operator crane/keran angkat."
 references:
