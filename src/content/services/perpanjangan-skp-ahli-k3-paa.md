@@ -107,7 +107,7 @@ blocks:
       - question: "Apakah layanan ini sama dengan perpanjangan SIO Operator atau Rigger?"
         answer: "Tidak. SKP dan Kartu Tanda Kewenangan Ahli K3 PAA merupakan dokumen Ahli K3 dengan masa berlaku 3 tahun. Lisensi K3 Operator, Teknisi, dan Rigger adalah dokumen berbeda dengan masa berlaku 5 tahun."
       - question: "Berapa tarif perpanjangan SKP Ahli K3 PAA?"
-        answer: "Tarif layanan standar adalah penawaran biaya yang disampaikan setelah verifikasi kategori dan kasus dan sudah termasuk PNBP yang berlaku. Konsultasi awal gratis. Jika hasil pemeriksaan menunjukkan kasus khusus di luar proses standar, ruang lingkup dan biaya akan dijelaskan melalui penawaran tertulis sebelum pekerjaan dimulai."
+        answer: "Biaya layanan dan PNBP yang berlaku dikonfirmasi melalui penawaran tertulis setelah pemeriksaan kategori, dokumen, dan kelayakan kasus. Konsultasi awal gratis. Jika ditemukan kondisi khusus di luar proses standar, ruang lingkup dan biaya tambahan dijelaskan sebelum pekerjaan dimulai."
       - question: "Berapa lama proses perpanjangan?"
         answer: "Waktu keputusan dan penerbitan mengikuti proses instansi berwenang; Adyuta tidak menjanjikan tanggal terbit."
       - question: "Apakah saya harus mengirim dokumen lengkap saat konsultasi pertama?"
