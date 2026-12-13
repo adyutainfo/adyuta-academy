@@ -164,3 +164,20 @@ Ringkasan keputusan tarif (pembaruan 13 Desember 2026):
 - Kasus kedaluwarsa, mutasi, perubahan data, hilang/rusak, atau ketidaksesuaian portal memerlukan klasifikasi dan penawaran terpisah.
 - Ketentuan komersial lain (termin, masa berlaku penawaran, pembatalan/refund, dan perlakuan pajak) tetap perlu disahkan sebelum dipakai sebagai ketentuan umum.
 - Sumber induk keputusan tarif: Bagian 15 pada `docs/MATRIKS-PRODUK-DAN-KERANGKA-TARIF-LAYANAN-SKP-SIO.md`.
+
+
+## 11. SOP mutasi dan kesiapan operasional lintas kategori
+
+Rancangan SOP terkontrol telah disusun pada `docs/SOP-MUTASI-DAN-KESIAPAN-OPERASIONAL-LAYANAN-SKP-SIO.md`. Dokumen ini memisahkan perpanjangan rutin, mutasi perusahaan, koreksi identitas, penggantian dokumen, kasus kedaluwarsa, salah kategori, dan gangguan portal.
+
+Keputusan hukum awal:
+- PAA: Permenaker 8/2020 Pasal 163 ayat (2) mengatur perubahan dokumen bila personel yang disebut pasal tersebut pindah tempat kerja sebelum masa berlaku berakhir, melalui permohonan perusahaan tempat personel bekerja.
+- Operator Pesawat Uap: Permenaker 4/2025 Pasal 12 ayat (2) mengatur perubahan lisensi melalui permohonan tempat kerja baru, mengikuti Pasal 9 dan melampirkan surat keterangan pindah kerja dari perusahaan sebelumnya.
+- PTP, Elevator/Eskalator, dan Teknisi Bejana: regulasi mengaitkan lisensi dengan perusahaan pengaju, tetapi prosedur mutasi eksplisit belum tervalidasi. Jangan menggunakan prosedur PAA/Pesawat Uap sebagai pengganti.
+
+Status kesiapan:
+- Rita tetap petugas konsultasi awal pukul 09.00–17.00 WIB.
+- Nama pemeriksa regulasi, operator portal, pengelola dokumen/data, dan keuangan belum ditetapkan.
+- Kanal aman, persetujuan pemrosesan data, retensi/penghapusan, SLA final, termin, pembatalan, dan refund belum disahkan.
+- Menu/flow TemanK3 harus diuji pada akun resmi saat transaksi aktual; panduan versi lama hanya referensi.
+- Sampai seluruh gerbang disetujui dan diuji, konsultasi awal tetap gratis dan tidak boleh dipasarkan sebagai jaminan semua kasus dapat diproses.
