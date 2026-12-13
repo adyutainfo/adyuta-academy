@@ -4,15 +4,15 @@ id: 906
 ulid: "01KCVZJQ7M0000000000000906"
 serviceSlug: "perpanjangan-lisensi-elevator-eskalator"
 slug: "perpanjangan-lisensi-elevator-eskalator"
-title: "Konsultasi Perpanjangan Lisensi K3 Elevator dan Eskalator"
-description: "Informasi awal perpanjangan Lisensi K3 Teknisi dan Operator Elevator dan Eskalator berdasarkan Permenaker 6 Tahun 2017."
+title: "Panduan Layanan K3 Elevator dan Eskalator"
+description: "Panduan untuk memilih layanan SKP Ahli K3, Lisensi Teknisi K3, atau Lisensi Operator K3 Elevator dan Eskalator."
 pubDate: "2026-12-13T00:00:00Z"
 updatedDate: "2026-12-13T17:00:00+07:00"
 draft: false
 hero:
   eyebrow: "Informasi layanan · Konsultasi awal gratis"
-  title: "Konsultasi Perpanjangan Lisensi K3 Elevator dan Eskalator"
-  description: "Informasi awal perpanjangan Lisensi K3 Teknisi dan Operator Elevator dan Eskalator. Konsultasi awal gratis; kategori personel, hubungan kerja, mekanisme pengajuan, serta ruang lingkup pendampingan diperiksa sebelum kasus diterima."
+  title: "Pilih Layanan K3 Elevator dan Eskalator"
+  description: "Halaman panduan untuk membedakan SKP Ahli K3 dari Lisensi Teknisi dan Operator K3 Elevator dan Eskalator. Pilih halaman layanan sesuai dokumen personel."
   actionLabel: "Konsultasi awal"
   actionMessage: "Halo Adyuta Academy, saya ingin menanyakan informasi awal perpanjangan Lisensi K3 Elevator atau Eskalator."
 references:
@@ -40,7 +40,7 @@ blocks:
     eyebrow: "Informasi layanan Elevator dan Eskalator"
     title: "Bedakan lisensi Teknisi K3 dan Operator K3"
     paragraphs:
-      - "Permenaker 6 Tahun 2017 membedakan Teknisi K3 Elevator dan Eskalator dari Operator K3 Elevator dan Eskalator. Teknisi menangani pekerjaan seperti pemasangan, perakitan, perbaikan, perawatan dan pemeliharaan sesuai penugasan; operator dapat melakukan pemeliharaan dan pengoperasian sesuai kewenangannya. Keduanya memiliki lisensi K3 dan ketentuan perpanjangan yang diatur dalam Pasal 60."
+      - "Halaman ini berfungsi sebagai panduan pemilihan layanan. Untuk pemegang SKP Ahli K3 bidang Elevator dan Eskalator, buka [halaman Perpanjangan SKP Ahli K3 Elevator dan Eskalator](/layanan/perpanjangan-skp-ahli-k3-elevator-eskalator/). Untuk pemegang Lisensi Teknisi K3, buka [halaman Perpanjangan Lisensi Teknisi K3 Elevator dan Eskalator](/layanan/perpanjangan-lisensi-teknisi-k3-elevator-eskalator/). Untuk pemegang Lisensi Operator K3, buka [halaman Perpanjangan Lisensi Operator K3 Elevator dan Eskalator](/layanan/perpanjangan-lisensi-operator-k3-elevator-eskalator/)."
       - "Ruang lingkup peralatan meliputi berbagai jenis elevator, eskalator, serta travelator sesuai definisi dan cakupan Pasal 5. Halaman ini merupakan informasi publik dan membuka konsultasi awal gratis. Sebelum pendampingan pada kasus tertentu ditawarkan, Adyuta akan memeriksa hak akses, SOP perpanjangan, ruang lingkup PJK3, kategori personel, dan kesiapan operasional."
   - type: "article-facts"
     id: "fakta-lisensi-elevator-eskalator"
