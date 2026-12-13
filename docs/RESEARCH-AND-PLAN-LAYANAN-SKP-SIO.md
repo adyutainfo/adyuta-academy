@@ -778,3 +778,106 @@ Sebelum kasus pertama diproses, petugas Adyuta perlu:
 - TemanK3 — Flow Chart Layanan K3: https://temank3.kemnaker.go.id/page/flowchart
 - TemanK3 — Tata Cara Perpanjangan Personel V 2.1: https://temank3.kemnaker.go.id/page/perundangan_detail/85/22abeaca7676f3ae0b3860ee54c8fd2d
 - JDIH Kemnaker — Permenaker 4 Tahun 2025 (Operator Pesawat Uap, sebagai pembeda kategori): https://jdih.kemnaker.go.id/peraturan/detail/2684/peraturan-menteri-nomor-4-tahun-2025
+
+
+## Tahap 6/14 — Riset Perpanjangan SKP Ahli K3 Bidang Pesawat Tenaga dan Produksi (PTP) (13 Desember 2026)
+
+### Kesimpulan utama
+
+**Ahli K3 Bidang Pesawat Tenaga dan Produksi (PTP)** merupakan kategori Ahli K3 yang ditunjuk Menteri. Dasar khusus yang berlaku adalah **Permenaker Nomor 38 Tahun 2016 tentang K3 Pesawat Tenaga dan Produksi**. JDIH Kemnaker menandai peraturan ini berstatus berlaku. Pasal 137–139 mengatur bahwa pemeriksaan/pengujian tertentu dapat dilakukan oleh Ahli K3 Bidang PTP, penunjukannya oleh Menteri, dan kompetensinya harus sesuai ketentuan peraturan perundang-undangan.
+
+Kategori ini layak dipetakan sebagai calon produk **Perpanjangan SKP Ahli K3 Bidang Pesawat Tenaga dan Produksi**. Jangan menyamakan SKP Ahli K3 PTP dengan lisensi Operator PTP, sertifikat operator/teknisi, atau SKP Ahli K3 bidang lain.
+
+### 1. Nomenklatur dan pembedaan kategori
+
+| Personel/dokumen | Dasar/rujukan | Perlakuan katalog |
+|---|---|---|
+| **Ahli K3 Bidang Pesawat Tenaga dan Produksi** | Permenaker 38/2016 Pasal 1 angka 3 dan Pasal 137–139; penunjukan oleh Menteri | Objek Tahap 6/14: calon produk perpanjangan SKP |
+| Pengawas Ketenagakerjaan Spesialis K3 Pesawat Tenaga dan Produksi | Permenaker 38/2016 Pasal 1 angka 2; pejabat pengawas ketenagakerjaan | Bukan produk perpanjangan SKP personel eksternal |
+| Operator Pesawat Tenaga dan Produksi | Permenaker 38/2016 mengatur persyaratan operator dan kewenangan/kompetensi sesuai jenis pesawat | Bukan Ahli K3; periksa jenis dokumen operator secara tersendiri |
+| Teknisi/petugas pemeriksa atau penguji PTP | Periksa sertifikat, lisensi, dan dasar penunjukan yang benar | Jangan otomatis digolongkan sebagai Ahli K3 Bidang PTP |
+
+### 2. Dasar hukum dan ruang lingkup kompetensi
+
+1. **Permenaker 38 Tahun 2016 tentang K3 Pesawat Tenaga dan Produksi** — JDIH Kemnaker mencatat status berlaku.
+2. **Pasal 1 angka 2** — mendefinisikan Pengawas Ketenagakerjaan Spesialis K3 PTP sebagai Pengawas Ketenagakerjaan yang memiliki keahlian bidang PTP.
+3. **Pasal 1 angka 3** — mendefinisikan Ahli K3 Bidang PTP sebagai tenaga teknis berkeahlian khusus dari luar instansi ketenagakerjaan yang ditunjuk Menteri untuk mengawasi ditaatinya peraturan perundang-undangan K3 bidang PTP.
+4. **Pasal 137** — pemeriksaan/pengujian sebagaimana dimaksud dalam Pasal 131 dilakukan oleh Pengawas Ketenagakerjaan Spesialis atau Ahli K3 Bidang PTP.
+5. **Pasal 138 ayat (2)–(3)** — Ahli K3 Bidang PTP harus ditunjuk Menteri dan harus memiliki kompetensi sesuai ketentuan peraturan perundang-undangan.
+6. **Pasal 139** — kompetensi meliputi pengetahuan teknik, keterampilan teknik, dan perilaku. Ruang lingkupnya mencakup ketentuan K3 PTP, jenis dan karakteristik pesawat, potensi bahaya, pengamanan dan perlengkapan, pemeriksaan/pengujian, serta aspek teknis yang relevan dengan pesawat tenaga dan produksi.
+7. **PER-02/MEN/1992** — aturan umum penunjukan Ahli K3, masa penunjukan 3 tahun, dan prosedur perpanjangan; JDIH Kemnaker masih mencatat status berlaku.
+
+**Peraturan lama:** PER.04/MEN/1985 tentang Pesawat Tenaga dan Produksi telah dicabut oleh Permenaker 38/2016 dan JDIH menandainya tidak berlaku. Jangan gunakan PER.04/MEN/1985 sebagai dasar hukum aktif atau menyalin persyaratan darinya untuk halaman layanan.
+
+### 3. Masa penunjukan dan checklist umum perpanjangan
+
+Berdasarkan Pasal 7 ayat (1)–(3) PER-02/MEN/1992, keputusan penunjukan Ahli K3 berlaku **3 (tiga) tahun** dan dapat dimintakan perpanjangan kepada Menteri atau pejabat yang ditunjuk. Permohonan perpanjangan mengikuti prosedur Pasal 4 ayat (1) dengan melampirkan seluruh dokumen permohonan awal sebagaimana Pasal 4 ayat (2), yaitu:
+
+- daftar riwayat hidup;
+- surat keterangan pengalaman kerja di bidang K3;
+- surat keterangan sehat dari dokter;
+- surat keterangan pemeriksaan psikologi yang menyatakan sesuai untuk melaksanakan tugas Ahli K3;
+- surat keterangan berkelakuan baik dari Kepolisian;
+- surat keterangan/pernyataan bekerja penuh dari perusahaan/instansi;
+- fotokopi ijazah/STTB terakhir; dan
+- sertifikat pendidikan khusus K3, apabila dimiliki.
+
+Untuk perpanjangan, Pasal 7 ayat (3) juga merujuk salinan keputusan penunjukan lama, surat pernyataan Pengurus/pimpinan instansi mengenai prestasi Ahli K3, dan rekapitulasi laporan kegiatan selama menjalankan tugas. Pasal 7 ayat (4) memungkinkan Tim Penilai menguji kembali kemampuan teknis K3.
+
+Ini merupakan checklist normatif umum PER-02/MEN/1992. Jangan menyatakan bahwa format/jenis file yang diminta portal TemanK3 sudah pasti identik; validasi menu dan unggahan aktual masih wajib.
+
+**Tidak ditemukan tenggat H-30 khusus untuk perpanjangan SKP Ahli K3 Bidang PTP** dalam peraturan yang ditelaah. Tenggat H-30 yang berlaku untuk kategori lisensi lain tidak boleh dipindahkan ke SKP Ahli K3 PTP tanpa dasar eksplisit.
+
+### 4. Pihak pengaju dan peran Adyuta
+
+Pasal 4 ayat (1) PER-02/MEN/1992 menyatakan penunjukan Ahli K3 berdasarkan permohonan tertulis Pengurus atau pimpinan instansi kepada Menteri/pejabat yang ditunjuk. Pasal 7 ayat (3) merujuk prosedur tersebut untuk perpanjangan. Karena itu, Pengurus/pimpinan instansi/perusahaan yang menaungi personel perlu disiapkan sebagai pemohon formal, sesuai petunjuk portal dan kondisi hubungan kerja aktual.
+
+Pasal 8 ayat (1) huruf a PER-02/MEN/1992 menyebut keputusan penunjukan tidak berlaku jika Ahli K3 pindah tugas ke perusahaan/instansi lain. Kasus pindah perusahaan perlu diperiksa sebagai perubahan dasar penunjukan, bukan otomatis diterima sebagai perpanjangan rutin.
+
+Adyuta Academy memiliki SKP Pembinaan dan pemilik usaha telah menegaskan bahwa Adyuta memiliki akses umum untuk mengajukan perpanjangan seluruh SKP/SIO Kemnaker. Adyuta mendampingi pemeriksaan administrasi dan pengajuan, tetapi bukan penerbit SKP, bukan pengambil keputusan, dan tidak menjamin persetujuan atau tanggal terbit.
+
+### 5. SOP TemanK3 dan batas validasi operasional
+
+Halaman Flow Chart TemanK3 yang dapat diakses publik menampilkan SOP perpanjangan Surat Keputusan Penunjukan Ahli K3 Umum, tetapi tidak menampilkan SOP khusus perpanjangan SKP Ahli K3 Bidang PTP. User Guide Perpanjangan Personel V 2.1 juga harus diperlakukan sebagai panduan umum yang perlu dicocokkan dengan menu transaksi aktual.
+
+Sebelum kasus pertama diproses, petugas Adyuta perlu:
+
+- memastikan kategori Ahli K3 Bidang PTP tersedia pada menu perpanjangan akun yang digunakan;
+- mencatat nama transaksi dan pihak pemohon formal yang diminta portal;
+- mencocokkan keputusan penunjukan lama, bukti identitas, lampiran umum Pasal 4 dan Pasal 7 PER-02/MEN/1992, serta rekap kegiatan;
+- memastikan dokumen kompetensi teknis yang diminta untuk kategori PTP dan apakah ada bukti tambahan yang diminta portal;
+- memastikan alur untuk SKP yang telah kedaluwarsa atau personel yang pindah perusahaan; dan
+- menyimpan bukti menu, format unggahan, dan tanggal pemeriksaan dalam SOP internal.
+
+### 6. Keputusan katalog Adyuta
+
+- **Layak menjadi calon produk tersendiri:** “Perpanjangan SKP Ahli K3 Bidang Pesawat Tenaga dan Produksi (PTP)”.
+- Jangan mencampur dengan perpanjangan lisensi operator atau sertifikat teknisi PTP.
+- Gunakan Permenaker 38/2016 sebagai dasar khusus yang berlaku; jangan menggunakan PER.04/MEN/1985 yang sudah dicabut.
+- Aktivasi halaman/penawaran final menunggu validasi menu TemanK3, daftar unggahan aktual, status SKP kedaluwarsa/pindah perusahaan, dan keputusan tarif.
+- Tidak menetapkan harga, PNBP, SLA penerbitan, tenggat H-30, atau jaminan persetujuan pada tahap riset ini.
+
+### 7. Checklist Tahap 6/14
+
+- [x] Memverifikasi Permenaker 38/2016 berstatus berlaku pada JDIH Kemnaker.
+- [x] Memastikan nomenklatur Ahli K3 Bidang Pesawat Tenaga dan Produksi pada Pasal 1 angka 3.
+- [x] Memisahkan Ahli K3 PTP dari Pengawas Ketenagakerjaan Spesialis dan operator/teknisi.
+- [x] Menelaah Pasal 137–139 tentang pelaksana pemeriksaan/pengujian, penunjukan Menteri, dan kompetensi Ahli K3 PTP.
+- [x] Memastikan PER.04/MEN/1985 telah dicabut oleh Permenaker 38/2016 dan tidak berlaku.
+- [x] Memverifikasi PER-02/MEN/1992 berstatus berlaku, masa penunjukan 3 tahun, dan checklist umum perpanjangan Pasal 7 jo. Pasal 4.
+- [x] Mengidentifikasi konsekuensi pindah perusahaan berdasarkan Pasal 8 ayat (1) huruf a PER-02/MEN/1992.
+- [ ] Memastikan menu/jenis transaksi perpanjangan kategori Ahli K3 PTP pada akun TemanK3 yang digunakan Adyuta.
+- [ ] Memastikan format unggahan, bukti kompetensi tambahan, dan penanganan SKP kedaluwarsa/pindah perusahaan.
+- [ ] Menyetujui tarif, termin, dan ketentuan komersial khusus sebelum halaman layanan diaktifkan.
+
+**Status Tahap 6:** riset regulasi, nomenklatur, kompetensi, dan checklist umum perpanjangan selesai. Validasi SOP portal dan dokumen unggahan aktual serta keputusan komersial masih terbuka. Tahap berikutnya adalah **Tahap 7/14 — SKP Ahli K3 Elevator/Eskalator**.
+
+### Sumber resmi
+
+- JDIH Kemnaker — Permenaker 38 Tahun 2016 (status berlaku): https://jdih.kemnaker.go.id/peraturan/detail/1430/peraturan-menteri-ketenagakerjaan-nomor-38-tahun-2016
+- Naskah Permenaker 38/2016, khusus Pasal 1 angka 2–3 dan Pasal 137–139: https://jdih.kemnaker.go.id/asset/data_puu/permen_38_2016.pdf
+- JDIH Kemnaker — PER.04/MEN/1985 (tidak berlaku; dicabut oleh Permenaker 38/2016): https://jdih.kemnaker.go.id/peraturan/detail/1433/peraturan-menteri-tenaga-kerja-nomor-4-tahun-1985
+- JDIH Kemnaker — PER-02/MEN/1992 (status berlaku): https://jdih.kemnaker.go.id/peraturan/detail/242/peraturan-menteri-ketenagakerjaan-nomor-2-tahun-1992
+- Naskah PER-02/MEN/1992, Pasal 4, 7, dan 8: https://jdih.kemnaker.go.id/asset/data_puu/PER_02_1992.pdf
+- TemanK3 — Flow Chart Layanan K3: https://temank3.kemnaker.go.id/page/flowchart
+- TemanK3 — Tata Cara Perpanjangan Personel V 2.1: https://temank3.kemnaker.go.id/page/perundangan_detail/85/22abeaca7676f3ae0b3860ee54c8fd2d
