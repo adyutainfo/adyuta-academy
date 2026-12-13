@@ -170,3 +170,50 @@ Kedua slug telah didaftarkan pada `src/data/service-manifest.ts` dengan:
 - Pemetaan SOP/menu transaksi TemanK3 aktual untuk setiap kategori dan pemeriksaan kasus nyata.
 
 Tahap 13 **belum ditutup** sampai kategori awal lainnya memperoleh keputusan apakah memerlukan halaman terpisah, dapat digabungkan sebagai subkategori, atau tidak layak menjadi produk perpanjangan. Status halaman publik tetap berarti informasi dan konsultasi awal, bukan jaminan penerimaan kasus atau persetujuan lisensi.
+
+
+## 10. Hasil klasifikasi rumpun Operator PAA lainnya
+
+### 10.1 Operator Pesawat Angkut — Pasal 151
+
+| Jenis | Nomenklatur dan dasar | Persyaratan | Keputusan |
+|---|---|---|---|
+| Manlift/Boomlift, Scissor Lift, Hydraulic Stairs | Operator personal basket — Pasal 151 huruf c | Pasal 155: SMP, pengalaman 1 tahun, sehat, usia 19, sertifikat kompetensi, Lisensi K3 | Halaman konsultasi Personal Basket |
+| Kereta gantung, komidi putar, roller coaster, kereta ayun, lokomotif dan rangkaiannya | Operator kereta — Pasal 151 huruf b | Pasal 156: SMA, pengalaman 2 tahun, sehat, usia 20, sertifikat kompetensi, Lisensi K3 | Halaman konsultasi Operator Kereta dan Wahana |
+| AGV, sabuk berjalan, ban berjalan, rantai berjalan | Operator robotik dan konveyor — Pasal 151 huruf e | Pasal 156: SMA, pengalaman 2 tahun, sehat, usia 20, sertifikat kompetensi, Lisensi K3 | Halaman konsultasi Robotik dan Konveyor |
+
+### 10.2 Operator Pesawat Angkat selain crane yang sudah dipetakan
+
+| Jenis | Nomenklatur dan dasar | Persyaratan | Keputusan |
+|---|---|---|---|
+| Lier/winch, dongkrak hidraulik, dongkrak pneumatik, post lift, truck/car lift | Operator dongkrak — Pasal 145 huruf a | Pasal 146: SMP, pengalaman 1 tahun, sehat, usia 19, sertifikat kompetensi, Lisensi K3 | Halaman konsultasi Dongkrak dan Lier |
+| Rotator, robotik, takel | Operator alat angkat pengatur posisi benda kerja — Pasal 145 huruf c | Pasal 150: SMA, pengalaman 2 tahun, sehat, usia 20, sertifikat kompetensi, Lisensi K3 | Halaman konsultasi Alat Angkat Pengatur Posisi |
+| Passenger hoist | Operator personal platform — Pasal 145 huruf d | Pasal 146: SMP, pengalaman 1 tahun, sehat, usia 19, sertifikat kompetensi, Lisensi K3 | Halaman konsultasi Passenger Hoist; Gondola sudah memiliki halaman terpisah |
+| Hydraulic drilling rig dan piling crane/mesin pancang | Termasuk kelompok keran angkat Pasal 145 huruf b; dikecualikan dari kelas I/II/III oleh Pasal 147 ayat (2) | Pasal 148 ayat (1): SMP, pengalaman 1 tahun, sehat, usia 19, sertifikat kompetensi, Lisensi K3 | Halaman konsultasi khusus |
+
+### 10.3 Pembedaan yang tidak boleh digabung
+
+- Personal basket (Pasal 151 huruf c) berbeda dari personal platform (Pasal 145 huruf d). Manlift/Boomlift, Scissor Lift, dan Hydraulic Stairs mengikuti Pasal 155; Passenger Hoist dan Gondola mengikuti Pasal 146.
+- Istilah robotik muncul pada dua rumpun. Rotator/robotik/takel pengatur posisi benda kerja pada Pasal 145 huruf c mengikuti Pasal 150; AGV/robotik dan konveyor Pesawat Angkut pada Pasal 151 huruf e mengikuti Pasal 156.
+- Hydraulic drilling rig dan piling crane/mesin pancang termasuk rumpun keran angkat, tetapi Pasal 147 ayat (2) mengecualikannya dari kelas I/II/III. Persyaratannya mengacu Pasal 148 ayat (1), bukan kelas operator crane umum.
+
+### 10.4 Halaman yang dibuat
+
+1. perpanjangan-sio-operator-personal-basket
+2. perpanjangan-sio-operator-kereta
+3. perpanjangan-sio-operator-robotik-konveyor
+4. perpanjangan-sio-operator-dongkrak-lier
+5. perpanjangan-sio-operator-alat-angkat-pengatur-posisi
+6. perpanjangan-sio-operator-passenger-hoist
+7. perpanjangan-sio-operator-hydraulic-drilling-piling
+
+Semua halaman merupakan informasi/konsultasi awal, tidak menampilkan tarif, dan telah didaftarkan pada manifest dengan activation consultation serta showTariff false. Tarif internal SIO Operator tidak otomatis menjadi harga penawaran untuk semua kategori.
+
+### 10.5 Status keberlakuan regulasi setelah Permenaker 11 Tahun 2026
+
+Permenaker 11 Tahun 2026 Pasal 53 huruf i mencabut sebagian Permenaker 8 Tahun 2020, yaitu Pasal 1 angka 5, Pasal 141 ayat (4), dan Pasal 173 ayat (3). Pencabutan tersebut berkaitan dengan ketentuan Pengawas Ketenagakerjaan spesialis bidang K3. Pasal 145–156 yang mengatur klasifikasi dan persyaratan Operator serta Pasal 162–163 yang mengatur perpanjangan dan perubahan lisensi tidak termasuk daftar pencabutan tersebut. Oleh karena itu, dasar pemetaan Operator di bagian ini tetap merujuk pasal-pasal tersebut, dengan catatan status regulasi harus diperiksa kembali sebelum publikasi/penanganan kasus.
+
+Sumber primer:
+- JDIH Kemnaker, Permenaker 8 Tahun 2020: https://jdih.kemnaker.go.id/peraturan/detail/1668/peraturan-menteri-nomor-8-tahun-2020
+- PDF resmi Permenaker 8 Tahun 2020: https://jdih.kemnaker.go.id/asset/data_puu/Permen_8_Tahun_2020.pdf
+- JDIH BPK, Permenaker 11 Tahun 2026: https://peraturan.bpk.go.id/Details/351282/permenaker-no-11-tahun-2026
