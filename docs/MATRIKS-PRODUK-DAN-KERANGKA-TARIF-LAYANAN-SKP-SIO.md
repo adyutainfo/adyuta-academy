@@ -423,7 +423,7 @@ Nomor tahap berikut menjadi acuan pelaporan agar sisa pekerjaan selalu terukur. 
 | 6/14 | SKP Ahli K3 Bidang Pesawat Tenaga dan Produksi (PTP) | Riset regulasi/nomenklatur dan checklist umum perpanjangan selesai; validasi menu TemanK3, berkas aktual, dan alur operasional kategori masih terbuka. |
 | 7/14 | SKP Ahli K3 Bidang Elevator dan Eskalator | Riset selesai; halaman SKP Ahli K3, halaman Lisensi Teknisi, dan halaman Lisensi Operator dibuat terpisah. Validasi menu TemanK3, berkas aktual, dan transaksi masih terbuka. |
 | 8/14 | Lisensi K3/SIO Juru Ikat (Rigger) | Riset regulasi dan checklist perpanjangan selesai; halaman layanan dibuat; validasi menu TemanK3, berkas aktual, dan tarif masih terbuka. |
-| 9/14 | SIO Operator Mobile Crane | Belum dikerjakan |
+| 9/14 | Lisensi K3/SIO Operator Mobile Crane | Riset regulasi, klasifikasi kapasitas/kelas, checklist perpanjangan, dan halaman informasi selesai; validasi transaksi TemanK3 dan tarif masih terbuka. |
 | 10/14 | SIO Operator Tower Crane | Belum dikerjakan |
 | 11/14 | SIO Operator Overhead Crane | Belum dikerjakan |
 | 12/14 | SIO Operator Gondola | Belum dikerjakan; klasifikasi alat dan nomenklatur harus dipastikan |
