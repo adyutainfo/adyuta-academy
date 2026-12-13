@@ -1188,3 +1188,85 @@ Akses umum Adyuta untuk pengajuan perpanjangan seluruh SKP/SIO telah dikonfirmas
 - Naskah resmi Permenaker 8/2020, Pasal 145, 147–149, 162–163 dan Lampiran: https://jdih.kemnaker.go.id/asset/data_puu/Permen_8_Tahun_2020.pdf
 - JDIH BPK — Permenaker 11 Tahun 2026, pencabutan sebagian ketentuan Permenaker 8/2020: https://peraturan.bpk.go.id/Details/351282/permenaker-no-11-tahun-2026
 - TemanK3 — Tata Cara Perpanjangan Personel V 2.1: https://temank3.kemnaker.go.id/page/perundangan_detail/85/22abeaca7676f3ae0b3860ee54c8fd2d
+
+
+## Tahap 10/14 — Riset Perpanjangan Lisensi K3 Operator Tower Crane (13 Desember 2026)
+
+### Kesimpulan dan nomenklatur
+
+Tower Crane merupakan jenis **keran menara** dalam kelompok Operator keran angkat. Dokumen kewenangan operator adalah **Lisensi K3 Operator**; istilah “SIO Operator Tower Crane” dapat digunakan sebagai istilah yang dikenal pelanggan, tetapi nama regulatif pada halaman adalah Lisensi K3 Operator Tower Crane. Tower Crane perlu halaman terpisah dari Mobile Crane karena klasifikasi kelasnya berbeda: Tower Crane memakai **tinggi menara**, sedangkan Mobile Crane memakai kapasitas angkat.
+
+Dasar utama: Permenaker Nomor 8 Tahun 2020 tentang K3 Pesawat Angkat dan Pesawat Angkut. Peraturan ini telah dicabut sebagian oleh Permenaker 11 Tahun 2026 hanya pada Pasal 1 angka 5, Pasal 141 ayat (4), dan Pasal 173 ayat (3) terkait Pengawas Ketenagakerjaan Spesialis bidang K3. Ketentuan Operator Tower Crane dan perpanjangan Lisensi K3 yang digunakan dalam riset ini tidak termasuk daftar pasal yang dicabut tersebut. Perhatikan metadata BPK yang menandai Permenaker 8/2020 “tidak berlaku” karena pencabutan sebagian; jangan menggambarkan semua ketentuannya sebagai tidak berlaku atau menyatakan tidak ada perubahan. Rujuk teks pasal yang belum dicabut dan daftar pencabutan pada Permenaker 11/2026.
+
+### 1. Klasifikasi Tower Crane
+
+- Pasal 145 huruf b memasukkan Tower Crane ke dalam kelompok Operator keran angkat.
+- Pasal 147 membagi Operator keran angkat menjadi Kelas III, Kelas II, dan Kelas I.
+- Lampiran bagian 1, kelompok 1.3, secara khusus mengatur **keran menara (tower crane)**:
+  - tinggi menara sampai dengan 40 m: Kelas III;
+  - tinggi menara lebih dari 40 m sampai dengan 60 m: Kelas II;
+  - tinggi menara tanpa batasan ketinggian: Kelas I.
+- Lampiran tidak menggunakan tonase sebagai parameter kelas Tower Crane. Karena itu, jangan menerapkan ambang kapasitas mobile crane kepada tower crane. Ketinggian menara dan kelas pada Lisensi K3 harus diperiksa.
+- Peningkatan kelas diatur Pasal 149: operator Kelas III yang berpendidikan SMA/sederajat dapat naik ke Kelas II, dan Kelas II dapat naik ke Kelas I, dengan pengalaman sebagai operator sesuai kelasnya sekurang-kurangnya 2 tahun terus-menerus serta lulus uji sesuai kualifikasi. Peningkatan kelas bukan perpanjangan rutin.
+
+### 2. Kualifikasi operator
+
+Pasal 148 menetapkan:
+- Kelas III: pendidikan minimal SMP/sederajat; pengalaman minimal 1 tahun membantu pelayanan di bidangnya; sehat untuk bekerja menurut dokter; usia minimal 19 tahun; sertifikat kompetensi bidangnya; dan Lisensi K3.
+- Kelas II: pendidikan minimal SMA/sederajat; pengalaman minimal 1 tahun; sehat untuk bekerja; usia minimal 19 tahun; sertifikat kompetensi; dan Lisensi K3.
+- Kelas I: pendidikan minimal SMA/sederajat; pengalaman minimal 2 tahun; sehat untuk bekerja; usia minimal 20 tahun; sertifikat kompetensi; dan Lisensi K3.
+
+### 3. Masa berlaku dan checklist perpanjangan
+
+Pasal 162 ayat (2): Lisensi K3 Teknisi, Operator, dan/atau Juru Ikat (rigger) berlaku **5 tahun** dan dapat diperpanjang untuk jangka waktu yang sama.
+
+Pasal 162 ayat (4): permohonan perpanjangan Lisensi K3 Operator diajukan oleh **Pengurus dan/atau Pengusaha kepada Direktur Jenderal** dengan:
+1. asli Lisensi K3 yang akan diperpanjang;
+2. surat keterangan sehat untuk bekerja dari dokter;
+3. fotokopi KTP;
+4. fotokopi sertifikat kompetensi sesuai jenis dan kualifikasinya;
+5. pas foto berwarna ukuran 2 x 3 cm sebanyak 3 lembar dan 4 x 6 cm sebanyak 2 lembar.
+
+Pasal 162 ayat (5): permohonan diajukan paling lambat **30 hari sebelum masa berlaku berakhir**. Jangan menambahkan dokumen sebagai kewajiban hukum tanpa dasar pasal atau SOP portal terkini; format unggahan tetap harus diperiksa.
+
+### 4. Keterikatan perusahaan dan pindah kerja
+
+Pasal 163 ayat (1): Lisensi K3 hanya berlaku selama personel bekerja di perusahaan yang mengajukan permohonan. Pasal 163 ayat (2): jika operator pindah perusahaan sebelum lisensi berakhir, perubahan dapat diajukan oleh perusahaan tempat bekerja yang baru. Ini harus ditangani sebagai perubahan data/perusahaan, bukan otomatis perpanjangan biasa.
+
+### 5. SOP TemanK3 dan batas validasi operasional
+
+TemanK3 mempublikasikan User Guide **Tata Cara Perpanjangan Personel V 2.1** (20 Juli 2022) dan portal Personel menyediakan kanal perpanjangan Lisensi/SKP Personel K3. Namun, panduan publik tersebut bersifat umum dan tidak memberikan checklist khusus Tower Crane yang bisa dianggap menggantikan verifikasi transaksi aktual. Sebelum kasus pertama, cocokkan menu aktual pada akun Adyuta, kategori dan kelas yang dipilih, format/ukuran unggahan, dan perlakuan terhadap lisensi kedaluwarsa atau perubahan perusahaan.
+
+Akses umum Adyuta untuk pengajuan perpanjangan SKP/SIO telah dikonfirmasi pemilik usaha berdasarkan SKP Pembinaan. Pengusaha/Pengurus tetap menjadi pemohon formal sesuai Pasal 162 ayat (4); Adyuta mendampingi administrasi/pengajuan dan bukan penerbit lisensi atau pengambil keputusan.
+
+### 6. Keputusan katalog dan halaman
+
+- **Layak menjadi halaman informasi/konsultasi tersendiri:** “Perpanjangan Lisensi K3 Operator Tower Crane”.
+- Slug: `/layanan/perpanjangan-sio-operator-tower-crane/`.
+- Halaman menjelaskan kelas berdasarkan tinggi menara, masa berlaku 5 tahun, tenggat H-30, dokumen Pasal 162 ayat (4), dan perubahan perusahaan menurut Pasal 163.
+- Tidak menampilkan tarif/PNBP karena belum ada keputusan tarif khusus Tower Crane. Jangan menyalin harga Mobile Crane atau tarif Operator umum.
+- Konsultasi awal gratis ditangani Rita pukul 09.00–17.00 WIB. Dokumen pribadi dikumpulkan hanya melalui kanal aman setelah konsultasi.
+- Tidak menjanjikan persetujuan atau tanggal terbit.
+
+### 7. Checklist Tahap 10/14
+
+- [x] Memeriksa dasar hukum dan pencabutan sebagian Permenaker 8/2020 oleh Permenaker 11/2026.
+- [x] Memastikan Tower Crane termasuk Operator keran angkat (Pasal 145 huruf b).
+- [x] Memastikan klasifikasi Tower Crane berdasarkan tinggi menara (Lampiran kelompok 1.3).
+- [x] Memeriksa persyaratan kelas operator (Pasal 148) dan peningkatan kelas (Pasal 149).
+- [x] Memastikan masa berlaku 5 tahun dan tenggat H-30 (Pasal 162 ayat (2) dan ayat (5)).
+- [x] Menyusun checklist dokumen sesuai Pasal 162 ayat (4).
+- [x] Memetakan pihak pengaju dan perubahan perusahaan (Pasal 162 ayat (4) dan Pasal 163).
+- [x] Membuat halaman informasi/konsultasi khusus Operator Tower Crane.
+- [ ] Memvalidasi menu transaksi dan format unggahan Tower Crane pada akun TemanK3 Adyuta.
+- [ ] Menetapkan tarif dan ketentuan komersial khusus sebelum tarif dipublikasikan.
+
+**Status Tahap 10:** riset regulasi, nomenklatur, klasifikasi tinggi menara, checklist, tenggat, dan kasus pindah perusahaan selesai; halaman informasi dibuat. Validasi transaksi portal dan tarif masih terbuka. Berikutnya **Tahap 11/14 — SIO Operator Overhead Crane**.
+
+### Sumber
+
+- JDIH Kemnaker — Permenaker 8 Tahun 2020: https://jdih.kemnaker.go.id/peraturan/detail/1668/peraturan-menteri-ketenagakerjaan-nomor-8-tahun-2020
+- Naskah resmi Permenaker 8/2020, Pasal 145, 147–149, 162–163 dan Lampiran: https://jdih.kemnaker.go.id/asset/data_puu/Permen_8_Tahun_2020.pdf
+- JDIH BPK — Permenaker 11 Tahun 2026, pencabutan sebagian ketentuan Permenaker 8/2020: https://peraturan.bpk.go.id/Details/351282/permenaker-no-11-tahun-2026
+- TemanK3 — Tata Cara Perpanjangan Personel V 2.1: https://temank3.kemnaker.go.id/page/perundangan_detail/85/22abeaca7676f3ae0b3860ee54c8fd2d
+- TemanK3 — Portal Personel K3: https://temank3.kemnaker.go.id/page/personel
