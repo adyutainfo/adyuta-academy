@@ -4,15 +4,15 @@ id: 922
 ulid: "01KCVZJQ7M0000000000000922"
 serviceSlug: "perpanjangan-sio-operator-robotik-konveyor"
 slug: "perpanjangan-sio-operator-robotik-konveyor"
-title: "Konsultasi Perpanjangan Lisensi K3 Operator Robotik dan Konveyor"
-description: "Informasi perpanjangan Lisensi K3 Operator Automated Guided Vehicle, sabuk berjalan, ban berjalan, dan rantai berjalan."
+title: "Perpanjangan Lisensi K3 Operator Robotik dan Konveyor"
+description: "Perpanjangan Lisensi K3 Operator Robotik dan Konveyor adalah layanan informasi dan konsultasi awal untuk memeriksa kategori dokumen, persyaratan, masa berlaku, dan kelayakan pendampingan perpanjangan sesuai ketentuan yang berlaku."
 pubDate: "2026-12-13T00:00:00Z"
 updatedDate: "2026-12-13T18:00:00+07:00"
 draft: false
 hero:
   eyebrow: "Informasi layanan · Konsultasi awal gratis"
-  title: "Konsultasi Perpanjangan Lisensi K3 Operator Robotik dan Konveyor"
-  description: "Informasi perpanjangan Lisensi K3 Operator Automated Guided Vehicle, sabuk berjalan, ban berjalan, dan rantai berjalan. Kategori, kompetensi, masa berlaku, dan perusahaan pengaju diperiksa sebelum lingkup pendampingan dikonfirmasi."
+  title: "Perpanjangan Lisensi K3 Operator Robotik dan Konveyor"
+  description: "Perpanjangan Lisensi K3 Operator Robotik dan Konveyor adalah layanan informasi dan konsultasi awal untuk memeriksa kategori dokumen, persyaratan, masa berlaku, dan kelayakan pendampingan perpanjangan sesuai ketentuan yang berlaku."
   actionLabel: "Konsultasi awal"
   actionMessage: "Halo Adyuta Academy, saya ingin berkonsultasi mengenai perpanjangan Lisensi K3 Operator Robotik dan Konveyor."
 references:
