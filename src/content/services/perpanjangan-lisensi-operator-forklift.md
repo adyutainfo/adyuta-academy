@@ -4,15 +4,15 @@ id: 908
 ulid: "01KCVZJQ7M0000000000000908"
 serviceSlug: "perpanjangan-lisensi-operator-forklift"
 slug: "perpanjangan-lisensi-operator-forklift"
-title: "Konsultasi Perpanjangan Lisensi K3 Operator Forklift"
-description: "Informasi awal perpanjangan Lisensi K3 Operator forklift/lifttruck kelas I dan II berdasarkan Permenaker 8 Tahun 2020."
+title: "Perpanjangan Lisensi K3 Operator Forklift"
+description: "Perpanjangan Lisensi K3 Operator Forklift adalah layanan informasi dan konsultasi awal untuk memeriksa kategori dokumen, persyaratan, masa berlaku, dan kelayakan pendampingan perpanjangan sesuai ketentuan yang berlaku."
 pubDate: "2026-12-13T00:00:00Z"
 updatedDate: "2026-12-13T17:00:00+07:00"
 draft: false
 hero:
   eyebrow: "Layanan konsultasi perpanjangan Lisensi K3"
-  title: "Konsultasi Perpanjangan Lisensi K3 Operator Forklift"
-  description: "Informasi konsultasi perpanjangan Lisensi K3 Operator forklift/lifttruck kelas I dan II. Jenis alat, kapasitas, kelas lisensi, dokumen, dan perusahaan pengaju akan diperiksa pada konsultasi awal sebelum lingkup pendampingan dikonfirmasi."
+  title: "Perpanjangan Lisensi K3 Operator Forklift"
+  description: "Perpanjangan Lisensi K3 Operator Forklift adalah layanan informasi dan konsultasi awal untuk memeriksa kategori dokumen, persyaratan, masa berlaku, dan kelayakan pendampingan perpanjangan sesuai ketentuan yang berlaku."
   actionLabel: "Konsultasi awal"
   actionMessage: "Halo Adyuta Academy, saya ingin berkonsultasi mengenai perpanjangan Lisensi K3 Operator forklift/lifttruck."
 references:
