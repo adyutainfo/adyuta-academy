@@ -71,7 +71,8 @@ blocks:
   - type: "article-process"
     id: "process-skp-ahli-k3-elevator-eskalator"
     title: "Alur konsultasi dan pendampingan"
-    steps:
+    description: "Tahapan konsultasi awal dan pendampingan; pengajuan resmi tetap mengikuti ketentuan instansi berwenang."
+    items:
       - title: "Konsultasi awal"
         description: "Rita menerima konsultasi awal gratis pada pukul 09.00–17.00 WIB."
       - title: "Pemeriksaan dokumen"
@@ -83,10 +84,7 @@ blocks:
   - type: "article-notice"
     id: "notice-skp-ahli-k3-elevator-eskalator"
     title: "Catatan penting"
-    paragraphs:
-      - "Jika Ahli K3 pindah perusahaan/instansi, status keputusan penunjukan harus diperiksa tersendiri; jangan menganggapnya sebagai perpanjangan rutin."
-      - "Adyuta Academy membantu pemeriksaan administrasi dan pengajuan sesuai akses serta prosedur yang berlaku. Adyuta bukan penerbit SKP dan tidak menjamin persetujuan atau tanggal terbit."
-      - "Belum ada tarif publik khusus untuk kategori ini. Biaya dan PNBP yang berlaku akan dijelaskan melalui penawaran tertulis setelah pemeriksaan kasus."
+    text: "Jika Ahli K3 pindah perusahaan/instansi, status keputusan penunjukan harus diperiksa tersendiri; jangan menganggapnya sebagai perpanjangan rutin. Adyuta Academy membantu pemeriksaan administrasi dan pengajuan sesuai akses serta prosedur yang berlaku. Adyuta bukan penerbit SKP dan tidak menjamin persetujuan atau tanggal terbit. Belum ada tarif publik khusus untuk kategori ini. Biaya dan PNBP yang berlaku akan dijelaskan melalui penawaran tertulis setelah pemeriksaan kasus."
   - type: "article-faq"
     id: "faq-skp-ahli-k3-elevator-eskalator"
     title: "Pertanyaan umum"
