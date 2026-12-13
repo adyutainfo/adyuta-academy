@@ -44,4 +44,5 @@ test('approved public tariffs remain centralized and unpublished category tariff
   assert.equal(serviceManifest['perpanjangan-skp-ahli-k3-paa'].showTariff, false);
   assert.equal(serviceManifest['perpanjangan-skp-ahli-k3-elevator-eskalator'].showTariff, false);
   assert.equal(serviceManifest['perpanjangan-sio-juru-ikat-rigger'].showTariff, false);
+  assert.deepEqual(serviceManifest['perpanjangan-lisensi-ptp'].tariffIds, ['sioOperator', 'lisensiTeknisiPetugas']);
 });
