@@ -4,15 +4,15 @@ id: 926
 ulid: "01KCVZJQ7M0000000000000926"
 serviceSlug: "perpanjangan-sio-operator-hydraulic-drilling-piling"
 slug: "perpanjangan-sio-operator-hydraulic-drilling-piling"
-title: "Konsultasi Perpanjangan Lisensi K3 Operator Hydraulic Drilling Rig dan Piling Crane"
-description: "Informasi perpanjangan Lisensi K3 Operator Hydraulic Drilling Rig dan Piling Crane/Mesin Pancang."
+title: "Perpanjangan Lisensi K3 Operator Hydraulic Drilling Rig dan Piling Crane"
+description: "Perpanjangan Lisensi K3 Operator Hydraulic Drilling Rig dan Piling Crane adalah layanan informasi dan konsultasi awal untuk memeriksa kategori dokumen, persyaratan, masa berlaku, dan kelayakan pendampingan perpanjangan sesuai ketentuan yang berlaku."
 pubDate: "2026-12-13T00:00:00Z"
 updatedDate: "2026-12-13T18:00:00+07:00"
 draft: false
 hero:
   eyebrow: "Informasi layanan · Konsultasi awal gratis"
-  title: "Konsultasi Perpanjangan Lisensi K3 Operator Hydraulic Drilling Rig dan Piling Crane"
-  description: "Informasi perpanjangan Lisensi K3 Operator Hydraulic Drilling Rig dan Piling Crane/Mesin Pancang. Kategori, kompetensi, masa berlaku, dan perusahaan pengaju diperiksa sebelum lingkup pendampingan dikonfirmasi."
+  title: "Perpanjangan Lisensi K3 Operator Hydraulic Drilling Rig dan Piling Crane"
+  description: "Perpanjangan Lisensi K3 Operator Hydraulic Drilling Rig dan Piling Crane adalah layanan informasi dan konsultasi awal untuk memeriksa kategori dokumen, persyaratan, masa berlaku, dan kelayakan pendampingan perpanjangan sesuai ketentuan yang berlaku."
   actionLabel: "Konsultasi awal"
   actionMessage: "Halo Adyuta Academy, saya ingin berkonsultasi mengenai perpanjangan Lisensi K3 Operator Hydraulic Drilling Rig dan Piling Crane."
 references:
