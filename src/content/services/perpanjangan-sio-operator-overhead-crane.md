@@ -4,15 +4,15 @@ id: 917
 ulid: "01KCVZJQ7M0000000000000917"
 serviceSlug: "perpanjangan-sio-operator-overhead-crane"
 slug: "perpanjangan-sio-operator-overhead-crane"
-title: "Konsultasi Perpanjangan Lisensi K3 Operator Overhead Crane"
-description: "Informasi konsultasi perpanjangan Lisensi K3 Operator Overhead Crane berdasarkan Permenaker 8 Tahun 2020, termasuk kelas berdasarkan kapasitas, dokumen, dan tenggat."
+title: "Perpanjangan Lisensi K3 Operator Overhead Crane"
+description: "Perpanjangan Lisensi K3 Operator Overhead Crane adalah layanan informasi dan konsultasi awal untuk memeriksa kategori dokumen, persyaratan, masa berlaku, dan kelayakan pendampingan perpanjangan sesuai ketentuan yang berlaku."
 pubDate: "2026-12-13T00:00:00Z"
 updatedDate: "2026-12-13T17:00:00+07:00"
 draft: false
 hero:
   eyebrow: "Informasi layanan · Konsultasi awal gratis"
   title: "Perpanjangan Lisensi K3 Operator Overhead Crane"
-  description: "Konsultasi awal gratis untuk memeriksa jenis overhead crane, kapasitas angkat, kelas lisensi, masa berlaku, dokumen, dan perusahaan pengaju."
+  description: "Perpanjangan Lisensi K3 Operator Overhead Crane adalah layanan informasi dan konsultasi awal untuk memeriksa kategori dokumen, persyaratan, masa berlaku, dan kelayakan pendampingan perpanjangan sesuai ketentuan yang berlaku."
   actionLabel: "Konsultasikan kebutuhan"
   actionMessage: "Halo Adyuta Academy, saya ingin konsultasi perpanjangan Lisensi K3 Operator Overhead Crane."
 references:
