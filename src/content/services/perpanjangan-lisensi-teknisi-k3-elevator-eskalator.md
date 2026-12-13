@@ -66,7 +66,8 @@ blocks:
   - type: "article-process"
     id: "process-teknisi-k3-elevator-eskalator"
     title: "Alur konsultasi dan pendampingan"
-    steps:
+    description: "Tahapan konsultasi awal dan pendampingan; pengajuan resmi tetap mengikuti ketentuan instansi berwenang."
+    items:
       - title: "Konsultasi awal gratis"
         description: "Rita menerima konsultasi pukul 09.00–17.00 WIB."
       - title: "Verifikasi kategori dan status"
@@ -78,10 +79,7 @@ blocks:
   - type: "article-notice"
     id: "notice-teknisi-k3-elevator-eskalator"
     title: "Catatan penting"
-    paragraphs:
-      - "Permenaker 6 Tahun 2017 mengatur lisensi hanya berlaku selama personel bekerja di perusahaan yang mengajukan permohonan. Jika pindah perusahaan, status lisensi perlu diperiksa sebelum diproses."
-      - "Adyuta membantu administrasi dan pengajuan sesuai prosedur. Adyuta bukan penerbit lisensi dan tidak menjamin persetujuan atau tanggal terbit."
-      - "Tarif khusus kategori ini belum dipublikasikan; biaya dan PNBP dijelaskan melalui penawaran tertulis setelah pemeriksaan kasus."
+    text: "Permenaker 6 Tahun 2017 mengatur lisensi hanya berlaku selama personel bekerja di perusahaan yang mengajukan permohonan. Jika pindah perusahaan, status lisensi perlu diperiksa sebelum diproses. Adyuta membantu administrasi dan pengajuan sesuai prosedur. Adyuta bukan penerbit lisensi dan tidak menjamin persetujuan atau tanggal terbit. Tarif khusus kategori ini belum dipublikasikan; biaya dan PNBP dijelaskan melalui penawaran tertulis setelah pemeriksaan kasus."
   - type: "article-faq"
     id: "faq-teknisi-k3-elevator-eskalator"
     title: "Pertanyaan umum"
