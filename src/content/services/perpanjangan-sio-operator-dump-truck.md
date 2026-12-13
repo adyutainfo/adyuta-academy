@@ -1,7 +1,7 @@
 ---
 type: "service"
-id: 911
-ulid: "01KCVZJQ7M0000000000000911"
+id: 928
+ulid: "01KCVZJQ7M0000000000000928"
 serviceSlug: "perpanjangan-sio-operator-dump-truck"
 slug: "perpanjangan-sio-operator-dump-truck"
 title: "Konsultasi Perpanjangan Lisensi K3 Operator Dump Truck"
