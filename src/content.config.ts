@@ -253,6 +253,7 @@ const services = defineCollection({
     type: z.literal('service'),
     ...identity,
     serviceSlug: z.string().min(1),
+    parentSlug: z.string().min(1).optional(),
     slug: z.string().min(1),
     title: z.string().min(1),
     description: z.string().min(1),
