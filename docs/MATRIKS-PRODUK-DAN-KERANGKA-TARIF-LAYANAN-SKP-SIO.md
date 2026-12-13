@@ -531,24 +531,28 @@ Sumber resmi:
 - Riwayat Permenaker 8/2020: https://peraturan.bpk.go.id/Details/163270/permenaker-no-8-tahun-2020
 
 
-### 14.13 Pelaksanaan Tahap 14/14 — kerangka SOP dan batas kesiapan operasional (13 Desember 2026)
+### 14.13 Pelaksanaan Tahap 14/14 — kerangka SOP dan pembaruan fakta operasional (13 Desember 2026)
 
 SOP pendukung telah dibuat pada `docs/SOP-MUTASI-DAN-KESIAPAN-OPERASIONAL-LAYANAN-SKP-SIO.md`. Hasil yang sudah dikerjakan:
 - Klasifikasi permintaan REN (perpanjangan), MUT (mutasi), COR (koreksi data), REP (penggantian dokumen), EXP (kedaluwarsa), CAT (salah kategori/kelas), dan SYS (gangguan sistem).
 - Dasar mutasi PAA pada Permenaker 8/2020 Pasal 163 ayat (1)–(2): perubahan sebelum masa berlaku berakhir melalui permohonan perusahaan tempat personel bekerja.
 - Dasar perubahan Lisensi Operator Pesawat Uap pada Permenaker 4/2025 Pasal 12 ayat (1)–(2): permohonan tempat kerja baru, mengikuti Pasal 9, dengan surat keterangan pindah kerja dari perusahaan sebelumnya.
 - PTP, Elevator/Eskalator, dan Teknisi Bejana memiliki ketentuan keterikatan lisensi pada perusahaan pengaju (masing-masing Pasal 122, Pasal 61, dan Pasal 63), tetapi belum ditemukan prosedur mutasi eksplisit dalam pasal yang diperiksa. Kategori ini tidak boleh diproses dengan asumsi prosedur PAA/Pesawat Uap.
-- Alur kasus, status tracker, pembagian peran berbasis jabatan (nama petugas selain Rita belum ditetapkan), perlindungan dokumen, kontrol penawaran/pembayaran, dan QA disusun sebagai rancangan.
+- Alur kasus, status tracker, kontrol dokumen, penawaran/pembayaran, dan QA disusun. Penugasan petugas operasional mengikuti informasi internal yang telah disampaikan pemilik usaha; jangan menyatakan petugas belum ditunjuk atau meminta penetapan ulang.
 
-**Yang belum selesai dan tidak boleh dianggap selesai secara administratif:**
-1. Uji akun/hak akses/menu/flow TemanK3 aktual untuk tiap kategori dan jenis transaksi.
-2. Penunjukan pemeriksa regulasi, operator portal, pengelola dokumen/data, serta petugas keuangan.
-3. Penetapan dan pengujian kanal aman, pemberitahuan privasi, persetujuan, retensi, penghapusan, serta penanganan insiden.
-4. Persetujuan pemilik usaha atas SLA, uang muka, termin, masa berlaku penawaran, pajak/invoice, pembatalan, dan refund.
-5. Template penawaran/otorisasi/checklist kategori dan bukti submit.
-6. Uji kasus nyata yang sah/terkontrol dan QA hasilnya.
+**Fakta operasional yang telah dikonfirmasi pemilik usaha:**
+1. Adyuta merupakan PJK3 Pembinaan dan memiliki SKP Pembinaan.
+2. Pengajuan SKP/SIO melalui TemanK3 telah dilakukan dalam kegiatan operasional sehari-hari; uji akun/menu umum bukan pekerjaan tertunda.
+3. Petugas operasional telah diinformasikan sebelumnya kepada asisten; dokumentasi tidak boleh menyatakan petugas belum ditunjuk atau meminta penetapan ulang.
 
-**Status Tahap 14/14: sebagian selesai — kerangka SOP dan klasifikasi telah disusun; go-live mutasi/kesiapan lintas kategori menunggu bukti portal aktual dan keputusan internal.** Status ini sengaja tidak ditandai selesai penuh karena data yang dibutuhkan tidak dapat digantikan dengan asumsi.
+**Pekerjaan dokumentasi/keputusan yang masih perlu diaudit:**
+1. Cocokkan kanal aman, pemberitahuan privasi, persetujuan, retensi/penghapusan, dan penanganan insiden dengan kebijakan internal Adyuta.
+2. Cocokkan SLA, uang muka, termin, masa berlaku penawaran, pajak/invoice, pembatalan, dan refund dengan keputusan pemilik usaha yang sudah ada.
+3. Pastikan template penawaran/otorisasi/checklist kategori, bukti submit, dan laporan status tersedia.
+4. Lengkapi prosedur kasus khusus mutasi/koreksi/penggantian dokumen sesuai aturan dan transaksi aktual.
+5. Selesaikan QA build, rendered HTML, tautan/CTA, manifest, dan production.
+
+**Status Tahap 14/14: kerangka SOP dan alur transaksi rutin telah disusun; validasi akses TemanK3 dan penetapan petugas bukan lagi blocker. Penutupan penuh menunggu audit kebijakan tertulis, template, dan QA yang relevan.**
 
 Tarif, aktivasi, dan halaman website tidak diubah. `src/data/service-manifest.ts` tetap menjadi sumber tunggal runtime; tidak ada harga baru atau kategori konsultasi yang diaktifkan.
 
