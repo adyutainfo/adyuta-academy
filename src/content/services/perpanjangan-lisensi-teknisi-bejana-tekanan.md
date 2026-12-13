@@ -4,15 +4,15 @@ id: 907
 ulid: "01KCVZJQ7M0000000000000907"
 serviceSlug: "perpanjangan-lisensi-teknisi-bejana-tekanan"
 slug: "perpanjangan-lisensi-teknisi-bejana-tekanan"
-title: "Konsultasi Perpanjangan Lisensi K3 Teknisi Bejana Tekanan dan Tangki Timbun"
-description: "Informasi awal perpanjangan Lisensi K3 Teknisi Bejana Tekanan dan Tangki Timbun berdasarkan Permenaker 37 Tahun 2016."
+title: "Perpanjangan Lisensi K3 Teknisi Bejana Tekanan dan Tangki Timbun"
+description: "Perpanjangan Lisensi K3 Teknisi Bejana Tekanan dan Tangki Timbun adalah layanan informasi dan konsultasi awal untuk memeriksa kategori dokumen, persyaratan, masa berlaku, dan kelayakan pendampingan perpanjangan sesuai ketentuan yang berlaku."
 pubDate: "2026-12-13T00:00:00Z"
 updatedDate: "2026-12-13T17:00:00+07:00"
 draft: false
 hero:
   eyebrow: "Informasi layanan · Konsultasi awal gratis"
-  title: "Konsultasi Perpanjangan Lisensi K3 Teknisi Bejana Tekanan dan Tangki Timbun"
-  description: "Informasi awal perpanjangan Lisensi K3 Teknisi Bejana Tekanan dan Tangki Timbun. Konsultasi awal gratis; kualifikasi teknisi, hubungan kerja, hak akses, SOP, serta ruang lingkup PJK3 diperiksa sebelum kasus diterima."
+  title: "Perpanjangan Lisensi K3 Teknisi Bejana Tekanan dan Tangki Timbun"
+  description: "Perpanjangan Lisensi K3 Teknisi Bejana Tekanan dan Tangki Timbun adalah layanan informasi dan konsultasi awal untuk memeriksa kategori dokumen, persyaratan, masa berlaku, dan kelayakan pendampingan perpanjangan sesuai ketentuan yang berlaku."
   actionLabel: "Konsultasi awal"
   actionMessage: "Halo Adyuta Academy, saya ingin menanyakan informasi awal perpanjangan Lisensi K3 Teknisi Bejana Tekanan dan Tangki Timbun."
 references:
