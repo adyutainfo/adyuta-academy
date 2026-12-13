@@ -491,3 +491,22 @@ Ketentuan implementasi:
 6. Dokumen matriks ini tetap menjadi catatan keputusan, dasar tata kelola, dan riwayat validasi. Untuk nilai yang dipakai aplikasi saat build/render, manifest adalah rujukan teknis yang otoritatif.
 
 Kontrak otomatis tersedia pada `tests/service-manifest-contract.test.mjs`: seluruh layanan harus terdaftar di manifest, dan konten layanan tidak boleh mengandung harga hardcoded atau frontmatter `pricing`.
+
+
+### 14.10 Pembaruan Tahap 13 — klasifikasi Operator Alat Berat dan Dump Truck (13 Desember 2026)
+
+JDIH Kemnaker mencantumkan Permenaker 8 Tahun 2020 berstatus Berlaku. Pasal 151 huruf a secara eksplisit mengelompokkan excavator, excavator grapple, backhoe, loader, dozer, traktor, grader, concrete paver, asphalt paver, asphalt sprayer, asphalt finisher, serta compactor/vibrator roller sebagai Operator alat berat. Pasal 151 huruf d memasukkan dump truck dan jenis kendaraan truk lain yang disebutkan ke kelompok Operator truk. Wheel Loader dan Motor Grader adalah istilah pasar yang perlu dicocokkan dengan nomenklatur “loader” dan “grader” pada dokumen aktual.
+
+Pasal 152 ayat (2) mengecualikan excavator, excavator grapple, backhoe, loader, dozer, traktor, grader, concrete paver, asphalt paver, asphalt sprayer, asphalt finisher, dan compactor/vibrator roller dari pembagian kelas I/II pada Pasal 152 ayat (1). Persyaratan operator untuk kategori yang dikecualikan tersebut dan Operator truk mengacu Pasal 155: pendidikan minimal SMP/sederajat, pengalaman minimal 1 tahun membantu pelayanan di bidangnya, sehat untuk bekerja menurut dokter, usia minimal 19 tahun, sertifikat kompetensi bidangnya, dan Lisensi K3.
+
+Lisensi K3 Operator berlaku 5 tahun dan dapat diperpanjang (Pasal 162 ayat (2)). Pengusaha dan/atau Pengurus mengajukan permohonan paling lambat 30 hari sebelum berakhir, dengan dokumen Pasal 162 ayat (4): Lisensi K3 asli, surat sehat kerja, KTP, sertifikat kompetensi sesuai jenis/kualifikasi, dan pas foto 2x3 (3 lembar) serta 4x6 (2 lembar). Lisensi terkait perusahaan pengaju dan perubahan karena pindah perusahaan mengikuti Pasal 163.
+
+Halaman konsultasi awal telah dibuat:
+- `perpanjangan-sio-operator-alat-berat` — Excavator, Bulldozer/Dozer, Loader/Wheel Loader, Backhoe, Tractor, Grader/Motor Grader, dan alat berat sejenis yang disebut Pasal 151.
+- `perpanjangan-sio-operator-dump-truck` — Operator Dump Truck dalam kelompok Operator truk Pasal 151 huruf d.
+
+Kedua halaman tidak menampilkan tarif; relasi tarif acuan SIO Operator pada manifest disembunyikan (`showTariff: false`). Keduanya berstatus informasi/konsultasi, bukan produk siap transaksi. SOP TemanK3, menu transaksi, kelengkapan kasus, dan pembagian peran dengan Pengusaha/Pengurus tetap harus diverifikasi.
+
+Sumber primer: [Permenaker 8 Tahun 2020 pada JDIH Kemnaker](https://jdih.kemnaker.go.id/peraturan/detail/1668/peraturan-menteri-nomor-8-tahun-2020) dan [naskah PDF resmi](https://jdih.kemnaker.go.id/asset/data_puu/Permen_8_Tahun_2020.pdf).
+
+Kategori Pasal 151 huruf b (kereta), huruf c (personal basket/manlift/boomlift/scissor lift/hydraulic stairs), huruf e (robotik/konveyor), serta Pesawat Angkat non-crane masih perlu dipetakan sebelum diputuskan perlu halaman terpisah atau cukup menjadi subkategori.
