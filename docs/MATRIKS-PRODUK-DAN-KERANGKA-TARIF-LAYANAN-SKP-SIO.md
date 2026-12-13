@@ -394,7 +394,7 @@ Pada 13 Desember 2026, URL berikut diverifikasi mengembalikan HTTP `200 OK` di p
 - [Elevator dan Eskalator](https://www.adyuta-academy.id/layanan/perpanjangan-lisensi-elevator-eskalator/)
 - [Teknisi Bejana Tekanan](https://www.adyuta-academy.id/layanan/perpanjangan-lisensi-teknisi-bejana-tekanan/)
 
-### 14.7 Aturan pemeliharaan checklist
+### 14.8 Aturan pemeliharaan checklist
 
 - Matriks ini adalah **sumber induk status produk dan checklist katalog**. Dokumen riset, validasi regulasi, operasional, dan roadmap menjadi dokumen pendukung; hindari membuat checklist paralel yang menduplikasi tabel ini.
 - Setiap perubahan status harus mencatat tanggal, sumber resmi/SOP yang diperiksa, hasil akses aktual, halaman/slug terkait, dan commit implementasi bila ada.
