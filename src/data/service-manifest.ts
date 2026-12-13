@@ -111,7 +111,7 @@ export const serviceManifest: Record<string, ServiceManifestEntry> = {
     productName: 'Perpanjangan SKP Ahli K3 Bidang PAA',
     activation: 'consultation',
     tariffId: 'skpAhliK3Spesialis',
-    showTariff: true,
+    showTariff: false,
   },
   'perpanjangan-skp-ahli-k3-elevator-eskalator': {
     category: 'SKP Ahli K3 Elevator dan Eskalator',
