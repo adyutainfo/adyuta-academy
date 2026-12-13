@@ -128,9 +128,9 @@ Tetap wajib dihindari:
 - [ ] Nama kanal resmi konsultasi dan kanal aman penyerahan dokumen.
 - [ ] Tarif pendampingan per kategori serta pemisahan biaya jasa dan biaya resmi.
 - [ ] Ketentuan pembatalan/pengembalian dana.
-- [ ] Daftar petugas yang berwenang mengakses sistem pengajuan.
-- [ ] Bukti status PJK3 Pembinaan, ruang lingkup kegiatan, akun, dan hak akses yang dapat digunakan.
-- [ ] Matriks kategori SKP/lisensi/SIO yang benar-benar dapat diajukan melalui akses Adyuta.
+- [x] Penugasan petugas operasional mengikuti informasi internal Adyuta yang telah disampaikan kepada asisten; tidak perlu penetapan ulang.
+- [x] Status Adyuta sebagai PJK3 Pembinaan dengan SKP Pembinaan dan penggunaan TemanK3 untuk pengajuan SKP/SIO dalam kegiatan sehari-hari telah dikonfirmasi pemilik usaha.
+- [ ] Matriks kategori tetap dipelihara untuk membedakan nomenklatur, dasar regulasi, pihak pengaju formal, dan persyaratan; bukan untuk menguji ulang akses umum Adyuta.
 - [ ] SLA internal respons, pemeriksaan dokumen, dan pembaruan status.
 - [ ] Hari operasional (termasuk Sabtu/Minggu/libur) dan kanal eskalasi.
 - [ ] Pemberitahuan privasi, masa simpan, akses, dan penghapusan data.
@@ -177,7 +177,7 @@ Keputusan hukum awal:
 
 Status kesiapan:
 - Rita tetap petugas konsultasi awal pukul 09.00–17.00 WIB.
-- Nama pemeriksa regulasi, operator portal, pengelola dokumen/data, dan keuangan belum ditetapkan.
+- Penugasan pemeriksa regulasi, operator portal, pengelola dokumen/data, dan keuangan mengikuti pembagian internal yang telah disampaikan pemilik usaha; jangan meminta penetapan ulang atau mencatatnya sebagai belum ditetapkan.
 - Kanal aman, persetujuan pemrosesan data, retensi/penghapusan, SLA final, termin, pembatalan, dan refund belum disahkan.
-- Menu/flow TemanK3 harus diuji pada akun resmi saat transaksi aktual; panduan versi lama hanya referensi.
+- Transaksi TemanK3 telah dijalankan Adyuta sehari-hari. Untuk kategori atau jenis transaksi khusus, catat persyaratan aktual saat kasus ditangani; jangan menjadikan pengujian akun/menu umum sebagai prasyarat operasional.
 - Sampai seluruh gerbang disetujui dan diuji, konsultasi awal tetap gratis dan tidak boleh dipasarkan sebagai jaminan semua kasus dapat diproses.
