@@ -407,3 +407,27 @@ Pada 13 Desember 2026, URL berikut diverifikasi mengembalikan HTTP `200 OK` di p
 - Konsultasi awal gratis. Tarif tersebut berlaku untuk proses standar setelah pemeriksaan awal kelengkapan dan kelayakan dokumen.
 - Jika ditemukan kondisi khusus di luar ruang lingkup standar, Adyuta menjelaskan ruang lingkup dan biaya tambahan melalui penawaran tertulis sebelum pekerjaan dimulai.
 - Harga kompetitor yang ditemukan menjadi pembanding pasar, bukan dasar untuk mengubah tarif yang telah diputuskan pemilik usaha.
+
+
+### 14.9 Roadmap bernomor untuk pekerjaan lanjutan — 14 tahap
+
+Nomor tahap berikut menjadi acuan pelaporan agar sisa pekerjaan selalu terukur. Tahap hanya dinyatakan selesai setelah riset kategori dan keputusan status produknya dicatat; pembuatan halaman publik tidak otomatis termasuk jika kategori tidak layak sebagai produk perpanjangan.
+
+| Tahap | Pekerjaan | Status |
+|---:|---|---|
+| 1/14 | SKP Ahli K3 Konstruksi | Sedang dikerjakan; hasil awal: perlu membedakan SKP penunjukan Ahli K3 Kemnaker dengan SKK Konstruksi/sertifikat kompetensi LPJK. |
+| 2/14 | SKP Ahli K3 Listrik | Belum dikerjakan |
+| 3/14 | SKP Ahli K3 Kimia | Belum dikerjakan |
+| 4/14 | SKP Ahli K3 Kebakaran | Belum dikerjakan |
+| 5/14 | SKP Ahli K3 Pesawat Uap/Bejana Tekan | Belum dikerjakan |
+| 6/14 | SKP Ahli K3 Pesawat Tenaga dan Produksi (PTP) | Belum dikerjakan |
+| 7/14 | SKP Ahli K3 Elevator/Eskalator | Belum dikerjakan |
+| 8/14 | SIO Juru Ikat (Rigger) | Belum dikerjakan |
+| 9/14 | SIO Operator Mobile Crane | Belum dikerjakan |
+| 10/14 | SIO Operator Tower Crane | Belum dikerjakan |
+| 11/14 | SIO Operator Overhead Crane | Belum dikerjakan |
+| 12/14 | SIO Operator Gondola | Belum dikerjakan; klasifikasi alat dan nomenklatur harus dipastikan |
+| 13/14 | Klasifikasi kategori SIO PAA lain dan alat berat yang belum dipetakan | Belum dikerjakan; termasuk verifikasi jenis alat, kelas, dan dasar lisensi |
+| 14/14 | Penutupan alur mutasi/perubahan data dan kesiapan operasional lintas kategori | Belum dikerjakan; SOP, pihak pengaju, petugas/SLA, kanal aman, pembayaran/refund, dan QA |
+
+**Perhitungan sisa:** setelah Tahap 1 selesai, tersisa 13 tahap. Daftar ini adalah 14 paket pekerjaan riset/validasi, bukan 14 halaman yang pasti akan diterbitkan. Jika hasil hukum menunjukkan suatu nama bukan SKP/SIO Kemnaker yang dapat diperpanjang, tahap tetap dapat ditutup dengan keputusan “bukan produk perpanjangan” dan rekomendasi pengalihan yang benar.
