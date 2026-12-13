@@ -438,7 +438,7 @@ Nomor tahap berikut menjadi acuan pelaporan agar sisa pekerjaan selalu terukur. 
 | 10/14 | Lisensi K3/SIO Operator Tower Crane | Riset regulasi, klasifikasi tinggi menara/kelas, checklist perpanjangan, dan halaman informasi selesai; validasi transaksi TemanK3 dan tarif masih terbuka. |
 | 11/14 | Lisensi K3/SIO Operator Overhead Crane | Riset regulasi, klasifikasi kapasitas/kelas, checklist perpanjangan, dan halaman informasi selesai; validasi transaksi TemanK3 dan tarif masih terbuka. |
 | 12/14 | Lisensi K3/SIO Operator Gondola | Riset regulasi, kategori personal platform/non-kelas, persyaratan, checklist perpanjangan, dan halaman informasi selesai; validasi transaksi TemanK3 dan tarif masih terbuka. |
-| 13/14 | Klasifikasi kategori SIO PAA lain dan alat berat yang belum dipetakan | Belum dikerjakan; termasuk verifikasi jenis alat, kelas, dan dasar lisensi |
+| 13/14 | Klasifikasi kategori SIO PAA lain dan alat berat yang belum dipetakan | **Selesai** — inventaris Pasal 145/151, sembilan halaman tambahan, audit tumpang tindih, dan sinkronisasi manifest/roadmap ditutup. SOP transaksi TemanK3 dan validasi kasus nyata dialihkan ke gerbang operasional Tahap 14/14. |
 | 14/14 | Penutupan alur mutasi/perubahan data dan kesiapan operasional lintas kategori | Belum dikerjakan; SOP, pihak pengaju, petugas/SLA, kanal aman, pembayaran/refund, dan QA |
 
 **Perhitungan sisa:** setelah Tahap 1 selesai, tersisa 13 tahap. Daftar ini adalah 14 paket pekerjaan riset/validasi, bukan 14 halaman yang pasti akan diterbitkan. Jika hasil hukum menunjukkan suatu nama bukan SKP/SIO Kemnaker yang dapat diperpanjang, tahap tetap dapat ditutup dengan keputusan “bukan produk perpanjangan” dan rekomendasi pengalihan yang benar.
@@ -542,3 +542,38 @@ Halaman konsultasi baru yang didaftarkan di manifest:
 Semua entri berstatus consultation, tarif tidak ditampilkan (showTariff: false), dan belum diaktifkan sebagai produk transaksi sampai SOP TemanK3, kecocokan dokumen, dan kelayakan kasus diverifikasi.
 
 Sumber primer: [Permenaker 8 Tahun 2020 — JDIH Kemnaker](https://jdih.kemnaker.go.id/peraturan/detail/1668/peraturan-menteri-nomor-8-tahun-2020), [naskah PDF resmi](https://jdih.kemnaker.go.id/asset/data_puu/Permen_8_Tahun_2020.pdf), dan [Permenaker 11 Tahun 2026 — JDIH BPK](https://peraturan.bpk.go.id/Details/351282/permenaker-no-11-tahun-2026).
+
+
+### 14.12 Penutupan Tahap 13/14 — klasifikasi SIO PAA dan alat berat (13 Desember 2026)
+
+**Status: selesai — 4/4 sub-tahap ditutup.**
+
+| Sub-tahap | Ruang lingkup | Hasil |
+|---|---|---|
+| 1/4 | Inventaris alat berat lain | Daftar eksplisit Pasal 151 huruf a dicocokkan dengan halaman Operator Alat Berat; tidak dibuat halaman duplikat. Alat “sejenis” yang tidak disebut satu per satu tetap diverifikasi kasus per kasus. |
+| 2/4 | Inventaris PAA khusus dan audit manifest | Kelompok Pasal 145 dan 151 dipetakan; halaman kategori cocok dengan manifest. Tidak ada perubahan aktivasi/tarif. |
+| 3/4 | Audit tumpang tindih kategori/halaman | Pembedaan personal basket/platform, robotik dua rumpun, subjenis crane, dongkrak/lier, kereta/wahana, serta hydraulic drilling/piling ditetapkan; tidak ada halaman yang perlu dihapus/digabung. |
+| 4/4 | Sinkronisasi matriks dan roadmap | Status Tahap 13, keputusan katalog, serta sisa gerbang operasional disinkronkan pada matriks dan roadmap. |
+
+Sembilan halaman informasi/konsultasi tambahan yang dipetakan dalam Tahap 13:
+- perpanjangan-sio-operator-alat-berat
+- perpanjangan-sio-operator-dump-truck
+- perpanjangan-sio-operator-personal-basket
+- perpanjangan-sio-operator-kereta
+- perpanjangan-sio-operator-robotik-konveyor
+- perpanjangan-sio-operator-dongkrak-lier
+- perpanjangan-sio-operator-alat-angkat-pengatur-posisi
+- perpanjangan-sio-operator-passenger-hoist
+- perpanjangan-sio-operator-hydraulic-drilling-piling
+
+Seluruh halaman tersebut tetap activation consultation dan showTariff false. Tarif SIO Operator Rp2.250.000 yang ditetapkan untuk kategori terverifikasi tidak otomatis menjadi harga publik bagi sembilan kategori ini. src/data/service-manifest.ts tetap menjadi satu-satunya sumber teknis untuk status publikasi dan tarif; tidak ada harga yang ditambahkan ke frontmatter atau konten halaman.
+
+**Batas yang dialihkan ke Tahap 14/14:** pemeriksaan menu/flow transaksi TemanK3 aktual per kategori, dokumen kasus nyata, peran formal Pengusaha/Pengurus, kanal aman pengiriman dokumen, biaya eksternal aktual, mutasi/perubahan data, penanganan pembayaran/refund, petugas/SLA, dan QA lintas kategori. Ini adalah kesiapan operasional, bukan kekurangan inventaris atau klasifikasi Tahap 13.
+
+**Catatan regulasi:** Permenaker 11 Tahun 2026 Pasal 53 huruf i mencatat pencabutan sebagian Permenaker 8/2020 pada Pasal 1 angka 5, Pasal 141 ayat (4), dan Pasal 173 ayat (3). Permenaker 15 Tahun 2026 mengubah beberapa pasal lain dari Permenaker 11/2026, bukan daftar pencabutan pada Pasal 53. JDIH BPK memberi label status ringkas “Tidak Berlaku” untuk Permenaker 8/2020, sementara riwayatnya mencatat pencabutan sebagian; karena itu gunakan bunyi pasal pencabutan dan pasal materi yang dirujuk, bukan label ringkas saja.
+
+Sumber resmi:
+- Permenaker 8/2020: https://jdih.kemnaker.go.id/peraturan/detail/1668/peraturan-menteri-nomor-8-tahun-2020
+- Permenaker 11/2026: https://jdih.kemnaker.go.id/peraturan/baca_digital/3070
+- Permenaker 15/2026: https://jdih.kemnaker.go.id/peraturan/baca_digital/3109
+- Riwayat Permenaker 8/2020: https://peraturan.bpk.go.id/Details/163270/permenaker-no-8-tahun-2020
