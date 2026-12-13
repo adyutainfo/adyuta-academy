@@ -3,6 +3,7 @@ type: "service"
 id: 912
 ulid: "01KCVZJQ7M0000000000000912"
 serviceSlug: "perpanjangan-lisensi-teknisi-k3-elevator-eskalator"
+parentSlug: "perpanjangan-lisensi-elevator-eskalator"
 slug: "perpanjangan-lisensi-teknisi-k3-elevator-eskalator"
 title: "Konsultasi Perpanjangan Lisensi Teknisi K3 Elevator dan Eskalator"
 description: "Informasi konsultasi perpanjangan Lisensi K3 Teknisi Elevator dan Eskalator berdasarkan Permenaker 6 Tahun 2017."
