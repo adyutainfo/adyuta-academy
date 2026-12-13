@@ -232,6 +232,55 @@ export const serviceManifest: Record<string, ServiceManifestEntry> = {
     tariffId: 'sioOperator',
     showTariff: false,
   },
+  'perpanjangan-sio-operator-personal-basket': {
+    category: 'Lisensi K3 Operator Personal Basket',
+    productName: 'Perpanjangan Lisensi K3 Operator Personal Basket',
+    activation: 'consultation',
+    tariffId: 'sioOperator',
+    showTariff: false,
+  },
+  'perpanjangan-sio-operator-kereta': {
+    category: 'Lisensi K3 Operator Kereta',
+    productName: 'Perpanjangan Lisensi K3 Operator Kereta dan Wahana',
+    activation: 'consultation',
+    tariffId: 'sioOperator',
+    showTariff: false,
+  },
+  'perpanjangan-sio-operator-robotik-konveyor': {
+    category: 'Lisensi K3 Operator Robotik dan Konveyor',
+    productName: 'Perpanjangan Lisensi K3 Operator Robotik dan Konveyor',
+    activation: 'consultation',
+    tariffId: 'sioOperator',
+    showTariff: false,
+  },
+  'perpanjangan-sio-operator-dongkrak-lier': {
+    category: 'Lisensi K3 Operator Dongkrak dan Lier',
+    productName: 'Perpanjangan Lisensi K3 Operator Dongkrak dan Lier',
+    activation: 'consultation',
+    tariffId: 'sioOperator',
+    showTariff: false,
+  },
+  'perpanjangan-sio-operator-alat-angkat-pengatur-posisi': {
+    category: 'Lisensi K3 Operator Alat Angkat Pengatur Posisi Benda Kerja',
+    productName: 'Perpanjangan Lisensi K3 Operator Alat Angkat Pengatur Posisi Benda Kerja',
+    activation: 'consultation',
+    tariffId: 'sioOperator',
+    showTariff: false,
+  },
+  'perpanjangan-sio-operator-passenger-hoist': {
+    category: 'Lisensi K3 Operator Passenger Hoist',
+    productName: 'Perpanjangan Lisensi K3 Operator Passenger Hoist',
+    activation: 'consultation',
+    tariffId: 'sioOperator',
+    showTariff: false,
+  },
+  'perpanjangan-sio-operator-hydraulic-drilling-piling': {
+    category: 'Lisensi K3 Operator Hydraulic Drilling Rig dan Piling Crane',
+    productName: 'Perpanjangan Lisensi K3 Operator Hydraulic Drilling Rig dan Piling Crane',
+    activation: 'consultation',
+    tariffId: 'sioOperator',
+    showTariff: false,
+  },
 };
 
 export function getServiceManifestEntry(serviceSlug: string): ServiceManifestEntry {
