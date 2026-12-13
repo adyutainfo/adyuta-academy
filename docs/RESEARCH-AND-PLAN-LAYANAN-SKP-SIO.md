@@ -1094,3 +1094,14 @@ Adyuta Academy memiliki SKP Pembinaan dan pemilik usaha telah mengonfirmasi bahw
 - Berita Negara RI 2020 Nomor 609, naskah Permenaker 8/2020: https://peraturan.go.id/files/bn609-2020.pdf
 - TemanK3 — Tata Cara Perpanjangan Personel V 2.1: https://temank3.kemnaker.go.id/page/perundangan_detail/85/22abeaca7676f3ae0b3860ee54c8fd2d
 - JDIH Kemnaker — PER.09/MEN/VII/2010 (tidak berlaku, dicabut Permenaker 8/2020): https://jdih.kemnaker.go.id/peraturan/detail/159/peraturan-menakertrans-nomor-per-09-men-vii-2010
+
+
+### Addendum — Pemisahan halaman layanan Elevator/Eskalator
+
+Atas permintaan pemilik, tiga kategori personel Elevator/Eskalator telah dipisahkan menjadi halaman layanan tersendiri:
+
+1. SKP Ahli K3: `src/content/services/perpanjangan-skp-ahli-k3-elevator-eskalator.md` — route `/layanan/perpanjangan-skp-ahli-k3-elevator-eskalator/`.
+2. Lisensi Teknisi K3: `src/content/services/perpanjangan-lisensi-teknisi-k3-elevator-eskalator.md` — route `/layanan/perpanjangan-lisensi-teknisi-k3-elevator-eskalator/`.
+3. Lisensi Operator K3: `src/content/services/perpanjangan-lisensi-operator-k3-elevator-eskalator.md` — route `/layanan/perpanjangan-lisensi-operator-k3-elevator-eskalator/`.
+
+Halaman lama `/layanan/perpanjangan-lisensi-elevator-eskalator/` dialihkan fungsinya menjadi panduan pemilihan layanan dan memuat tautan ke tiga halaman khusus tersebut. Keempat halaman menggunakan konsultasi awal gratis, tanpa mengarang tarif kategori yang belum disetujui.
