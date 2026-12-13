@@ -187,3 +187,27 @@ Sisa yang masih harus dikerjakan bukan lagi inventaris Tahap 13, melainkan kesia
 Sembilan halaman tambahan Tahap 13 semuanya merupakan informasi/konsultasi awal. Tidak ada perubahan harga atau aktivasi: activation consultation, showTariff false. Manifest tetap menjadi single source of truth tarif dan status publikasi.
 
 **Tahap berikutnya: 14/14 — Penutupan alur mutasi/perubahan data dan kesiapan operasional lintas kategori.** Fokusnya adalah SOP/flow TemanK3 aktual, pihak pengaju formal, verifikasi dokumen kasus, petugas dan SLA, kanal aman, biaya/pembayaran/refund, serta QA. Kategori Tahap 13 tidak boleh dipromosikan menjadi siap transaksi hanya karena halaman informasinya sudah tersedia.
+
+
+## 9. Tahap 14/14 — Penutupan alur mutasi/perubahan data dan kesiapan operasional
+
+**Status: sebagian selesai — kerangka SOP telah disusun, tetapi go-live operasional belum dapat dinyatakan selesai.**
+
+Dokumen kerja: `docs/SOP-MUTASI-DAN-KESIAPAN-OPERASIONAL-LAYANAN-SKP-SIO.md`.
+
+### Pekerjaan yang sudah dilakukan
+- Memisahkan perpanjangan rutin, mutasi, koreksi data, penggantian dokumen, kedaluwarsa, salah kategori, dan gangguan sistem.
+- Memetakan dasar mutasi PAA (Permenaker 8/2020 Pasal 163 ayat (2)) dan perubahan Lisensi Operator Pesawat Uap (Permenaker 4/2025 Pasal 12 ayat (2)).
+- Memastikan bahwa PTP, Elevator/Eskalator, dan Teknisi Bejana memiliki keterikatan lisensi pada perusahaan pengaju, tetapi prosedur mutasi eksplisit belum terkonfirmasi.
+- Menyusun alur kasus, status tracker, pembagian peran, kontrol data/dokumen, penawaran, pembayaran/refund, dan QA.
+- Menetapkan batas tegas: belum ada aktivasi kategori atau tarif baru.
+
+### Gerbang yang masih harus ditutup
+1. Pemeriksaan akun dan menu/flow TemanK3 aktual untuk setiap kategori/transaksi.
+2. Penetapan nama petugas pemeriksa, operator portal, pengelola data, dan keuangan.
+3. Penetapan serta pengujian kanal aman, pemberitahuan privasi, persetujuan, retensi, penghapusan, dan prosedur insiden.
+4. Persetujuan pemilik usaha atas SLA, termin pembayaran, masa berlaku penawaran, invoice/pajak, pembatalan, dan refund.
+5. Template penawaran, otorisasi, checklist, bukti submit, dan laporan status.
+6. Uji kasus nyata yang sah/terkontrol dan QA.
+
+Tahap 14 tidak boleh ditandai selesai penuh sebelum seluruh gerbang tersebut memiliki bukti. Halaman publik yang sudah ada tetap dapat digunakan untuk konsultasi awal gratis; status halaman tidak berarti semua mutasi/kategori siap diterima sebagai transaksi.
