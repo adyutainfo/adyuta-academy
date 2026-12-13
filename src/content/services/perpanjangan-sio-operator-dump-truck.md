@@ -4,15 +4,15 @@ id: 928
 ulid: "01KCVZJQ7M0000000000000928"
 serviceSlug: "perpanjangan-sio-operator-dump-truck"
 slug: "perpanjangan-sio-operator-dump-truck"
-title: "Konsultasi Perpanjangan Lisensi K3 Operator Dump Truck"
-description: "Informasi awal perpanjangan Lisensi K3 Operator dump truck dan kategori truk terkait berdasarkan Permenaker 8 Tahun 2020."
+title: "Perpanjangan Lisensi K3 Operator Dump Truck"
+description: "Perpanjangan Lisensi K3 Operator Dump Truck adalah layanan informasi dan konsultasi awal untuk memeriksa kategori dokumen, persyaratan, masa berlaku, dan kelayakan pendampingan perpanjangan sesuai ketentuan yang berlaku."
 pubDate: "2026-12-13T00:00:00Z"
 updatedDate: "2026-12-13T17:00:00+07:00"
 draft: false
 hero:
   eyebrow: "Layanan konsultasi perpanjangan Lisensi K3"
-  title: "Konsultasi Perpanjangan Lisensi K3 Operator Dump Truck"
-  description: "Informasi konsultasi untuk Operator dump truck dan kategori truk Pesawat Angkut yang relevan. Nomenklatur dokumen, jenis kendaraan, kompetensi, masa berlaku, dan perusahaan pengaju diperiksa sebelum lingkup pendampingan dikonfirmasi."
+  title: "Perpanjangan Lisensi K3 Operator Dump Truck"
+  description: "Perpanjangan Lisensi K3 Operator Dump Truck adalah layanan informasi dan konsultasi awal untuk memeriksa kategori dokumen, persyaratan, masa berlaku, dan kelayakan pendampingan perpanjangan sesuai ketentuan yang berlaku."
   actionLabel: "Konsultasi awal"
   actionMessage: "Halo Adyuta Academy, saya ingin berkonsultasi mengenai perpanjangan Lisensi K3 Operator dump truck."
 references:
