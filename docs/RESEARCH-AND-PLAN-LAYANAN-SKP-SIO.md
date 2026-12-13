@@ -992,3 +992,105 @@ Permenaker 6/2017 Pasal 59–61 mengatur perolehan lisensi K3 bagi Teknisi dan O
 - TemanK3 — Flow Chart Layanan K3: https://temank3.kemnaker.go.id/page/flowchart
 - TemanK3 — Tata Cara Perpanjangan Personel V 2.1: https://temank3.kemnaker.go.id/page/perundangan_detail/85/22abeaca7676f3ae0b3860ee54c8fd2d
 - File User Guide TemanK3 V2.1: https://temank3.kemnaker.go.id/public/media/files/220720025302.pdf
+
+
+## Tahap 8/14 — Riset Perpanjangan Lisensi K3/SIO Juru Ikat (Rigger) (13 Desember 2026)
+
+### Kesimpulan utama
+
+Juru Ikat (*rigger*) merupakan personel Pesawat Angkat dan Pesawat Angkut (PAA) yang membantu pengoperasian apabila karena kekhususan pekerjaan diperlukan bantuan juru ikat. Kewenangannya dibuktikan dengan **Lisensi K3**, bukan SKP Ahli K3. Dasar hukum khususnya **Permenaker Nomor 8 Tahun 2020 tentang K3 Pesawat Angkat dan Pesawat Angkut**, yang pada JDIH Kemnaker berstatus **Berlaku**.
+
+Pasal 140 ayat (2) mencantumkan rigger sebagai salah satu personel; ayat (4) menyatakan kewenangannya dibuktikan dengan Lisensi K3. Pasal 141 ayat (3) menyebut pengoperasian PAA yang karena kekhususannya harus dibantu Juru Ikat.
+
+### 1. Nomenklatur dan ruang lingkup
+
+- Nama regulasi/personel: **Juru Ikat (rigger)**.
+- Dokumen kewenangan: **Lisensi K3**. Istilah “SIO Juru Ikat” dapat digunakan sebagai istilah pencarian/komunikasi pelanggan, tetapi halaman layanan sebaiknya menyebut nama resmi Lisensi K3 Juru Ikat.
+- Rigger bukan Operator, Teknisi, atau Ahli K3 Bidang PAA. Ketiganya merupakan kategori personel berbeda dengan tugas dan dokumen kewenangan berbeda.
+- Pasal 156 menjabarkan tugas rigger: identifikasi bahaya pengikatan; penerapan teknik dan syarat K3 pengikatan; pemilihan alat bantu angkat/angkut sesuai kapasitas beban kerja aman; pemeriksaan kondisi pengikatan dan alat bantu; serta perawatan alat bantu dan kelengkapannya. Wewenangnya meliputi pengikatan muatan sesuai prosedur dan perhitungan, pemeriksaan alat bantu sebelum digunakan, serta pemberian aba-aba pengoperasian PAA.
+
+### 2. Persyaratan personel dan dasar kompetensi
+
+**Pasal 157 Permenaker 8/2020** mensyaratkan rigger:
+
+1. Pendidikan paling rendah SMA atau sederajat.
+2. Pengalaman paling singkat 1 tahun di bidangnya.
+3. Sehat untuk bekerja menurut keterangan dokter.
+4. Usia paling rendah 19 tahun.
+5. Memiliki sertifikat kompetensi di bidangnya.
+6. Memiliki Lisensi K3.
+
+Pasal 159 mengatur pengajuan awal Lisensi K3 oleh Pengurus dan/atau Pengusaha kepada Direktur Jenderal dengan dokumen pendidikan terakhir, surat pengalaman kerja dari perusahaan, surat sehat, KTP, sertifikat kompetensi, dan pas foto.
+
+### 3. Masa berlaku dan checklist perpanjangan
+
+**Pasal 162 ayat (2)** menetapkan Lisensi K3 Teknisi, Operator, dan/atau Juru Ikat berlaku **5 (lima) tahun** dan dapat diperpanjang untuk jangka waktu yang sama.
+
+**Pasal 162 ayat (4)** secara khusus menetapkan permohonan perpanjangan Lisensi K3 Juru Ikat diajukan oleh Pengurus dan/atau Pengusaha kepada Direktur Jenderal dengan melampirkan:
+
+- asli Lisensi K3 yang akan diperpanjang;
+- surat keterangan sehat untuk bekerja dari dokter;
+- fotokopi Kartu Tanda Penduduk;
+- fotokopi sertifikat kompetensi sesuai jenis dan kualifikasi; dan
+- pas foto berwarna ukuran 2 x 3 cm sebanyak 3 lembar serta ukuran 4 x 6 cm sebanyak 2 lembar.
+
+**Pasal 162 ayat (5)** menetapkan permohonan perpanjangan diajukan paling lambat **30 hari sebelum masa berlaku berakhir**. Tenggat ini eksplisit berlaku untuk perpanjangan Lisensi K3 Juru Ikat.
+
+### 4. Perusahaan pengaju dan kasus pindah kerja
+
+Pasal 162 ayat (4) menyebut Pengurus dan/atau Pengusaha sebagai pemohon kepada Direktur Jenderal. Pasal 163 ayat (1) menyatakan Lisensi K3 hanya berlaku selama personel bekerja di perusahaan yang mengajukan permohonan.
+
+Jika rigger pindah tempat kerja sebelum lisensi berakhir, Pasal 163 ayat (2) mengatur bahwa lisensi dapat dilakukan **perubahan** melalui permohonan perusahaan tempat rigger bekerja yang baru. Karena itu, kasus pindah perusahaan harus diklasifikasikan sebagai perubahan data/perusahaan, bukan otomatis perpanjangan biasa.
+
+### 5. Buku kerja dan kewajiban perusahaan
+
+Pasal 171 ayat (2) mewajibkan Pengurus dan/atau Pengusaha menyediakan buku kerja yang berisi rekaman kegiatan. Ayat (3) mewajibkan pemeriksaan buku kerja rigger oleh atasan setiap 3 bulan. Buku kerja bukan lampiran yang disebut eksplisit dalam daftar Pasal 162 ayat (4), tetapi penting untuk pemeriksaan administrasi internal dan pemenuhan kewajiban perusahaan.
+
+### 6. Alur TemanK3 dan batas validasi operasional
+
+TemanK3 mempublikasikan **Tata Cara Perpanjangan Personel V 2.1** (20 Juli 2022). Panduan ini merupakan user guide generik untuk proses personel dan mendukung proses PJK3 maupun individu. Namun, belum ditemukan flow chart publik yang secara spesifik menjabarkan perpanjangan Lisensi K3 Juru Ikat.
+
+Sebelum transaksi pertama, petugas Adyuta perlu memverifikasi:
+
+- menu transaksi Lisensi K3 Juru Ikat pada akun PJK3 yang digunakan;
+- apakah portal meminta dokumen asli fisik atau hasil pindai untuk setiap berkas Pasal 162 ayat (4);
+- format, ukuran, dan penamaan file aktual;
+- data personel pada e-Personel dan kecocokan perusahaan pengaju;
+- jalur perubahan apabila personel pindah perusahaan; dan
+- mekanisme jika lisensi telah kedaluwarsa atau dokumen lama tidak tersedia.
+
+Adyuta Academy memiliki SKP Pembinaan dan pemilik usaha telah mengonfirmasi bahwa Adyuta memiliki akses umum untuk mengajukan perpanjangan seluruh SKP/SIO Kemnaker. Adyuta membantu administrasi dan pengajuan, bukan penerbit lisensi dan bukan pengambil keputusan. Tidak boleh menjanjikan persetujuan atau tanggal terbit.
+
+### 7. Keputusan katalog Adyuta
+
+- **Layak menjadi produk tersendiri:** “Perpanjangan Lisensi K3 Juru Ikat (Rigger)” (istilah pelanggan dapat menyebut SIO Juru Ikat).
+- Gunakan Permenaker 8/2020, bukan PER.09/MEN/VII/2010 yang telah dicabut oleh Permenaker 8/2020.
+- Cantumkan masa berlaku 5 tahun, dokumen Pasal 162 ayat (4), dan tenggat H-30 secara eksplisit.
+- Pisahkan perpanjangan biasa dari perubahan lisensi akibat pindah perusahaan berdasarkan Pasal 163 ayat (2).
+- Jangan masukkan buku kerja sebagai dokumen lampiran wajib Pasal 162 ayat (4), tetapi minta untuk pemeriksaan pendukung sesuai kewajiban Pasal 171.
+- Harga, PNBP, SLA, dan ketentuan komersial kategori belum ditetapkan; jangan menyalin tarif kategori lain.
+
+### 8. Checklist Tahap 8/14
+
+- [x] Memverifikasi Permenaker 8/2020 berstatus berlaku pada JDIH Kemnaker.
+- [x] Memastikan rigger merupakan personel PAA dan kewenangannya dibuktikan Lisensi K3 (Pasal 140–141).
+- [x] Menelaah tugas dan kewenangan rigger (Pasal 156).
+- [x] Memastikan persyaratan personel (Pasal 157).
+- [x] Memastikan masa berlaku Lisensi K3 5 tahun (Pasal 162 ayat (2)).
+- [x] Menyusun checklist dokumen perpanjangan sesuai Pasal 162 ayat (4).
+- [x] Memastikan tenggat pengajuan paling lambat H-30 (Pasal 162 ayat (5)).
+- [x] Memetakan perubahan lisensi jika pindah perusahaan (Pasal 163 ayat (2)).
+- [x] Mencatat kewajiban buku kerja dan pemeriksaan triwulanan (Pasal 171 ayat (2)–(3)).
+- [x] Membuat halaman layanan khusus Lisensi K3 Juru Ikat (Rigger).
+- [ ] Memvalidasi menu dan format unggahan kategori rigger pada akun TemanK3 Adyuta.
+- [ ] Menyetujui tarif dan ketentuan komersial sebelum tarif dipublikasikan.
+
+**Status Tahap 8:** riset regulasi, nomenklatur, checklist perpanjangan, tenggat, dan kasus pindah perusahaan selesai. Halaman layanan telah dibuat. Validasi transaksi portal dan tarif masih terbuka. Berikutnya **Tahap 9/14 — SIO Operator Mobile Crane**.
+
+### Sumber
+
+- JDIH Kemnaker — Permenaker 8 Tahun 2020 (status berlaku): https://jdih.kemnaker.go.id/peraturan/detail/1668/peraturan-menteri-ketenagakerjaan-nomor-8-tahun-2020
+- Naskah Permenaker 8/2020, Pasal 140–141, 156–157, 159, 162–163, 171: https://jdih.kemnaker.go.id/asset/data_puu/Permen_8_Tahun_2020.pdf
+- Berita Negara RI 2020 Nomor 609, naskah Permenaker 8/2020: https://peraturan.go.id/files/bn609-2020.pdf
+- TemanK3 — Tata Cara Perpanjangan Personel V 2.1: https://temank3.kemnaker.go.id/page/perundangan_detail/85/22abeaca7676f3ae0b3860ee54c8fd2d
+- JDIH Kemnaker — PER.09/MEN/VII/2010 (tidak berlaku, dicabut Permenaker 8/2020): https://jdih.kemnaker.go.id/peraturan/detail/159/peraturan-menakertrans-nomor-per-09-men-vii-2010
