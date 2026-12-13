@@ -4,15 +4,15 @@ id: 904
 ulid: "01KCVZJQ7M0000000000000904"
 serviceSlug: "perpanjangan-sio-pesawat-uap"
 slug: "perpanjangan-sio-pesawat-uap"
-title: "Konsultasi Perpanjangan Lisensi K3 Operator Pesawat Uap"
-description: "Informasi awal perpanjangan Lisensi K3 Operator Pesawat Uap kelas I dan II berdasarkan Permenaker 4 Tahun 2025."
+title: "Perpanjangan Lisensi K3 Operator Pesawat Uap"
+description: "Perpanjangan Lisensi K3 Operator Pesawat Uap adalah layanan informasi dan konsultasi awal untuk memeriksa kategori dokumen, persyaratan, masa berlaku, dan kelayakan pendampingan perpanjangan sesuai ketentuan yang berlaku."
 pubDate: "2026-12-13T00:00:00Z"
 updatedDate: "2026-12-13T17:00:00+07:00"
 draft: false
 hero:
   eyebrow: "Layanan konsultasi perpanjangan Lisensi K3"
-  title: "Konsultasi Perpanjangan Lisensi K3 Operator Pesawat Uap"
-  description: "Informasi konsultasi perpanjangan Lisensi K3 Operator Pesawat Uap kelas I dan II. Jenis pesawat uap, kelas lisensi, dokumen, dan pemakai yang mengajukan akan diperiksa pada konsultasi awal sebelum lingkup pendampingan dikonfirmasi."
+  title: "Perpanjangan Lisensi K3 Operator Pesawat Uap"
+  description: "Perpanjangan Lisensi K3 Operator Pesawat Uap adalah layanan informasi dan konsultasi awal untuk memeriksa kategori dokumen, persyaratan, masa berlaku, dan kelayakan pendampingan perpanjangan sesuai ketentuan yang berlaku."
   actionLabel: "Konsultasi awal"
   actionMessage: "Halo Adyuta Academy, saya ingin menanyakan informasi awal terkait perpanjangan Lisensi K3 Operator Pesawat Uap."
 references:
