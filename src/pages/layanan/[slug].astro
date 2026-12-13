@@ -40,7 +40,7 @@ const references = Array.isArray(service.references)
     )
   : [];
 ---
-<SiteLayout title={service.title + ' | Layanan Adyuta Academy'} description={service.description}>
+<SiteLayout title={service.title + ' | Layanan Adyuta Academy'} description={service.description} serviceTitle={service.title} serviceType="service">
   <Breadcrumb
     items={[
       { label: 'Beranda', href: '/' },

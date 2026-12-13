@@ -3,10 +3,15 @@ import { organization, organizationLinks } from '@/lib/organization';
 
 interface Props {
   serviceTitle?: string;
+  serviceType?: 'training' | 'service';
 }
 
-const { serviceTitle = 'pelatihan dan pengembangan kompetensi profesional' } = Astro.props;
-const serviceLabel = /\bpelatihan\b/i.test(serviceTitle) ? serviceTitle : `pelatihan ${serviceTitle}`;
+const { serviceTitle = 'pelatihan dan pengembangan kompetensi profesional', serviceType = 'training' } = Astro.props;
+const serviceLabel = serviceType === 'service'
+  ? serviceTitle
+  : /\bpelatihan\b/i.test(serviceTitle)
+    ? serviceTitle
+    : `pelatihan ${serviceTitle}`;
 const brandName = ['A', 'D', 'Y', 'U', 'T', 'A'];
 const brandAcademy = ['A', 'C', 'A', 'D', 'E', 'M', 'Y'];
 ---
