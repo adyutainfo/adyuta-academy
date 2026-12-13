@@ -1,7 +1,7 @@
 ---
 type: "service"
-id: 910
-ulid: "01KCVZJQ7M0000000000000910"
+id: 927
+ulid: "01KCVZJQ7M0000000000000927"
 serviceSlug: "perpanjangan-sio-operator-alat-berat"
 slug: "perpanjangan-sio-operator-alat-berat"
 title: "Konsultasi Perpanjangan Lisensi K3 Operator Alat Berat"
