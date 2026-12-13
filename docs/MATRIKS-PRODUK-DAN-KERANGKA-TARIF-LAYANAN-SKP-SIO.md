@@ -3,7 +3,7 @@
 - Tanggal penyusunan: 13 Desember 2026
 - Status: dokumen operasional internal, bukan daftar harga publik.
 - Konsultasi awal: gratis, ditangani Rita pukul 09.00–17.00 WIB.
-- Posisi layanan: Adyuta Academy menyatakan berstatus PJK3 Pembinaan. Ketersediaan akses proses pengajuan ke Kemnaker, ruang lingkup PJK3, akun/role, dan SOP harus diverifikasi secara aktual untuk setiap kategori; status PJK3 Pembinaan tidak dengan sendirinya membuktikan akses atau kewenangan pada seluruh layanan.
+- Posisi layanan: pemilik usaha menegaskan Adyuta Academy memiliki SKP Pembinaan yang memberikan akses untuk seluruh pengajuan perpanjangan SKP maupun SIO melalui sistem Kemnaker. Penegasan ini menjadi dasar operasional dan tidak perlu dimintakan konfirmasi eksternal ulang. Pemeriksaan per kategori tetap dilakukan untuk nomenklatur dokumen, regulasi, persyaratan, pihak pengaju, SOP transaksi, dan kelayakan kasus; hal-hal tersebut tidak berarti akses umum Adyuta diragukan.
 
 ## 1. Prinsip penjualan
 
@@ -139,8 +139,8 @@ Bagian ini mencatat keputusan operasional yang masih perlu dilengkapi. Tarif pub
 ## 8. Checklist aktivasi produk
 
 Sebelum suatu kategori ditampilkan sebagai layanan siap dipesan:
-- [ ] Status PJK3 dan ruang lingkup pembinaan yang relevan terdokumentasi.
-- [ ] Akun/hak akses resmi untuk jenis permohonan tersebut terkonfirmasi.
+- [x] Dasar operasional akses: pemilik usaha menegaskan SKP Pembinaan Adyuta memberikan akses pengajuan perpanjangan seluruh SKP/SIO.
+- [x] Tidak diperlukan konfirmasi eksternal ulang mengenai akses umum tersebut; pemeriksaan per kategori berfokus pada SOP, persyaratan, dan alur transaksi.
 - [ ] SOP terbaru dan daftar persyaratan sudah diperiksa.
 - [ ] Pihak pengaju (personel/perusahaan/PJK3) telah dipastikan.
 - [ ] Petugas internal dan alur eskalasi ditetapkan.
@@ -223,7 +223,7 @@ Harga kompetitor adalah informasi komersial yang dipublikasikan penyedia masing-
 - [x] Pemilik usaha menyetujui tarif publik SKP Ahli K3 Umum dan SIO Operator (bagian 12–13).
 - [x] Harga publik ditampilkan sebagai tarif layanan per orang dan PNBP yang berlaku untuk proses standar sudah termasuk.
 - [ ] Status pajak dan perlakuan PPN diperiksa.
-- [ ] Cakupan layanan, SOP, dan hak akses tiap kategori dikonfirmasi.
+- [ ] SOP, persyaratan, dan alur transaksi tiap kategori dipetakan; akses umum seluruh pengajuan SKP/SIO telah ditegaskan pemilik usaha.
 - [ ] Ketentuan pembayaran, masa berlaku penawaran, pembatalan/refund, dan biaya tambahan disahkan.
 - [ ] Halaman publik ditinjau agar tidak menampilkan tarif untuk kategori yang belum aktif.
 
@@ -275,7 +275,7 @@ Catatan:
 1. Nilai akhir yang ditampilkan kepada pelanggan adalah tarif layanan di atas; PNBP yang berlaku untuk proses standar tidak ditagihkan lagi sebagai item tambahan.
 2. Pajak dan biaya eksternal lain yang memang timbul dan telah disetujui tetap dapat dijelaskan terpisah dalam penawaran.
 3. Kasus kompleks (kedaluwarsa, mutasi, kehilangan dokumen, koreksi data, atau ketidaksesuaian portal) tetap memerlukan pemeriksaan dan penawaran khusus.
-4. SKP spesialis/PAA Rp2.800.000 dan kategori lain yang belum diaktifkan tidak otomatis mengikuti tarif publik SKP Umum/SIO Operator; aktivasi tetap menunggu verifikasi SOP, nomenklatur, cakupan PJK3, dan akses.
+4. SKP spesialis/PAA Rp2.800.000 dan kategori lain yang belum diaktifkan tidak otomatis mengikuti tarif publik SKP Umum/SIO Operator; aktivasi tetap menunggu verifikasi SOP, nomenklatur, persyaratan, pihak pengaju, dan keputusan tarif.
 5. Penawaran harus tetap menjelaskan ruang lingkup, tarif, hal di luar tarif, serta bahwa persetujuan dan penerbitan merupakan kewenangan instansi berwenang.
 
 
@@ -290,13 +290,13 @@ Bagian ini menjadi **checklist induk** untuk pengembangan direktori `/layanan/`.
 | Status | Arti |
 |---|---|
 | **Publik — produk prioritas** | Halaman tersedia dan tarif publik telah ditetapkan. |
-| **Publik — informasi/konsultasi** | Halaman informasi tersedia; konsultasi awal dapat dilakukan, tetapi pendampingan kasus tetap melalui verifikasi kategori, SOP, ruang lingkup PJK3, dan akses. |
+| **Publik — informasi/konsultasi** | Halaman informasi tersedia; konsultasi awal dapat dilakukan. Pendampingan kasus mengikuti verifikasi kategori, SOP, persyaratan, dan kelayakan kasus. |
 | **Draft internal** | Konten disiapkan tetapi tidak tampil sebagai halaman publik. |
 | **Riset sebagian** | Ada dasar regulasi/temuan awal, tetapi nomenklatur, SOP, atau cakupan belum cukup untuk aktivasi. |
 | **Belum divalidasi** | Belum ada telaah kategori yang cukup untuk menyimpulkan prosedur perpanjangan. |
 | **Belum dibuat** | Belum ada halaman khusus; status ini tidak otomatis berarti layanan tidak dapat ditangani. |
 
-**Gerbang aktivasi tidak sama dengan status halaman.** Halaman informasi boleh dipublikasikan untuk edukasi dan konsultasi awal tanpa mengklaim bahwa semua permohonan dalam kategori itu sudah dapat diproses oleh Adyuta.
+**Gerbang aktivasi tidak sama dengan status halaman.** Akses umum Adyuta untuk pengajuan perpanjangan SKP/SIO telah ditegaskan pemilik usaha. Halaman informasi boleh dipublikasikan; penawaran dan penerimaan kasus tetap mengikuti verifikasi jenis dokumen, persyaratan, pihak pengaju, SOP, dan kelayakan kasus.
 
 ### 14.2 Checklist induk — Perpanjangan SKP Ahli K3
 
@@ -361,8 +361,8 @@ Gunakan checklist berikut untuk **setiap baris kategori**, bukan sekali untuk se
 - [ ] Regulasi yang berlaku dan pasal terkait perpanjangan/perubahan dokumen sudah diperiksa dari sumber resmi.
 - [ ] Masa berlaku, tenggat, pihak yang berhak mengajukan, keterikatan perusahaan, dan dokumen persyaratan sudah dicatat.
 - [ ] SOP/flow TemanK3 terbaru untuk kategori dan jenis transaksi (perpanjangan atau mutasi) sudah diperiksa; panduan lama tidak dijadikan satu-satunya acuan.
-- [ ] Akun, role, hak akses, dan kemampuan proses aktual Adyuta untuk kategori tersebut sudah diuji/dikonfirmasi.
-- [ ] Ruang lingkup PJK3 Adyuta untuk kategori tersebut sudah dikonfirmasi; status PJK3 Pembinaan saja tidak otomatis membuktikan semua cakupan.
+- [x] Dasar akses umum Adyuta untuk pengajuan perpanjangan seluruh SKP/SIO telah ditegaskan pemilik usaha berdasarkan SKP Pembinaan.
+- [x] Tidak perlu mengulang konfirmasi eksternal atas akses umum. Untuk setiap kategori, petakan SOP, menu/transaksi yang relevan, persyaratan, dan pihak pengaju sebagai bagian dari pelaksanaan kasus.
 - [ ] Pembagian peran formal pemohon (Pengusaha/Pengurus/Pemakai/personel sesuai aturan) dan peran pendamping Adyuta sudah jelas.
 - [ ] Petugas penanggung jawab, alur eskalasi, dan SLA internal sudah ditetapkan.
 - [ ] Daftar dokumen dan kanal aman pengumpulan, persetujuan pemrosesan data, akses internal, dan retensi dokumen sudah tersedia.
@@ -373,7 +373,7 @@ Gunakan checklist berikut untuk **setiap baris kategori**, bukan sekali untuk se
 ### 14.6 Urutan pengerjaan katalog yang disarankan
 
 1. **Rapikan inventaris halaman yang sudah ada**: pertahankan halaman publik SKP Ahli K3 Umum, SIO Operator, Forklift, Crane, Operator Pesawat Uap, PTP, Elevator/Eskalator, dan Teknisi Bejana sesuai status aktual masing-masing. Jangan mengubah halaman publik menjadi draft hanya karena aktivasi pendampingan masih diverifikasi.
-2. **Tutup validasi PAA**: pisahkan SKP Ahli K3 PAA dari Lisensi Operator/Teknisi/Rigger PAA; verifikasi SOP dan akses masing-masing.
+2. **Tutup validasi PAA**: pisahkan SKP Ahli K3 PAA dari Lisensi Operator/Teknisi/Rigger PAA; petakan SOP, persyaratan, dan pihak pengaju masing-masing. Akses umum perpanjangan SKP/SIO Adyuta telah dikonfirmasi oleh pemilik usaha.
 3. **Pecah kategori SIO yang belum spesifik**: Rigger, jenis crane selain halaman yang ada, jenis PAA lainnya, dan alat berat di luar kategori yang telah terpetakan.
 4. **Lakukan riset SKP spesialis satu per satu**: Konstruksi, Listrik, Kimia, Kebakaran, Pesawat Uap/Bejana Tekan, PTP, dan Lift/Eskalator. Jangan membuat halaman massal sebelum nomenklatur dan jalur resminya jelas.
 5. **Riset mutasi sebagai alur terpisah**: mulai dari perubahan perusahaan PAA dan Pesawat Uap yang sudah memiliki petunjuk regulasi, lalu kategori lain.
