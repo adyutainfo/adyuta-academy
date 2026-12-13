@@ -399,3 +399,89 @@ Jika dokumen pelanggan adalah SKK Konstruksi, prosesnya bukan perpanjangan SKP K
 - [ ] Jika yang dimaksud SKK konstruksi, meneliti masa berlaku, pembaruan/sertifikasi ulang, dan kanal resmi LPJK/LSP.
 
 **Status tahap:** riset awal kategori selesai; tahap belum dapat ditandai tuntas penuh sampai contoh dokumen pelanggan dan jalur transaksi yang tepat dipastikan. Untuk menjaga hitungan, tahap 1/14 tetap berjalan; tahap 2 belum dimulai.
+
+
+## Tahap 2/14 — Riset Perpanjangan SKP Ahli K3 Bidang Listrik (13 Desember 2026)
+
+### Kesimpulan utama
+
+**Kategori Ahli K3 Bidang Listrik memang merupakan kategori penunjukan Ahli K3 oleh Menteri dan terdapat bukti dokumen SKP/penunjukan dengan masa berlaku 3 tahun.** Karena itu, berbeda dari risiko nomenklatur Tahap 1, kategori ini nyata sebagai SKP Ahli K3 Kemnaker. Namun, Permenaker 12/2015 jo. Permenaker 33/2015 terutama mengatur pelaksanaan K3 listrik di tempat kerja; kedua peraturan tersebut tidak memuat checklist perpanjangan SKP secara rinci. Dasar umum penunjukan/perpanjangan Ahli K3 berada pada PER-02/MEN/1992, sedangkan pembinaan calon Ahli K3 Listrik memiliki pedoman khusus Kepdirjen 47/PPK&K3/VIII/2015.
+
+### 1. Nomenklatur dan pembedaan dokumen
+
+| Dokumen/personel | Dasar dan fungsi | Implikasi |
+|---|---|---|
+| **Ahli K3 Bidang Listrik** | Tenaga teknis dari luar instansi ketenagakerjaan yang memiliki keahlian K3 listrik dan ditunjuk Menteri/pejabat yang ditunjuk; definisi terdapat pada Pasal 1 angka 16 Permenaker 12/2015. | SKP/keputusan penunjukan dan Kartu Tanda Kewenangan Ahli K3 harus dipetakan sebagai dokumen Ahli K3, bukan lisensi teknisi. |
+| **Teknisi K3 Listrik** | Tenaga teknis berketerampilan K3 listrik dan memiliki lisensi Menteri/pejabat yang ditunjuk; Pasal 1 angka 17 Permenaker 12/2015. | Produk dan persyaratan berbeda; jangan digabung dengan SKP Ahli K3 Listrik. |
+| **Pengawas Ketenagakerjaan Spesialis K3 Listrik** | Pejabat pengawas ketenagakerjaan dengan keahlian khusus; Pasal 1 angka 13. | Bukan layanan perpanjangan personel Ahli K3 dari PJK3. |
+
+### 2. Regulasi yang relevan
+
+1. **PER-02/MEN/1992** tentang tata cara penunjukan, kewajiban, dan wewenang Ahli K3 — pada JDIH Kemnaker berstatus berlaku. Ringkasan resmi menyebut masa penunjukan 3 tahun dan prosedur perpanjangan. Ini merupakan dasar umum penunjukan Ahli K3; tetap cocokkan ketentuan operasional dan dokumen untuk Ahli K3 bidang Listrik.
+2. **Permenaker 12 Tahun 2015** tentang K3 Listrik di Tempat Kerja — berstatus berlaku. Pasal 1 angka 16 mendefinisikan Ahli K3 bidang Listrik; Pasal 6–8 mengatur peran Ahli K3 bidang Listrik pada perusahaan/PJK3, kewajiban perusahaan tertentu, dan bahwa tata cara penunjukan PJK3/Ahli K3/Teknisi K3 mengikuti ketentuan peraturan perundang-undangan.
+3. **Permenaker 33 Tahun 2015** — berstatus berlaku dan mengubah Pasal 10 Permenaker 12/2015 tentang pihak yang berwenang melakukan pemeriksaan/pengujian serta penggunaannya.
+4. **Kepdirjen Binwasnaker dan K3 No. Kep.47/PPK&K3/VIII/2015** tentang Pembinaan Calon Ahli K3 Bidang Listrik — tercatat di TemanK3 sebagai peraturan berstatus berlaku. Ini pedoman pembinaan calon Ahli K3, bukan dengan sendirinya SOP perpanjangan SKP.
+5. **Kepdirjen No. Kep.48/PPK&K3/VIII/2015** adalah pembinaan calon Teknisi K3 Listrik, sehingga tidak boleh dipakai sebagai dasar persyaratan perpanjangan SKP Ahli K3 Listrik.
+
+### 3. Masa berlaku dan bukti adanya perpanjangan
+
+- JDIH Kemnaker merangkum PER-02/MEN/1992 dengan masa penunjukan Ahli K3 selama **3 tahun** dan prosedur perpanjangan.
+- Contoh keputusan penunjukan/perpanjangan Ahli K3 Bidang Listrik yang dipublikasikan dalam dokumen pemindaian pihak ketiga memperlihatkan keputusan Menteri/Dirjen yang secara eksplisit memberikan “Perpanjangan Penunjukan Ahli K3 Bidang Listrik” dan menetapkan masa berlaku 3 tahun. Dokumen tersebut hanya bukti ilustratif bahwa nomenklatur perpanjangan digunakan; bukan dasar untuk menyimpulkan seluruh persyaratan atau menjadikan dokumen pribadi tersebut sebagai acuan pelanggan.
+- Belum ditemukan ketentuan khusus dalam Permenaker 12/2015 yang menetapkan tenggat H-30 atau checklist perpanjangan SKP Ahli K3 Listrik. Jangan menyalin tenggat lisensi SIO dari kategori lain. Tenggat dan kelengkapan harus diperiksa pada SOP/flow perpanjangan personel Kemnaker yang berlaku untuk transaksi ini.
+
+### 4. Pihak pengaju dan ruang lingkup kerja
+
+Permenaker 12/2015 menyebut Ahli K3 bidang Listrik pada perusahaan dan/atau pada PJK3 dalam pelaksanaan tugas bidang K3 listrik. Peraturan tersebut tidak secara eksplisit memaparkan siapa yang mengirim permohonan perpanjangan SKP dalam alur portal saat ini. Secara umum, PER-02/MEN/1992 mengatur permohonan penunjukan oleh pengurus/pengusaha; untuk kasus perpanjangan aktual, pihak pemohon formal dan hubungan penunjukan perusahaan harus dicocokkan dengan SOP Kemnaker terkini.
+
+Adyuta Academy memiliki SKP Pembinaan dan, sesuai penegasan pemilik usaha, akses umum untuk mengajukan perpanjangan seluruh SKP/SIO. Dalam proses ini Adyuta berperan sebagai pendamping administrasi/pengajuan. Akses tersebut tidak mengubah pemohon formal yang ditetapkan peraturan dan tidak menjadikan Adyuta penerbit atau penentu persetujuan.
+
+### 5. Persyaratan dokumen — status
+
+Belum ada checklist final khusus Ahli K3 Bidang Listrik yang dapat dipastikan hanya dari Permenaker 12/2015 dan Permenaker 33/2015. Jangan langsung menyalin daftar berkas SKP Ahli K3 Umum atau SKP Ahli K3 PAA. Sebelum penawaran standar diaktifkan, periksa pada user guide TemanK3 dan menu transaksi yang digunakan Adyuta:
+
+- SKP/keputusan penunjukan Ahli K3 Bidang Listrik yang akan diperpanjang;
+- Kartu Tanda Kewenangan Ahli K3 (jika tercantum sebagai dokumen terpisah pada akun/arsip);
+- identitas personel dan data perusahaan/pengurus;
+- surat keterangan sehat atau dokumen kesehatan yang diminta pada alur terkini;
+- bukti kompetensi/pembinaan dan laporan/kegiatan Ahli K3 jika diminta;
+- foto dan dokumen administrasi lain sesuai formulir resmi;
+- status masa berlaku, riwayat penunjukan, dan status perusahaan/PJK3.
+
+Daftar di atas merupakan **daftar item untuk diverifikasi**, bukan persyaratan final yang sudah dikonfirmasi.
+
+### 6. SOP TemanK3 dan alur transaksi
+
+TemanK3 mencantumkan user guide “Tata Cara Perpanjangan Personel V 2.1” (20 Juli 2022) dan daftar NSPK bidang Listrik, termasuk Kepdirjen 47 dan 48 Tahun 2015. Namun, halaman publik yang tersedia tidak menunjukkan secara tekstual apakah panduan perpanjangan versi 2.1 mencakup SKP Ahli K3 Bidang Listrik beserta semua persyaratan terkini. Versi 2.1 tidak boleh menjadi satu-satunya acuan tanpa pemeriksaan menu/portal yang digunakan saat pengajuan.
+
+**Alur internal yang aman untuk saat ini:** konsultasi gratis → identifikasi apakah dokumen adalah SKP Ahli K3 Listrik (bukan lisensi Teknisi K3 Listrik) → pemeriksaan status dan kelayakan awal → petugas Adyuta memeriksa SOP/menu transaksi aktual dan pihak pengaju → penawaran tertulis → pengumpulan berkas melalui kanal aman → pengajuan dan pemantauan sesuai prosedur resmi. Tidak menjanjikan persetujuan atau tanggal terbit.
+
+### 7. Keputusan katalog Adyuta
+
+- **Kategori layak dipetakan sebagai produk perpanjangan SKP Ahli K3 Bidang Listrik**, karena nomenklatur Ahli K3 yang ditunjuk Menteri dan masa penunjukan 3 tahun memiliki dasar.
+- **Belum siap diaktifkan sebagai penawaran berharga/halaman final** sampai checklist dokumen, pihak pengaju, dan SOP transaksi terkini dikonfirmasi dari akun/portal.
+- Buat halaman terpisah jika aktivasi dilakukan, dengan judul yang eksplisit “Perpanjangan SKP Ahli K3 Bidang Listrik”. Jangan memakai judul “Perpanjangan Lisensi Teknisi K3 Listrik” untuk produk ini.
+- Produk Teknisi K3 Listrik perlu riset tersendiri; masa berlaku lisensi teknisi tidak disimpulkan dari masa penunjukan Ahli K3.
+- Jangan menetapkan harga dengan menyalin tarif SKP Ahli K3 Umum atau SKP Ahli K3 PAA. Harga per kategori memerlukan keputusan pemilik usaha.
+
+### 8. Checklist Tahap 2/14
+
+- [x] Memverifikasi status berlaku Permenaker 12/2015 dan Permenaker 33/2015 pada JDIH Kemnaker.
+- [x] Memastikan definisi Ahli K3 Bidang Listrik, Teknisi K3 Listrik, dan Pengawas Spesialis K3 Listrik berbeda.
+- [x] Mengidentifikasi Kepdirjen 47/2015 sebagai pedoman pembinaan calon Ahli K3 Listrik dan Kepdirjen 48/2015 untuk calon Teknisi K3 Listrik.
+- [x] Menemukan dasar umum masa penunjukan Ahli K3 tiga tahun dan perpanjangan pada PER-02/MEN/1992.
+- [x] Menemukan contoh keputusan perpanjangan Ahli K3 Bidang Listrik (bukti ilustratif pihak ketiga, bukan checklist resmi).
+- [ ] Memeriksa SOP/user guide terbaru dan menu transaksi aktual untuk perpanjangan SKP Ahli K3 Listrik.
+- [ ] Memastikan daftar dokumen, pihak pemohon formal, dan ketentuan jika SKP sudah kedaluwarsa.
+- [ ] Menyetujui tarif, termin, serta kebijakan penawaran kategori ini sebelum diaktifkan.
+
+**Status Tahap 2:** riset regulasi dan klasifikasi dokumen selesai; gerbang SOP/berkas/komersial masih terbuka. Tahap berikutnya adalah **Tahap 3/14 — SKP Ahli K3 Kimia**. Tahap 1/14 (Konstruksi) tetap memiliki satu tindak lanjut untuk memastikan dokumen yang sebenarnya dimaksud pelanggan; tahap tersebut tidak dibatalkan oleh penyelesaian riset Tahap 2.
+
+### Sumber resmi utama
+
+- JDIH Kemnaker — PER-02/MEN/1992: https://jdih.kemnaker.go.id/peraturan/detail/242/peraturan-menteri-ketenagakerjaan-nomor-2-tahun-1992
+- JDIH Kemnaker — Permenaker 12/2015: https://jdih.kemnaker.go.id/peraturan/detail/610/peraturan-menteri-nomor-12-tahun-2015
+- JDIH Kemnaker — Permenaker 33/2015: https://jdih.kemnaker.go.id/peraturan/detail/1156/peraturan-menteri-nomor-33-tahun-2015
+- TemanK3 — Kepdirjen 47/PPK&K3/VIII/2015: https://temank3.kemnaker.go.id/page/perundangan_detail/55/6e474e30bad2d3d7aebf66e59cf5ba07
+- TemanK3 — daftar NSPK K3 Listrik dan Penyalur Petir: https://temank3.kemnaker.go.id/page/perundangan/1000
+- TemanK3 — Tata Cara Perpanjangan Personel V 2.1: https://temank3.kemnaker.go.id/page/perundangan_detail/85/22abeaca7676f3ae0b3860ee54c8fd2d
+- Contoh keputusan perpanjangan (dokumen pemindaian pihak ketiga; hanya ilustrasi nomenklatur): https://sertifikasik3indonesia.co.id/wp-content/uploads/2026/04/RIKSA-UJI-K3-INDONESIA-GROUP.pdf
