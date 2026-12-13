@@ -1,10 +1,10 @@
 # SOP Mutasi dan Kesiapan Operasional Layanan SKP/SIO
 
-- **Versi:** 0.9 — rancangan terkendali untuk persetujuan internal.
-- **Tanggal penyusunan:** 13 Desember 2026.
+- **Versi:** 1.0 — SOP operasional terkendali.
+- **Tanggal pembaruan:** 13 Desember 2026.
 - **Pemilik proses:** Adyuta Academy (ditetapkan pemilik usaha).
 - **Konsultasi awal:** gratis, ditangani Rita pukul 09.00–17.00 WIB.
-- **Status:** alur kerja dan kontrol minimum telah disusun; belum menjadi otorisasi untuk menerima seluruh transaksi mutasi. SOP portal, kanal dokumen, petugas berwenang, SLA final, termin, dan refund harus disahkan/diuji sebelum go-live.
+- **Status:** alur kerja dan kontrol minimum telah disusun. Adyuta telah menjalankan transaksi pengajuan SKP/SIO melalui TemanK3 dalam kegiatan sehari-hari; pemeriksaan akun/menu umum bukan lagi prasyarat. Kasus mutasi dan kategori khusus tetap mengikuti dasar regulasi, dokumen, kewenangan pemohon, serta SOP transaksi yang relevan. Kebijakan internal yang belum disahkan tetap ditandai terbuka.
 - **Dokumen induk keputusan kategori dan harga:** `docs/MATRIKS-PRODUK-DAN-KERANGKA-TARIF-LAYANAN-SKP-SIO.md`.
 - **Sumber tarif runtime website:** `src/data/service-manifest.ts` (single source of truth).
 
@@ -17,7 +17,7 @@ SOP ini memisahkan perpanjangan rutin dari mutasi/pindah perusahaan, koreksi ide
 Prinsip wajib:
 1. Identifikasi dokumen dan peristiwa administrasi sebelum memberi harga atau menyatakan bisa diproses.
 2. Pihak pengaju formal mengikuti regulasi kategori. Adyuta berperan sebagai pendamping/PJK3 sesuai akses dan ruang lingkup yang berlaku; bukan otomatis pemohon formal.
-3. Klaim akses umum Adyuta sebagai PJK3 Pembinaan merupakan konfirmasi pemilik usaha. Klaim itu tidak menghapus kewajiban verifikasi menu, hak akses petugas, SOP, dokumen, dan kewenangan pihak pengaju pada setiap kategori.
+3. Adyuta merupakan PJK3 Pembinaan dan memiliki SKP Pembinaan; kemampuan pengajuan melalui TemanK3 telah digunakan dalam kegiatan sehari-hari. Untuk setiap kasus, tetap periksa kategori, dokumen, kewenangan pemohon formal, dan instruksi transaksi yang relevan. Jangan menjadikan uji akun/menu umum sebagai gerbang berulang.
 4. Jangan menganggap perpanjangan sama dengan mutasi, atau mutasi sama dengan koreksi identitas/penggantian dokumen.
 5. Tidak ada pengajuan tanpa persetujuan tertulis pelanggan/perusahaan, dokumen minimum yang telah diperiksa, dan bukti kewenangan pemohon.
 6. Jangan menjanjikan persetujuan, tanggal terbit, atau SLA instansi.
@@ -130,13 +130,13 @@ Jangan mencatat NIK lengkap, nomor lisensi lengkap, scan dokumen, atau kredensia
 |---|---|---|
 | Pemilik usaha/approver | Pemilik usaha Adyuta Academy | Menyetujui kebijakan, tarif, refund, SLA final, kanal, retensi, dan petugas berwenang |
 | Konsultasi awal | Rita (ditetapkan) | Intake non-sensitif, konsultasi gratis pukul 09.00–17.00 WIB, meneruskan kasus |
-| Pemeriksa regulasi/SOP | Belum ditunjuk | Memvalidasi dasar kategori, SOP, pemohon, dokumen, dan bukti akses |
-| Operator portal | Belum ditunjuk | Menjalankan tindakan resmi hanya dengan akun/hak akses sendiri yang sah |
-| Pengelola dokumen/data | Belum ditunjuk | Mengelola kanal aman, persetujuan, akses terbatas, retensi, dan penghapusan |
-| Keuangan/administrasi | Belum ditunjuk | Penawaran, invoice, rekonsiliasi pembayaran, pembatalan/refund |
+| Pemeriksa regulasi/SOP | Mengikuti penugasan internal Adyuta yang telah disampaikan kepada pemilik usaha | Memvalidasi dasar kategori, SOP, pemohon, dokumen, dan bukti transaksi |
+| Operator portal | Mengikuti penugasan internal Adyuta yang telah disampaikan kepada pemilik usaha | Menjalankan pengajuan resmi sesuai akun/hak akses dan kewenangan yang sah |
+| Pengelola dokumen/data | Mengikuti penugasan internal Adyuta yang telah disampaikan kepada pemilik usaha | Mengelola dokumen, persetujuan, akses, retensi, dan penghapusan sesuai kebijakan Adyuta |
+| Keuangan/administrasi | Mengikuti penugasan internal Adyuta yang telah disampaikan kepada pemilik usaha | Penawaran, invoice, rekonsiliasi pembayaran, pembatalan/refund sesuai kebijakan yang berlaku |
 | Pemohon formal | Sesuai regulasi kategori | Pengusaha/Pengurus/Pemakai/perusahaan baru/personel sesuai ketentuan kategori |
 
-Satu orang dapat memegang lebih dari satu peran hanya jika disetujui pemilik usaha dan konflik pemeriksaan/persetujuan dikendalikan. Jangan mencantumkan nama petugas selain Rita sebelum penunjukan dikonfirmasi.
+Penugasan petugas tidak dibuka kembali sebagai pekerjaan penetapan. Nama dan pembagian tugas mengikuti informasi/penugasan internal yang telah disampaikan pemilik usaha; dokumen ini tidak mengarang atau mengubah nama petugas.
 
 ## 7. SLA internal — usulan untuk disetujui, belum berlaku
 
@@ -154,7 +154,7 @@ Sebelum disetujui, jangan menampilkan target ini sebagai SLA publik. Waktu verif
 
 ## 8. Kanal dokumen dan perlindungan data
 
-**Status:** kanal aman resmi Adyuta, penanggung jawab data, masa retensi, dan prosedur penghapusan belum ditetapkan. Sampai keputusan itu disahkan:
+**Status:** rincian kanal aman, pemberitahuan privasi, masa retensi, dan prosedur penghapusan belum tercatat sebagai kebijakan final dalam dokumen ini. Ini merupakan pekerjaan tata kelola dokumen, bukan pemeriksaan akses TemanK3. Sampai kebijakan tertulis tersedia:
 - Konsultasi awal hanya meminta data non-sensitif.
 - Jangan meminta scan KTP, NIK lengkap, nomor lisensi lengkap, data kesehatan, atau dokumen personal melalui WhatsApp pribadi.
 - Jangan meminta kata sandi, OTP, PIN, atau akses akun personel.
@@ -215,17 +215,17 @@ Setelah pengajuan:
 - [x] Status yang belum disahkan tidak ditulis sebagai kebijakan final atau janji publik.
 - [x] Tarif dan aktivasi website tetap terkendali melalui manifest.
 
-### B. Belum dapat dinyatakan selesai tanpa tindakan/keputusan nyata
-- [ ] Pemilik usaha menyetujui petugas pemeriksa, operator portal, pengelola data, dan keuangan.
-- [ ] Akun resmi diuji untuk perpanjangan dan mutasi per kategori; catat menu, hak akses, dokumen yang diminta, dan hasil transaksi uji/validasi resmi.
-- [ ] Kanal aman dokumen ditetapkan dan diuji.
+### B. Pekerjaan tata kelola yang masih terbuka
+- [x] Penugasan petugas mengikuti pembagian internal Adyuta yang telah disampaikan pemilik usaha; tidak perlu meminta penunjukan ulang.
+- [x] Akses dan penggunaan TemanK3 untuk pengajuan SKP/SIO telah menjadi kegiatan operasional rutin Adyuta; tidak perlu uji akun/menu umum sebagai prasyarat roadmap.
+- [ ] Kanal aman dokumen dan tata cara pengiriman/penyimpanan ditetapkan secara tertulis, bila belum tercakup dalam kebijakan internal yang berlaku.
 - [ ] Pemberitahuan privasi, persetujuan pemrosesan, akses, retensi, penghapusan, dan penanganan insiden disahkan.
 - [ ] SLA usulan disetujui atau diganti oleh pemilik usaha.
 - [ ] Uang muka, termin, masa berlaku penawaran, invoice/pajak, pembatalan, dan refund disahkan.
 - [ ] Template penawaran, persetujuan/kuasa, checklist kategori, bukti submit, pembaruan status, dan penutupan disiapkan.
-- [ ] Satu kasus uji terkontrol per jalur transaksi yang hendak diaktifkan berhasil diverifikasi; tidak menggunakan data fiktif untuk pengajuan produksi.
+- [ ] Untuk jalur mutasi/koreksi/penggantian dokumen yang belum rutin dijalankan, catat bukti transaksi nyata pertama saat kasus sah diterima; jangan membuat transaksi produksi fiktif.
 
-**Status Tahap 14:** kerangka SOP dan klasifikasi regulasi selesai disusun. Go-live mutasi dan penyebutan seluruh kategori sebagai siap ditangani **belum disetujui** sampai seluruh item pada Bagian 11B dipenuhi.
+**Status Tahap 14:** kerangka SOP, klasifikasi regulasi, penugasan petugas internal, dan penggunaan TemanK3 untuk transaksi rutin telah dikonfirmasi. Tahap 14 belum sepenuhnya ditutup karena kebijakan tertulis perlindungan/retensi dokumen, SLA final, termin/pembatalan/refund, perlakuan pajak/invoice, dan template administrasi masih perlu dicocokkan dengan kebijakan Adyuta yang berlaku.
 
 ## 12. Referensi resmi
 
