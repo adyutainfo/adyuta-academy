@@ -446,6 +446,28 @@ Nomor tahap berikut menjadi acuan pelaporan agar sisa pekerjaan selalu terukur. 
 **Perhitungan sisa:** setelah Tahap 1 selesai, tersisa 13 tahap. Daftar ini adalah 14 paket pekerjaan riset/validasi, bukan 14 halaman yang pasti akan diterbitkan. Jika hasil hukum menunjukkan suatu nama bukan SKP/SIO Kemnaker yang dapat diperpanjang, tahap tetap dapat ditutup dengan keputusan “bukan produk perpanjangan” dan rekomendasi pengalihan yang benar.
 
 
+### 14.13 Pelaksanaan Tahap 14/14 — kerangka SOP dan batas kesiapan operasional (13 Desember 2026)
+
+SOP pendukung telah dibuat pada `docs/SOP-MUTASI-DAN-KESIAPAN-OPERASIONAL-LAYANAN-SKP-SIO.md`. Hasil yang sudah dikerjakan:
+- Klasifikasi permintaan REN (perpanjangan), MUT (mutasi), COR (koreksi data), REP (penggantian dokumen), EXP (kedaluwarsa), CAT (salah kategori/kelas), dan SYS (gangguan sistem).
+- Dasar mutasi PAA pada Permenaker 8/2020 Pasal 163 ayat (1)–(2): perubahan sebelum masa berlaku berakhir melalui permohonan perusahaan tempat personel bekerja.
+- Dasar perubahan Lisensi Operator Pesawat Uap pada Permenaker 4/2025 Pasal 12 ayat (1)–(2): permohonan tempat kerja baru, mengikuti Pasal 9, dengan surat keterangan pindah kerja dari perusahaan sebelumnya.
+- PTP, Elevator/Eskalator, dan Teknisi Bejana memiliki ketentuan keterikatan lisensi pada perusahaan pengaju (masing-masing Pasal 122, Pasal 61, dan Pasal 63), tetapi belum ditemukan prosedur mutasi eksplisit dalam pasal yang diperiksa. Kategori ini tidak boleh diproses dengan asumsi prosedur PAA/Pesawat Uap.
+- Alur kasus, status tracker, pembagian peran berbasis jabatan (nama petugas selain Rita belum ditetapkan), perlindungan dokumen, kontrol penawaran/pembayaran, dan QA disusun sebagai rancangan.
+
+**Yang belum selesai dan tidak boleh dianggap selesai secara administratif:**
+1. Uji akun/hak akses/menu/flow TemanK3 aktual untuk tiap kategori dan jenis transaksi.
+2. Penunjukan pemeriksa regulasi, operator portal, pengelola dokumen/data, serta petugas keuangan.
+3. Penetapan dan pengujian kanal aman, pemberitahuan privasi, persetujuan, retensi, penghapusan, serta penanganan insiden.
+4. Persetujuan pemilik usaha atas SLA, uang muka, termin, masa berlaku penawaran, pajak/invoice, pembatalan, dan refund.
+5. Template penawaran/otorisasi/checklist kategori dan bukti submit.
+6. Uji kasus nyata yang sah/terkontrol dan QA hasilnya.
+
+**Status Tahap 14/14: sebagian selesai — kerangka SOP dan klasifikasi telah disusun; go-live mutasi/kesiapan lintas kategori menunggu bukti portal aktual dan keputusan internal.** Status ini sengaja tidak ditandai selesai penuh karena data yang dibutuhkan tidak dapat digantikan dengan asumsi.
+
+Tarif, aktivasi, dan halaman website tidak diubah. `src/data/service-manifest.ts` tetap menjadi sumber tunggal runtime; tidak ada harga baru atau kategori konsultasi yang diaktifkan.
+
+
 ## 15. Keputusan tarif kategori lain berdasarkan benchmark (13 Desember 2026)
 
 Pemilik usaha memutuskan menggunakan nilai tertinggi pada rentang “titik harga yang paling sering muncul” untuk kelompok kategori yang belum memiliki tarif final, dengan pengecualian dua tarif prioritas yang tetap dipertahankan sebagaimana Bagian 12–13.
