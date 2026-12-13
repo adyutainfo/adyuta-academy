@@ -1,7 +1,7 @@
 # Tahap 13/14 — Inventarisasi dan Klasifikasi Kategori SIO PAA Lain dan Alat Berat
 
 - Tanggal pencatatan: 13 Desember 2026
-- Status: **Sub-tahap 1/4 selesai — inventaris alat berat tambahan dan keputusan tanpa duplikasi terdokumentasi; Tahap 13 masih berjalan.**
+- Status: **Sub-tahap 1/4 dan 2/4 selesai — inventaris alat berat serta alat angkat/angkut khusus dan audit awal manifest terdokumentasi; Tahap 13 masih berjalan.**
 - Repository: `adyutainfo/adyuta-academy`
 - Dokumen induk status produk/checklist: `docs/MATRIKS-PRODUK-DAN-KERANGKA-TARIF-LAYANAN-SKP-SIO.md`
 - Roadmap: `docs/ROADMAP-HALAMAN-PERPANJANGAN-SKP-SIO.md`
@@ -31,9 +31,9 @@ Tujuannya bukan langsung membuat semua halaman layanan, tetapi memastikan:
 | 4 | Operator Motor Grader | Sudah tercakup sebagai Grader dalam halaman gabungan Operator Alat Berat |
 | 5 | Operator Dump Truck | Sudah memiliki halaman konsultasi khusus; kategori Operator truk Pasal 151 huruf d |
 | 6 | Operator Alat Berat lainnya | Inventaris regulasi Pasal 151 huruf a selesai untuk alat yang disebut eksplisit; alat lain sejenis perlu verifikasi kasus |
-| 7 | Operator Pesawat Angkut selain kategori yang sudah dibuat | Perlu inventarisasi |
-| 8 | Operator Pesawat Angkat selain kategori Crane yang sudah dipetakan | Perlu inventarisasi |
-| 9 | Operator alat angkat dan angkut khusus | Perlu pemeriksaan regulasi |
+| 7 | Operator Pesawat Angkut selain kategori yang sudah dibuat | Sudah diinventarisasi: kereta/wahana, personal basket, truk, robotik/konveyor; halaman kategori tersedia. Jenis lain sejenis tetap verifikasi kasus. |
+| 8 | Operator Pesawat Angkat selain kategori Crane yang sudah dipetakan | Sudah diinventarisasi: dongkrak/lier, alat pengatur posisi, personal platform; halaman kategori tersedia. |
+| 9 | Operator alat angkat dan angkut khusus | Subkategori khusus telah dipetakan ke Pasal 145 dan 151; tidak ditemukan rumpun SIO tambahan yang dapat dipastikan terpisah dari daftar tersebut. |
 
 Daftar ini merupakan daftar awal penelitian, bukan pernyataan bahwa semua kategori memiliki lisensi tersendiri.
 
@@ -276,3 +276,68 @@ Sumber primer:
 - PDF resmi Permenaker 8 Tahun 2020: https://jdih.kemnaker.go.id/asset/data_puu/Permen_8_Tahun_2020.pdf
 - JDIH BPK — Permenaker 8 Tahun 2020 dan riwayat pencabutan sebagian: https://peraturan.bpk.go.id/Details/163270/permenaker-no-8-tahun-2020
 - JDIH BPK — Permenaker 11 Tahun 2026: https://peraturan.bpk.go.id/Details/351282/permenaker-no-11-tahun-2026
+
+## 12. Sub-tahap 2/4 — Inventaris alat angkat dan angkut khusus serta audit manifest (selesai)
+
+### 12.1 Klasifikasi Pesawat Angkat khusus — Pasal 145
+
+| Kelompok regulasi | Jenis yang disebut | Pemetaan katalog | Keputusan duplikasi |
+|---|---|---|---|
+| Pasal 145 huruf a — dongkrak | Lier/winch, dongkrak hidraulik, dongkrak pneumatik, post lift, truck/car lift, dan peralatan sejenis | `perpanjangan-sio-operator-dongkrak-lier.md` | Satu halaman konsultasi kelompok; unit dan nomenklatur lisensi diverifikasi per kasus. |
+| Pasal 145 huruf b — keran angkat | Berbagai crane termasuk overhead, gantry, ship/barge, floating, crawler, mobile, tower, pedestal, truck/tractor crane, hydraulic drilling rig, piling crane/mesin pancang, dan peralatan sejenis | Halaman panduan Operator Crane serta halaman khusus Mobile Crane, Overhead Crane, Tower Crane, dan Hydraulic Drilling Rig/Piling Crane | Tidak membuat halaman terpisah untuk setiap variasi crane. Jenis khusus yang belum memiliki halaman khusus tetap dirujuk ke panduan crane dan konsultasi verifikasi. |
+| Pasal 145 huruf c — alat angkat pengatur posisi benda kerja | Rotator, robotik, takel, dan peralatan sejenis | `perpanjangan-sio-operator-alat-angkat-pengatur-posisi.md` | Dipisahkan dari robotik/konveyor Pesawat Angkut Pasal 151 huruf e. |
+| Pasal 145 huruf d — personal platform | Passenger hoist, gondola, dan peralatan sejenis | `perpanjangan-sio-operator-passenger-hoist.md` dan halaman Gondola yang sudah ada | Passenger hoist dan gondola berada pada rumpun personal platform; halaman terpisah dapat dipertahankan untuk kebutuhan pencarian, tetapi klasifikasi hukumnya satu kelompok. |
+
+### 12.2 Klasifikasi Pesawat Angkut khusus — Pasal 151
+
+| Kelompok regulasi | Jenis yang disebut | Pemetaan katalog | Keputusan duplikasi |
+|---|---|---|---|
+| Pasal 151 huruf b — kereta | Kereta gantung, komidi putar, roller coaster, kereta ayun, lokomotif beserta rangkaiannya, dan peralatan sejenis | `perpanjangan-sio-operator-kereta.md` | Satu halaman kelompok kereta/wahana; tidak membuat halaman per wahana. |
+| Pasal 151 huruf c — personal basket | Manlift/boomlift, scissor lift, hydraulic stairs, dan peralatan sejenis | `perpanjangan-sio-operator-personal-basket.md` | Tetap terpisah dari personal platform/passenger hoist dan gondola. |
+| Pasal 151 huruf d — truk | Tractor, truk pengangkut bahan berbahaya, dump truck, cargo truck lift, trailer, side loader truck, module transporter, axle transport, car towing, dan peralatan sejenis | `perpanjangan-sio-operator-dump-truck.md` | Halaman Dump Truck menjadi pintu konsultasi kelompok truk; jenis lain harus diperiksa berdasarkan nomenklatur dokumen, bukan dianggap otomatis sama. |
+| Pasal 151 huruf e — robotik dan konveyor | Automated Guided Vehicle (AGV), sabuk/ban/rantai berjalan, dan peralatan sejenis | `perpanjangan-sio-operator-robotik-konveyor.md` | Berbeda dari robotik Pasal 145 huruf c yang mengatur posisi benda kerja. |
+
+### 12.3 Pembedaan klasifikasi yang wajib dipertahankan
+
+1. **Personal basket bukan personal platform.** Manlift/boomlift, scissor lift, dan hydraulic stairs masuk Pasal 151 huruf c. Passenger hoist dan gondola masuk Pasal 145 huruf d. Keduanya tidak boleh digabung menjadi satu jenis SIO hanya karena sama-sama mengangkat orang.
+2. **Robotik memiliki dua konteks.** Rotator/robotik/takel pengatur posisi benda kerja masuk Pasal 145 huruf c; AGV dan sistem conveyor masuk Pasal 151 huruf e. Persyaratan Pasal 150 dan Pasal 156 berbeda dan tidak boleh disalingtukarkan.
+3. **Hydraulic drilling rig dan piling crane bukan crane kelas I/II/III biasa.** Keduanya disebut pada Pasal 145 huruf b, tetapi Pasal 147 ayat (2) mengecualikannya dari pembagian kelas keran angkat; persyaratan khusus mengacu Pasal 148 ayat (1).
+4. **Jenis crane lain yang belum punya halaman khusus tidak otomatis memerlukan halaman baru.** Daftar Pasal 145 huruf b sangat luas. Halaman panduan Operator Crane berfungsi sebagai pintu konsultasi; klasifikasi dan kualifikasi unit tetap diverifikasi dari kapasitas, tipe, sertifikat kompetensi, dan Lisensi K3.
+5. **Kereta/wahana bukan kategori per wahana.** Kereta gantung, komidi putar, roller coaster, kereta ayun, dan lokomotif beserta rangkaiannya berada dalam satu kelompok Pasal 151 huruf b.
+
+### 12.4 Audit `src/data/service-manifest.ts`
+
+Pemeriksaan dilakukan dengan mencocokkan daftar file Markdown dalam `src/content/services/`, nilai `serviceSlug` pada frontmatter, dan key pada `serviceManifest`.
+
+| Halaman/kategori | Entri manifest | Activation | showTariff | Hasil |
+|---|---|---|---|---|
+| Operator Alat Berat | Ada | `consultation` | `false` | Sesuai |
+| Operator Dump Truck | Ada | `consultation` | `false` | Sesuai |
+| Operator Personal Basket | Ada | `consultation` | `false` | Sesuai |
+| Operator Kereta dan Wahana | Ada | `consultation` | `false` | Sesuai |
+| Operator Robotik dan Konveyor | Ada | `consultation` | `false` | Sesuai |
+| Operator Dongkrak dan Lier | Ada | `consultation` | `false` | Sesuai |
+| Operator Alat Angkat Pengatur Posisi Benda Kerja | Ada | `consultation` | `false` | Sesuai |
+| Operator Passenger Hoist | Ada | `consultation` | `false` | Sesuai |
+| Operator Gondola | Ada | `consultation` | `false` | Sesuai |
+| Operator Hydraulic Drilling Rig dan Piling Crane | Ada | `consultation` | `false` | Sesuai |
+| Panduan Operator Crane | Ada | `guide` | `false` | Sesuai; panduan bukan produk aktif |
+| Halaman hub SIO PAA | Ada | `consultation` | `false` | Sesuai; bukan pengganti klasifikasi per kategori |
+
+**Hasil audit manifest:** seluruh 12 halaman/kategori yang diperiksa mempunyai entri manifest yang sesuai. Tidak ditemukan slug halaman terkait yang hilang dari manifest. Semua kategori spesifik tetap `consultation` dan `showTariff: false`; halaman panduan tetap `guide`. Tidak ada perubahan kode pada `service-manifest.ts` karena tidak ditemukan ketidaksesuaian yang perlu diperbaiki.
+
+Catatan desain data: entri kategori spesifik masih menunjuk ke `tariffId: 'sioOperator'` sebagai referensi internal tarif acuan, tetapi `showTariff: false` dan `activation: 'consultation'` mencegah tarif dipublikasikan melalui helper `getPublicServiceTariff`. Jangan mengubahnya menjadi `active` atau `showTariff: true` sebelum SOP dan kesiapan kategori disetujui.
+
+### 12.5 Keputusan akhir sub-tahap
+
+- Inventaris kategori khusus Pasal 145 dan Pasal 151 telah dicocokkan dengan halaman yang tersedia.
+- Tidak ditemukan dasar untuk menambah halaman SIO tersendiri di luar kelompok-kelompok yang telah diidentifikasi. Jenis “peralatan lain yang sejenis” tetap perlu verifikasi kasus.
+- Tidak ada perubahan pada `src/data/service-manifest.ts`; hasil audit menyatakan manifest saat ini konsisten untuk kategori yang diperiksa.
+- Seluruh halaman terkait tetap konsultasi tanpa tarif publik. Tidak ada perubahan harga, status komersial, atau aktivasi.
+
+**Selesai — Sub-tahap 2/4.**
+
+Sumber primer:
+- Permenaker 8 Tahun 2020 — JDIH Kemnaker: https://jdih.kemnaker.go.id/peraturan/detail/1668/peraturan-menteri-nomor-8-tahun-2020
+- Naskah resmi Permenaker 8 Tahun 2020 (Pasal 145–156 dan Lampiran): https://jdih.kemnaker.go.id/asset/data_puu/Permen_8_Tahun_2020.pdf
+- Permenaker 11 Tahun 2026 — Pasal 53 huruf i hanya mencabut Pasal 1 angka 5, Pasal 141 ayat (4), dan Pasal 173 ayat (3) Permenaker 8/2020: https://jdih.kemnaker.go.id/peraturan/baca_digital/3070
