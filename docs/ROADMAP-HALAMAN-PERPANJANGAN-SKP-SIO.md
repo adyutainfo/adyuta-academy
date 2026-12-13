@@ -1,7 +1,7 @@
 # Roadmap Halaman Khusus Perpanjangan SKP dan Lisensi K3
 
 - Tanggal: 13 Desember 2026
-- Status: 9 halaman layanan publik tersedia sebagai produk prioritas atau informasi/konsultasi; kesiapan pendampingan komersial tetap diverifikasi per kategori.
+- Status: 10 halaman layanan publik tersedia sebagai produk prioritas atau informasi/konsultasi; kesiapan pendampingan komersial tetap diverifikasi per kategori.
 - Repository: `adyutainfo/adyuta-academy`
 
 ## 1. Keputusan arsitektur
@@ -27,7 +27,7 @@ Pola implementasi:
 | 4 | Perpanjangan Lisensi K3 Pesawat Tenaga dan Produksi (PTP) | `perpanjangan-lisensi-ptp` | Publik sebagai informasi dan konsultasi awal | Operator dan teknisi mengikuti rumpun aturan PTP; jenis mesin, kelas, akses, dan ruang lingkup pendampingan diperiksa per kasus. |
 | 5 | Perpanjangan Lisensi K3 Elevator dan Eskalator | `perpanjangan-lisensi-elevator-eskalator` | Publik sebagai informasi dan konsultasi awal | Pisahkan operator dan teknisi; SOP, persyaratan, dan ruang lingkup pendampingan diperiksa per kasus. |
 | 6 | Perpanjangan Lisensi Teknisi Bejana Tekanan/Tangki Timbun | `perpanjangan-lisensi-teknisi-bejana-tekanan` | Publik sebagai informasi dan konsultasi awal | Gunakan nomenklatur teknisi, bukan operator generik; SOP, persyaratan, dan ruang lingkup pendampingan diperiksa per kasus. |
-| 7 | Perpanjangan SKP Ahli K3 PAA/spesialis | `perpanjangan-skp-ahli-k3-paa` | Belum dipublikasikan | Tarif usulan Rp2.800.000/orang tidak boleh ditampilkan sampai nomenklatur, SOP, dan akses kategori terverifikasi. Ini berbeda dari SIO operator PAA. |
+| 7 | Perpanjangan SKP Ahli K3 PAA/spesialis | `perpanjangan-skp-ahli-k3-paa` | Publik sebagai informasi dan konsultasi awal | Halaman khusus SKP Ahli K3 PAA telah dibuat. Permenaker 8/2020 Pasal 162: masa berlaku 3 tahun; pengaju formal Pengurus dan/atau Pengusaha; dokumen perpanjangan termasuk SKP dan kartu kewenangan asli, surat sehat, KTP, sertifikat kompetensi, laporan kegiatan, dan foto. Tarif tidak ditampilkan; SOP transaksi khusus PAA tetap dipetakan. |
 | 8 | Personel K3 Listrik | — | Tidak dibuat sebagai halaman perpanjangan saat ini | Audit belum menemukan dasar yang cukup untuk layanan perpanjangan generik. |
 
 ## 3. Konten wajib pada setiap halaman detail
@@ -65,7 +65,7 @@ Kategori yang belum lolos gerbang tidak boleh ditampilkan sebagai layanan siap d
 1. Pertahankan halaman SKP Ahli K3 Umum sebagai halaman produk aktif.
 2. Pertahankan halaman SIO Operator sebagai halaman konsultasi umum dengan penegasan bahwa kategori dan kelas diverifikasi satu per satu; halaman rumpun PAA tersedia sebagai informasi publik, sementara gerbang aktivasi pendampingan tetap berlaku.
 3. `src/content/services/perpanjangan-sio-paa.md` berstatus `draft: false` dan tampil sebagai informasi/konsultasi publik. Jangan menganggap status publik tersebut sebagai aktivasi seluruh kategori PAA; buat atau aktifkan penawaran spesifik hanya setelah verifikasi masing-masing.
-4. Buat halaman SKP Ahli K3 PAA setelah verifikasi terpisah selesai; jangan mewarisi SOP SKP Ahli K3 Umum.
+4. Halaman SKP Ahli K3 PAA telah dibuat sebagai informasi/konsultasi berdasarkan Permenaker 8/2020 Pasal 162; jangan mewarisi SOP SKP Ahli K3 Umum. SOP transaksi khusus PAA tetap perlu dipetakan.
 5. Tambahkan tautan silang antarhalaman berdasarkan rumpun dan jenis dokumen, serta breadcrumb konsisten.
 6. Tambahkan pengujian untuk memastikan hanya layanan non-draft yang dirender dan setiap halaman menampilkan harga hanya jika field pricing tersedia.
 
@@ -83,9 +83,9 @@ Kategori yang belum lolos gerbang tidak boleh ditampilkan sebagai layanan siap d
 Bagian ini menggantikan snapshot awal pada saat roadmap pertama disusun. Status rinci dan checklist per kategori tetap merujuk Bagian 14 pada dokumen matriks induk.
 
 - Sistem dynamic route `/layanan/[slug]/` tersedia.
-- Halaman publik yang sudah tersedia mencakup 9 route: SKP Ahli K3 Umum, SIO Operator umum, SIO PAA, Operator Forklift, Operator Crane, Operator Pesawat Uap, PTP, Elevator/Eskalator, dan Teknisi Bejana Tekanan/Tangki Timbun. Halaman selain produk prioritas berfungsi sebagai informasi dan konsultasi awal; akses umum pengajuan seluruh perpanjangan SKP/SIO telah ditegaskan pemilik usaha, sedangkan kelayakan dan prosedur setiap kasus tetap mengikuti kategori dan SOP.
+- Halaman publik yang sudah tersedia mencakup 10 route: SKP Ahli K3 Umum, SIO Operator umum, SIO PAA, Operator Forklift, Operator Crane, Operator Pesawat Uap, PTP, Elevator/Eskalator, dan Teknisi Bejana Tekanan/Tangki Timbun, dan SKP Ahli K3 PAA. Halaman selain produk prioritas berfungsi sebagai informasi dan konsultasi awal; akses umum pengajuan seluruh perpanjangan SKP/SIO telah ditegaskan pemilik usaha, sedangkan kelayakan dan prosedur setiap kasus tetap mengikuti kategori dan SOP.
 - `perpanjangan-sio-paa.md` sekarang publik sebagai informasi/konsultasi untuk rumpun PAA umum. Halaman Forklift dan Crane merupakan halaman khusus yang juga publik; jangan menyimpulkan seluruh kategori PAA sudah aktif.
-- Belum tersedia halaman khusus SKP Ahli K3 PAA maupun SKP spesialis lainnya. SKP PAA harus diteliti terpisah dari SIO Operator/Teknisi/Rigger PAA.
+- Halaman khusus SKP Ahli K3 PAA tersedia pada `perpanjangan-skp-ahli-k3-paa` sebagai informasi dan konsultasi awal. SKP PAA tetap dibedakan dari SIO Operator/Teknisi/Rigger PAA. SKP spesialis lain belum tersedia.
 - Tarif publik Rp2.650.000/orang untuk SKP Ahli K3 Umum dan Rp2.250.000/orang untuk SIO Operator mencakup PNBP yang berlaku pada proses standar. Tarif SIO Operator hanya diterapkan pada kategori yang telah diverifikasi dapat ditangani; jangan menggeneralisasikannya ke seluruh rumpun.
 - Status CI harus diperiksa berdasarkan workflow run pada commit terbaru; catatan nomor run historis tidak digunakan sebagai bukti status branch saat ini.
 
