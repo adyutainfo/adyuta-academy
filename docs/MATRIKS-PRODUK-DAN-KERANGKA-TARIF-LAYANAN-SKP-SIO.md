@@ -352,19 +352,21 @@ Mutasi dipisahkan dari perpanjangan. Istilah “mutasi” juga perlu dipecah men
 
 | No. | Jenis kebutuhan | Cakupan pemeriksaan | Status saat ini | Pekerjaan sebelum ditawarkan sebagai produk |
 |---:|---|---|---|---|
-| 1 | Mutasi/pindah perusahaan SKP Ahli K3 Umum | Keterikatan SKP dengan perusahaan, perubahan penunjukan/pencatatan, pihak pengaju, dokumen dan portal | Belum ada matriks prosedur mutasi yang tervalidasi. | Telusuri aturan dan SOP TemanK3 khusus SKP Ahli K3 Umum; pastikan apakah prosesnya disebut mutasi, perubahan data, atau penerbitan/pencatatan ulang. |
-| 2 | Mutasi/pindah perusahaan SKP Ahli K3 spesialis | Verifikasi terpisah per bidang dan jenis dokumen | Belum divalidasi. | Jangan menganggap prosedur Ahli K3 Umum berlaku untuk semua spesialis. |
-| 3 | Perubahan perusahaan pada Lisensi K3 Operator PAA | Perubahan dokumen akibat pindah perusahaan sesuai ketentuan PAA, termasuk hubungan lisensi dengan perusahaan pengaju | Dasar perubahan dokumen terdapat pada Permenaker 8/2020 Pasal 163; alur portal dan berkas terkini belum divalidasi sebagai layanan Adyuta. | Periksa SOP TemanK3, pihak pengaju, dokumen, kondisi lisensi, serta akses aktual. |
-| 4 | Perubahan tempat kerja Operator Pesawat Uap | Perubahan lisensi akibat pindah tempat kerja | Permenaker 4/2025 Pasal 12 telah diidentifikasi; prosedur operasional belum dipetakan. | Verifikasi langkah, pemohon, dokumen, portal, dan pembagian peran dengan pemakai. |
-| 5 | Mutasi/perubahan perusahaan lisensi PTP | Hubungan lisensi dengan perusahaan pengaju dan perubahan data | Regulasi PTP telah ditelaah untuk keterikatan lisensi; SOP mutasi khusus belum dipetakan. | Periksa pasal terkait dan SOP resmi; jangan menganggap perpanjangan 30 hari sebagai prosedur mutasi. |
-| 6 | Mutasi/perubahan perusahaan lisensi Elevator/Eskalator | Keterikatan lisensi dan perubahan data personel/perusahaan | Belum dipetakan sebagai alur mutasi terpisah. | Telusuri aturan, SOP portal, pemohon, dokumen, dan akses. |
-| 7 | Mutasi/perubahan data Teknisi Bejana Tekanan/Tangki Timbun | Perubahan perusahaan, identitas, atau data lisensi teknisi | Belum dipetakan sebagai alur mutasi terpisah. | Verifikasi ketentuan yang berlaku dan dampak perubahan regulasi terbaru terhadap prosedur. |
-| 8 | Perubahan identitas/koreksi data | Kesalahan nama, NIK, tanggal lahir, atau data dokumen/portal | Belum ada prosedur generik tervalidasi. | Pisahkan koreksi data dari mutasi perusahaan; tentukan bukti, kanal, kewenangan koreksi, dan biaya jika ada. |
-| 9 | Penggantian dokumen hilang/rusak | SKP/lisensi hilang, rusak, atau tidak terbaca | Belum ada prosedur dan biaya tervalidasi per kategori. | Periksa prosedur penerbit/pengelola sistem dan dokumen pengganti. Jangan menyebutnya perpanjangan. |
+| 1 | Mutasi/pindah perusahaan SKP Ahli K3 Umum | Keterikatan SKP dengan perusahaan, perubahan penunjukan/pencatatan, pihak pengaju, dokumen dan portal | **Belum ada jalur mutasi generik tervalidasi.** SOP perpanjangan SKP Ahli K3 Umum tidak otomatis menjadi SOP mutasi. | Konsultasi dan klasifikasi saja; periksa SOP khusus, pihak pengaju, bukti perusahaan baru, dan alur portal sebelum penawaran mutasi. |
+| 2 | Mutasi/pindah perusahaan SKP Ahli K3 spesialis | Verifikasi terpisah per bidang dan jenis dokumen | **Belum divalidasi per bidang.** | Jangan menganggap prosedur Ahli K3 Umum berlaku untuk semua spesialis; wajib verifikasi bidang dan SOP masing-masing. |
+| 3 | Perubahan perusahaan pada Lisensi K3 Operator PAA, Teknisi, Rigger, dan Ahli K3 PAA | Perubahan dokumen akibat pindah perusahaan sebelum masa berlaku berakhir | **Dasar eksplisit ditemukan:** Permenaker 8/2020 Pasal 163 ayat (1)–(2); permohonan perubahan diajukan perusahaan tempat personel bekerja. Daftar dokumen dan alur portal tidak dirinci pada ayat tersebut. | Verifikasi perusahaan baru, status masa berlaku, otorisasi pemohon, dokumen yang diminta portal, dan hak akses petugas. Jangan mengarang daftar dokumen mutasi. |
+| 4 | Perubahan tempat kerja Operator Pesawat Uap | Perubahan lisensi akibat pindah tempat kerja sebelum lisensi berakhir | **Dasar eksplisit ditemukan:** Permenaker 4/2025 Pasal 12 ayat (1)–(2); permohonan dari tempat kerja baru, mengikuti Pasal 9, dengan surat keterangan pindah kerja dari perusahaan sebelumnya. | Bedakan dari perpanjangan Pasal 10; cocokkan dokumen Pasal 9 dan menu portal aktual. |
+| 5 | Mutasi/perubahan perusahaan lisensi PTP | Hubungan lisensi dengan perusahaan pengaju dan perubahan data | **Keterikatan perusahaan terkonfirmasi:** Permenaker 38/2016 Pasal 122; belum ditemukan prosedur perubahan/mutasi yang eksplisit pada pasal tersebut. | Konsultasi dan verifikasi tertulis/portal; jangan mengasumsikan mekanisme PAA atau Pesawat Uap berlaku. |
+| 6 | Mutasi/perubahan perusahaan lisensi Elevator/Eskalator | Keterikatan lisensi dan perubahan data personel/perusahaan | **Keterikatan perusahaan terkonfirmasi:** Permenaker 6/2017 Pasal 61; belum ditemukan prosedur perubahan/mutasi eksplisit pada pasal tersebut. | Konsultasi dan verifikasi SOP resmi serta pihak pengaju; tidak boleh dijanjikan sebagai alur siap. |
+| 7 | Mutasi/perubahan data Teknisi Bejana Tekanan/Tangki Timbun | Perubahan perusahaan, identitas, atau data lisensi teknisi | **Keterikatan perusahaan terkonfirmasi:** Permenaker 37/2016 Pasal 63; belum ditemukan prosedur perubahan/mutasi eksplisit pada pasal tersebut. | Konsultasi dan verifikasi ke pengelola sistem/instansi; jangan menerapkan prosedur kategori lain. |
+| 8 | Perubahan identitas/koreksi data | Kesalahan nama, NIK, tanggal lahir, atau data dokumen/portal | **Belum ada prosedur generik tervalidasi.** | Pisahkan koreksi data dari mutasi perusahaan; minta bukti melalui kanal aman setelah SOP koreksi dan kewenangan ditetapkan. |
+| 9 | Penggantian dokumen hilang/rusak | SKP/lisensi hilang, rusak, atau tidak terbaca | **Belum ada prosedur dan biaya tervalidasi per kategori.** | Periksa prosedur penerbit/pengelola sistem dan dokumen pengganti. Jangan menyebutnya perpanjangan. |
 
 Sebelum ada validasi, semua kebutuhan mutasi hanya boleh masuk **konsultasi awal dan pemeriksaan kasus**, bukan produk dengan janji proses, biaya, atau waktu penyelesaian yang sudah ditetapkan.
 
 ### 14.5 Gerbang aktivasi per produk — checklist yang wajib ditutup
+
+SOP alur mutasi dan kontrol kesiapan operasional disusun pada `docs/SOP-MUTASI-DAN-KESIAPAN-OPERASIONAL-LAYANAN-SKP-SIO.md`. Dokumen itu adalah rancangan terkendali; ia tidak menggantikan verifikasi akun/portal aktual atau persetujuan kebijakan internal.
 
 Gunakan checklist berikut untuk **setiap baris kategori**, bukan sekali untuk seluruh katalog.
 
@@ -439,7 +441,7 @@ Nomor tahap berikut menjadi acuan pelaporan agar sisa pekerjaan selalu terukur. 
 | 11/14 | Lisensi K3/SIO Operator Overhead Crane | Riset regulasi, klasifikasi kapasitas/kelas, checklist perpanjangan, dan halaman informasi selesai; validasi transaksi TemanK3 dan tarif masih terbuka. |
 | 12/14 | Lisensi K3/SIO Operator Gondola | Riset regulasi, kategori personal platform/non-kelas, persyaratan, checklist perpanjangan, dan halaman informasi selesai; validasi transaksi TemanK3 dan tarif masih terbuka. |
 | 13/14 | Klasifikasi kategori SIO PAA lain dan alat berat yang belum dipetakan | **Selesai** — inventaris Pasal 145/151, sembilan halaman tambahan, audit tumpang tindih, dan sinkronisasi manifest/roadmap ditutup. SOP transaksi TemanK3 dan validasi kasus nyata dialihkan ke gerbang operasional Tahap 14/14. |
-| 14/14 | Penutupan alur mutasi/perubahan data dan kesiapan operasional lintas kategori | Belum dikerjakan; SOP, pihak pengaju, petugas/SLA, kanal aman, pembayaran/refund, dan QA |
+| 14/14 | Penutupan alur mutasi/perubahan data dan kesiapan operasional lintas kategori | **Kerangka SOP dan klasifikasi regulasi disusun.** Dasar mutasi eksplisit PAA dan Operator Pesawat Uap dipetakan; kategori lain ditandai konsultasi/verifikasi. Belum dapat ditutup penuh: uji akun/menu TemanK3 aktual, penetapan petugas dan kanal aman, persetujuan SLA, pembayaran/refund, serta QA kasus uji. Tidak ada aktivasi tarif atau klaim siap transaksi baru. |
 
 **Perhitungan sisa:** setelah Tahap 1 selesai, tersisa 13 tahap. Daftar ini adalah 14 paket pekerjaan riset/validasi, bukan 14 halaman yang pasti akan diterbitkan. Jika hasil hukum menunjukkan suatu nama bukan SKP/SIO Kemnaker yang dapat diperpanjang, tahap tetap dapat ditutup dengan keputusan “bukan produk perpanjangan” dan rekomendasi pengalihan yang benar.
 
@@ -577,3 +579,25 @@ Sumber resmi:
 - Permenaker 11/2026: https://jdih.kemnaker.go.id/peraturan/baca_digital/3070
 - Permenaker 15/2026: https://jdih.kemnaker.go.id/peraturan/baca_digital/3109
 - Riwayat Permenaker 8/2020: https://peraturan.bpk.go.id/Details/163270/permenaker-no-8-tahun-2020
+
+
+### 14.13 Pelaksanaan Tahap 14/14 — kerangka SOP dan batas kesiapan operasional (13 Desember 2026)
+
+SOP pendukung telah dibuat pada `docs/SOP-MUTASI-DAN-KESIAPAN-OPERASIONAL-LAYANAN-SKP-SIO.md`. Hasil yang sudah dikerjakan:
+- Klasifikasi permintaan REN (perpanjangan), MUT (mutasi), COR (koreksi data), REP (penggantian dokumen), EXP (kedaluwarsa), CAT (salah kategori/kelas), dan SYS (gangguan sistem).
+- Dasar mutasi PAA pada Permenaker 8/2020 Pasal 163 ayat (1)–(2): perubahan sebelum masa berlaku berakhir melalui permohonan perusahaan tempat personel bekerja.
+- Dasar perubahan Lisensi Operator Pesawat Uap pada Permenaker 4/2025 Pasal 12 ayat (1)–(2): permohonan tempat kerja baru, mengikuti Pasal 9, dengan surat keterangan pindah kerja dari perusahaan sebelumnya.
+- PTP, Elevator/Eskalator, dan Teknisi Bejana memiliki ketentuan keterikatan lisensi pada perusahaan pengaju (masing-masing Pasal 122, Pasal 61, dan Pasal 63), tetapi belum ditemukan prosedur mutasi eksplisit dalam pasal yang diperiksa. Kategori ini tidak boleh diproses dengan asumsi prosedur PAA/Pesawat Uap.
+- Alur kasus, status tracker, pembagian peran berbasis jabatan (nama petugas selain Rita belum ditetapkan), perlindungan dokumen, kontrol penawaran/pembayaran, dan QA disusun sebagai rancangan.
+
+**Yang belum selesai dan tidak boleh dianggap selesai secara administratif:**
+1. Uji akun/hak akses/menu/flow TemanK3 aktual untuk tiap kategori dan jenis transaksi.
+2. Penunjukan pemeriksa regulasi, operator portal, pengelola dokumen/data, serta petugas keuangan.
+3. Penetapan dan pengujian kanal aman, pemberitahuan privasi, persetujuan, retensi, penghapusan, serta penanganan insiden.
+4. Persetujuan pemilik usaha atas SLA, uang muka, termin, masa berlaku penawaran, pajak/invoice, pembatalan, dan refund.
+5. Template penawaran/otorisasi/checklist kategori dan bukti submit.
+6. Uji kasus nyata yang sah/terkontrol dan QA hasilnya.
+
+**Status Tahap 14/14: sebagian selesai — kerangka SOP dan klasifikasi telah disusun; go-live mutasi/kesiapan lintas kategori menunggu bukti portal aktual dan keputusan internal.** Status ini sengaja tidak ditandai selesai penuh karena data yang dibutuhkan tidak dapat digantikan dengan asumsi.
+
+Tarif, aktivasi, dan halaman website tidak diubah. `src/data/service-manifest.ts` tetap menjadi sumber tunggal runtime; tidak ada harga baru atau kategori konsultasi yang diaktifkan.
