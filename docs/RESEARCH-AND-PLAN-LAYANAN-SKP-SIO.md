@@ -881,3 +881,114 @@ Sebelum kasus pertama diproses, petugas Adyuta perlu:
 - Naskah PER-02/MEN/1992, Pasal 4, 7, dan 8: https://jdih.kemnaker.go.id/asset/data_puu/PER_02_1992.pdf
 - TemanK3 — Flow Chart Layanan K3: https://temank3.kemnaker.go.id/page/flowchart
 - TemanK3 — Tata Cara Perpanjangan Personel V 2.1: https://temank3.kemnaker.go.id/page/perundangan_detail/85/22abeaca7676f3ae0b3860ee54c8fd2d
+
+
+## Tahap 7/14 — Riset Perpanjangan SKP Ahli K3 Bidang Elevator dan Eskalator (13 Desember 2026)
+
+### Kesimpulan utama
+
+**Ahli K3 bidang Elevator dan Eskalator** merupakan kategori personel Ahli K3 yang secara eksplisit disebut dalam Permenaker Nomor 6 Tahun 2017 tentang K3 Elevator dan Eskalator. JDIH Kemnaker mencatat peraturan ini berstatus **Berlaku**. Pasal 1 angka 24 mendefinisikan Ahli K3 bidang Elevator dan Eskalator sebagai tenaga teknis berkeahlian khusus dari luar instansi yang membidangi ketenagakerjaan, ditunjuk Menteri untuk mengawasi ditaatinya peraturan perundang-undangan di bidang tersebut.
+
+Kategori ini layak dipetakan sebagai calon produk tersendiri **“Perpanjangan SKP Ahli K3 Bidang Elevator dan Eskalator”**. Jangan gabungkan dengan lisensi Teknisi K3 Elevator dan Eskalator atau Operator K3 Elevator dan Eskalator.
+
+### 1. Nomenklatur dan pembedaan kategori
+
+| Personel/dokumen | Dasar | Perlakuan katalog |
+|---|---|---|
+| **Ahli K3 bidang Elevator dan Eskalator** | Permenaker 6/2017 Pasal 1 angka 24, Pasal 77–79 | Objek Tahap 7/14: calon produk perpanjangan SKP |
+| Pengawas Ketenagakerjaan Spesialis K3 Listrik, Elevator, dan Eskalator | Permenaker 6/2017 Pasal 1 angka 22 | Pejabat pengawas pemerintah; bukan produk perpanjangan SKP personel eksternal |
+| Teknisi K3 Elevator dan Eskalator | Pasal 54–57; kewenangan dibuktikan lisensi K3 | Produk lisensi personel yang berbeda |
+| Operator K3 Elevator dan Eskalator | Pasal 54, 58 dan 65; kewenangan dibuktikan lisensi K3 | Produk lisensi personel yang berbeda |
+
+### 2. Dasar hukum khusus dan kompetensi
+
+1. **Permenaker Nomor 6 Tahun 2017 tentang K3 Elevator dan Eskalator** — JDIH Kemnaker mencatat status berlaku.
+2. **Pasal 1 angka 22** — Pengawas Ketenagakerjaan Spesialis K3 Listrik, Elevator, dan Eskalator adalah pengawas ketenagakerjaan dengan keahlian khusus; jangan disamakan dengan Ahli K3 eksternal.
+3. **Pasal 1 angka 24** — definisi Ahli K3 bidang Elevator dan Eskalator serta penunjukan oleh Menteri.
+4. **Pasal 77** — pemeriksaan/pengujian sebagaimana Pasal 70 dilakukan oleh Pengawas Ketenagakerjaan Spesialis dan/atau Ahli K3 bidang Elevator dan Eskalator.
+5. **Pasal 78 ayat (2)–(3)** — Ahli K3 bidang Elevator dan Eskalator harus ditunjuk Menteri dan memiliki kompetensi sesuai ketentuan peraturan perundang-undangan.
+6. **Pasal 79** — kompetensi terdiri dari pengetahuan teknik, keterampilan teknik, dan perilaku. Ruang lingkup mencakup peraturan K3 elevator/eskalator, identifikasi dan pengendalian bahaya, bahan, komponen dan sistem pengaman, perhitungan konstruksi, instalasi listrik, persyaratan K3 sepanjang siklus hidup alat, pemeriksaan/pengujian, pertolongan kecelakaan, serta prosedur kerja aman.
+7. **PER-02/MEN/1992** — dasar umum penunjukan dan perpanjangan Ahli K3; JDIH Kemnaker mencatat status berlaku.
+
+### 3. Masa penunjukan dan checklist normatif perpanjangan
+
+Berdasarkan Pasal 7 ayat (1)–(3) PER-02/MEN/1992, keputusan penunjukan Ahli K3 berlaku **3 (tiga) tahun** dan dapat dimintakan perpanjangan. Permohonan perpanjangan mengikuti prosedur Pasal 4 ayat (1), diajukan oleh Pengurus atau pimpinan instansi kepada Menteri/pejabat yang ditunjuk, dengan dokumen permohonan awal Pasal 4 ayat (2), ditambah dokumen perpanjangan.
+
+Checklist normatif umum:
+
+- daftar riwayat hidup;
+- surat keterangan pengalaman kerja di bidang K3;
+- surat keterangan sehat dari dokter;
+- surat keterangan pemeriksaan psikologi yang menyatakan sesuai untuk tugas Ahli K3;
+- surat keterangan berkelakuan baik dari Kepolisian;
+- surat pernyataan bekerja penuh dari perusahaan/instansi;
+- fotokopi ijazah/STTB terakhir;
+- sertifikat pendidikan khusus K3, apabila dimiliki;
+- salinan keputusan penunjukan Ahli K3 yang lama;
+- surat pernyataan Pengurus/pimpinan instansi mengenai prestasi Ahli K3; dan
+- rekapitulasi laporan kegiatan selama menjalankan tugas.
+
+Pasal 7 ayat (4) memungkinkan Tim Penilai menguji kembali kemampuan teknis K3. Daftar di atas merupakan persyaratan normatif umum PER-02/MEN/1992, bukan klaim bahwa setiap butir pasti diminta sebagai unggahan terpisah pada menu TemanK3 saat ini.
+
+**Tidak ditemukan tenggat H-30 khusus untuk perpanjangan SKP Ahli K3 bidang Elevator dan Eskalator.** Pasal 60 ayat (3) Permenaker 6/2017 menetapkan permohonan paling lambat 30 hari sebelum berakhirnya masa berlaku untuk **lisensi K3 Teknisi/Operator**, bukan untuk SKP Ahli K3. Jangan menerapkan tenggat lisensi itu pada SKP.
+
+### 4. Perubahan perusahaan dan pemohon formal
+
+Pasal 4 ayat (1) PER-02/MEN/1992 menetapkan permohonan penunjukan oleh Pengurus/pimpinan instansi; Pasal 7 ayat (3) menggunakan prosedur tersebut untuk perpanjangan. Pengurus/pimpinan instansi/perusahaan yang menaungi Ahli K3 perlu disiapkan sebagai pemohon formal sesuai kondisi dan instruksi portal.
+
+Pasal 8 ayat (1) huruf a PER-02/MEN/1992 menyebut keputusan penunjukan tidak berlaku apabila Ahli K3 pindah tugas ke perusahaan/instansi lain. Perubahan perusahaan tidak boleh otomatis diproses sebagai perpanjangan rutin; harus diklarifikasi jalur administrasi dan status penunjukannya.
+
+Adyuta Academy memiliki SKP Pembinaan dan pemilik usaha telah mengonfirmasi bahwa Adyuta memiliki akses untuk mengajukan perpanjangan seluruh SKP/SIO Kemnaker. Adyuta membantu administrasi dan pengajuan, bukan penerbit/penentu persetujuan. Tidak boleh menjanjikan persetujuan atau tanggal terbit.
+
+### 5. TemanK3: alur umum yang teridentifikasi
+
+TemanK3 menyediakan **Tata Cara Perpanjangan Personel V 2.1** (20 Juli 2022). Panduan tersebut menjelaskan:
+
+- PJK3 dapat melakukan perpanjangan personel secara kolektif melalui dashboard PJK3 dengan minimal 2 calon personel.
+- Sebelum pengajuan kolektif, PJK3 perlu memverifikasi/validasi apakah data calon personel telah terdaftar di database e-Personel K3. Jika tidak ditemukan, panduan menyarankan menghubungi PIC TemanK3.
+- Dokumen dipersiapkan dalam format PDF atau JPG, ukuran maksimal 8 MB per file sebagaimana petunjuk panduan; hindari tanda baca tertentu pada pengisian data karena dapat mengganggu unggah/kirim.
+- Untuk jalur individu, personel yang sudah terdaftar dapat mengajukan melalui dashboard personelnya sendiri, maksimal satu orang dan hanya untuk dirinya.
+- Dashboard PJK3 memiliki menu Perpanjangan Personel, termasuk Permohonan Personel, Kirim Data Personel K3, dan Monitoring Personel K3.
+
+Panduan tersebut merupakan alur generik personel, bukan bukti bahwa menu kategori Ahli K3 Elevator/Eskalator telah diverifikasi pada akun Adyuta. Perlu uji menu transaksi aktual dan dokumen spesifik kategori sebelum menetapkan SOP internal.
+
+Flow Chart Layanan TemanK3 yang dipublikasikan mencantumkan SOP Perpanjangan SKP Ahli K3 Umum, tetapi tidak menampilkan SOP khusus perpanjangan SKP Ahli K3 Elevator/Eskalator. Dengan demikian jangan menyatakan telah menemukan SOP spesifik kategori.
+
+### 6. Pembedaan tenggat lisensi
+
+Permenaker 6/2017 Pasal 59–61 mengatur perolehan lisensi K3 bagi Teknisi dan Operator. Pasal 60 ayat (3) menetapkan permohonan paling lambat 30 hari sebelum masa lisensi berakhir, sedangkan Pasal 61 menyatakan lisensi hanya berlaku selama personel bekerja di perusahaan pemohon. Ketentuan ini berlaku untuk lisensi Teknisi/Operator, bukan SKP Ahli K3. Informasi tersebut penting agar tim tidak menyalin tenggat dan syarat lisensi ke halaman SKP.
+
+### 7. Keputusan katalog Adyuta
+
+- **Layak menjadi calon produk tersendiri:** “Perpanjangan SKP Ahli K3 Bidang Elevator dan Eskalator”.
+- Pisahkan secara tegas dari perpanjangan Lisensi K3 Teknisi dan Operator Elevator/Eskalator.
+- Dasar khusus: Permenaker 6/2017 Pasal 1 angka 24 dan Pasal 77–79; dasar umum perpanjangan: PER-02/MEN/1992 Pasal 7 jo. Pasal 4.
+- Jangan menerapkan tenggat H-30 Pasal 60 ayat (3) pada SKP Ahli K3; ketentuan tersebut khusus lisensi Teknisi/Operator.
+- Sebelum halaman/penawaran final diaktifkan, validasi menu kategori, format berkas aktual, jalur pemohon, dan kasus SKP kedaluwarsa/pindah perusahaan.
+- Belum menetapkan tarif, PNBP, SLA penerbitan, atau jaminan persetujuan.
+
+### 8. Checklist Tahap 7/14
+
+- [x] Memverifikasi Permenaker 6/2017 berstatus berlaku di JDIH Kemnaker.
+- [x] Memastikan definisi Ahli K3 bidang Elevator dan Eskalator pada Pasal 1 angka 24.
+- [x] Memisahkan Ahli K3 dari Pengawas Ketenagakerjaan Spesialis, Teknisi K3, dan Operator K3.
+- [x] Menelaah Pasal 77–79 tentang fungsi pemeriksaan/pengujian, penunjukan Menteri, dan kompetensi Ahli K3.
+- [x] Memverifikasi PER-02/MEN/1992 berstatus berlaku, masa penunjukan 3 tahun, dan checklist umum perpanjangan.
+- [x] Memisahkan tenggat H-30 lisensi Teknisi/Operator pada Pasal 60 ayat (3) dari perpanjangan SKP Ahli K3.
+- [x] Menelaah User Guide TemanK3 V2.1 untuk jalur kolektif PJK3 dan jalur individu.
+- [ ] Memastikan menu transaksi Ahli K3 Elevator/Eskalator pada akun TemanK3 Adyuta.
+- [ ] Memastikan format/jenis dokumen aktual yang diminta untuk kategori Ahli K3 Elevator/Eskalator.
+- [ ] Memastikan alur untuk SKP kedaluwarsa atau personel pindah perusahaan.
+- [ ] Menyetujui tarif dan ketentuan komersial sebelum halaman layanan diaktifkan.
+
+**Status Tahap 7:** riset regulasi, nomenklatur, kompetensi, checklist normatif, dan alur generik TemanK3 selesai. Validasi transaksi kategori dan dokumen unggahan aktual serta keputusan komersial masih terbuka. Berikutnya **Tahap 8/14 — SIO Juru Ikat (Rigger)**.
+
+### Sumber resmi
+
+- JDIH Kemnaker — Permenaker 6 Tahun 2017 (status berlaku): https://jdih.kemnaker.go.id/peraturan/detail/1498/peraturan-menteri-ketenagakerjaan-nomor-6-tahun-2017
+- Naskah Permenaker 6/2017, khusus Pasal 1 angka 22 dan 24, Pasal 54–61, Pasal 77–79: https://jdih.kemnaker.go.id/asset/data_puu/Permen_6_2017.pdf
+- JDIH Kemnaker — PER-02/MEN/1992 (status berlaku): https://jdih.kemnaker.go.id/peraturan/detail/242/peraturan-menteri-tenaga-kerja-nomor-2-tahun-1992
+- Naskah PER-02/MEN/1992, Pasal 4, 7, dan 8: https://jdih.kemnaker.go.id/asset/data_puu/PER_02_1992.pdf
+- TemanK3 — Flow Chart Layanan K3: https://temank3.kemnaker.go.id/page/flowchart
+- TemanK3 — Tata Cara Perpanjangan Personel V 2.1: https://temank3.kemnaker.go.id/page/perundangan_detail/85/22abeaca7676f3ae0b3860ee54c8fd2d
+- File User Guide TemanK3 V2.1: https://temank3.kemnaker.go.id/public/media/files/220720025302.pdf
