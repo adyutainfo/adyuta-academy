@@ -1270,3 +1270,89 @@ Akses umum Adyuta untuk pengajuan perpanjangan SKP/SIO telah dikonfirmasi pemili
 - JDIH BPK — Permenaker 11 Tahun 2026, pencabutan sebagian ketentuan Permenaker 8/2020: https://peraturan.bpk.go.id/Details/351282/permenaker-no-11-tahun-2026
 - TemanK3 — Tata Cara Perpanjangan Personel V 2.1: https://temank3.kemnaker.go.id/page/perundangan_detail/85/22abeaca7676f3ae0b3860ee54c8fd2d
 - TemanK3 — Portal Personel K3: https://temank3.kemnaker.go.id/page/personel
+
+
+## Tahap 11/14 — Riset Perpanjangan Lisensi K3 Operator Overhead Crane (13 Desember 2026)
+
+### Kesimpulan dan nomenklatur
+
+Overhead Crane termasuk kelompok **Operator keran angkat** dalam Permenaker 8 Tahun 2020. Istilah “SIO Operator Overhead Crane” dapat digunakan untuk pencarian pelanggan, tetapi nama regulatif dokumen kewenangannya adalah **Lisensi K3 Operator**. Lampiran Permenaker 8/2020 bagian 1 kelompok 1.1 secara eksplisit memasukkan overhead crane dan overhead travelling crane serta mengatur kelas berdasarkan kapasitas angkat.
+
+Kelompok 1.1 juga mencantumkan hoist crane, chain block, monorail crane, wall crane/jib crane, stacker crane, gantry crane, semi gantry crane, launcher gantry crane, roller gantry crane, rail mounted gantry crane, rubber tire gantry crane, ship unloader crane, gantry luffing crane, dan container crane. Meski parameter kelas dalam kelompok ini sama, katalog tetap dapat memisahkan nama layanan sesuai kebutuhan pencarian pelanggan. Tahap ini membuat halaman khusus Overhead Crane dan tidak mengklaim bahwa halaman tersebut otomatis mewakili semua jenis pada kelompok 1.1.
+
+### 1. Klasifikasi overhead crane
+
+- Pasal 145 huruf b memasukkan Operator overhead crane dan overhead travelling crane ke dalam kelompok keran angkat.
+- Pasal 147 membagi Operator keran angkat menjadi Kelas III, Kelas II, dan Kelas I.
+- Lampiran bagian 1, kelompok 1.1:
+  - kapasitas sampai dengan 25 ton: Kelas III;
+  - kapasitas lebih dari 25 ton dan sampai dengan 100 ton: Kelas II;
+  - kapasitas lebih dari 100 ton: Kelas I.
+- Parameter kelas overhead crane adalah kapasitas angkat, bukan tinggi menara seperti Tower Crane. Jangan menggunakan klasifikasi mobile crane tanpa mencocokkan jenis alat, walaupun ambang kapasitas pada kelompok 1.2 untuk mobile crane kebetulan serupa.
+- Peningkatan kelas diatur Pasal 149: Operator kelas III yang berpendidikan SMA/sederajat dapat ditingkatkan ke kelas II dan Operator kelas II ke kelas I, dengan pengalaman sebagai Operator sesuai kelas paling singkat 2 tahun terus-menerus serta lulus uji sesuai kualifikasi. Peningkatan kelas bukan perpanjangan rutin.
+
+### 2. Kualifikasi operator
+
+Pasal 148:
+- Kelas III: pendidikan minimal SMP/sederajat; pengalaman minimal 1 tahun membantu pelayanan di bidangnya; sehat untuk bekerja menurut dokter; usia minimal 19 tahun; sertifikat kompetensi di bidangnya; dan Lisensi K3.
+- Kelas II: pendidikan minimal SMA/sederajat; pengalaman minimal 1 tahun; sehat untuk bekerja; usia minimal 19 tahun; sertifikat kompetensi; dan Lisensi K3.
+- Kelas I: pendidikan minimal SMA/sederajat; pengalaman minimal 2 tahun; sehat untuk bekerja; usia minimal 20 tahun; sertifikat kompetensi; dan Lisensi K3.
+
+### 3. Masa berlaku dan checklist perpanjangan
+
+Pasal 162 ayat (2): Lisensi K3 Teknisi, Operator, dan/atau Juru Ikat (rigger) berlaku **5 tahun** dan dapat diperpanjang untuk jangka waktu yang sama.
+
+Pasal 162 ayat (4): permohonan perpanjangan Lisensi K3 Operator diajukan oleh **Pengurus dan/atau Pengusaha kepada Direktur Jenderal** dengan:
+1. asli Lisensi K3 yang akan diperpanjang;
+2. surat keterangan sehat untuk bekerja dari dokter;
+3. fotokopi KTP;
+4. fotokopi sertifikat kompetensi sesuai jenis dan kualifikasi;
+5. pas foto berwarna ukuran 2 x 3 cm sebanyak 3 lembar dan 4 x 6 cm sebanyak 2 lembar.
+
+Pasal 162 ayat (5): permohonan diajukan paling lambat **30 hari sebelum masa berlaku berakhir**. Daftar tersebut adalah dokumen menurut pasal; format file dan unggahan harus dicocokkan dengan panduan/portal TemanK3 terkini.
+
+### 4. Keterikatan perusahaan dan pindah kerja
+
+Pasal 163 ayat (1): Lisensi K3 hanya berlaku selama personel bekerja di perusahaan yang mengajukan permohonan. Pasal 163 ayat (2): jika operator pindah perusahaan sebelum lisensi berakhir, perubahan dapat diajukan oleh perusahaan tempat bekerja yang baru. Kasus pindah perusahaan bukan otomatis perpanjangan biasa.
+
+### 5. SOP TemanK3 dan batas validasi operasional
+
+TemanK3 mempublikasikan User Guide **Tata Cara Perpanjangan Personel V 2.1** (20 Juli 2022). Panduan ini menginstruksikan pengecekan personel pada modul e-Personel terlebih dahulu; dokumen dipersiapkan dalam format PDF/JPG dengan ukuran tidak melebihi 8 MB pada alur individu yang dijelaskan. Panduan juga memperlihatkan permohonan kolektif oleh PJK3 dengan surat permohonan (PDF, maksimal 2 MB) dan proses pengiriman data personel setelah permohonan. Batas ukuran dan alur tersebut berasal dari User Guide versi 2.1; tetap verifikasi apakah ada perubahan pada antarmuka/akun TemanK3 yang digunakan Adyuta sebelum transaksi aktual.
+
+Panduan publik tidak memberi checklist khusus Overhead Crane yang menggantikan Pasal 162 ayat (4). Periksa kategori lisensi, kelas, data personel, format dan ukuran unggahan pada akun Adyuta, serta perlakuan untuk lisensi kedaluwarsa atau perubahan perusahaan.
+
+Akses umum Adyuta untuk pengajuan perpanjangan SKP/SIO telah dikonfirmasi pemilik usaha berdasarkan SKP Pembinaan. Pengusaha/Pengurus tetap menjadi pemohon formal sesuai Pasal 162 ayat (4); Adyuta membantu administrasi/pengajuan dan bukan penerbit lisensi atau pengambil keputusan.
+
+### 6. Keputusan katalog dan halaman
+
+- **Layak menjadi halaman informasi/konsultasi tersendiri:** “Perpanjangan Lisensi K3 Operator Overhead Crane”.
+- Slug: `/layanan/perpanjangan-sio-operator-overhead-crane/`.
+- Halaman menjelaskan klasifikasi kapasitas (sampai 25 ton, >25–100 ton, >100 ton), masa berlaku 5 tahun, tenggat H-30, dokumen Pasal 162 ayat (4), dan perubahan perusahaan menurut Pasal 163.
+- Halaman Overhead Crane tidak menggantikan layanan jenis crane lain dalam kelompok 1.1; kategori yang dipilih harus cocok dengan unit dan Lisensi K3 personel.
+- Tidak menampilkan tarif/PNBP karena belum ada keputusan tarif khusus Overhead Crane. Jangan menyalin tarif Mobile Crane, Tower Crane, atau SIO Operator umum.
+- Konsultasi awal gratis ditangani Rita pukul 09.00–17.00 WIB. Dokumen pribadi dikumpulkan hanya melalui kanal aman setelah konsultasi.
+- Tidak menjanjikan persetujuan atau tanggal terbit.
+
+### 7. Checklist Tahap 11/14
+
+- [x] Memeriksa dasar hukum dan ketentuan yang masih relevan dari Permenaker 8/2020.
+- [x] Memastikan Overhead Crane/Overhead Travelling Crane termasuk Operator keran angkat (Pasal 145 huruf b).
+- [x] Memastikan kelas berdasarkan kapasitas pada Lampiran kelompok 1.1.
+- [x] Memeriksa persyaratan kelas operator (Pasal 148) dan peningkatan kelas (Pasal 149).
+- [x] Memastikan masa berlaku 5 tahun dan tenggat H-30 (Pasal 162 ayat (2) dan ayat (5)).
+- [x] Menyusun checklist dokumen sesuai Pasal 162 ayat (4).
+- [x] Memetakan pihak pengaju dan perubahan perusahaan (Pasal 162 ayat (4) dan Pasal 163).
+- [x] Menelaah panduan umum TemanK3 V2.1 dan menandai kebutuhan verifikasi akun aktual.
+- [x] Membuat halaman informasi/konsultasi khusus Operator Overhead Crane.
+- [ ] Memvalidasi menu transaksi dan format unggahan Overhead Crane pada akun TemanK3 Adyuta.
+- [ ] Menetapkan tarif dan ketentuan komersial khusus sebelum tarif dipublikasikan.
+
+**Status Tahap 11:** riset regulasi, nomenklatur, klasifikasi kapasitas/kelas, checklist, tenggat, perubahan perusahaan, dan halaman informasi selesai. Validasi transaksi portal dan tarif masih terbuka. Berikutnya **Tahap 12/14 — SIO Operator Gondola**.
+
+### Sumber
+
+- JDIH Kemnaker — Permenaker 8 Tahun 2020: https://jdih.kemnaker.go.id/peraturan/detail/1668/peraturan-menteri-ketenagakerjaan-nomor-8-tahun-2020
+- Naskah resmi Permenaker 8/2020, Pasal 145, 147–149, 162–163 dan Lampiran kelompok 1.1: https://jdih.kemnaker.go.id/asset/data_puu/Permen_8_Tahun_2020.pdf
+- TemanK3 — Tata Cara Perpanjangan Personel V 2.1: https://temank3.kemnaker.go.id/page/perundangan_detail/85/22abeaca7676f3ae0b3860ee54c8fd2d
+- User Guide TemanK3 V2.1: https://temank3.kemnaker.go.id/public/media/files/220720025302.pdf
+- TemanK3 — Portal Personel K3: https://temank3.kemnaker.go.id/page/personel
