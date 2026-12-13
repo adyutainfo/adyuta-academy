@@ -133,7 +133,7 @@ blocks:
       - question: "Apakah perusahaan dapat mengurus beberapa operator sekaligus?"
         answer: "Perusahaan dapat menyampaikan daftar kebutuhan untuk pemeriksaan awal. Kelayakan proses kolektif, persyaratan tiap operator, dan ruang lingkup layanan akan dikonfirmasi sebelum penawaran."
       - question: "Berapa biaya dan lama perpanjangan SIO?"
-        answer: "Konsultasi awal gratis dan ditangani Rita pukul 09.00–17.00 WIB. Tarif layanan standar adalah Rp2.250.000 per orang dan sudah termasuk biaya resmi pemerintah/PNBP yang berlaku untuk proses standar. Pajak dan biaya eksternal lain (jika ada), serta penanganan kasus khusus, dijelaskan terpisah dalam penawaran tertulis sebelum proses dimulai. Waktu keputusan/penerbitan mengikuti instansi berwenang."
+        answer: "Konsultasi awal gratis dan ditangani Rita pukul 09.00–17.00 WIB. Tarif layanan standar ditampilkan pada panel tarif halaman ini dan sudah termasuk biaya resmi pemerintah/PNBP yang berlaku untuk proses standar. Pajak dan biaya eksternal lain (jika ada), serta penanganan kasus khusus, dijelaskan terpisah dalam penawaran tertulis sebelum proses dimulai. Waktu keputusan/penerbitan mengikuti instansi berwenang."
       - question: "Apakah Adyuta Academy menerbitkan SIO?"
         answer: "Adyuta Academy bukan penerbit SIO. Sebagai PJK3 Pembinaan, Adyuta Academy menyediakan pendampingan proses pengajuan sesuai akses dan ketentuan resmi. Persetujuan serta penerbitan tetap menjadi kewenangan instansi berwenang."
   - type: "article-quote"
