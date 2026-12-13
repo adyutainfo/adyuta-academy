@@ -577,3 +577,97 @@ TemanK3 menyediakan akses layanan personel untuk perpanjangan Lisensi/SKP Person
 - Naskah PER-02/MEN/1992: https://jdih.kemnaker.go.id/asset/data_puu/PER_02_1992.pdf
 - TemanK3 — layanan personel/perpanjangan Lisensi-SKP: https://temank3.kemnaker.go.id/page/personel
 - TemanK3 — flow chart layanan K3 (termasuk SOP perpanjangan SKP Ahli K3 Umum): https://temank3.kemnaker.go.id/page/flowchart
+
+
+## Tahap 4/14 — Riset Perpanjangan SKP Ahli K3 Spesialis Penanggulangan Kebakaran (13 Desember 2026)
+
+### Kesimpulan utama
+
+Kategori yang tepat untuk riset layanan ini adalah **Ahli K3 Spesialis Penanggulangan Kebakaran**, bukan istilah umum “Petugas K3 Kebakaran”. Kepmenaker KEP.186/MEN/1999 mengatur unit penanggulangan kebakaran dan menempatkan Ahli K3 spesialis penanggulangan kebakaran sebagai penanggung jawab teknis. JDIH Kemnaker mencatat KEP.186/MEN/1999 berstatus berlaku. Penunjukan Ahli K3 mengikuti tata cara peraturan perundang-undangan yang berlaku; masa penunjukan dan mekanisme perpanjangan mengikuti PER-02/MEN/1992.
+
+Kategori ini **layak dipetakan sebagai calon produk perpanjangan SKP**, tetapi belum siap diaktifkan sebagai penawaran final karena SOP TemanK3 khusus kategori ini dan checklist unggahan aktual belum diverifikasi melalui akun pengajuan Adyuta.
+
+### 1. Pembedaan personel dan dokumen
+
+| Kategori dalam KEP.186/MEN/1999 | Fungsi | Perlakuan katalog |
+|---|---|---|
+| Petugas Peran Kebakaran | Identifikasi bahaya kebakaran, pemadaman awal, evakuasi, koordinasi, pengamanan lokasi | Bukan produk perpanjangan SKP Ahli K3 |
+| Regu Penanggulangan Kebakaran | Pelaksanaan tugas regu penanggulangan kebakaran | Bukan produk perpanjangan SKP Ahli K3 |
+| Koordinator Unit Penanggulangan Kebakaran | Koordinasi unit penanggulangan kebakaran | Bukan produk perpanjangan SKP Ahli K3 |
+| **Ahli K3 Spesialis Penanggulangan Kebakaran** | Penanggung jawab teknis; membantu pengawasan ketentuan, memimpin penanggulangan sebelum bantuan instansi berwenang, menyusun program, mengusulkan sarana/anggaran, dan koordinasi | **Objek Tahap 4/14: calon produk Perpanjangan SKP Ahli K3 Spesialis Penanggulangan Kebakaran** |
+
+Jangan menggabungkan empat kategori tersebut dalam satu halaman atau checklist. Kepmenaker 186/1999 juga mengaitkan kebutuhan pembentukan unit dengan klasifikasi risiko kebakaran dan jumlah tenaga kerja; karena itu tidak tepat menyatakan bahwa setiap tempat kerja otomatis wajib memiliki Ahli K3 spesialis kebakaran.
+
+### 2. Dasar hukum dan kualifikasi khusus
+
+1. **KEP.186/MEN/1999 tentang Unit Penanggulangan Kebakaran di Tempat Kerja** — JDIH Kemnaker mencatat status berlaku.
+2. **Pasal 5** — unit penanggulangan kebakaran terdiri dari Petugas Peran Kebakaran, Regu Penanggulangan Kebakaran, Koordinator Unit, dan Ahli K3 Spesialis Penanggulangan Kebakaran sebagai penanggung jawab teknis.
+3. **Pasal 6 ayat (2)** — penetapan regu dan Ahli K3 spesialis penanggulangan kebakaran berlaku pada tempat kerja menurut klasifikasi risiko dan ambang jumlah tenaga kerja sebagaimana ditentukan pasal tersebut.
+4. **Pasal 10 ayat (1)** — menetapkan tugas Ahli K3 spesialis penanggulangan kebakaran, termasuk pengawasan peraturan, pelaporan, memimpin penanggulangan kebakaran sebelum bantuan instansi berwenang, penyusunan program, usulan anggaran/sarana, dan koordinasi.
+5. **Pasal 10 ayat (2)** — kualifikasi khusus yang disebutkan meliputi sehat jasmani dan rohani; pendidikan minimal D3 teknik; bekerja pada perusahaan yang bersangkutan dengan masa kerja minimal 5 tahun; telah mengikuti kursus teknis penanggulangan kebakaran tingkat Dasar I, Dasar II, Ahli K3 Pratama, dan Ahli Madya; serta memiliki surat penunjukan dari Menteri atau pejabat yang ditunjuk.
+6. **Pasal 11** — tata cara penunjukan Ahli K3 mengikuti peraturan perundang-undangan yang berlaku.
+7. **PER-02/MEN/1992** — JDIH Kemnaker mencatat status berlaku. Pasal 7 mengatur masa penunjukan Ahli K3 selama 3 tahun dan dapat dimintakan perpanjangan.
+
+Catatan: persyaratan Pasal 10 KEP.186/MEN/1999 adalah kualifikasi jabatan/penunjukan Ahli K3 spesialis kebakaran. Jangan menganggap semua sertifikat kursus tersebut harus diunggah ulang setiap perpanjangan tanpa memeriksa SOP portal. Sebaliknya, jangan menghilangkan persyaratan tersebut dari pemeriksaan kelayakan awal.
+
+### 3. Masa berlaku dan berkas perpanjangan
+
+Berdasarkan Pasal 7 ayat (1)–(3) PER-02/MEN/1992, keputusan penunjukan Ahli K3 berlaku **3 (tiga) tahun** dan dapat dimintakan perpanjangan kepada Menteri atau pejabat yang ditunjuk. Permohonan perpanjangan mengikuti prosedur permohonan penunjukan pada Pasal 4 ayat (1), dengan melampirkan:
+
+- seluruh lampiran permohonan awal sebagaimana dirujuk Pasal 4 ayat (2);
+- salinan keputusan penunjukan Ahli K3 yang lama;
+- surat pernyataan Pengurus/pimpinan instansi mengenai prestasi Ahli K3 yang bersangkutan; dan
+- rekapitulasi laporan kegiatan selama menjalankan tugas.
+
+Pasal 7 ayat (4) memungkinkan Tim Penilai menguji kembali kemampuan teknis K3. Berkas dalam portal dapat memiliki format, ukuran, atau tambahan unggahan tersendiri; daftar tersebut harus dicocokkan sebelum pengajuan.
+
+**Tidak ditemukan tenggat H-30 khusus perpanjangan SKP Ahli K3 Spesialis Penanggulangan Kebakaran** dalam ketentuan yang ditelaah. Jangan menyalin tenggat perpanjangan lisensi SIO atau kategori SKP lain. Untuk mitigasi risiko administrasi, sarankan pelanggan berkonsultasi sebelum masa penunjukan berakhir, tetapi jangan menyebut H-30 sebagai tenggat hukum tanpa dasar yang tepat.
+
+### 4. Pihak pengaju dan peran Adyuta
+
+Pasal 4 ayat (1) PER-02/MEN/1992 menyebut permohonan penunjukan diajukan tertulis oleh Pengurus atau pimpinan instansi kepada Menteri/pejabat yang ditunjuk. Karena Pasal 7 ayat (3) menerapkan prosedur Pasal 4 untuk perpanjangan, pihak pemohon formal perlu disiapkan dari Pengurus/pimpinan instansi/perusahaan yang menaungi personel, mengikuti validasi portal.
+
+Adyuta Academy memiliki SKP Pembinaan dan pemilik usaha telah menegaskan bahwa Adyuta memiliki akses umum untuk mengajukan perpanjangan seluruh SKP/SIO Kemnaker. Adyuta dapat mendampingi pemeriksaan berkas dan proses pengajuan, tetapi bukan penerbit SKP, bukan pengambil keputusan, dan tidak dapat menjamin persetujuan atau tanggal terbit.
+
+### 5. SOP TemanK3 dan batas validasi operasional
+
+TemanK3 memuat NSPK bidang Penanggulangan Kebakaran dan User Guide “Tata Cara Perpanjangan Personel V 2.1”. Namun, sumber publik yang diperiksa belum menunjukkan alur transaksi khusus yang secara eksplisit menguraikan perpanjangan SKP Ahli K3 Spesialis Penanggulangan Kebakaran. Flow chart umum atau SOP Ahli K3 Umum tidak boleh dianggap otomatis identik untuk kategori spesialis ini.
+
+Sebelum kasus pertama diproses, petugas Adyuta perlu:
+
+- memeriksa bahwa kategori Ahli K3 Spesialis Penanggulangan Kebakaran tersedia pada menu perpanjangan akun yang digunakan;
+- memastikan pihak pemohon formal dan status hubungan kerja/perusahaan yang diminta portal;
+- mencocokkan keputusan penunjukan lama, sertifikat/rekam pembinaan spesialis, surat pernyataan prestasi, rekapitulasi kegiatan, serta lampiran awal yang masih relevan;
+- memastikan alur untuk SKP yang hampir habis masa berlaku atau sudah kedaluwarsa;
+- menyimpan bukti menu, daftar unggahan, dan tanggal pemeriksaan sebagai SOP internal.
+
+### 6. Keputusan katalog Adyuta
+
+- **Layak menjadi calon produk tersendiri:** “Perpanjangan SKP Ahli K3 Spesialis Penanggulangan Kebakaran”.
+- Jangan memakai judul “Perpanjangan Lisensi Petugas Kebakaran” karena mencampur peran dan dokumen yang berbeda.
+- Jangan mengiklankan layanan ini sebagai perpanjangan sertifikat Petugas Peran Kebakaran, Regu, atau Koordinator Unit.
+- Halaman/penawaran final menunggu verifikasi menu transaksi, checklist unggahan aktual, status SKP kedaluwarsa, dan pihak pengaju formal.
+- Tidak menetapkan harga, PNBP, SLA penerbitan, tenggat H-30, atau jaminan persetujuan pada tahap riset ini.
+
+### 7. Checklist Tahap 4/14
+
+- [x] Memverifikasi KEP.186/MEN/1999 pada JDIH Kemnaker dan statusnya tercatat berlaku.
+- [x] Mengidentifikasi Ahli K3 Spesialis Penanggulangan Kebakaran sebagai penanggung jawab teknis unit.
+- [x] Memisahkan Ahli K3 spesialis dari Petugas Peran, Regu, dan Koordinator Unit Penanggulangan Kebakaran.
+- [x] Mengidentifikasi tugas dan kualifikasi khusus berdasarkan Pasal 10 KEP.186/MEN/1999.
+- [x] Memverifikasi PER-02/MEN/1992 masih berstatus berlaku dan masa penunjukan Ahli K3 selama 3 tahun.
+- [x] Mengidentifikasi berkas umum perpanjangan menurut Pasal 7 ayat (3) jo. Pasal 4 PER-02/MEN/1992.
+- [ ] Memastikan menu/jenis transaksi perpanjangan kategori spesialis kebakaran pada akun TemanK3 yang digunakan Adyuta.
+- [ ] Memastikan format unggahan, pihak pemohon formal, dan penanganan SKP yang kedaluwarsa.
+- [ ] Menyetujui tarif, termin, dan ketentuan komersial khusus sebelum halaman layanan diaktifkan.
+
+**Status Tahap 4:** riset regulasi, nomenklatur, kualifikasi, dan kerangka checklist perpanjangan selesai. Validasi SOP portal dan berkas aktual serta keputusan komersial masih terbuka. Tahap berikutnya adalah **Tahap 5/14 — SKP Ahli K3 Pesawat Uap/Bejana Tekan**.
+
+### Sumber resmi
+
+- JDIH Kemnaker — KEP.186/MEN/1999 (status berlaku): https://jdih.kemnaker.go.id/peraturan/detail/3122/keputusan-menteri-ketenagakerjaan-nomor-186-tahun-1999
+- Naskah KEP.186/MEN/1999 pada TemanK3: https://temank3.kemnaker.go.id/public/media/files/20210726064032.pdf
+- JDIH Kemnaker — PER-02/MEN/1992 (status berlaku): https://jdih.kemnaker.go.id/peraturan/detail/242/peraturan-menteri-ketenagakerjaan-nomor-2-tahun-1992
+- Naskah Pasal 7 PER-02/MEN/1992: https://jdih.kemnaker.go.id/asset/data_puu/PER_02_1992.pdf
+- TemanK3 — NSPK bidang Penanggulangan Kebakaran: https://temank3.kemnaker.go.id/page/perundangan/1000
+- TemanK3 — layanan personel dan User Guide Perpanjangan Personel V 2.1: https://temank3.kemnaker.go.id/page/perundangan
