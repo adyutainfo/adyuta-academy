@@ -4,15 +4,15 @@ id: 903
 ulid: "01KCVZJQ7M0000000000000903"
 serviceSlug: "perpanjangan-sio-paa"
 slug: "perpanjangan-sio-paa"
-title: "Konsultasi Perpanjangan Lisensi K3 PAA"
-description: "Informasi awal mengenai perpanjangan Lisensi K3 operator, teknisi, dan juru ikat (rigger) Pesawat Angkat dan Pesawat Angkut berdasarkan Permenaker 8 Tahun 2020."
+title: "Perpanjangan Lisensi K3 PAA"
+description: "Perpanjangan Lisensi K3 PAA adalah layanan informasi dan konsultasi awal untuk memeriksa kategori dokumen, persyaratan, masa berlaku, dan kelayakan pendampingan perpanjangan sesuai ketentuan yang berlaku."
 pubDate: "2026-12-13T00:00:00Z"
 updatedDate: "2026-12-13T17:00:00+07:00"
 draft: false
 hero:
   eyebrow: "Informasi publik · Konsultasi awal"
-  title: "Konsultasi Perpanjangan Lisensi K3 PAA"
-  description: "Informasi awal untuk membantu mengidentifikasi kebutuhan perpanjangan lisensi K3 operator, teknisi, dan juru ikat/rigger Pesawat Angkat dan Pesawat Angkut. Konsultasi awal tersedia; pendampingan pengajuan dikonfirmasi terlebih dahulu untuk setiap kategori dan kelas."
+  title: "Perpanjangan Lisensi K3 PAA"
+  description: "Perpanjangan Lisensi K3 PAA adalah layanan informasi dan konsultasi awal untuk memeriksa kategori dokumen, persyaratan, masa berlaku, dan kelayakan pendampingan perpanjangan sesuai ketentuan yang berlaku."
   actionLabel: "Konsultasi awal"
   actionMessage: "Halo Adyuta Academy, saya ingin menanyakan kelayakan konsultasi perpanjangan Lisensi K3 PAA."
 references:
