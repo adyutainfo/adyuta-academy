@@ -1,7 +1,7 @@
 # Roadmap Halaman Khusus Perpanjangan SKP dan Lisensi K3
 
 - Tanggal: 13 Desember 2026
-- Status: 10 halaman layanan publik tersedia sebagai produk prioritas atau informasi/konsultasi; kesiapan pendampingan komersial tetap diverifikasi per kategori.
+- Status: 18 halaman layanan publik tersedia sebagai produk prioritas atau informasi/konsultasi; kesiapan pendampingan komersial tetap diverifikasi per kategori.
 - Repository: `adyutainfo/adyuta-academy`
 
 ## 1. Keputusan arsitektur
@@ -28,7 +28,15 @@ Pola implementasi:
 | 5 | Perpanjangan Lisensi K3 Elevator dan Eskalator | `perpanjangan-lisensi-elevator-eskalator` | Publik sebagai informasi dan konsultasi awal | Pisahkan operator dan teknisi; SOP, persyaratan, dan ruang lingkup pendampingan diperiksa per kasus. |
 | 6 | Perpanjangan Lisensi Teknisi Bejana Tekanan/Tangki Timbun | `perpanjangan-lisensi-teknisi-bejana-tekanan` | Publik sebagai informasi dan konsultasi awal | Gunakan nomenklatur teknisi, bukan operator generik; SOP, persyaratan, dan ruang lingkup pendampingan diperiksa per kasus. |
 | 7 | Perpanjangan SKP Ahli K3 PAA/spesialis | `perpanjangan-skp-ahli-k3-paa` | Publik sebagai informasi dan konsultasi awal | Halaman khusus SKP Ahli K3 PAA telah dibuat. Permenaker 8/2020 Pasal 162: masa berlaku 3 tahun; pengaju formal Pengurus dan/atau Pengusaha; dokumen perpanjangan termasuk SKP dan kartu kewenangan asli, surat sehat, KTP, sertifikat kompetensi, laporan kegiatan, dan foto. Tarif tidak ditampilkan; SOP transaksi khusus PAA tetap dipetakan. |
-| 8 | Personel K3 Listrik | — | Tidak dibuat sebagai halaman perpanjangan saat ini | Audit belum menemukan dasar yang cukup untuk layanan perpanjangan generik. |
+| 8 | Perpanjangan Lisensi Juru Ikat (Rigger) | `perpanjangan-sio-juru-ikat-rigger` | Publik sebagai informasi dan konsultasi awal | Kualifikasi, dokumen kompetensi, SOP, dan petugas diverifikasi per kasus. |
+| 9 | Perpanjangan Lisensi Operator Gondola | `perpanjangan-sio-operator-gondola` | Publik sebagai informasi dan konsultasi awal | Jenis alat, kelas/kualifikasi, dokumen, SOP, dan cakupan PJK3 diverifikasi per kasus. |
+| 10 | Perpanjangan Lisensi Operator Mobile Crane | `perpanjangan-sio-operator-mobile-crane` | Publik sebagai informasi dan konsultasi awal | Klasifikasi alat, kelas, dokumen, pihak pengaju, SOP, dan akses diverifikasi per kasus. |
+| 11 | Perpanjangan Lisensi Operator Overhead Crane | `perpanjangan-sio-operator-overhead-crane` | Publik sebagai informasi dan konsultasi awal | Klasifikasi alat, kelas, dokumen, pihak pengaju, SOP, dan akses diverifikasi per kasus. |
+| 12 | Perpanjangan Lisensi Operator Tower Crane | `perpanjangan-sio-operator-tower-crane` | Publik sebagai informasi dan konsultasi awal | Tinggi menara, kelas, dokumen, pihak pengaju, SOP, dan akses diverifikasi per kasus. |
+| 13 | Perpanjangan Lisensi Operator K3 Elevator dan Eskalator | `perpanjangan-lisensi-operator-k3-elevator-eskalator` | Publik sebagai informasi dan konsultasi awal | Dibedakan dari Teknisi K3 dan dari halaman rumpun umum; kategori, SOP, dan akses diverifikasi per kasus. |
+| 14 | Perpanjangan Lisensi Teknisi K3 Elevator dan Eskalator | `perpanjangan-lisensi-teknisi-k3-elevator-eskalator` | Publik sebagai informasi dan konsultasi awal | Dibedakan dari Operator K3; kategori, persyaratan, SOP, dan akses diverifikasi per kasus. |
+| 15 | Perpanjangan SKP Ahli K3 Elevator dan Eskalator | `perpanjangan-skp-ahli-k3-elevator-eskalator` | Publik sebagai informasi dan konsultasi awal | SKP dibedakan dari Lisensi Operator/Teknisi; nomenklatur, SOP, dan persyaratan diverifikasi per kasus. |
+| 16 | Personel K3 Listrik | — | Tidak dibuat sebagai halaman perpanjangan saat ini | Audit belum menemukan dasar yang cukup untuk layanan perpanjangan generik. |
 
 ## 3. Konten wajib pada setiap halaman detail
 
@@ -83,7 +91,7 @@ Kategori yang belum lolos gerbang tidak boleh ditampilkan sebagai layanan siap d
 Bagian ini menggantikan snapshot awal pada saat roadmap pertama disusun. Status rinci dan checklist per kategori tetap merujuk Bagian 14 pada dokumen matriks induk.
 
 - Sistem dynamic route `/layanan/[slug]/` tersedia.
-- Halaman publik yang sudah tersedia mencakup 10 route: SKP Ahli K3 Umum, SIO Operator umum, SIO PAA, Operator Forklift, Operator Crane, Operator Pesawat Uap, PTP, Elevator/Eskalator, dan Teknisi Bejana Tekanan/Tangki Timbun, dan SKP Ahli K3 PAA. Halaman selain produk prioritas berfungsi sebagai informasi dan konsultasi awal; akses umum pengajuan seluruh perpanjangan SKP/SIO telah ditegaskan pemilik usaha, sedangkan kelayakan dan prosedur setiap kasus tetap mengikuti kategori dan SOP.
+- Halaman publik yang sudah tersedia mencakup 18 route: SKP Ahli K3 Umum, SIO Operator umum, SIO PAA, Operator Forklift, Operator Crane, Operator Pesawat Uap, PTP, Elevator/Eskalator, Teknisi Bejana Tekanan/Tangki Timbun, SKP Ahli K3 PAA, Rigger, Gondola, Mobile Crane, Overhead Crane, Tower Crane, Operator K3 Elevator/Eskalator, Teknisi K3 Elevator/Eskalator, dan SKP Ahli K3 Elevator/Eskalator. Hanya SKP Ahli K3 Umum dan SIO Operator yang berstatus produk prioritas; 16 route lainnya berfungsi sebagai informasi dan konsultasi awal. Akses umum pengajuan seluruh perpanjangan SKP/SIO telah ditegaskan pemilik usaha, sedangkan kelayakan dan prosedur setiap kasus tetap mengikuti kategori dan SOP.
 - `perpanjangan-sio-paa.md` sekarang publik sebagai informasi/konsultasi untuk rumpun PAA umum. Halaman Forklift dan Crane merupakan halaman khusus yang juga publik; jangan menyimpulkan seluruh kategori PAA sudah aktif.
 - Halaman khusus SKP Ahli K3 PAA tersedia pada `perpanjangan-skp-ahli-k3-paa` sebagai informasi dan konsultasi awal. SKP PAA tetap dibedakan dari SIO Operator/Teknisi/Rigger PAA. SKP spesialis lain belum tersedia.
 - Tarif publik Rp2.650.000/orang untuk SKP Ahli K3 Umum dan Rp2.250.000/orang untuk SIO Operator mencakup PNBP yang berlaku pada proses standar. Tarif SIO Operator hanya diterapkan pada kategori yang telah diverifikasi dapat ditangani; jangan menggeneralisasikannya ke seluruh rumpun.
@@ -111,15 +119,24 @@ Bagian ini menggantikan snapshot awal pada saat roadmap pertama disusun. Status 
 
 ## 8. Bukti publik production
 
-Pada 13 Desember 2026, indeks layanan dan seluruh 9 route di bawah diverifikasi melalui HTTP `200 OK` pada production `www.adyuta-academy.id`:
+Pada 13 Desember 2026, indeks layanan dan seluruh 18 route di bawah diverifikasi melalui HTTP `200 OK` pada production `www.adyuta-academy.id`:
 
 - [Direktori layanan](https://www.adyuta-academy.id/layanan/)
 - [Perpanjangan SKP Ahli K3 Umum](https://www.adyuta-academy.id/layanan/perpanjangan-skp-ahli-k3/)
 - [Perpanjangan Lisensi K3 / SIO Operator](https://www.adyuta-academy.id/layanan/perpanjangan-sio-operator/)
 - [Perpanjangan Lisensi K3 PAA](https://www.adyuta-academy.id/layanan/perpanjangan-sio-paa/)
+- [Perpanjangan SKP Ahli K3 PAA](https://www.adyuta-academy.id/layanan/perpanjangan-skp-ahli-k3-paa/)
 - [Perpanjangan Lisensi Operator Crane](https://www.adyuta-academy.id/layanan/perpanjangan-lisensi-operator-crane/)
 - [Perpanjangan Lisensi Operator Forklift](https://www.adyuta-academy.id/layanan/perpanjangan-lisensi-operator-forklift/)
 - [Perpanjangan Lisensi Operator Pesawat Uap](https://www.adyuta-academy.id/layanan/perpanjangan-sio-pesawat-uap/)
 - [Perpanjangan Lisensi PTP](https://www.adyuta-academy.id/layanan/perpanjangan-lisensi-ptp/)
 - [Perpanjangan Lisensi Elevator dan Eskalator](https://www.adyuta-academy.id/layanan/perpanjangan-lisensi-elevator-eskalator/)
 - [Perpanjangan Lisensi Teknisi Bejana Tekanan](https://www.adyuta-academy.id/layanan/perpanjangan-lisensi-teknisi-bejana-tekanan/)
+- [Perpanjangan Lisensi Juru Ikat (Rigger)](https://www.adyuta-academy.id/layanan/perpanjangan-sio-juru-ikat-rigger/)
+- [Perpanjangan Lisensi Operator Gondola](https://www.adyuta-academy.id/layanan/perpanjangan-sio-operator-gondola/)
+- [Perpanjangan Lisensi Operator Mobile Crane](https://www.adyuta-academy.id/layanan/perpanjangan-sio-operator-mobile-crane/)
+- [Perpanjangan Lisensi Operator Overhead Crane](https://www.adyuta-academy.id/layanan/perpanjangan-sio-operator-overhead-crane/)
+- [Perpanjangan Lisensi Operator Tower Crane](https://www.adyuta-academy.id/layanan/perpanjangan-sio-operator-tower-crane/)
+- [Perpanjangan Lisensi Operator K3 Elevator dan Eskalator](https://www.adyuta-academy.id/layanan/perpanjangan-lisensi-operator-k3-elevator-eskalator/)
+- [Perpanjangan Lisensi Teknisi K3 Elevator dan Eskalator](https://www.adyuta-academy.id/layanan/perpanjangan-lisensi-teknisi-k3-elevator-eskalator/)
+- [Perpanjangan SKP Ahli K3 Elevator dan Eskalator](https://www.adyuta-academy.id/layanan/perpanjangan-skp-ahli-k3-elevator-eskalator/)
