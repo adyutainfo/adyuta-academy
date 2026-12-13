@@ -152,12 +152,15 @@ Tetap wajib dihindari:
 
 Matriks rinci produk, checklist per kategori SKP/SIO, status aktivasi, daftar mutasi, dasar regulasi, segmentasi penawaran, dan kerangka tarif dipelihara sebagai sumber induk pada: docs/MATRIKS-PRODUK-DAN-KERANGKA-TARIF-LAYANAN-SKP-SIO.md (khususnya Bagian 14).
 
-Ringkasan keputusan:
+Ringkasan keputusan tarif (pembaruan 13 Desember 2026):
 - Konsultasi awal gratis; tidak ada kewajiban membeli pendampingan.
 - Produk berbayar adalah jasa pendampingan administrasi/pengajuan, bukan penerbitan dokumen.
-- Tarif publik yang telah disetujui: SKP Ahli K3 Umum Rp2.650.000/orang dan SIO Operator Rp2.250.000/orang; biaya resmi pemerintah/PNBP yang berlaku untuk proses standar sudah termasuk dan tidak ditagihkan ulang. Pajak/biaya eksternal lain yang benar-benar timbul dijelaskan terpisah.
-- Tarif kategori lain belum otomatis ditetapkan; jangan menyalin tarif SKP Umum/SIO Operator atau usulan benchmark ke kategori lain.
-- Produk dipisahkan untuk SKP Ahli K3 Umum, SKP Ahli K3 PAA, lisensi operator/teknisi PAA, operator pesawat uap, PTP, elevator/eskalator, dan teknisi bejana tekanan/tangki timbun.
+- Tarif final yang dipertahankan: SKP Ahli K3 Umum **Rp2.650.000/orang** dan SIO Operator **Rp2.250.000/orang**. Keduanya sudah termasuk biaya resmi pemerintah/PNBP yang berlaku untuk proses standar; komponen yang sama tidak ditagihkan ulang.
+- Acuan tarif kategori lain berdasarkan benchmark: SKP Ahli K3 spesialis **Rp2.800.000/orang**; lisensi Teknisi/Petugas K3 dan Rigger **Rp1.700.000/orang**. Tarif acuan ini tidak otomatis mengaktifkan kategori; verifikasi nomenklatur, regulasi, SOP, persyaratan, pihak pengaju, dan kelayakan kasus tetap wajib.
+- Tarif Rp1.700.000 tidak menggantikan tarif SIO Operator Rp2.250.000 dan tidak boleh diterapkan ke operator hanya karena harga kompetitor mengelompokkan operator, teknisi, dan rigger.
+- Pajak dan biaya eksternal lain yang benar-benar timbul dijelaskan terpisah dalam penawaran tertulis.
+- Produk dipisahkan untuk SKP Ahli K3 Umum, SKP Ahli K3 spesialis/PAA, lisensi operator/teknisi PAA, operator pesawat uap, PTP, elevator/eskalator, dan teknisi bejana tekanan/tangki timbun.
 - Kategori listrik belum diaktifkan sebagai produk perpanjangan generik; Ahli K3 spesialis diverifikasi per bidang.
 - Kasus kedaluwarsa, mutasi, perubahan data, hilang/rusak, atau ketidaksesuaian portal memerlukan klasifikasi dan penawaran terpisah.
 - Ketentuan komersial lain (termin, masa berlaku penawaran, pembatalan/refund, dan perlakuan pajak) tetap perlu disahkan sebelum dipakai sebagai ketentuan umum.
+- Sumber induk keputusan tarif: Bagian 15 pada `docs/MATRIKS-PRODUK-DAN-KERANGKA-TARIF-LAYANAN-SKP-SIO.md`.
