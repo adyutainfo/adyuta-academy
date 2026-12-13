@@ -256,7 +256,7 @@ Status awal semua tahap: belum dikerjakan, kecuali riset awal yang dicatat di do
 - [ ] Tulis persyaratan hanya berdasarkan sumber resmi dan SOP aktual.
 - [ ] Tulis FAQ berdasarkan pertanyaan pelanggan yang nyata/umum.
 - [x] Tulis catatan batas kewenangan dan privasi pada dua landing page.
-- [x] Tinjau bahasa layanan agar jelas Adyuta Academy dapat mendampingi proses pengajuan sesuai akses PJK3, tetapi bukan penerbit atau penentu persetujuan.
+- [x] Tinjau bahasa layanan agar jelas Adyuta Academy dapat mendampingi proses pengajuan perpanjangan SKP/SIO berdasarkan akses SKP Pembinaan yang ditegaskan pemilik usaha, tetapi bukan penerbit atau penentu persetujuan.
 - [ ] Tinjau final bahasa, manfaat, dan klaim komersial bersama pemilik usaha.
 - **Kriteria selesai:** konten siap tayang, tidak ada placeholder, klaim tanpa sumber, atau janji hasil yang tidak dapat dipenuhi.
 
