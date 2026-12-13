@@ -4,15 +4,15 @@ id: 905
 ulid: "01KCVZJQ7M0000000000000905"
 serviceSlug: "perpanjangan-lisensi-ptp"
 slug: "perpanjangan-lisensi-ptp"
-title: "Konsultasi Perpanjangan Lisensi K3 Pesawat Tenaga dan Produksi"
-description: "Informasi awal perpanjangan Lisensi K3 operator dan teknisi Pesawat Tenaga dan Produksi berdasarkan Permenaker 38 Tahun 2016."
+title: "Perpanjangan Lisensi K3 Pesawat Tenaga dan Produksi"
+description: "Perpanjangan Lisensi K3 Pesawat Tenaga dan Produksi adalah layanan informasi dan konsultasi awal untuk memeriksa kategori dokumen, persyaratan, masa berlaku, dan kelayakan pendampingan perpanjangan sesuai ketentuan yang berlaku."
 pubDate: "2026-12-13T00:00:00Z"
 updatedDate: "2026-12-13T17:00:00+07:00"
 draft: false
 hero:
   eyebrow: "Informasi layanan · Konsultasi awal gratis"
-  title: "Konsultasi Perpanjangan Lisensi K3 Pesawat Tenaga dan Produksi"
-  description: "Informasi awal perpanjangan Lisensi K3 operator dan teknisi Pesawat Tenaga dan Produksi (PTP). Konsultasi awal gratis; kategori, jenis mesin, kelas, serta ruang lingkup pendampingan diperiksa sebelum kasus diterima."
+  title: "Perpanjangan Lisensi K3 Pesawat Tenaga dan Produksi"
+  description: "Perpanjangan Lisensi K3 Pesawat Tenaga dan Produksi adalah layanan informasi dan konsultasi awal untuk memeriksa kategori dokumen, persyaratan, masa berlaku, dan kelayakan pendampingan perpanjangan sesuai ketentuan yang berlaku."
   actionLabel: "Konsultasi awal"
   actionMessage: "Halo Adyuta Academy, saya ingin menanyakan informasi awal perpanjangan Lisensi K3 Pesawat Tenaga dan Produksi."
 references:
