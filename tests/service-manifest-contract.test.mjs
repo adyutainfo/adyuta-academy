@@ -23,6 +23,23 @@ test('every service content file is registered in the central manifest', () => {
   assert.deepEqual(Object.keys(serviceManifest).sort(), [...slugs].sort(), 'manifest and service content must stay in sync');
 });
 
+test('service content IDs and ULIDs are unique', () => {
+  const ids = [];
+  const ulids = [];
+  for (const name of serviceFiles) {
+    const content = readFileSync(resolve(servicesDir, name), 'utf8');
+    const frontmatter = content.split('---')[1] ?? '';
+    const id = frontmatter.match(/^id:\\s*(\\d+)\\s*$/m)?.[1];
+    const ulid = frontmatter.match(/^ulid:\\s*["']([^"']+)["']\\s*$/m)?.[1];
+    assert.ok(id, `id missing in ${name}`);
+    assert.ok(ulid, `ulid missing in ${name}`);
+    ids.push(id);
+    ulids.push(ulid);
+  }
+  assert.equal(new Set(ids).size, ids.length, 'service content IDs must be unique');
+  assert.equal(new Set(ulids).size, ulids.length, 'service content ULIDs must be unique');
+});
+
 test('service Markdown has no pricing frontmatter or hardcoded currency amounts', () => {
   for (const name of serviceFiles) {
     const content = readFileSync(resolve(servicesDir, name), 'utf8');
