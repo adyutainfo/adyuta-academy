@@ -4,15 +4,15 @@ id: 918
 ulid: "01KCVZJQ7M0000000000000918"
 serviceSlug: "perpanjangan-sio-operator-gondola"
 slug: "perpanjangan-sio-operator-gondola"
-title: "Konsultasi Perpanjangan Lisensi K3 Operator Gondola"
-description: "Informasi konsultasi perpanjangan Lisensi K3 Operator Gondola berdasarkan Permenaker 8 Tahun 2020, termasuk kategori non-kelas, persyaratan, dokumen, dan tenggat."
+title: "Perpanjangan Lisensi K3 Operator Gondola"
+description: "Perpanjangan Lisensi K3 Operator Gondola adalah layanan informasi dan konsultasi awal untuk memeriksa kategori dokumen, persyaratan, masa berlaku, dan kelayakan pendampingan perpanjangan sesuai ketentuan yang berlaku."
 pubDate: "2026-12-13T00:00:00Z"
 updatedDate: "2026-12-13T17:00:00+07:00"
 draft: false
 hero:
   eyebrow: "Informasi layanan · Konsultasi awal gratis"
   title: "Perpanjangan Lisensi K3 Operator Gondola"
-  description: "Konsultasi awal gratis untuk memeriksa kategori Operator Gondola, masa berlaku Lisensi K3, dokumen, dan perusahaan pengaju."
+  description: "Perpanjangan Lisensi K3 Operator Gondola adalah layanan informasi dan konsultasi awal untuk memeriksa kategori dokumen, persyaratan, masa berlaku, dan kelayakan pendampingan perpanjangan sesuai ketentuan yang berlaku."
   actionLabel: "Konsultasikan kebutuhan"
   actionMessage: "Halo Adyuta Academy, saya ingin konsultasi perpanjangan Lisensi K3 Operator Gondola."
 references:
