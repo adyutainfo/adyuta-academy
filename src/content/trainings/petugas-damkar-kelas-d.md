@@ -10,8 +10,8 @@ featuredImage:
   src: "/images/hero/18-petugas-damkar-kelas-d-staff.webp"
   alt: "Pelatihan Petugas Damkar Kelas D adalah pembelajaran pemadaman kebakaran logam menggunakan media pemadam khusus"
 categoryIds: []
-pubDate: '2026-12-11T00:00:00+07:00'
-updatedDate: '2026-12-11T00:00:00+07:00'
+pubDate: "2026-12-10T17:00:24Z"
+updatedDate: "2026-12-10T17:00:25Z"
 draft: false
 blocks:
   - type: training-detail-intro

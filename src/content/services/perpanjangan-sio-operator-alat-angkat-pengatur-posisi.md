@@ -6,8 +6,8 @@ serviceSlug: "perpanjangan-sio-operator-alat-angkat-pengatur-posisi"
 slug: "perpanjangan-sio-operator-alat-angkat-pengatur-posisi"
 title: "Perpanjangan Lisensi K3 Operator Alat Angkat Pengatur Posisi Benda Kerja"
 description: "Perpanjangan Lisensi K3 Operator Alat Angkat Pengatur Posisi Benda Kerja adalah layanan informasi dan konsultasi awal untuk memeriksa kategori dokumen, persyaratan, masa berlaku, dan kelayakan pendampingan perpanjangan sesuai ketentuan yang berlaku."
-pubDate: "2026-12-13T00:00:00Z"
-updatedDate: "2026-12-13T18:00:00+07:00"
+pubDate: "2026-12-13T10:00:15Z"
+updatedDate: "2026-12-13T11:00:00Z"
 draft: false
 hero:
   eyebrow: "Informasi layanan · Konsultasi awal gratis"

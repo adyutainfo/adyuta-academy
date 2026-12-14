@@ -6,8 +6,8 @@ serviceSlug: "perpanjangan-sio-operator-robotik-konveyor"
 slug: "perpanjangan-sio-operator-robotik-konveyor"
 title: "Perpanjangan Lisensi K3 Operator Robotik dan Konveyor"
 description: "Perpanjangan Lisensi K3 Operator Robotik dan Konveyor adalah layanan informasi dan konsultasi awal untuk memeriksa kategori dokumen, persyaratan, masa berlaku, dan kelayakan pendampingan perpanjangan sesuai ketentuan yang berlaku."
-pubDate: "2026-12-13T00:00:00Z"
-updatedDate: "2026-12-13T18:00:00+07:00"
+pubDate: "2026-12-13T11:00:21Z"
+updatedDate: "2026-12-13T11:00:22Z"
 draft: false
 hero:
   eyebrow: "Informasi layanan · Konsultasi awal gratis"

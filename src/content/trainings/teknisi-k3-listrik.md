@@ -10,8 +10,8 @@ featuredImage:
   src: "/images/hero/22-teknisi-k3-listrik-staff.webp"
   alt: "Pelatihan Teknisi K3 Listrik adalah pembelajaran pemeriksaan rangkaian terisolasi menggunakan multimeter, insulation tester, dan perangkat proteksi"
 categoryIds: []
-pubDate: '2026-12-11T00:00:00+07:00'
-updatedDate: '2026-12-11T00:00:00+07:00'
+pubDate: "2026-12-10T17:00:32Z"
+updatedDate: "2026-12-10T17:00:33Z"
 draft: false
 blocks:
   - type: training-detail-intro

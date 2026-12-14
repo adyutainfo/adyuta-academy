@@ -6,8 +6,8 @@ serviceSlug: "perpanjangan-sio-operator-tower-crane"
 slug: "perpanjangan-sio-operator-tower-crane"
 title: "Perpanjangan Lisensi K3 Operator Tower Crane"
 description: "Perpanjangan Lisensi K3 Operator Tower Crane adalah layanan informasi dan konsultasi awal untuk memeriksa kategori dokumen, persyaratan, masa berlaku, dan kelayakan pendampingan perpanjangan sesuai ketentuan yang berlaku."
-pubDate: "2026-12-13T00:00:00Z"
-updatedDate: "2026-12-13T17:00:00+07:00"
+pubDate: "2026-12-13T11:00:23Z"
+updatedDate: "2026-12-13T11:00:24Z"
 draft: false
 hero:
   eyebrow: "Informasi layanan · Konsultasi awal gratis"

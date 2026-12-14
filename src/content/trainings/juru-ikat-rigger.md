@@ -10,8 +10,8 @@ featuredImage:
   src: "/images/hero/03-juru-ikat-rigger-staff.webp"
   alt: "Pelatihan Juru Ikat (Rigger) adalah pembelajaran pemeriksaan sling, pengikatan muatan, dan komunikasi isyarat dalam operasi pengangkatan"
 categoryIds: []
-pubDate: '2026-12-11T00:00:00+07:00'
-updatedDate: '2026-12-11T00:00:00+07:00'
+pubDate: "2026-12-10T17:00:04Z"
+updatedDate: "2026-12-10T17:00:05Z"
 draft: false
 blocks:
   - type: training-detail-intro

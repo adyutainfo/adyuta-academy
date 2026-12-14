@@ -10,8 +10,8 @@ featuredImage:
   src: "/images/hero/27-tkpk-i-staff.webp"
   alt: "Pelatihan TKPK I adalah pembelajaran pemeriksaan APD, peralatan rope access, dan prosedur akses tali yang aman"
 categoryIds: []
-pubDate: '2026-12-11T00:00:00+07:00'
-updatedDate: '2026-12-11T00:00:00+07:00'
+pubDate: "2026-12-10T17:00:42Z"
+updatedDate: "2026-12-10T17:00:43Z"
 draft: false
 blocks:
   - type: training-detail-intro

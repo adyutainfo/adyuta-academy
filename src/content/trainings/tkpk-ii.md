@@ -10,8 +10,8 @@ featuredImage:
   src: "/images/hero/28-tkpk-ii-staff.webp"
   alt: "Pelatihan TKPK II adalah pembelajaran akses tali tingkat lanjut, positioning, dan penyelamatan pada struktur ketinggian"
 categoryIds: []
-pubDate: '2026-12-11T00:00:00+07:00'
-updatedDate: '2026-12-11T00:00:00+07:00'
+pubDate: "2026-12-10T17:00:44Z"
+updatedDate: "2026-12-10T17:00:45Z"
 draft: false
 blocks:
   - type: training-detail-intro

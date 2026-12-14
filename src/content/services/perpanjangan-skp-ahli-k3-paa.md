@@ -6,8 +6,8 @@ serviceSlug: "perpanjangan-skp-ahli-k3-paa"
 slug: "perpanjangan-skp-ahli-k3-paa"
 title: "Perpanjangan SKP Ahli K3 Bidang Pesawat Angkat dan Pesawat Angkut"
 description: "Perpanjangan SKP Ahli K3 Bidang Pesawat Angkat dan Pesawat Angkut adalah layanan informasi, konsultasi, dan pendampingan administrasi untuk pengajuan SKP serta Kartu Tanda Kewenangan sesuai ketentuan yang berlaku."
-pubDate: "2026-12-13T00:00:00Z"
-updatedDate: "2026-12-13T10:00:00+07:00"
+pubDate: "2026-12-13T11:00:33Z"
+updatedDate: "2026-12-13T11:00:34Z"
 draft: false
 hero:
   eyebrow: "Konsultasi awal gratis · SKP Ahli K3 PAA"

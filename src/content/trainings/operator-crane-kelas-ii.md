@@ -10,8 +10,8 @@ featuredImage:
   src: "/images/hero/08-operator-crane-kelas-ii-staff.webp"
   alt: "Pelatihan Operator Crane Kelas II adalah pembelajaran kapasitas, pemeriksaan unit, komunikasi rigger, dan pengendalian risiko pengoperasian crane"
 categoryIds: []
-pubDate: '2026-12-11T00:00:00Z'
-updatedDate: '2026-12-11T00:00:00Z'
+pubDate: "2026-12-11T00:11:20Z"
+updatedDate: "2026-12-11T00:11:21Z"
 draft: false
 blocks:
   - type: training-detail-intro

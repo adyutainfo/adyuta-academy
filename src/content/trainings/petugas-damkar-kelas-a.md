@@ -10,8 +10,8 @@ featuredImage:
   src: "/images/hero/15-petugas-damkar-kelas-a-staff.webp"
   alt: "Pelatihan Petugas Damkar Kelas A adalah pembelajaran penanggulangan kebakaran dan penggunaan APAR dalam simulasi terkendali"
 categoryIds: []
-pubDate: '2026-12-11T00:00:00+07:00'
-updatedDate: '2026-12-11T00:00:00+07:00'
+pubDate: "2026-12-10T17:00:18Z"
+updatedDate: "2026-12-10T17:00:19Z"
 draft: false
 blocks:
   - type: training-detail-intro

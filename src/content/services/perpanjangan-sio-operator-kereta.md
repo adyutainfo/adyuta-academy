@@ -6,8 +6,8 @@ serviceSlug: "perpanjangan-sio-operator-kereta"
 slug: "perpanjangan-sio-operator-kereta"
 title: "Perpanjangan Lisensi K3 Operator Kereta dan Wahana"
 description: "Perpanjangan Lisensi K3 Operator Kereta dan Wahana adalah layanan informasi dan konsultasi awal untuk memeriksa kategori dokumen, persyaratan, masa berlaku, dan kelayakan pendampingan perpanjangan sesuai ketentuan yang berlaku."
-pubDate: "2026-12-13T00:00:00Z"
-updatedDate: "2026-12-13T18:00:00+07:00"
+pubDate: "2026-12-13T11:00:11Z"
+updatedDate: "2026-12-13T11:00:12Z"
 draft: false
 hero:
   eyebrow: "Informasi layanan · Konsultasi awal gratis"

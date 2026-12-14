@@ -8,12 +8,13 @@
   },
   "scripts": {
     "dev": "astro dev",
-    "check": "astro sync && tsc --noEmit",
+    "check": "astro sync && node scripts/check-content-dates.mjs && tsc --noEmit",
     "build": "npm run check && astro build",
     "preview": "astro preview",
     "images:style": "node scripts/image-styles.mjs",
     "test": "node --experimental-strip-types --test tests/training-block-contract.test.mjs tests/training-renderer-structure.test.mjs tests/article-block-contract.test.mjs tests/article-renderer-structure.test.mjs tests/training-pdf-contract.test.mjs tests/training-catalog-cover-contract.test.mjs tests/training-catalog-contract.test.mjs tests/service-block-contract.test.mjs tests/service-manifest-contract.test.mjs",
-    "test:render": "node --test tests/training-rendered-html.test.mjs"
+    "test:render": "node --test tests/training-rendered-html.test.mjs",
+    "check:dates": "node scripts/check-content-dates.mjs"
   },
   "overrides": {
     "astro": "7.4.0",

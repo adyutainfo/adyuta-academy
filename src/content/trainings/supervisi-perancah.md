@@ -10,8 +10,8 @@ featuredImage:
   src: "/images/hero/20-supervisi-perancah-staff.webp"
   alt: "Pelatihan Supervisi Perancah adalah pembelajaran inspeksi base plate, bracing, guardrail, akses tangga, dan tagging scaffold"
 categoryIds: []
-pubDate: '2026-12-11T00:00:00+07:00'
-updatedDate: '2026-12-11T00:00:00+07:00'
+pubDate: "2026-12-10T17:00:28Z"
+updatedDate: "2026-12-10T17:00:29Z"
 draft: false
 blocks:
   - type: training-detail-intro

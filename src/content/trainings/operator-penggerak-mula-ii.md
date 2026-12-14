@@ -10,8 +10,8 @@ featuredImage:
   src: "/images/hero/12-operator-penggerak-mula-ii-staff.webp"
   alt: "Pelatihan Operator Penggerak Mula II adalah pembelajaran pemeriksaan mesin penggerak, indikator, pelumasan, pendinginan, dan pengendalian risiko"
 categoryIds: []
-pubDate: '2026-12-11T00:00:00+07:00'
-updatedDate: '2026-12-11T00:00:00+07:00'
+pubDate: "2026-12-10T17:00:12Z"
+updatedDate: "2026-12-10T17:00:13Z"
 draft: false
 blocks:
   - type: training-detail-intro

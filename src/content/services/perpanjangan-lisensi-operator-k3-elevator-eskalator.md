@@ -7,8 +7,8 @@ parentSlug: "perpanjangan-lisensi-elevator-eskalator"
 slug: "perpanjangan-lisensi-operator-k3-elevator-eskalator"
 title: "Perpanjangan Lisensi Operator K3 Elevator dan Eskalator"
 description: "Perpanjangan Lisensi Operator K3 Elevator dan Eskalator adalah layanan informasi dan konsultasi awal untuk memeriksa kategori dokumen, persyaratan, masa berlaku, dan kelayakan pendampingan perpanjangan sesuai ketentuan yang berlaku."
-pubDate: "2026-12-13T00:00:00Z"
-updatedDate: "2026-12-13T17:00:00+07:00"
+pubDate: "2026-12-13T10:00:05Z"
+updatedDate: "2026-12-13T10:00:06Z"
 draft: false
 hero:
   eyebrow: "Informasi layanan · Konsultasi awal gratis"

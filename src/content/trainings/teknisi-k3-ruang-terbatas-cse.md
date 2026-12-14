@@ -10,8 +10,8 @@ featuredImage:
   src: "/images/hero/23-teknisi-k3-ruang-terbatas-cse-staff.webp"
   alt: "Pelatihan Teknisi K3 Ruang Terbatas (CSE) adalah pembelajaran izin kerja, pengendalian bahaya, pemantauan atmosfer, harness, dan lifeline"
 categoryIds: []
-pubDate: '2026-12-11T00:00:00+07:00'
-updatedDate: '2026-12-11T00:00:00+07:00'
+pubDate: "2026-12-10T17:00:34Z"
+updatedDate: "2026-12-10T17:00:35Z"
 draft: false
 blocks:
   - type: training-detail-intro

@@ -10,8 +10,8 @@ featuredImage:
   src: "/images/hero/16-petugas-damkar-kelas-b-staff.webp"
   alt: "Pelatihan Petugas Damkar Kelas B adalah pembelajaran koordinasi dan teknik penanggulangan kebakaran cairan mudah terbakar"
 categoryIds: []
-pubDate: '2026-12-11T00:00:00+07:00'
-updatedDate: '2026-12-11T00:00:00+07:00'
+pubDate: "2026-12-10T17:00:20Z"
+updatedDate: "2026-12-10T17:00:21Z"
 draft: false
 blocks:
   - type: training-detail-intro

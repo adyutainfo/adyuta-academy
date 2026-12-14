@@ -10,8 +10,8 @@ featuredImage:
   src: "/images/hero/14-operator-ptp-ii-staff.webp"
   alt: "Pelatihan Operator PTP II adalah pembelajaran pengoperasian mesin perkakas dan produksi konvensional secara aman"
 categoryIds: []
-pubDate: '2026-12-11T00:00:00+07:00'
-updatedDate: '2026-12-11T00:00:00+07:00'
+pubDate: "2026-12-10T17:00:16Z"
+updatedDate: "2026-12-10T17:00:17Z"
 draft: false
 blocks:
   - type: training-detail-intro

@@ -1,12 +1,31 @@
 ---
+import { getCollection } from 'astro:content';
 import SiteLayout from '@/layouts/SiteLayout.astro';
 import PageHero from '@/components/PageHero.astro';
 import Breadcrumb from '@/components/Breadcrumb.astro';
 import { organization, organizationLinks } from '@/lib/organization';
+import { createPageGraph } from '@/lib/structured-data';
+const pages = await getCollection('pages');
+const page = pages.find((entry) => entry.data.slug === 'kontak');
+if (!page) throw new Error('Konten halaman kontak tidak ditemukan.');
+const title = page.data.title;
+const description = page.data.description;
+const siteUrl = Astro.site ?? Astro.url;
+const canonical = new URL('/kontak/', siteUrl).href;
+const jsonLd = createPageGraph({
+  url: canonical,
+  title: title + ' | Adyuta Academy',
+  description,
+  breadcrumbs: [
+    { name: 'Beranda', item: new URL('/', siteUrl).href },
+    { name: title, item: canonical },
+  ],
+  pageType: 'ContactPage',
+});
 ---
-<SiteLayout title="Kontak | Adyuta Academy" description="Hubungi PT. Adyuta Buana Mandiri melalui email, WhatsApp, atau kunjungi alamat kantor kami di Cilegon, Banten.">
-  <Breadcrumb items={[{ label: 'Beranda', href: '/' }, { label: 'Kontak' }]} />
-  <PageHero eyebrow="Get in touch" title="Hubungi Adyuta Academy" description="Sampaikan pertanyaan mengenai program pelatihan dan kebutuhan pengembangan kompetensi Anda." fullBleed featuredImage={{ src: '/images/hero/katalog-layanan-pelatihan-k3-adyuta-academy.webp', alt: 'Katalog layanan pelatihan K3 dan kontak Adyuta Academy' }} />
+<SiteLayout title={title + ' | Adyuta Academy'} description={description} jsonLd={jsonLd}>
+  <Breadcrumb items={[{ label: 'Beranda', href: '/' }, { label: page.data.title }]} />
+  <PageHero eyebrow="Get in touch" title={page.data.title} description={page.data.description} fullBleed featuredImage={{ src: '/images/hero/katalog-layanan-pelatihan-k3-adyuta-academy.webp', alt: 'Katalog layanan pelatihan K3 dan kontak Adyuta Academy' }} />
   <section class="container page-content">
     <div class="contact-heading"><span class="eyebrow">PT. Adyuta Buana Mandiri</span><h2>Kami siap membantu Anda.</h2><p>Gunakan kanal komunikasi resmi berikut untuk menghubungi tim Adyuta Academy.</p></div>
     <div class="contact-grid">

@@ -10,8 +10,8 @@ featuredImage:
   src: "/images/hero/05-operator-boiler-kelas-i-staff.webp"
   alt: "Pelatihan Operator Boiler Kelas I adalah pembelajaran prinsip kerja pesawat uap, pemeriksaan keselamatan, pengoperasian boiler, dan pengendalian bahaya"
 categoryIds: []
-pubDate: '2026-12-11T00:00:00+07:00'
-updatedDate: '2026-12-11T00:00:00+07:00'
+pubDate: "2026-12-10T17:00:06Z"
+updatedDate: "2026-12-10T17:00:07Z"
 draft: false
 blocks:
   - type: training-detail-intro

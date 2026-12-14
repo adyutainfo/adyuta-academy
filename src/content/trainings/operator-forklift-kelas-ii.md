@@ -10,8 +10,8 @@ featuredImage:
   src: "/images/hero/10-operator-forklift-kelas-ii-staff.webp"
   alt: "Pelatihan Operator Forklift Kelas II adalah pembelajaran pemeriksaan unit, penanganan beban, penggunaan perangkat keselamatan, dan pengendalian risiko"
 categoryIds: []
-pubDate: '2026-12-11T00:00:00Z'
-updatedDate: '2026-12-11T00:00:00Z'
+pubDate: "2026-12-11T00:11:24Z"
+updatedDate: "2026-12-11T00:11:25Z"
 draft: false
 blocks:
   - type: training-detail-intro

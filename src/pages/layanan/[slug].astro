@@ -7,6 +7,7 @@ import ServiceContactCta from '@/components/service/ServiceContactCta.astro';
 import ServicePricingPanel from '@/components/service/ServicePricingPanel.astro';
 import { getValidatedContent } from '@/lib/content';
 import { getPublicServiceTariff } from '@/data/service-manifest';
+import { createServiceGraph } from '@/lib/structured-data';
 
 export async function getStaticPaths() {
   const { services } = await getValidatedContent();
@@ -41,8 +42,29 @@ const references = Array.isArray(service.references)
       reference.url.startsWith('https://'),
     )
   : [];
+const siteUrl = Astro.site ?? Astro.url;
+const canonical = new URL('/layanan/' + service.slug + '/', siteUrl).href;
+const breadcrumbs = [
+  { name: 'Beranda', item: new URL('/', siteUrl).href },
+  { name: 'Layanan', item: new URL('/layanan/', siteUrl).href },
+  ...(parentService
+    ? [{ name: parentService.title, item: new URL('/layanan/' + parentService.slug + '/', siteUrl).href }]
+    : []),
+  { name: service.title, item: canonical },
+];
+const jsonLd = createServiceGraph({
+  url: canonical,
+  title: service.title,
+  description: service.description,
+  breadcrumbs,
+  service: {
+    name: service.title,
+    description: service.description,
+    url: canonical,
+  },
+});
 ---
-<SiteLayout title={service.title + ' | Layanan Adyuta Academy'} description={service.description} serviceTitle={service.title} serviceType="service">
+<SiteLayout title={service.title + ' | Layanan Adyuta Academy'} description={service.description} serviceTitle={service.title} serviceType="service" jsonLd={jsonLd}>
   <Breadcrumb
     items={[
       { label: 'Beranda', href: '/' },

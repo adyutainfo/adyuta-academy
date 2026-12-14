@@ -10,8 +10,8 @@ featuredImage:
   src: "/images/hero/24-teknisi-perancah-staff.webp"
   alt: "Pelatihan Teknisi Perancah adalah pembelajaran pemeriksaan dan perakitan scaffold stabil dengan APD dan proteksi jatuh"
 categoryIds: []
-pubDate: '2026-12-11T00:00:00+07:00'
-updatedDate: '2026-12-11T00:00:00+07:00'
+pubDate: "2026-12-10T17:00:36Z"
+updatedDate: "2026-12-10T17:00:37Z"
 draft: false
 blocks:
   - type: training-detail-intro

@@ -10,8 +10,8 @@ featuredImage:
   src: "/images/hero/21-teknisi-k3-deteksi-gas-ruang-terbatas-staff.webp"
   alt: "Pelatihan Teknisi K3 Deteksi Gas Ruang Terbatas adalah pembelajaran pemeriksaan gas detector, bump test, kalibrasi, dan sampling atmosfer"
 categoryIds: []
-pubDate: '2026-12-11T00:00:00+07:00'
-updatedDate: '2026-12-11T00:00:00+07:00'
+pubDate: "2026-12-10T17:00:30Z"
+updatedDate: "2026-12-10T17:00:31Z"
 draft: false
 blocks:
   - type: training-detail-intro

@@ -7,7 +7,7 @@ slug: "perpanjangan-lisensi-elevator-eskalator"
 title: "Perpanjangan SIO dan SKP K3 Elevator dan Eskalator"
 description: "Perpanjangan SIO dan SKP K3 Elevator dan Eskalator adalah layanan informasi untuk memilih perpanjangan SKP Ahli K3, Lisensi Teknisi K3, atau Lisensi Operator K3 sesuai dokumen personel yang dibutuhkan."
 pubDate: "2026-12-13T00:00:00Z"
-updatedDate: "2026-12-13T17:00:00+07:00"
+updatedDate: "2026-12-13T10:00:00Z"
 draft: false
 hero:
   eyebrow: "Informasi layanan · Konsultasi awal gratis"

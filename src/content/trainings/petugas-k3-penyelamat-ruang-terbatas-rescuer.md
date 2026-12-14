@@ -10,8 +10,8 @@ featuredImage:
   src: "/images/hero/19-petugas-k3-penyelamat-ruang-terbatas-rescuer-staff.webp"
   alt: "Pelatihan Petugas K3 Penyelamat Ruang Terbatas (Rescuer) adalah pembelajaran rencana penyelamatan, penggunaan harness, tripod, winch, lifeline, dan pemantauan gas"
 categoryIds: []
-pubDate: '2026-12-11T00:00:00+07:00'
-updatedDate: '2026-12-11T00:00:00+07:00'
+pubDate: "2026-12-10T17:00:26Z"
+updatedDate: "2026-12-10T17:00:27Z"
 draft: false
 blocks:
   - type: training-detail-intro

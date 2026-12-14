@@ -10,8 +10,8 @@ featuredImage:
   src: "/images/hero/04-operator-alat-berat-staff.webp"
   alt: "Pelatihan Operator Alat Berat adalah pembelajaran pemeriksaan, persiapan, dan pengoperasian unit secara aman sesuai fungsi dan kondisi lapangan"
 categoryIds: []
-pubDate: '2026-12-11T00:00:00Z'
-updatedDate: '2026-12-11T00:00:00Z'
+pubDate: "2026-12-11T00:11:16Z"
+updatedDate: "2026-12-11T00:11:17Z"
 draft: false
 blocks:
   - type: training-detail-intro

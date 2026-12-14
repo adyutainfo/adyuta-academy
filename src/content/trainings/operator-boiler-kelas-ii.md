@@ -10,8 +10,8 @@ featuredImage:
   src: "/images/hero/06-operator-boiler-kelas-ii-staff.webp"
   alt: "Pelatihan Operator Boiler Kelas II adalah pembelajaran pengoperasian pesawat uap, pemeriksaan keselamatan, pemantauan kondisi boiler, dan pengendalian bahaya kerja"
 categoryIds: []
-pubDate: '2026-12-11T00:00:00+07:00'
-updatedDate: '2026-12-11T00:00:00+07:00'
+pubDate: "2026-12-10T17:00:08Z"
+updatedDate: "2026-12-10T17:00:09Z"
 draft: false
 blocks:
   - type: training-detail-intro

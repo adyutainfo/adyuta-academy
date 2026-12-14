@@ -6,8 +6,8 @@ serviceSlug: "perpanjangan-sio-operator-gondola"
 slug: "perpanjangan-sio-operator-gondola"
 title: "Perpanjangan Lisensi K3 Operator Gondola"
 description: "Perpanjangan Lisensi K3 Operator Gondola adalah layanan informasi dan konsultasi awal untuk memeriksa kategori dokumen, persyaratan, masa berlaku, dan kelayakan pendampingan perpanjangan sesuai ketentuan yang berlaku."
-pubDate: "2026-12-13T00:00:00Z"
-updatedDate: "2026-12-13T17:00:00+07:00"
+pubDate: "2026-12-13T11:00:07Z"
+updatedDate: "2026-12-13T11:00:08Z"
 draft: false
 hero:
   eyebrow: "Informasi layanan · Konsultasi awal gratis"

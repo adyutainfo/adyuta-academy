@@ -10,8 +10,8 @@ featuredImage:
   src: "/images/hero/07-operator-crane-kelas-i-staff.webp"
   alt: "Pelatihan Operator Crane Kelas I adalah pembelajaran pemeriksaan, stabilitas, load chart, komunikasi, dan pengendalian bahaya pengangkatan"
 categoryIds: []
-pubDate: '2026-12-11T00:00:00Z'
-updatedDate: '2026-12-11T00:00:00Z'
+pubDate: "2026-12-11T00:11:18Z"
+updatedDate: "2026-12-11T00:11:19Z"
 draft: false
 blocks:
   - type: training-detail-intro

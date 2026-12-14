@@ -10,8 +10,8 @@ featuredImage:
   src: "/images/hero/09-operator-crane-kelas-iii-staff.webp"
   alt: "Pelatihan Operator Crane Kelas III adalah pembelajaran pengenalan unit, pemeriksaan keselamatan, beban, komunikasi rigger, dan pengendalian bahaya"
 categoryIds: []
-pubDate: '2026-12-11T00:00:00Z'
-updatedDate: '2026-12-11T00:00:00Z'
+pubDate: "2026-12-11T00:11:22Z"
+updatedDate: "2026-12-11T00:11:23Z"
 draft: false
 blocks:
   - type: training-detail-intro

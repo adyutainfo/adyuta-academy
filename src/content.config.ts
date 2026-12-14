@@ -7,8 +7,8 @@ const identity = {
 };
 
 const editorial = {
-  pubDate: z.string().datetime({ offset: true }),
-  updatedDate: z.string().datetime({ offset: true }),
+  pubDate: z.string().datetime({ precision: 0 }),
+  updatedDate: z.string().datetime({ precision: 0 }),
   draft: z.boolean().default(false),
 };
 
@@ -234,8 +234,8 @@ const articles = defineCollection({
     slug: z.string().min(1),
     title: z.string().min(1),
     description: z.string().min(1),
-    pubDate: z.string().datetime({ offset: true }),
-    updatedDate: z.string().datetime({ offset: true }).optional(),
+    pubDate: z.string().datetime({ precision: 0 }),
+    updatedDate: z.string().datetime({ precision: 0 }),
     author: z.string().min(1),
     category: z.string().min(1),
     tags: z.array(z.string()).default([]),

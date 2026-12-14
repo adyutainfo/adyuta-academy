@@ -7,7 +7,7 @@ title: "Calon Ahli K3 Listrik"
 description: "Mengenal posisi calon Ahli K3 Listrik, persyaratan umum peserta, fokus pembinaan, serta ruang lingkup peran setelah memperoleh kualifikasi dan penunjukan sesuai ketentuan yang berlaku."
 image: "/images/hero/artikel-calon-ahli-k3-listrik.webp"
 pubDate: "2026-12-11T00:00:00Z"
-updatedDate: "2026-12-11T00:00:00Z"
+updatedDate: "2026-12-11T00:00:01Z"
 author: "Tim Editorial Adyuta"
 category: "K3 Listrik"
 tags:

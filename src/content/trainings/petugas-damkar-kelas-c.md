@@ -10,8 +10,8 @@ featuredImage:
   src: "/images/hero/17-petugas-damkar-kelas-c-staff.webp"
   alt: "Pelatihan Petugas Damkar Kelas C adalah pembelajaran pemadaman kebakaran pada instalasi listrik yang dinonaktifkan dan diamankan"
 categoryIds: []
-pubDate: '2026-12-11T00:00:00+07:00'
-updatedDate: '2026-12-11T00:00:00+07:00'
+pubDate: "2026-12-10T17:00:22Z"
+updatedDate: "2026-12-10T17:00:23Z"
 draft: false
 blocks:
   - type: training-detail-intro

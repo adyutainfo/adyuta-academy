@@ -10,8 +10,8 @@ featuredImage:
   src: "/images/hero/25-tkbt-i-staff.webp"
   alt: "Pelatihan TKBT I adalah pembelajaran pemeriksaan full-body harness, koneksi lanyard, dan penggunaan anchor point untuk perlindungan jatuh"
 categoryIds: []
-pubDate: '2026-12-11T00:00:00+07:00'
-updatedDate: '2026-12-11T00:00:00+07:00'
+pubDate: "2026-12-10T17:00:38Z"
+updatedDate: "2026-12-10T17:00:39Z"
 draft: false
 blocks:
   - type: training-detail-intro

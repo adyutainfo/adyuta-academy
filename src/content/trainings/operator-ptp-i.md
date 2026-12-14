@@ -10,8 +10,8 @@ featuredImage:
   src: "/images/hero/13-operator-ptp-i-staff.webp"
   alt: "Pelatihan Operator PTP I adalah pembelajaran pengoperasian mesin perkakas dan produksi berbasis CNC secara aman"
 categoryIds: []
-pubDate: '2026-12-11T00:00:00+07:00'
-updatedDate: '2026-12-11T00:00:00+07:00'
+pubDate: "2026-12-10T17:00:14Z"
+updatedDate: "2026-12-10T17:00:15Z"
 draft: false
 blocks:
   - type: training-detail-intro

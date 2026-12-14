@@ -10,8 +10,8 @@ featuredImage:
   src: "/images/hero/26-tkbt-ii-staff.webp"
   alt: "Pelatihan TKBT II adalah pembelajaran pergerakan pada struktur bangunan tinggi dengan sistem perlindungan jatuh dan pengawasan aman"
 categoryIds: []
-pubDate: '2026-12-11T00:00:00+07:00'
-updatedDate: '2026-12-11T00:00:00+07:00'
+pubDate: "2026-12-10T17:00:40Z"
+updatedDate: "2026-12-10T17:00:41Z"
 draft: false
 blocks:
   - type: training-detail-intro

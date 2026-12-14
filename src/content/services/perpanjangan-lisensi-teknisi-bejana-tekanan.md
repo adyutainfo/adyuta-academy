@@ -6,8 +6,8 @@ serviceSlug: "perpanjangan-lisensi-teknisi-bejana-tekanan"
 slug: "perpanjangan-lisensi-teknisi-bejana-tekanan"
 title: "Perpanjangan Lisensi K3 Teknisi Bejana Tekanan dan Tangki Timbun"
 description: "Perpanjangan Lisensi K3 Teknisi Bejana Tekanan dan Tangki Timbun adalah layanan informasi dan konsultasi awal untuk memeriksa kategori dokumen, persyaratan, masa berlaku, dan kelayakan pendampingan perpanjangan sesuai ketentuan yang berlaku."
-pubDate: "2026-12-13T00:00:00Z"
-updatedDate: "2026-12-13T17:00:00+07:00"
+pubDate: "2026-12-13T10:00:09Z"
+updatedDate: "2026-12-13T10:00:10Z"
 draft: false
 hero:
   eyebrow: "Informasi layanan · Konsultasi awal gratis"
