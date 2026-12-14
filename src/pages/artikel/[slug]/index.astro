@@ -24,11 +24,12 @@ export async function getStaticPaths() {
 }
 
 const { article, serviceTitle, relatedTraining, otherArticles = [] } = Astro.props;
+const articleImageAlt = `Adyuta Academy menjelaskan ${article.title.toLocaleLowerCase('id-ID')} dalam konteks keselamatan kerja.`;
 ---
 
-<SiteLayout title={`${article.title} | Adyuta Academy`} description={article.description} serviceTitle={serviceTitle}>
+<SiteLayout title={`${article.title} | Adyuta Academy`} description={article.description} serviceTitle={serviceTitle} image={article.image} imageAlt={articleImageAlt}>
   <Breadcrumb items={[{ label: 'Beranda', href: '/' }, { label: 'Artikel', href: '/artikel/' }, { label: article.title }]} />
-  <PageHero eyebrow={article.category} title={article.title} description={article.description} />
+  <PageHero eyebrow={article.category} title={article.title} description={article.description} fullBleed featuredImage={article.image ? { src: article.image, alt: articleImageAlt } : undefined} />
   <div class="container article-layout">
     <article class="article-detail">
       <ArticleBlockRenderer blocks={article.blocks} relatedTraining={relatedTraining} />

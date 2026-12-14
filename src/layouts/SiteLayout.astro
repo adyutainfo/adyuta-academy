@@ -9,9 +9,12 @@ interface Props {
   description: string;
   serviceTitle?: string;
   serviceType?: 'training' | 'service';
+  image?: string;
+  imageAlt?: string;
 }
-const { title, description, serviceTitle, serviceType } = Astro.props;
+const { title, description, serviceTitle, serviceType, image, imageAlt } = Astro.props;
 const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site) : undefined;
+const socialImage = image && Astro.site ? new URL(image, Astro.site) : undefined;
 ---
 <!doctype html>
 <html lang="id">
@@ -19,6 +22,15 @@ const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site) : undefin
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={description} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    {socialImage && <meta property="og:image" content={socialImage} />}
+    {socialImage && imageAlt && <meta property="og:image:alt" content={imageAlt} />}
+    <meta name="twitter:card" content={socialImage ? 'summary_large_image' : 'summary'} />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    {socialImage && <meta name="twitter:image" content={socialImage} />}
+    {socialImage && imageAlt && <meta name="twitter:image:alt" content={imageAlt} />}
     <meta name="theme-color" content="#14232d" />
     <link rel="icon" type="image/webp" href="/images/adyuta-buana-mandiri-logo-mark-48.webp" />
     <link rel="icon" type="image/png" sizes="180x180" href="/images/adyuta-buana-mandiri-logo-mark-180.png" />
