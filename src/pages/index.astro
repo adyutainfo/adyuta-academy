@@ -23,6 +23,16 @@ const homepageSchedules = schedules
     slug: data.slug,
     scheduleSlug: data.scheduleSlug,
   }));
+const homepageFaq = [
+  { question: 'Apa yang disediakan Adyuta Academy?', answer: 'Adyuta Academy adalah PJK3 Kemnaker yang menyelenggarakan pelatihan dan sertifikasi K3.' },
+  { question: 'Bagaimana memilih program pelatihan?', answer: 'Mulailah dari kebutuhan Anda, lalu bandingkan tujuan, ruang lingkup, dan informasi pada setiap program.' },
+  { question: 'Di mana saya dapat melihat jadwal pelatihan?', answer: 'Jadwal pelatihan tersedia di halaman jadwal dan akan menampilkan pelaksanaan yang masih relevan.' },
+];
+const homepageHowTo = [
+  { name: 'Tentukan kebutuhan', text: 'Kenali kompetensi atau bidang K3 yang ingin Anda pelajari.' },
+  { name: 'Bandingkan program', text: 'Buka katalog dan pahami tujuan serta ruang lingkup program yang tersedia.' },
+  { name: 'Periksa jadwal', text: 'Pilih pelaksanaan yang sesuai, lalu lanjutkan ke informasi detail program.' },
+];
 ---
 <SiteLayout
   title="Adyuta Academy - Lembaga Pelatihan dan Sertifikasi K3 Kemnaker"
@@ -45,6 +55,17 @@ const homepageSchedules = schedules
     <meta name="twitter:description" content="Adyuta Academy adalah PJK3 Kemnaker penyelenggara pelatihan dan sertifikasi k3" />
     <meta name="twitter:image" content="https://www.adyuta-academy.id/images/hero/adyuta-academy-home-hero.webp" />
     <meta name="twitter:image:alt" content="Adyuta Academy adalah PJK3 Kemnaker penyelenggara pelatihan dan sertifikasi k3" />
+    <script type="application/ld+json" set:html={JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: homepageFaq.map((item) => ({ '@type': 'Question', name: item.question, acceptedAnswer: { '@type': 'Answer', text: item.answer } })),
+    })} />
+    <script type="application/ld+json" set:html={JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'HowTo',
+      name: 'Cara memilih pelatihan K3 di Adyuta Academy',
+      step: homepageHowTo.map((item, index) => ({ '@type': 'HowToStep', position: index + 1, name: item.name, text: item.text })),
+    })} />
   </Fragment>
   <section class="hero">
     <img class="hero-background-image" src="/images/hero/adyuta-academy-home-hero.webp" alt="Adyuta Academy adalah PJK3 Kemnaker penyelenggara pelatihan dan sertifikasi k3" width="1752" height="897" fetchpriority="high" />
@@ -52,7 +73,7 @@ const homepageSchedules = schedules
       <div class="container hero-grid">
         <div class="hero-copy">
           <span class="eyebrow">PJK3 Kemnaker / Adyuta Academy</span>
-          <h1 class="display-title">Pelatihan dan Sertifikasi K3 <em>Kemnaker.</em></h1>
+          <h1 class="display-title">Pelatihan dan Sertifikasi <em>K3</em> <em>Kemnaker.</em></h1>
           <p class="hero-lead">Adyuta Academy adalah PJK3 Kemnaker penyelenggara pelatihan dan sertifikasi K3 untuk membantu Anda memahami kompetensi kerja dengan lebih jelas.</p>
           <div class="hero-actions">
             <a class="button button-primary" href="/pelatihan/">Jelajahi program <span aria-hidden="true">↗</span></a>
@@ -70,6 +91,22 @@ const homepageSchedules = schedules
     <div class="hero-bottom"><div class="container"><span>01 — DISCOVER</span><span>02 — UNDERSTAND</span><span>03 — TAKE ACTION</span></div></div>
   </section>
 
+  <section class="definition-section" itemscope itemtype="https://schema.org/DefinedTerm" aria-labelledby="definition-title">
+    <div class="container definition-grid">
+      <div class="definition-visual" aria-hidden="true">
+        <span class="definition-index">01 / DEFINITION</span>
+        <strong>K3</strong>
+        <span class="definition-caption">KESELAMATAN<br />DAN KESEHATAN KERJA</span>
+      </div>
+      <div class="definition-card">
+        <span class="eyebrow">Istilah inti</span>
+        <h2 id="definition-title" itemprop="name">Pelatihan dan sertifikasi <em>K3 Kemnaker.</em></h2>
+        <p itemprop="description">Pelatihan dan sertifikasi K3 Kemnaker adalah program pembinaan dan pengesahan kompetensi Keselamatan dan Kesehatan Kerja (K3) yang mengacu pada regulasi Kementerian Ketenagakerjaan RI, seperti UU No. 1 Tahun 1970 dan Permenaker terkait, yang umumnya ditempuh melalui Perusahaan Jasa K3 (PJK3) atau UPT Kemnaker.</p>
+        <div class="definition-footer"><span>UU No. 1 Tahun 1970</span><span>PJK3 / UPT Kemnaker</span></div>
+      </div>
+    </div>
+  </section>
+
   <section class="section intro-section">
     <div class="container intro-grid">
       <div><span class="eyebrow">A clearer way to learn</span><h2 class="section-title">Informasi yang tepat membantu keputusan yang lebih baik.</h2></div>
@@ -79,13 +116,13 @@ const homepageSchedules = schedules
 
   <section class="knowledge-section" aria-labelledby="knowledge-title" data-parallax-section>
     <div class="knowledge-media">
-      <img src="/images/hero/adyuta-academy-training-panorama.webp" alt="Pelatihan K3 Adyuta Academy dengan peserta mempraktikkan keselamatan kerja di area training" width="1942" height="809" loading="lazy" data-parallax-image />
+      <img src="/images/hero/pelatihan-sertifikasi-k3-kemnaker-01.webp" alt="Pelatihan K3 Adyuta Academy dengan peserta mempraktikkan keselamatan kerja di area training" width="1942" height="809" loading="lazy" data-parallax-image />
       <div class="knowledge-media__stamp" aria-hidden="true"><span>FIELD NOTE</span><strong>03</strong><small>LEARN / APPLY / GROW</small></div>
     </div>
     <div class="container knowledge-layout">
       <div class="knowledge-panel">
         <span class="eyebrow">Prinsip belajar</span>
-        <h2 id="knowledge-title">Kompetensi kerja dimulai dari <em>pengetahuan.</em></h2>
+        <h2 id="knowledge-title">Kompetensi kerja dimulai <em>dari</em> <em>pengetahuan.</em></h2>
         <p>Pelatihan yang baik memberi konteks sebelum praktik: memahami risiko, membaca ruang lingkup, dan mengetahui langkah yang harus dilakukan di lapangan.</p>
         <a class="arrow-link" href="/tentang-kami/">Kenali cara kami bekerja <span>↗</span></a>
       </div>
@@ -111,14 +148,33 @@ const homepageSchedules = schedules
     <div class="container">
       <SectionHeading eyebrow="Jelajahi Adyuta Academy" title="Mulai dari kebutuhan Anda." description="Telusuri program, jadwal, dan wawasan yang membantu Anda menentukan langkah berikutnya." />
       <div class="explore-grid">
-        <a class="explore-card" href="/pelatihan/"><span class="card-index">01 / PROGRAM</span><span class="card-icon">↗</span><h3>Program pelatihan</h3><p>Kenali cakupan dan informasi setiap program.</p><span class="card-action">Buka katalog <b>→</b></span></a>
-        <a class="explore-card" href="/jadwal/"><span class="card-index">02 / SCHEDULE</span><span class="card-icon">◷</span><h3>Jadwal pelatihan</h3><p>Periksa informasi pelaksanaan yang tersedia.</p><span class="card-action">Lihat jadwal <b>→</b></span></a>
-        <a class="explore-card" href="/artikel/"><span class="card-index">03 / INSIGHT</span><span class="card-icon">↗</span><h3>Artikel & wawasan</h3><p>Baca penjelasan dan informasi seputar kompetensi.</p><span class="card-action">Baca artikel <b>→</b></span></a>
+        <a class="explore-card explore-card--program" href="/pelatihan/"><span class="card-index">01 / PROGRAM</span><span class="card-icon">↗</span><div class="explore-card__content"><h3>Program pelatihan</h3><p>Kenali cakupan, tujuan, dan informasi setiap program sebelum menentukan langkah berikutnya.</p></div><span class="card-action">Buka katalog <b>→</b></span><span class="explore-card__mark" aria-hidden="true">K3</span></a>
+        <a class="explore-card explore-card--schedule" href="/jadwal/"><span class="card-index">02 / SCHEDULE</span><span class="card-icon">◷</span><div class="explore-card__content"><h3>Jadwal pelatihan</h3><p>Periksa pelaksanaan yang tersedia dan rencanakan waktu Anda.</p></div><span class="card-action">Lihat jadwal <b>→</b></span></a>
+        <a class="explore-card explore-card--insight" href="/artikel/"><span class="card-index">03 / INSIGHT</span><span class="card-icon">↗</span><div class="explore-card__content"><h3>Artikel & wawasan</h3><p>Baca penjelasan seputar kompetensi kerja dan K3.</p></div><span class="card-action">Baca artikel <b>→</b></span></a>
       </div>
     </div>
   </section>
 
   <HomeSchedulePreview schedules={homepageSchedules} />
+
+  <section class="faq-howto-section section" aria-labelledby="faq-howto-title">
+    <div class="container faq-howto-grid">
+      <div class="faq-column">
+        <span class="eyebrow">Pertanyaan umum</span>
+        <h2 id="faq-howto-title" class="section-title">Mulai dengan jawaban yang jelas.</h2>
+        <div class="faq-list">
+          {homepageFaq.map((item) => <details><summary>{item.question}</summary><p>{item.answer}</p></details>)}
+        </div>
+      </div>
+      <div class="howto-column">
+        <span class="eyebrow">Cara memulai</span>
+        <h2 class="section-title">Tiga langkah menuju program yang tepat.</h2>
+        <ol class="howto-list">
+          {homepageHowTo.map((item, index) => <li><span class="howto-index">{String(index + 1).padStart(2, '0')}</span><div><h3>{item.name}</h3><p>{item.text}</p></div></li>)}
+        </ol>
+      </div>
+    </div>
+  </section>
 
   <section class="closing">
     <div class="container closing-inner"><div><span class="eyebrow">Your next step</span><h2>Mulai dengan informasi yang jelas.</h2><p>Jelajahi katalog untuk menemukan program yang sesuai dengan kebutuhan Anda.</p></div><a class="button button-primary" href="/pelatihan/">Lihat katalog pelatihan <span>↗</span></a></div>
@@ -175,19 +231,39 @@ const homepageSchedules = schedules
 .hero-search button { flex-shrink: 0; padding: 11px 16px; color: white; background: var(--color-ink); border: 0; cursor: pointer; font-size: .82rem; font-weight: 750; }
 .hero-bottom { position: relative; z-index: 2; border-top: 1px solid #000; background: #000; }
 .hero-bottom .container { display: flex; justify-content: space-between; min-height: 50px; padding-block: 16px; color: #f1efe8; font-size: .65rem; font-weight: 800; letter-spacing: .12em; }
+.definition-section { position: relative; overflow: hidden; background: #f6f3ed; }
+.definition-section::before { position: absolute; top: 0; right: 13%; width: 1px; height: 100%; background: rgb(20 35 45 / 10%); content: ''; }
+.definition-grid { position: relative; display: grid; grid-template-columns: minmax(220px, .7fr) minmax(0, 1.3fr); gap: clamp(40px, 9vw, 130px); align-items: center; padding-block: 88px; }
+.definition-visual { position: relative; min-height: 260px; display: flex; flex-direction: column; justify-content: space-between; padding-top: 8px; }
+.definition-visual::before, .definition-visual::after { position: absolute; border: 1px solid rgb(216 107 44 / 38%); border-radius: 50%; content: ''; pointer-events: none; }
+.definition-visual::before { top: 22px; left: 18%; width: 190px; height: 190px; }
+.definition-visual::after { top: 57px; left: 28%; width: 120px; height: 120px; border-color: rgb(20 35 45 / 18%); }
+.definition-index { position: relative; z-index: 1; color: var(--color-muted); font-size: .65rem; font-weight: 800; letter-spacing: .15em; }
+.definition-visual strong { position: relative; z-index: 1; color: var(--color-orange); font-size: clamp(7rem, 15vw, 12rem); line-height: .72; letter-spacing: -.13em; }
+.definition-caption { position: relative; z-index: 1; color: var(--color-ink); font-size: .62rem; font-weight: 800; letter-spacing: .14em; line-height: 1.5; }
+.definition-card { position: relative; z-index: 1; padding: clamp(30px, 5vw, 56px); overflow: hidden; border: 1px solid rgb(255 255 255 / 75%); border-left: 4px solid var(--color-orange); background: rgb(255 255 255 / 58%); box-shadow: 18px 18px 0 #dfe2dc; backdrop-filter: blur(16px) saturate(110%); }
+.definition-card::before { position: absolute; inset: 1px; border: 1px solid rgb(255 255 255 / 42%); content: ''; pointer-events: none; }
+.definition-card::after { position: absolute; inset: 0; z-index: -1; opacity: .07; pointer-events: none; content: ''; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='definition-noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.78' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23definition-noise)' opacity='.4'/%3E%3C/svg%3E"); mix-blend-mode: multiply; }
+.definition-card > * { position: relative; z-index: 1; }
+.definition-card h2 { max-width: 700px; margin: 14px 0 20px; font-size: clamp(2.2rem, 4.5vw, 4.4rem); line-height: .95; letter-spacing: -.065em; }
+.definition-card h2 em { color: var(--color-orange); font-style: normal; }
+.definition-card p { max-width: 720px; margin: 0; color: #58676d; font-size: 1rem; line-height: 1.8; }
+.definition-footer { display: flex; flex-wrap: wrap; gap: 10px 28px; margin-top: 30px; padding-top: 17px; border-top: 1px solid rgb(20 35 45 / 16%); color: var(--color-muted); font-size: .65rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
 .intro-grid { display: grid; grid-template-columns: 1fr .8fr; gap: 100px; align-items: end; }
+.intro-section { background: #fff; }
 .intro-grid .section-title { margin-bottom: 0; }
 .intro-grid .lead { margin-top: 0; }
 .arrow-link { display: inline-block; margin-top: 12px; }
 .knowledge-section { position: relative; min-height: 620px; overflow: hidden; background: var(--color-ink); }
+.knowledge-section::after { position: absolute; inset: 0; z-index: 1; opacity: .11; pointer-events: none; content: ''; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.34'/%3E%3C/svg%3E"); mix-blend-mode: soft-light; }
 .knowledge-media { position: absolute; inset: 0; overflow: hidden; background: #24343a; }
-.knowledge-media::after { position: absolute; inset: 0; background: linear-gradient(90deg, rgb(20 35 45 / 0%) 0%, rgb(20 35 45 / 5%) 45%, rgb(20 35 45 / 72%) 74%, rgb(20 35 45 / 92%) 100%); content: ''; }
+.knowledge-media::after { position: absolute; inset: 0; background: linear-gradient(90deg, rgb(20 35 45 / 0%) 0%, rgb(20 35 45 / 3%) 45%, rgb(20 35 45 / 26%) 74%, rgb(20 35 45 / 42%) 100%); content: ''; }
 .knowledge-media img { position: absolute; inset: -7% 0; width: 100%; height: 114%; object-fit: cover; object-position: center; will-change: transform; }
 .knowledge-media__stamp { position: absolute; z-index: 1; bottom: 32px; left: max(24px, calc((100% - 1180px) / 2)); display: grid; gap: 3px; color: #fff; text-shadow: 0 2px 18px rgb(0 0 0 / 45%); }
 .knowledge-media__stamp span, .knowledge-media__stamp small { font-size: .62rem; font-weight: 800; letter-spacing: .14em; }
 .knowledge-media__stamp strong { font-size: 4rem; line-height: .85; letter-spacing: -.08em; }
 .knowledge-layout { position: relative; z-index: 2; min-height: 620px; display: flex; justify-content: flex-end; align-items: center; }
-.knowledge-panel { width: min(100%, 500px); padding: 42px 44px 46px; color: #f1efe8; background: rgb(20 35 45 / 94%); border-left: 4px solid var(--color-orange); box-shadow: 20px 20px 0 rgb(20 35 45 / 35%); }
+.knowledge-panel { width: min(100%, 500px); padding: 42px 44px 46px; color: #f1efe8; background: #14232d4f; border-left: 4px solid var(--color-orange); box-shadow: 20px 20px 0 rgb(20 35 45 / 35%); }
 .knowledge-panel .eyebrow { color: #ff9b6d; }
 .knowledge-panel h2 { margin: 15px 0 18px; font-size: clamp(2.45rem, 5vw, 4.8rem); line-height: .94; letter-spacing: -.065em; }
 .knowledge-panel h2 em { color: var(--color-orange); font-style: normal; }
@@ -205,23 +281,57 @@ const homepageSchedules = schedules
 .catalogue-cover:hover img { transform: scale(1.025); }
 .catalogue-cover__label { position: absolute; right: 22px; bottom: 20px; left: 22px; display: flex; justify-content: space-between; gap: 12px; color: white; font-size: .63rem; font-weight: 800; letter-spacing: .1em; text-shadow: 0 1px 12px #14232dcc; }
 .catalogue-cover__label span { color: #ff9b6d; font-size: 1rem; line-height: .7; }
-.explore-section { background: #fff; }
+.explore-section { position: relative; overflow: hidden; background: #eef1ed; }
+.explore-section::before, .explore-section::after { position: absolute; content: ''; pointer-events: none; }
+.explore-section::before { top: 16%; right: -90px; width: 260px; height: 260px; border: 1px solid rgb(216 107 44 / 35%); transform: rotate(18deg); }
+.explore-section::after { right: 13%; bottom: -110px; width: 300px; height: 220px; background: rgb(216 107 44 / 13%); transform: rotate(-12deg); }
 .section-heading { display: flex; justify-content: space-between; align-items: end; gap: 30px; margin-bottom: 34px; }
 .section-heading .section-title { margin-bottom: 0; }
 .section-heading > p { max-width: 330px; color: var(--color-muted); font-size: .92rem; }
-.explore-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-.explore-card { position: relative; min-height: 280px; display: flex; flex-direction: column; padding: 25px; border: 1px solid var(--color-line); background: #fbfbf9; transition: transform .2s, border-color .2s; }
-.explore-card:hover { transform: translateY(-4px); border-color: var(--color-orange); }
+.explore-grid { position: relative; z-index: 1; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); grid-template-rows: 220px 180px; gap: 16px; }
+.explore-card { position: relative; min-height: 0; display: flex; flex-direction: column; padding: 25px; overflow: hidden; border: 1px solid rgb(255 255 255 / 72%); background: rgb(255 255 255 / 58%); box-shadow: 0 18px 40px rgb(20 35 45 / 8%); backdrop-filter: blur(16px) saturate(115%); transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease; }
+.explore-card::after { position: absolute; right: -34px; bottom: -38px; width: 140px; height: 140px; border: 1px solid rgb(20 35 45 / 12%); border-radius: 50%; content: ''; }
+.explore-card:hover { transform: translateY(-5px); border-color: var(--color-orange); box-shadow: 0 24px 46px rgb(20 35 45 / 13%); }
+.explore-card--program { grid-column: 1 / span 7; grid-row: 1 / span 2; color: #f4f1e9; background: rgb(20 35 45 / 88%); border-color: rgb(255 255 255 / 18%); }
+.explore-card--program::before { position: absolute; right: 9%; bottom: -64px; width: 270px; height: 270px; border: 1px solid rgb(255 155 109 / 48%); border-radius: 50%; content: ''; }
+.explore-card--program::after { border-color: rgb(255 155 109 / 35%); }
+.explore-card--schedule { grid-column: 8 / -1; grid-row: 1; }
+.explore-card--insight { grid-column: 8 / -1; grid-row: 2; }
+.explore-card__content { position: relative; z-index: 1; max-width: 430px; }
 .card-index { color: #849095; font-size: .65rem; font-weight: 800; letter-spacing: .12em; }
+.explore-card--program .card-index { color: #ffb18c; }
 .card-icon { position: absolute; top: 18px; right: 22px; color: var(--color-orange); font-size: 1.8rem; }
 .explore-card h3 { margin: 48px 0 6px; font-size: 1.35rem; letter-spacing: -.03em; }
+.explore-card--program h3 { max-width: 390px; font-size: clamp(2rem, 4vw, 4.2rem); line-height: .95; letter-spacing: -.065em; }
 .explore-card p { margin: 0; color: var(--color-muted); font-size: .9rem; }
+.explore-card--program p { max-width: 390px; color: #c5d0d0; font-size: 1rem; line-height: 1.65; }
 .card-action { display: flex; justify-content: space-between; margin-top: auto; padding-top: 25px; font-size: .8rem; font-weight: 800; }
 .card-action b { color: var(--color-orange); }
+.explore-card--program .card-action { position: relative; z-index: 1; color: #fff; }
+.explore-card__mark { position: absolute; right: 32px; bottom: 18px; color: rgb(255 155 109 / 72%); font-size: clamp(4rem, 10vw, 9rem); font-weight: 900; line-height: .8; letter-spacing: -.12em; }
+.faq-howto-section { background: #f6f3ed; }
+.faq-howto-grid { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(320px, .8fr); gap: clamp(48px, 9vw, 130px); align-items: start; }
+.faq-howto-section .section-title { max-width: 520px; margin: 14px 0 30px; }
+.faq-list { border-top: 1px solid var(--color-line); }
+.faq-list details { border-bottom: 1px solid var(--color-line); }
+.faq-list summary { position: relative; padding: 19px 34px 19px 0; color: var(--color-ink); font-weight: 800; cursor: pointer; list-style: none; }
+.faq-list summary::-webkit-details-marker { display: none; }
+.faq-list summary::after { position: absolute; top: 17px; right: 0; color: var(--color-orange); content: '+'; font-size: 1.35rem; font-weight: 400; }
+.faq-list details[open] summary::after { content: '−'; }
+.faq-list details:focus-within { outline: 3px solid rgb(216 107 44 / 28%); outline-offset: 3px; }
+.faq-list p { max-width: 640px; margin: 0 0 19px; color: var(--color-muted); line-height: 1.65; }
+.howto-column { padding: 30px; color: #f4f1e9; background: var(--color-ink); border-top: 3px solid var(--color-orange); box-shadow: 16px 16px 0 #dfe2dc; }
+.howto-column .section-title { margin-bottom: 28px; color: #f4f1e9; }
+.howto-list { display: grid; gap: 0; margin: 0; padding: 0; list-style: none; }
+.howto-list li { display: grid; grid-template-columns: 42px minmax(0, 1fr); gap: 16px; padding: 19px 0; border-top: 1px solid rgb(255 255 255 / 18%); }
+.howto-index { color: #ff9b6d; font-size: .72rem; font-weight: 800; letter-spacing: .12em; }
+.howto-list h3 { margin: 0 0 5px; color: #fff; font-size: 1.05rem; }
+.howto-list p { margin: 0; color: #b9c4c4; font-size: .88rem; line-height: 1.6; }
 .closing { padding: 64px 0; color: white; background: var(--color-deep); }
 .closing-inner { display: flex; align-items: center; justify-content: space-between; gap: 40px; }
 .closing h2 { margin: 12px 0 5px; font-size: clamp(1.8rem, 3.5vw, 2.7rem); line-height: 1.1; letter-spacing: -.04em; }
 .closing p { margin: 0; color: #b6c3c4; }
-@media(max-width: 700px) { .hero { background-position: 64% center; } .hero-background-image { object-position: 64% center; } .hero::before { background: linear-gradient(90deg, rgb(238 236 229 / 97%) 0%, rgb(238 236 229 / 78%) 55%, rgb(238 236 229 / 24%) 100%); } .hero-main { min-height: 785px; } .hero-grid { padding-top: 52px; padding-bottom: 30px; } .hero-search-row { padding-bottom: 24px; } .hero-search { width: 100%; } .hero-bottom .container { min-height: 80px; gap: 12px; flex-wrap: wrap; } .intro-grid { grid-template-columns: 1fr; display: grid; gap: 18px; } .knowledge-section, .knowledge-layout { min-height: 680px; } .knowledge-media::after { background: linear-gradient(180deg, rgb(20 35 45 / 0%) 0%, rgb(20 35 45 / 18%) 35%, rgb(20 35 45 / 88%) 75%, rgb(20 35 45 / 98%) 100%); } .knowledge-media img { object-position: 47% center; } .knowledge-media__stamp { top: 24px; right: 24px; bottom: auto; left: auto; text-align: right; } .knowledge-media__stamp strong { font-size: 3rem; } .knowledge-layout { align-items: flex-end; padding-bottom: 34px; } .knowledge-panel { padding: 28px 24px 30px; border-left-width: 3px; box-shadow: 10px 10px 0 rgb(20 35 45 / 35%); } .knowledge-panel h2 { font-size: clamp(2.25rem, 11vw, 3.5rem); } .catalogue-grid { grid-template-columns: 1fr; gap: 46px; } .catalogue-cover { width: min(100%, 330px); justify-self: start; box-shadow: 12px 12px 0 #dfe2dc; } .explore-grid { grid-template-columns: 1fr; } .explore-card { min-height: 240px; } .closing-inner { align-items: flex-start; flex-direction: column; } }
+@media(max-width: 700px) { .hero { background-position: 64% center; } .hero-background-image { object-position: 64% center; } .hero::before { background: linear-gradient(90deg, rgb(238 236 229 / 97%) 0%, rgb(238 236 229 / 78%) 55%, rgb(238 236 229 / 24%) 100%); } .hero-main { min-height: 785px; } .hero-grid { padding-top: 52px; padding-bottom: 30px; } .hero-search-row { padding-bottom: 24px; } .hero-search { width: 100%; } .hero-bottom .container { min-height: 80px; gap: 12px; flex-wrap: wrap; } .intro-grid { grid-template-columns: 1fr; display: grid; gap: 18px; } .knowledge-section, .knowledge-layout { min-height: 680px; } .knowledge-media::after { background: linear-gradient(180deg, rgb(20 35 45 / 0%) 0%, rgb(20 35 45 / 18%) 35%, rgb(20 35 45 / 88%) 75%, rgb(20 35 45 / 98%) 100%); } .knowledge-media img { object-position: 47% center; } .knowledge-media__stamp { top: 24px; right: 24px; bottom: auto; left: auto; text-align: right; } .knowledge-media__stamp strong { font-size: 3rem; } .knowledge-layout { align-items: flex-end; padding-bottom: 34px; } .knowledge-panel { padding: 28px 24px 30px; border-left-width: 3px; box-shadow: 10px 10px 0 rgb(20 35 45 / 35%); } .knowledge-panel h2 { font-size: clamp(2.25rem, 11vw, 3.5rem); } .catalogue-grid { grid-template-columns: 1fr; gap: 46px; } .catalogue-cover { width: min(100%, 330px); justify-self: start; box-shadow: 12px 12px 0 #dfe2dc; } .explore-grid { grid-template-columns: 1fr; grid-template-rows: none; gap: 12px; } .explore-card, .explore-card--program, .explore-card--schedule, .explore-card--insight { grid-column: auto; grid-row: auto; min-height: 240px; } .explore-card--program { min-height: 320px; } .faq-howto-grid { grid-template-columns: 1fr; gap: 52px; } .howto-column { padding: 25px 22px; box-shadow: 10px 10px 0 #dfe2dc; } .closing-inner { align-items: flex-start; flex-direction: column; } }
+@media(max-width: 700px) { .definition-grid { grid-template-columns: 1fr; gap: 28px; padding-block: 62px; } .definition-visual { min-height: 170px; } .definition-visual::before { top: 8px; left: 18%; width: 145px; height: 145px; } .definition-visual::after { top: 35px; left: 31%; width: 90px; height: 90px; } .definition-visual strong { font-size: 7rem; } .definition-card { padding: 28px 24px 30px; box-shadow: 10px 10px 0 #dfe2dc; } .definition-card h2 { font-size: clamp(2.2rem, 10vw, 3.5rem); } }
 @media (prefers-reduced-motion: reduce) { .knowledge-media img { transform: none !important; } }
 </style>

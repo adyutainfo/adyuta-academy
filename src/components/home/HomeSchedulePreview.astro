@@ -63,10 +63,10 @@ const statusOf = (schedule: HomeScheduleItem) => schedule.endDate.slice(0, 10) <
               <div class="home-schedule__meta">
                 <span>{sourceLabel(schedule.source)}</span>
                 {schedule.field && <span>· {schedule.field}</span>}
+                <span>{schedule.dateLabel}{schedule.duration && ` · ${schedule.duration} hari`}</span>
                 <b data-schedule-status>{status}</b>
               </div>
               <h3><a href={schedulePath(schedule)}>{schedule.program || schedule.title}</a></h3>
-              <p>{schedule.dateLabel}{schedule.duration && ` · ${schedule.duration} hari`}</p>
               {schedule.note && <small>{schedule.note}</small>}
             </div>
             <div class="home-schedule__facts">
@@ -124,7 +124,7 @@ const statusOf = (schedule: HomeScheduleItem) => schedule.endDate.slice(0, 10) <
   .home-schedule__item { display: grid; grid-template-columns: 92px minmax(0, 1fr) 100px; gap: 24px; align-items: center; padding: 22px 0; border-bottom: 1px solid #ffffff26; }
   .home-schedule__item[hidden] { display: none; }
   .home-schedule__item--featured { padding-top: 28px; }
-  .home-schedule__date { display: grid; justify-items: center; align-content: center; min-height: 82px; padding: 10px 4px; color: var(--color-ink); background: #ff9b6d; }
+  .home-schedule__date { display: grid; justify-items: center; align-content: center; min-height: 64px; padding: 8px 4px; color: var(--color-ink); background: #ff9b6d; }
   .home-schedule__date strong { font-size: 2.1rem; line-height: 1; letter-spacing: -.06em; }
   .home-schedule__date span { margin-top: 5px; font-size: .76rem; font-weight: 800; text-transform: uppercase; }
   .home-schedule__meta { display: flex; flex-wrap: wrap; align-items: center; gap: 5px 8px; color: #9eaeae; font-size: .68rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
@@ -143,7 +143,7 @@ const statusOf = (schedule: HomeScheduleItem) => schedule.endDate.slice(0, 10) <
     .home-schedule__heading { grid-template-columns: 1fr; gap: 20px; }
     .home-schedule__item { grid-template-columns: 68px minmax(0, 1fr); gap: 16px; }
     .home-schedule__facts { grid-column: 2; display: flex; justify-content: flex-start; align-items: center; gap: 14px; text-align: left; }
-    .home-schedule__date { min-height: 72px; }
+    .home-schedule__date { min-height: 58px; }
     .home-schedule__date strong { font-size: 1.7rem; }
   }
   @media (prefers-reduced-motion: reduce) { .home-schedule__item { transition: none; } }
