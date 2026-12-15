@@ -1,0 +1,150 @@
+---
+import { schedulePath } from '@/lib/schedule-path';
+
+export interface HomeScheduleItem {
+  title: string;
+  program: string;
+  dateLabel: string;
+  startDate: string;
+  endDate: string;
+  field: string;
+  duration: string;
+  jp: string;
+  note: string;
+  source: 'training' | 'paa';
+  status: 'scheduled' | 'ongoing' | 'completed' | 'postponed' | 'cancelled';
+  slug: string;
+  scheduleSlug: string;
+}
+
+interface Props {
+  schedules: HomeScheduleItem[];
+}
+
+const { schedules } = Astro.props;
+const today = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Jakarta' });
+const visibleSchedules = schedules
+  .filter((schedule) => schedule.endDate.slice(0, 10) >= today && ['scheduled', 'ongoing'].includes(schedule.status))
+  .slice(0, 6);
+const sourceLabel = (source: HomeScheduleItem['source']) => source === 'paa' ? 'Pesawat Angkat dan Angkut' : 'Pelatihan K3';
+const statusOf = (schedule: HomeScheduleItem) => schedule.endDate.slice(0, 10) < today ? 'Selesai' : schedule.startDate.slice(0, 10) <= today ? 'Berlangsung' : 'Akan datang';
+---
+
+<section class="home-schedule" aria-labelledby="home-schedule-title" data-schedule-preview>
+  <div class="container">
+    <div class="home-schedule__heading">
+      <div>
+        <span class="eyebrow">Kalender pelaksanaan</span>
+        <h2 id="home-schedule-title">Jadwal terdekat, langkah berikutnya.</h2>
+      </div>
+      <div class="home-schedule__intro">
+        <p>Temukan beberapa pelaksanaan terdekat berdasarkan kalender terbaru. Jadwal yang sudah selesai akan bergeser otomatis.</p>
+        <a class="arrow-link" href="/jadwal/">Lihat semua jadwal <span>↗</span></a>
+      </div>
+    </div>
+
+    <div class="home-schedule__list" aria-live="polite">
+      {schedules.map((schedule, index) => {
+        const status = statusOf(schedule);
+        const isVisible = visibleSchedules.some((visible) => visible.slug === schedule.slug);
+        return (
+          <article
+            class:list={{ 'home-schedule__item': true, 'home-schedule__item--featured': index === 0, 'home-schedule__item--hidden': !isVisible }}
+            data-start={schedule.startDate}
+            data-end={schedule.endDate}
+            data-status={schedule.status}
+            hidden={!isVisible}
+          >
+            <div class="home-schedule__date" aria-label={`Mulai ${schedule.dateLabel}`}>
+              <strong>{schedule.startDate.slice(8, 10)}</strong>
+              <span>{new Intl.DateTimeFormat('id-ID', { month: 'short', timeZone: 'Asia/Jakarta' }).format(new Date(schedule.startDate))}</span>
+            </div>
+            <div class="home-schedule__body">
+              <div class="home-schedule__meta">
+                <span>{sourceLabel(schedule.source)}</span>
+                {schedule.field && <span>· {schedule.field}</span>}
+                <b data-schedule-status>{status}</b>
+              </div>
+              <h3><a href={schedulePath(schedule)}>{schedule.program || schedule.title}</a></h3>
+              <p>{schedule.dateLabel}{schedule.duration && ` · ${schedule.duration} hari`}</p>
+              {schedule.note && <small>{schedule.note}</small>}
+            </div>
+            <div class="home-schedule__facts">
+              {schedule.jp && <span><strong>{schedule.jp}</strong> JP</span>}
+              <a href={schedulePath(schedule)} aria-label={`Lihat detail ${schedule.program || schedule.title}`}>Detail <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        );
+      })}
+    </div>
+
+    <p class="home-schedule__empty" hidden>Belum ada jadwal mendatang yang ditampilkan. <a href="/jadwal/">Buka kalender lengkap</a>.</p>
+  </div>
+</section>
+
+<script>
+  const preview = document.querySelector<HTMLElement>('[data-schedule-preview]');
+  const entries = [...(preview?.querySelectorAll<HTMLElement>('[data-start][data-end]') ?? [])];
+  const empty = preview?.querySelector<HTMLElement>('.home-schedule__empty');
+  const toJakartaDate = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Jakarta' }).format(new Date());
+
+  const refreshSchedulePreview = () => {
+    const today = toJakartaDate();
+    const upcoming = entries
+      .filter((entry) => {
+        const status = entry.dataset.status ?? 'scheduled';
+        return entry.dataset.end?.slice(0, 10) >= today && ['scheduled', 'ongoing'].includes(status);
+      })
+      .sort((a, b) => (a.dataset.start ?? '').localeCompare(b.dataset.start ?? ''));
+
+    entries.forEach((entry) => {
+      const index = upcoming.indexOf(entry);
+      const start = entry.dataset.start?.slice(0, 10) ?? '';
+      const end = entry.dataset.end?.slice(0, 10) ?? '';
+      const status = end < today ? 'Selesai' : start <= today ? 'Berlangsung' : 'Akan datang';
+      const statusElement = entry.querySelector<HTMLElement>('[data-schedule-status]');
+      if (statusElement) statusElement.textContent = status;
+      entry.hidden = index < 0 || index >= 6;
+    });
+    if (empty) empty.hidden = upcoming.length > 0;
+  };
+
+  refreshSchedulePreview();
+  window.setInterval(refreshSchedulePreview, 60_000);
+</script>
+
+<style>
+  .home-schedule { padding: 92px 0 100px; color: #f1efe8; background: var(--color-ink); }
+  .home-schedule__heading { display: grid; grid-template-columns: minmax(0, 1fr) minmax(280px, 390px); gap: 60px; align-items: end; margin-bottom: 42px; }
+  .home-schedule .eyebrow { color: #ff9b6d; }
+  .home-schedule h2 { max-width: 650px; margin: 14px 0 0; font-size: clamp(2.2rem, 5vw, 4.8rem); line-height: .96; letter-spacing: -.065em; }
+  .home-schedule__intro p { margin: 0; color: #b9c4c4; line-height: 1.7; }
+  .home-schedule .arrow-link { display: inline-block; margin-top: 18px; color: #fff; }
+  .home-schedule__list { border-top: 1px solid #ffffff38; }
+  .home-schedule__item { display: grid; grid-template-columns: 92px minmax(0, 1fr) 100px; gap: 24px; align-items: center; padding: 22px 0; border-bottom: 1px solid #ffffff26; }
+  .home-schedule__item[hidden] { display: none; }
+  .home-schedule__item--featured { padding-top: 28px; }
+  .home-schedule__date { display: grid; justify-items: center; align-content: center; min-height: 82px; padding: 10px 4px; color: var(--color-ink); background: #ff9b6d; }
+  .home-schedule__date strong { font-size: 2.1rem; line-height: 1; letter-spacing: -.06em; }
+  .home-schedule__date span { margin-top: 5px; font-size: .76rem; font-weight: 800; text-transform: uppercase; }
+  .home-schedule__meta { display: flex; flex-wrap: wrap; align-items: center; gap: 5px 8px; color: #9eaeae; font-size: .68rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+  .home-schedule__meta b { color: #ffb18c; }
+  .home-schedule__body h3 { margin: 6px 0 3px; font-size: clamp(1.08rem, 2vw, 1.35rem); line-height: 1.2; }
+  .home-schedule__body h3 a:hover { color: #ffb18c; }
+  .home-schedule__body p, .home-schedule__body small { margin: 0; color: #b9c4c4; font-size: .84rem; }
+  .home-schedule__body small { display: block; margin-top: 5px; }
+  .home-schedule__facts { display: grid; justify-items: end; gap: 8px; color: #b9c4c4; font-size: .78rem; text-align: right; }
+  .home-schedule__facts strong { color: #fff; font-size: .95rem; }
+  .home-schedule__facts a { color: #ff9b6d; font-weight: 800; }
+  .home-schedule__empty { margin: 24px 0 0; color: #b9c4c4; }
+  .home-schedule__empty a { color: #ffb18c; }
+  @media (max-width: 700px) {
+    .home-schedule { padding: 70px 0 78px; }
+    .home-schedule__heading { grid-template-columns: 1fr; gap: 20px; }
+    .home-schedule__item { grid-template-columns: 68px minmax(0, 1fr); gap: 16px; }
+    .home-schedule__facts { grid-column: 2; display: flex; justify-content: flex-start; align-items: center; gap: 14px; text-align: left; }
+    .home-schedule__date { min-height: 72px; }
+    .home-schedule__date strong { font-size: 1.7rem; }
+  }
+  @media (prefers-reduced-motion: reduce) { .home-schedule__item { transition: none; } }
+</style>
