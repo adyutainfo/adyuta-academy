@@ -251,6 +251,7 @@ const articles = defineCollection({
     })).default([]),
     trainingId: z.number().int().positive().optional(),
     serviceId: z.number().int().positive().optional(),
+    relatedArticleIds: z.array(z.number().int().positive()).default([]),
     blocks: contentBlocks,
   }).passthrough(),
 });

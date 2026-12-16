@@ -22,6 +22,7 @@ type ScheduleRecord = Identity & {
 type ArticleRecord = Identity & {
   trainingId?: number;
   serviceId?: number;
+  relatedArticleIds?: number[];
 };
 
 type ServiceRecord = Identity & {
@@ -107,6 +108,7 @@ export function collectContentRelationIssues(data: ContentRelations): string[] {
   }
 
   const articleSlugs = new Set<string>();
+  const articleIds = new Set(data.articles.map((article) => article.id));
   for (const article of data.articles) {
     if (article.slug && articleSlugs.has(article.slug)) issues.push(`Slug artikel ${article.slug} duplikat.`);
     if (article.slug) articleSlugs.add(article.slug);
@@ -115,6 +117,14 @@ export function collectContentRelationIssues(data: ContentRelations): string[] {
     }
     if (article.serviceId !== undefined && !serviceIds.has(article.serviceId)) {
       issues.push(`Article ${article.slug ?? article.id} merujuk serviceId ${article.serviceId} yang tidak ditemukan.`);
+    }
+    for (const relatedArticleId of article.relatedArticleIds ?? []) {
+      if (!articleIds.has(relatedArticleId)) {
+        issues.push(`Article ${article.slug ?? article.id} merujuk relatedArticleId ${relatedArticleId} yang tidak ditemukan.`);
+      }
+      if (relatedArticleId === article.id) {
+        issues.push(`Article ${article.slug ?? article.id} tidak boleh merujuk dirinya sendiri sebagai relatedArticleId.`);
+      }
     }
   }
 

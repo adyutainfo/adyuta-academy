@@ -18,8 +18,17 @@ export async function getStaticPaths() {
       relatedTraining: data.trainingId ? trainingById.get(data.trainingId) : undefined,
       otherArticles: publishedArticles
         .filter(({ data: other }) => other.slug !== data.slug)
-        .sort((a, b) => b.data.updatedDate.localeCompare(a.data.updatedDate))
-        .map(({ data: other }) => ({ slug: other.slug, title: other.title, category: other.category })),
+        .sort((a, b) => {
+          const aRelated = data.relatedArticleIds?.includes(a.data.id) ? 1 : 0;
+          const bRelated = data.relatedArticleIds?.includes(b.data.id) ? 1 : 0;
+          return bRelated - aRelated || b.data.updatedDate.localeCompare(a.data.updatedDate);
+        })
+        .map(({ data: other }) => ({
+          slug: other.slug,
+          title: other.title,
+          category: other.category,
+          isRelated: data.relatedArticleIds?.includes(other.id) ?? false,
+        })),
     },
   }));
 }
@@ -51,11 +60,11 @@ const jsonLd = createArticleGraph({
     {otherArticles.length > 0 && (
       <aside class="article-aside" aria-labelledby="other-articles-title">
         <span class="eyebrow">Baca juga</span>
-        <h2 id="other-articles-title">Artikel lainnya</h2>
+        <h2 id="other-articles-title">Artikel terkait &amp; lainnya</h2>
         <nav aria-label="Artikel lainnya">
           {otherArticles.map((other) => (
             <a class="article-aside__item" href={`/artikel/${other.slug}/`}>
-              <span>{other.category}</span>
+              <span>{other.isRelated ? 'Artikel terkait' : other.category}</span>
               <strong>{other.title}</strong>
               <small>Baca artikel ↗</small>
             </a>

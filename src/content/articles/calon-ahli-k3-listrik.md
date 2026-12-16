@@ -22,6 +22,8 @@ definedTerm:
   description: "Tenaga teknis yang memiliki keahlian K3 listrik dan menjalankan peran sesuai penunjukan serta ketentuan yang berlaku."
 draft: false
 trainingId: 1
+relatedArticleIds:
+  - 389
 blocks:
   - type: "alt-article-intro"
     id: "intro-calon-ahli-k3-listrik"

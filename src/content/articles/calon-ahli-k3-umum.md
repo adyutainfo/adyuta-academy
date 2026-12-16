@@ -22,6 +22,8 @@ definedTerm:
   description: "Peserta yang sedang mengikuti pembinaan dan proses sertifikasi kompetensi untuk mempersiapkan peran Ahli K3 Umum."
 draft: false
 trainingId: 2
+relatedArticleIds:
+  - 388
 blocks:
   - type: "article-intro"
     id: "intro-calon-ahli-k3-umum"
