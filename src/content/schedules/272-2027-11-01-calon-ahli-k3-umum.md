@@ -29,4 +29,133 @@ note: ""
 venue:
   name: "Adyuta Academy"
   address: "Griya Sambirata Permai 2 No. 3, Cibeber, Cilegon, Banten 42423"
+blocks:
+  [
+    {
+      "component": "ocla-program-brief",
+      "id": "program-overview",
+      "eyebrow": "Gambaran program",
+      "title": "Calon Ahli K3 Umum",
+      "description": "Calon Ahli K3 Umum adalah program pembinaan yang berfokus pada penerapan prinsip keselamatan dan kesehatan kerja lintas sektor.",
+      "items": [
+        {
+          "label": "Pelaksanaan",
+          "value": "1–16 November 2027",
+          "detail": "12 hari"
+        },
+        {
+          "label": "Bidang",
+          "value": "Umum",
+          "detail": "Adyuta Academy, Cilegon"
+        },
+        {
+          "label": "Rangkaian",
+          "value": "Ikuti seluruh rangkaian kegiatan sesuai jadwal",
+          "detail": "Detail agenda dapat dikonfirmasi kepada penyelenggara."
+        }
+      ]
+    },
+    {
+      "component": "cerry-program-outcomes",
+      "id": "learning-outcomes",
+      "eyebrow": "Fokus pembelajaran",
+      "title": "Kompetensi Calon Ahli K3 Umum",
+      "description": "Pokok pembelajaran berikut merupakan gambaran kompetensi yang menjadi perhatian dalam program.",
+      "items": [
+        {
+          "title": "Pemahaman dasar",
+          "description": "Memahami prinsip dan kerangka dasar K3 di tempat kerja."
+        },
+        {
+          "title": "Identifikasi dan pengendalian",
+          "description": "Mengenali bahaya, menilai risiko, dan memahami pengendaliannya."
+        },
+        {
+          "title": "Penerapan prosedur",
+          "description": "Mendukung penerapan program K3 serta komunikasi keselamatan."
+        }
+      ]
+    },
+    {
+      "component": "ocla-numbered-list",
+      "id": "registration",
+      "eyebrow": "Alur pendaftaran",
+      "title": "Cara mendaftar Calon Ahli K3 Umum",
+      "items": [
+        {
+          "title": "Hubungi Adyuta Academy",
+          "description": "Sampaikan pilihan program Calon Ahli K3 Umum dan tanggal pelaksanaan 1–16 November 2027."
+        },
+        {
+          "title": "Konfirmasi persyaratan",
+          "description": "Tanyakan ketentuan peserta, dokumen administrasi, dan informasi teknis program."
+        },
+        {
+          "title": "Lengkapi data",
+          "description": "Ikuti instruksi tim administrasi untuk melengkapi pendaftaran."
+        },
+        {
+          "title": "Pastikan jadwal",
+          "description": "Konfirmasikan kembali jadwal 1–16 November 2027, lokasi, dan agenda penting."
+        }
+      ]
+    },
+    {
+      "component": "ocla-requirements-checklist",
+      "id": "readiness",
+      "eyebrow": "Persiapan peserta",
+      "title": "Periksa kesiapan sebelum hadir",
+      "description": "Pastikan persyaratan peserta dan dokumen administrasi program Ahli K3 Umum telah dikonfirmasi.",
+      "items": [
+        {
+          "label": "Persyaratan peserta",
+          "value": "Pastikan ketentuan khusus program telah dipenuhi."
+        },
+        {
+          "label": "Dokumen administrasi",
+          "value": "Siapkan dokumen sesuai daftar dari penyelenggara."
+        },
+        {
+          "label": "Kesiapan waktu",
+          "value": "Sediakan waktu untuk mengikuti kegiatan 1–16 November 2027."
+        },
+        {
+          "label": "Perlengkapan",
+          "value": "Konfirmasikan pakaian dan perlengkapan yang diwajibkan sebelum hari pertama."
+        }
+      ]
+    },
+    {
+      "component": "cerry-accordion",
+      "id": "faq",
+      "eyebrow": "FAQ",
+      "title": "Pertanyaan umum Calon Ahli K3 Umum",
+      "items": [
+        {
+          "question": "Kapan program dilaksanakan?",
+          "answer": "Program dijadwalkan 1–16 November 2027, dengan durasi tercatat 12 hari."
+        },
+        {
+          "question": "Di bidang apa program ini?",
+          "answer": "Bidang program yang tercantum pada jadwal adalah Umum."
+        },
+        {
+          "question": "Apakah terdapat agenda kelas bersama atau ujian?",
+          "answer": "Informasi agenda khusus dapat dikonfirmasi kepada penyelenggara."
+        },
+        {
+          "question": "Bagaimana memperoleh persyaratan pendaftaran?",
+          "answer": "Hubungi tim Adyuta Academy untuk memperoleh informasi persyaratan dan dokumen terbaru."
+        }
+      ]
+    },
+    {
+      "component": "cerry-contact-banner",
+      "id": "registration-cta",
+      "eyebrow": "Informasi dan pendaftaran",
+      "title": "Konfirmasikan keikutsertaan Calon Ahli K3 Umum",
+      "description": "Hubungi tim Adyuta Academy untuk memastikan persyaratan, kuota, kelengkapan administrasi, dan detail pelaksanaan.",
+      "actionLabel": "Hubungi Adyuta Academy"
+    }
+  ]
 ---
