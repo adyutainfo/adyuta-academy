@@ -1,0 +1,17 @@
+---
+import type { ArticleBlock } from './article-types';
+const { block } = Astro.props as { block: ArticleBlock };
+---
+<section id={block.id} class="article-definition-section">
+  <h2>{block.title}</h2>
+  <p class="lead">{block.description || block.text}</p>
+  {block.paragraphs?.map((paragraph) => <p>{paragraph}</p>)}
+</section>
+<style>
+  .article-definition-section { margin: 10px 0; padding: 30px; border: 1px solid var(--color-line); border-left: 5px solid var(--color-orange); background: #fffaf5; }
+  h2 { margin: 0 0 14px; color: var(--color-ink); font-size: clamp(1.55rem, 2.8vw, 2.2rem); line-height: 1.1; letter-spacing: -.045em; }
+  p { max-width: 68ch; margin: 0 0 13px; color: var(--color-muted); line-height: 1.8; }
+  p:last-child { margin-bottom: 0; }
+  .lead { color: var(--color-ink); font-size: 1.06rem; font-weight: 650; }
+  @media(max-width:650px) { .article-definition-section { padding: 22px; } }
+</style>
