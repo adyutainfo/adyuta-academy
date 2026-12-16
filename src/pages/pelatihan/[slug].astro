@@ -7,13 +7,13 @@ import TrainingBlockRenderer from '@/components/TrainingBlockRenderer.astro';
 import TrainingPdfSection from '@/components/training/TrainingPdfSection.astro';
 import { getValidatedContent } from '@/lib/content';
 import { resolveTrainingFeaturedImage, type FeaturedImage } from '@/lib/featured-image';
-import { createPageGraph } from '@/lib/structured-data';
+import { createCourseGraph, createPageGraph } from '@/lib/structured-data';
 import { resolveScheduleVenue } from '@/lib/schedule';
 import { schedulePath } from '@/lib/schedule-path';
 import { trainingPdfFileName, trainingPdfUrl } from '@/lib/training-pdf';
 
 type ProgramCard = { title: string; slug: string; description: string };
-type ScheduleCard = { startDate: string; scheduleSlug: string; title: string; dateLabel: string; status: string; venue: { name: string; address: string }; isPast: boolean };
+type ScheduleCard = { startDate: string; endDate: string; scheduleSlug: string; title: string; dateLabel: string; status: string; venue: { name: string; address: string }; isPast: boolean };
 interface Props {
   kind: 'category' | 'training';
   title: string;
@@ -62,6 +62,7 @@ export async function getStaticPaths() {
         .filter(({ data: schedule }) => schedule.trainingSlug === data.trainingSlug)
         .map(({ data: schedule }) => ({
           startDate: schedule.startDate,
+          endDate: schedule.endDate,
           scheduleSlug: schedule.scheduleSlug,
           title: schedule.title,
           dateLabel: schedule.dateLabel,
@@ -84,12 +85,37 @@ const breadcrumbs = [
   { name: 'Pelatihan', item: new URL('/pelatihan/', siteUrl).href },
   { name: title, item: canonical },
 ];
-const jsonLd = createPageGraph({
-  url: canonical,
-  title: title + ' | Adyuta Academy',
-  description,
-  breadcrumbs,
-});
+const faqItems = blocks
+  .filter((block) => block.type === 'training-faq' && Array.isArray(block.items))
+  .flatMap((block) => block.items)
+  .filter((item): item is { question: string; answer: string } =>
+    typeof item === 'object' && item !== null && typeof item.question === 'string' && typeof item.answer === 'string',
+  );
+const jsonLd = kind === 'training'
+  ? createCourseGraph({
+      url: canonical,
+      title: title + ' | Adyuta Academy',
+      description,
+      breadcrumbs,
+      course: {
+        name: title,
+        description,
+        url: canonical,
+        ...(featuredImage?.src ? { image: new URL(featuredImage.src, canonical).href } : {}),
+        instances: upcomingSchedules.map((schedule) => ({
+          startDate: schedule.startDate,
+          endDate: schedule.endDate,
+          venue: schedule.venue,
+        })),
+        faqs: faqItems,
+      },
+    })
+  : createPageGraph({
+      url: canonical,
+      title: title + ' | Adyuta Academy',
+      description,
+      breadcrumbs,
+    });
 ---
 <SiteLayout title={title + ' | Adyuta Academy'} description={description} serviceTitle={kind === 'training' ? title : undefined} jsonLd={jsonLd}>
   <Breadcrumb items={[{ label: 'Beranda', href: '/' }, { label: 'Pelatihan', href: '/pelatihan/' }, { label: title }]} />

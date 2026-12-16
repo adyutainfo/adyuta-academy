@@ -25,24 +25,45 @@ export interface CreateServiceGraphOptions extends CreatePageGraphOptions {
   };
 }
 
-function organizationNode(url: string): Record<string, unknown> {
-  return {
-    '@type': 'Organization',
-    '@id': `${url}#organization`,
-    name: organization.legalName,
-    url: new URL('/', url).href,
+export interface StructuredDataCourseInstance {
+  startDate: string;
+  endDate: string;
+  mode?: string;
+  venue?: {
+    name: string;
+    address: string;
   };
 }
 
-function breadcrumbListNode(breadcrumbs: StructuredDataBreadcrumb[]): Record<string, unknown> {
+export interface CreateCourseGraphOptions extends CreatePageGraphOptions {
+  course: {
+    name: string;
+    description: string;
+    url: string;
+    image?: string;
+    instances?: StructuredDataCourseInstance[];
+    faqs?: { question: string; answer: string }[];
+  };
+}
+
+function organizationNode(url: string): Record<string, unknown> {
+  const siteUrl = new URL('/', url).href;
   return {
-    '@type': 'BreadcrumbList',
-    itemListElement: breadcrumbs.map((crumb, index) => ({
-      '@type': 'ListItem',
-      position: index + 1,
-      name: crumb.name,
-      item: crumb.item,
-    })),
+    '@type': 'Organization',
+    '@id': `${siteUrl}#organization`,
+    name: organization.legalName,
+    alternateName: organization.academyName,
+    legalName: organization.legalName,
+    url: siteUrl,
+    logo: new URL(organization.logoMark, siteUrl).href,
+    email: organization.email,
+    telephone: organization.whatsappDisplay,
+    address: {
+      '@type': 'PostalAddress',
+      streetAddress: organization.address,
+      postalCode: organization.postalCode,
+      addressCountry: 'ID',
+    },
   };
 }
 
@@ -60,18 +81,81 @@ export function createPageGraph({
   const webPageType = pageType === 'WebPage' ? 'WebPage' : [pageType, 'WebPage'];
   graph.push({
     '@type': webPageType,
-    '@id': url,
+    '@id': `${url}#webpage`,
     url,
     name: title,
     description,
+    publisher: { '@id': `${new URL('/', url).href}#organization` },
     ...(primaryEntity ? { mainEntity: { '@id': primaryEntity['@id'] } } : {}),
   });
-
-  if (breadcrumbs.length) graph.push(breadcrumbListNode(breadcrumbs));
 
   if (primaryEntity) graph.push(primaryEntity);
 
   return { '@context': 'https://schema.org', '@graph': graph };
+}
+
+/** Membuat grafik JSON-LD untuk program pelatihan dan jadwal yang tersedia. */
+export function createCourseGraph({
+  url,
+  title,
+  description,
+  breadcrumbs = [],
+  course,
+}: CreateCourseGraphOptions): Record<string, unknown> {
+  const courseId = `${url}#course`;
+  const graph = createPageGraph({
+    url,
+    title,
+    description,
+    breadcrumbs,
+    primaryEntity: {
+      '@type': 'Course',
+      '@id': courseId,
+      name: course.name,
+      description: course.description,
+      url: course.url,
+      ...(course.image ? { image: course.image } : {}),
+      provider: { '@id': `${new URL('/', url).href}#organization` },
+      inLanguage: 'id-ID',
+      ...(course.instances?.length
+        ? {
+            hasCourseInstance: course.instances.map((instance) => ({
+              '@type': 'CourseInstance',
+              ...(instance.mode ? { courseMode: instance.mode } : {}),
+              startDate: instance.startDate,
+              endDate: instance.endDate,
+              ...(instance.venue
+                ? {
+                    location: {
+                      '@type': 'Place',
+                      name: instance.venue.name,
+                      address: {
+                        '@type': 'PostalAddress',
+                        streetAddress: instance.venue.address,
+                        addressCountry: 'ID',
+                      },
+                    },
+                  }
+                : {}),
+            })),
+          }
+        : {}),
+    },
+  });
+
+  if (course.faqs?.length) {
+    (graph['@graph'] as Record<string, unknown>[]).push({
+      '@type': 'FAQPage',
+      '@id': `${url}#faq`,
+      mainEntity: course.faqs.map((faq) => ({
+        '@type': 'Question',
+        name: faq.question,
+        acceptedAnswer: { '@type': 'Answer', text: faq.answer },
+      })),
+    });
+  }
+
+  return graph;
 }
 
 /** Membuat grafik JSON-LD untuk layanan (node Service, tanpa Event). */

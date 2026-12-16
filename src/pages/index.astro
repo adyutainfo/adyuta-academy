@@ -3,6 +3,7 @@ import SiteLayout from '@/layouts/SiteLayout.astro';
 import SectionHeading from '@/components/SectionHeading.astro';
 import HomeSchedulePreview from '@/components/home/HomeSchedulePreview.astro';
 import { getValidatedContent } from '@/lib/content';
+import { createPageGraph } from '@/lib/structured-data';
 
 const { schedules } = await getValidatedContent();
 const homepageSchedules = schedules
@@ -33,10 +34,18 @@ const homepageHowTo = [
   { name: 'Bandingkan program', text: 'Buka katalog dan pahami tujuan serta ruang lingkup program yang tersedia.' },
   { name: 'Periksa jadwal', text: 'Pilih pelaksanaan yang sesuai, lalu lanjutkan ke informasi detail program.' },
 ];
+const pageTitle = 'Adyuta Academy - Lembaga Pelatihan dan Sertifikasi K3 Kemnaker';
+const pageDescription = 'Adyuta Academy adalah PJK3 Kemnaker penyelenggara pelatihan dan sertifikasi k3';
+const jsonLd = createPageGraph({
+  url: new URL('/', Astro.site ?? Astro.url).href,
+  title: pageTitle,
+  description: pageDescription,
+});
 ---
 <SiteLayout
-  title="Adyuta Academy - Lembaga Pelatihan dan Sertifikasi K3 Kemnaker"
-  description="Adyuta Academy adalah PJK3 Kemnaker penyelenggara pelatihan dan sertifikasi k3"
+  title={pageTitle}
+  description={pageDescription}
+  jsonLd={jsonLd}
 >
   <Fragment slot="head">
     <meta property="og:type" content="website" />
