@@ -1,3 +1,34 @@
+---
+type: "schedule"
+id: 115
+ulid: "01M9C1K4000000000000000054"
+scheduleId: "adyuta-115"
+scheduleSlug: "petugas-damkar-kelas-c"
+publisherId: "adyuta-academy"
+trainingSlug: "petugas-damkar-kelas-c"
+batchNo: "115"
+slug: "petugas-damkar-kelas-c-2027-03-01"
+title: "Jadwal Petugas Damkar Kelas C — 1–16 Maret 2027"
+description: "Jadwal Petugas Damkar Kelas C pada 1–16 Maret 2027."
+startDate: "2027-03-01T00:00:00+07:00"
+endDate: "2027-03-16T23:59:59+07:00"
+dateLabel: "1–16 Maret 2027"
+timezone: "Asia/Jakarta"
+pubDate: "2026-12-11T00:00:34Z"
+updatedDate: "2026-12-11T00:00:34Z"
+draft: false
+status: "scheduled"
+source: "training"
+month: "Maret"
+program: "Petugas Damkar Kelas C"
+days: "Senin – Selasa"
+duration: "6"
+field: "Kebakaran"
+jp: ""
+note: "Kelas bersama Kelas D, C, B, A. Ujian Kelas C: Selasa, 16 Mar. Libur Nyepi (8 Mar), Idul Fitri & cuti bersama (9–15 Mar) tidak dihitung."
+venue:
+  name: "Adyuta Academy"
+  address: "Griya Sambirata Permai 2 No. 3, Cibeber, Cilegon, Banten 42423"
 blocks:
   [
     {
@@ -32,19 +63,19 @@ blocks:
       "items": [
         {
           "title": "Hubungi tim penyelenggara",
-          "description": "Sebutkan Petugas Damkar Kelas C untuk jadwal 1–16 Maret 2027 saat menghubungi Adyuta Academy."
+          "description": "Sebutkan program dan tanggal pilihan saat menghubungi Adyuta Academy."
         },
         {
           "title": "Periksa kesesuaian peserta",
-          "description": "Sampaikan jabatan, pengalaman, dan penugasan peserta agar kesesuaian program dapat diperiksa."
+          "description": "Sampaikan jabatan, pengalaman, serta penugasan agar kesesuaian program dapat diperiksa."
         },
         {
           "title": "Konfirmasi persyaratan dan agenda",
-          "description": "Minta informasi persyaratan formal, dokumen administrasi, agenda pembelajaran, evaluasi, biaya, serta kebutuhan praktik atau APD."
+          "description": "Konfirmasikan persyaratan formal, dokumen, agenda pembelajaran, evaluasi, biaya, dan kebutuhan praktik atau APD."
         },
         {
           "title": "Selesaikan administrasi",
-          "description": "Kirim dokumen sesuai arahan dan tunggu konfirmasi tertulis mengenai status pendaftaran serta detail keikutsertaan."
+          "description": "Kirim dokumen sesuai arahan dan tunggu konfirmasi tertulis pendaftaran."
         }
       ]
     },
@@ -58,23 +89,23 @@ blocks:
       "items": [
         {
           "title": "Identitas diri",
-          "description": "Siapkan identitas peserta yang masih berlaku untuk kebutuhan administrasi."
+          "description": "Identitas peserta yang masih berlaku."
         },
         {
           "title": "Pendidikan, jabatan, dan pengalaman",
-          "description": "Siapkan informasi pendidikan, jabatan, pengalaman, atau penugasan yang relevan dengan bidang program."
+          "description": "Informasi pendidikan, jabatan, pengalaman, atau penugasan relevan."
         },
         {
           "title": "Dokumen administrasi",
-          "description": "Siapkan formulir, surat penugasan, atau dokumen perusahaan apabila diminta oleh admin."
+          "description": "Formulir, surat penugasan, atau dokumen perusahaan apabila diminta."
         },
         {
           "title": "Kesiapan kesehatan dan praktik",
-          "description": "Konfirmasikan ketentuan kesehatan, aktivitas praktik, serta APD atau perlengkapan yang perlu dibawa."
+          "description": "Konfirmasi ketentuan kesehatan, kegiatan praktik, APD, dan perlengkapan yang perlu dibawa."
         },
         {
           "title": "Persyaratan formal",
-          "description": "Minta daftar final persyaratan peserta dan dokumen sebelum mengirimkan pendaftaran."
+          "description": "Daftar final persyaratan peserta dan dokumen dari penyelenggara."
         }
       ]
     },
@@ -92,7 +123,7 @@ blocks:
         },
         {
           "question": "Bagaimana dengan jadwal kelas dan ujian?",
-          "answer": "Catatan jadwal mencantumkan ujian pada Selasa, 16 Maret 2027. Kelas bersama D, C, B, A. Nyepi 8 Maret serta Idul Fitri dan cuti bersama 9–15 Maret tidak dihitung."
+          "answer": "Kelas bersama Kelas D, C, B, A. Ujian Kelas C: Selasa, 16 Mar. Libur Nyepi (8 Mar), Idul Fitri & cuti bersama (9–15 Mar) tidak dihitung. "
         },
         {
           "question": "Apa yang perlu disiapkan peserta?",
@@ -114,3 +145,4 @@ blocks:
       "actionLabel": "Tanyakan jadwal ini"
     }
   ]
+---

@@ -1,3 +1,34 @@
+---
+type: "schedule"
+id: 118
+ulid: "01M9C1K4000000000000000057"
+scheduleId: "adyuta-118"
+scheduleSlug: "calon-ahli-k3-umum"
+publisherId: "adyuta-academy"
+trainingSlug: "calon-ahli-k3-umum"
+batchNo: "118"
+slug: "calon-ahli-k3-umum-2027-04-05"
+title: "Jadwal Calon Ahli K3 Umum — 5–20 April 2027"
+description: "Jadwal Calon Ahli K3 Umum pada 5–20 April 2027."
+startDate: "2027-04-05T00:00:00+07:00"
+endDate: "2027-04-20T23:59:59+07:00"
+dateLabel: "5–20 April 2027"
+timezone: "Asia/Jakarta"
+pubDate: "2026-12-11T00:00:40Z"
+updatedDate: "2026-12-11T00:00:40Z"
+draft: false
+status: "scheduled"
+source: "training"
+month: "April"
+program: "Calon Ahli K3 Umum"
+days: "Senin – Selasa"
+duration: "12"
+field: "Umum"
+jp: ""
+note: ""
+venue:
+  name: "Adyuta Academy"
+  address: "Griya Sambirata Permai 2 No. 3, Cibeber, Cilegon, Banten 42423"
 blocks:
   [
     {
@@ -32,19 +63,19 @@ blocks:
       "items": [
         {
           "title": "Hubungi tim penyelenggara",
-          "description": "Sebutkan Calon Ahli K3 Umum untuk jadwal 5–20 April 2027 saat menghubungi Adyuta Academy."
+          "description": "Sebutkan program dan tanggal pilihan saat menghubungi Adyuta Academy."
         },
         {
           "title": "Periksa kesesuaian peserta",
-          "description": "Sampaikan jabatan, pengalaman, dan penugasan peserta agar kesesuaian program dapat diperiksa."
+          "description": "Sampaikan jabatan, pengalaman, serta penugasan agar kesesuaian program dapat diperiksa."
         },
         {
           "title": "Konfirmasi persyaratan dan agenda",
-          "description": "Minta informasi persyaratan formal, dokumen administrasi, agenda pembelajaran, evaluasi, biaya, serta kebutuhan praktik atau APD."
+          "description": "Konfirmasikan persyaratan formal, dokumen, agenda pembelajaran, evaluasi, biaya, dan kebutuhan praktik atau APD."
         },
         {
           "title": "Selesaikan administrasi",
-          "description": "Kirim dokumen sesuai arahan dan tunggu konfirmasi tertulis mengenai status pendaftaran serta detail keikutsertaan."
+          "description": "Kirim dokumen sesuai arahan dan tunggu konfirmasi tertulis pendaftaran."
         }
       ]
     },
@@ -58,23 +89,23 @@ blocks:
       "items": [
         {
           "title": "Identitas diri",
-          "description": "Siapkan identitas peserta yang masih berlaku untuk kebutuhan administrasi."
+          "description": "Identitas peserta yang masih berlaku."
         },
         {
           "title": "Pendidikan, jabatan, dan pengalaman",
-          "description": "Siapkan informasi pendidikan, jabatan, pengalaman, atau penugasan yang relevan dengan bidang program."
+          "description": "Informasi pendidikan, jabatan, pengalaman, atau penugasan relevan."
         },
         {
           "title": "Dokumen administrasi",
-          "description": "Siapkan formulir, surat penugasan, atau dokumen perusahaan apabila diminta oleh admin."
+          "description": "Formulir, surat penugasan, atau dokumen perusahaan apabila diminta."
         },
         {
           "title": "Kesiapan kesehatan dan praktik",
-          "description": "Konfirmasikan ketentuan kesehatan, aktivitas praktik, serta APD atau perlengkapan yang perlu dibawa."
+          "description": "Konfirmasi ketentuan kesehatan, kegiatan praktik, APD, dan perlengkapan yang perlu dibawa."
         },
         {
           "title": "Persyaratan formal",
-          "description": "Minta daftar final persyaratan peserta dan dokumen sebelum mengirimkan pendaftaran."
+          "description": "Daftar final persyaratan peserta dan dokumen dari penyelenggara."
         }
       ]
     },
@@ -92,7 +123,7 @@ blocks:
         },
         {
           "question": "Bagaimana dengan jadwal kelas dan ujian?",
-          "answer": "Frontmatter jadwal tidak mencantumkan tanggal ujian khusus. Konfirmasikan agenda final kepada admin."
+          "answer": "Tidak ada catatan khusus pada jadwal. Konfirmasikan agenda final kepada admin."
         },
         {
           "question": "Apa yang perlu disiapkan peserta?",
@@ -114,3 +145,4 @@ blocks:
       "actionLabel": "Tanyakan jadwal ini"
     }
   ]
+---
