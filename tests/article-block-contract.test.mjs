@@ -118,3 +118,25 @@ test('assertion reports all contract issues in one actionable error', () => {
     /Kontrak block artikel gagal/,
   );
 });
+
+
+test('validates generic content section heading and paragraph hierarchy', () => {
+  const validSection = {
+    type: 'article-content-section',
+    id: 'ruang-lingkup',
+    title: 'Ruang Lingkup',
+    paragraphs: ['Paragraf pengantar setelah H2.'],
+    subsections: [{ title: 'Persyaratan', paragraphs: ['Uraian persyaratan.'] }],
+  };
+  assert.deepEqual(collectArticleBlockIssues(article([validIntro, validSection])), []);
+
+  const invalidSection = {
+    ...validSection,
+    id: 'section-invalid',
+    paragraphs: [],
+    subsections: [{ title: ' ', paragraphs: ['Isi.'] }],
+  };
+  const issues = collectArticleBlockIssues(article([validIntro, invalidSection]));
+  assert.ok(issues.some((issue) => issue.includes('paragraphs wajib berisi minimal satu paragraf setelah H2')));
+  assert.ok(issues.some((issue) => issue.includes('title wajib diisi sebagai H3')));
+});
