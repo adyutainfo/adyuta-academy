@@ -3,12 +3,16 @@ import SiteLayout from '@/layouts/SiteLayout.astro';
 import SectionHeading from '@/components/SectionHeading.astro';
 import HomeSchedulePreview from '@/components/home/HomeSchedulePreview.astro';
 import { getValidatedContent } from '@/lib/content';
+import { resolveScheduleVenue } from '@/lib/schedule';
+import { schedulePath } from '@/lib/schedule-path';
 import { createPageGraph } from '@/lib/structured-data';
 
 const { schedules } = await getValidatedContent();
 const homepageSchedules = schedules
   .filter(({ data }) => !data.draft && ['scheduled', 'ongoing'].includes(data.status))
+  .filter(({ data }) => data.endDate.slice(0, 10) >= new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Jakarta' }))
   .sort((a, b) => a.data.startDate.localeCompare(b.data.startDate) || a.data.id - b.data.id)
+  .slice(0, 6)
   .map(({ data }) => ({
     title: data.title,
     program: data.program ?? data.title,
@@ -23,6 +27,7 @@ const homepageSchedules = schedules
     status: data.status,
     slug: data.slug,
     scheduleSlug: data.scheduleSlug,
+    venue: resolveScheduleVenue(data.venue),
   }));
 const homepageFaq = [
   { question: 'Apa yang disediakan Adyuta Academy?', answer: 'Adyuta Academy adalah PJK3 Kemnaker yang menyelenggarakan pelatihan dan sertifikasi K3.' },
@@ -40,6 +45,13 @@ const jsonLd = createPageGraph({
   url: new URL('/', Astro.site ?? Astro.url).href,
   title: pageTitle,
   description: pageDescription,
+  scheduleItems: homepageSchedules.map((schedule) => ({
+    name: schedule.program,
+    url: new URL(schedulePath(schedule), Astro.site ?? Astro.url).href,
+    startDate: schedule.startDate,
+    endDate: schedule.endDate,
+    venue: schedule.venue,
+  })),
 });
 ---
 <SiteLayout

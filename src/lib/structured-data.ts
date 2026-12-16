@@ -14,6 +14,7 @@ export interface CreatePageGraphOptions {
   breadcrumbs?: StructuredDataBreadcrumb[];
   pageType?: StructuredDataPageType;
   primaryEntity?: Record<string, unknown>;
+  scheduleItems?: StructuredDataScheduleItem[];
 }
 
 export interface CreateServiceGraphOptions extends CreatePageGraphOptions {
@@ -30,6 +31,17 @@ export interface StructuredDataCourseInstance {
   endDate: string;
   mode?: string;
   venue?: {
+    name: string;
+    address: string;
+  };
+}
+
+export interface StructuredDataScheduleItem {
+  name: string;
+  url: string;
+  startDate: string;
+  endDate: string;
+  venue: {
     name: string;
     address: string;
   };
@@ -78,6 +90,7 @@ export function createPageGraph({
   breadcrumbs = [],
   pageType = 'WebPage',
   primaryEntity,
+  scheduleItems = [],
 }: CreatePageGraphOptions): Record<string, unknown> {
   const graph: Record<string, unknown>[] = [organizationNode(url)];
 
@@ -93,6 +106,36 @@ export function createPageGraph({
   });
 
   if (primaryEntity) graph.push(primaryEntity);
+
+  if (scheduleItems.length) {
+    graph.push({
+      '@type': 'ItemList',
+      '@id': `${url}#schedule-list`,
+      name: 'Jadwal pelatihan terdekat',
+      numberOfItems: scheduleItems.length,
+      itemListElement: scheduleItems.map((schedule, index) => ({
+        '@type': 'ListItem',
+        position: index + 1,
+        item: {
+          '@type': 'Event',
+          '@id': `${schedule.url}#event`,
+          name: schedule.name,
+          url: schedule.url,
+          startDate: schedule.startDate,
+          endDate: schedule.endDate,
+          location: {
+            '@type': 'Place',
+            name: schedule.venue.name,
+            address: {
+              '@type': 'PostalAddress',
+              streetAddress: schedule.venue.address,
+              addressCountry: 'ID',
+            },
+          },
+        },
+      })),
+    });
+  }
 
   return { '@context': 'https://schema.org', '@graph': graph };
 }
