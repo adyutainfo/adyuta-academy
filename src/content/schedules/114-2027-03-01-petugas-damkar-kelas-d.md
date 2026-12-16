@@ -15,7 +15,7 @@ endDate: "2027-03-03T23:59:59+07:00"
 dateLabel: "1–3 Maret 2027"
 timezone: "Asia/Jakarta"
 pubDate: "2026-12-11T00:00:32Z"
-updatedDate: "2026-12-11T00:00:32Z"
+updatedDate: "2026-12-17T03:59:14Z"
 draft: false
 status: "scheduled"
 source: "training"

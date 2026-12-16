@@ -15,7 +15,7 @@ endDate: "2027-04-20T23:59:59+07:00"
 dateLabel: "5–20 April 2027"
 timezone: "Asia/Jakarta"
 pubDate: "2026-12-11T00:00:40Z"
-updatedDate: "2026-12-11T00:00:40Z"
+updatedDate: "2026-12-17T03:59:18Z"
 draft: false
 status: "scheduled"
 source: "training"
