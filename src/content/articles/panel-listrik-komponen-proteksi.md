@@ -29,11 +29,10 @@ blocks:
     paragraphs:
       - "Panel listrik adalah susunan peralatan listrik yang digunakan untuk menerima, membagi, mengendalikan, dan melindungi rangkaian listrik. Panel dapat ditemukan pada gedung, fasilitas industri, pusat perbelanjaan, hingga area utilitas. Di dalamnya terdapat komponen yang memiliki fungsi berbeda, sehingga pemahaman terhadap susunan dan penandaan panel membantu pekerja mengenali kondisi operasi serta potensi bahaya."
       - "Panel bukan sekadar kotak tempat kabel dan sakelar berkumpul. Kesalahan pemilihan komponen, sambungan yang buruk, beban berlebih, debu, kelembapan, atau pemeliharaan yang tidak tepat dapat meningkatkan risiko panas berlebih, kebakaran, sengatan listrik, dan busur api. Pekerjaan pada bagian dalam panel harus dilakukan oleh personel kompeten sesuai prosedur dan kewenangannya."
-  - type: "article-content-section"
+  - type: "article-requirements-section"
     id: "komponen-panel-listrik"
     title: "Komponen yang umum ditemukan pada panel"
-    paragraphs:
-      - "Susunan panel berbeda menurut fungsi, kapasitas, tegangan, dan rancangan sistem. Komponen berikut merupakan contoh yang umum dijumpai; keberadaan dan spesifikasinya harus dibaca dari diagram, label, serta dokumentasi panel."
+    description: "Susunan panel berbeda menurut fungsi, kapasitas, tegangan, dan rancangan sistem. Komponen berikut merupakan contoh yang umum dijumpai; keberadaan dan spesifikasinya harus dibaca dari diagram, label, serta dokumentasi panel."
     items:
       - title: "Pemutus tenaga"
         description: "MCB, MCCB, atau circuit breaker lain berfungsi memutus rangkaian ketika terjadi kondisi tertentu seperti arus lebih atau hubung singkat, sesuai karakteristik dan rating perangkat. Pemilihan serta koordinasi proteksi harus mengikuti desain sistem."
@@ -86,9 +85,10 @@ blocks:
         description: "Terapkan prosedur isolasi, penguncian dan penandaan, pelepasan energi tersimpan, serta verifikasi kondisi aman oleh personel kompeten. Jangan mengandalkan lampu indikator atau posisi sakelar semata."
       - title: "Catat dan tindak lanjuti temuan"
         description: "Dokumentasikan kondisi, identitas peralatan, hasil pemeriksaan, dan rekomendasi. Temuan kritis harus ditangani sesuai prosedur perusahaan."
-  - type: "article-content-section"
+  - type: "article-definition-section"
     id: "hubungan-panel-dengan-pelatihan"
     title: "Mengapa pemahaman panel dibahas dalam pelatihan K3 listrik?"
+    description: "Pekerjaan pada panel memerlukan gabungan pengetahuan tentang bahaya listrik, fungsi proteksi, pembacaan diagram, prosedur isolasi energi, penggunaan alat ukur, dan batas kewenangan."
     paragraphs:
       - "Pekerjaan pada panel memerlukan gabungan pengetahuan tentang bahaya listrik, fungsi proteksi, pembacaan diagram, prosedur isolasi energi, penggunaan alat ukur, dan batas kewenangan. Karena itu, topik panel relevan dalam pembelajaran Teknisi K3 Listrik, terutama bagi personel yang terlibat dalam pemasangan dan pemeliharaan instalasi, perlengkapan, serta peralatan listrik."
       - "Pelatihan membantu peserta memahami prinsip dan berlatih pada fasilitas yang disiapkan serta diawasi. Namun, keikutsertaan pelatihan tidak otomatis memberi kewenangan untuk mengerjakan semua jenis panel atau melakukan pemeriksaan dan pengujian formal. Penugasan harus mempertimbangkan kompetensi, lisensi atau kewenangan yang dipersyaratkan, prosedur perusahaan, dan karakteristik instalasi."
