@@ -162,29 +162,6 @@ const initialQuery = Astro.url.searchParams.get('q') ?? '';
       </div>
     </section>
 
-    <section class="training-groups" aria-labelledby="groups-title">
-      <div class="container training-groups__heading" data-reveal>
-        <div><span class="section-kicker">LIMA JALUR KOMPETENSI <b>— 02</b></span><h2 id="groups-title">Program yang mengikuti<br /><em>kebutuhan lapangan.</em></h2></div>
-        <p>Setiap kelompok memiliki konteks kerja dan risiko yang berbeda. Kenali jalurnya sebelum memilih program.</p>
-      </div>
-      <div class="training-groups__list">
-        {trainingGroups.map((group, index) => (
-          <article class:list={['training-group', { 'training-group--reverse': index % 2 === 1, 'training-group--parallax': index === 2 || index === 4 }]}>
-            <div class="training-group__media">
-              <img src={group.image} alt={group.alt} width={group.width} height={group.height} loading={index === 0 ? 'eager' : 'lazy'} data-parallax={index === 2 || index === 4 ? '0.035' : undefined} />
-              <span class="training-group__number">{group.number}</span>
-            </div>
-            <div class="training-group__copy">
-              <span class="section-kicker">{group.number} / {group.key.replaceAll('-', ' ').toUpperCase()}</span>
-              <h3>{group.title}</h3>
-              <p>{group.description}</p>
-              <div class="training-group__meta"><span>{categoryCounts[group.key as keyof typeof categoryCounts]} program</span><a href={`#daftar-program`} data-filter-link={group.key}>Lihat program <b>↗</b></a></div>
-            </div>
-          </article>
-        ))}
-      </div>
-    </section>
-
     <section class="program-section" id="daftar-program" aria-labelledby="program-title">
       <div class="container">
         <div class="program-heading" data-reveal>
@@ -206,13 +183,20 @@ const initialQuery = Astro.url.searchParams.get('q') ?? '';
 
         <div class="results-meta"><p>Menampilkan <strong id="catalog-visible-count">{programs.length}</strong> dari {programs.length} program</p><span>DIKURASI UNTUK DUNIA KERJA</span></div>
         <div class="program-catalog" id="program-grid">
-          {programsByGroup.map((group) => (
+          {programsByGroup.map((group, groupIndex) => (
             <section class:list={['catalog-group', `catalog-group--${group.key}`]} data-group-section={group.key} aria-labelledby={`group-title-${group.key}`}>
-              <header class="catalog-group__header">
-                <div><span class="section-kicker">{group.number} / {group.key.replaceAll('-', ' ').toUpperCase()}</span><h3 id={`group-title-${group.key}`}>{group.title}</h3></div>
-                <p>{group.description}</p>
-                <span class="catalog-group__count">{group.programs.length.toString().padStart(2, '0')} PROGRAM</span>
-              </header>
+              <article class:list={['training-group', { 'training-group--reverse': groupIndex % 2 === 1 }]}>
+                <div class="training-group__media">
+                  <img src={group.image} alt={group.alt} width={group.width} height={group.height} loading={groupIndex === 0 ? 'eager' : 'lazy'} />
+                  <span class="training-group__number">{group.number}</span>
+                </div>
+                <div class="training-group__copy">
+                  <span class="section-kicker">{group.number} / {group.key.replaceAll('-', ' ').toUpperCase()}</span>
+                  <h3 id={`group-title-${group.key}`}>{group.title}</h3>
+                  <p>{group.description}</p>
+                  <div class="training-group__meta"><span>{categoryCounts[group.key as keyof typeof categoryCounts]} program</span><a href={`#daftar-program`} data-filter-link={group.key}>Lihat program <b>↗</b></a></div>
+                </div>
+              </article>
               <div class="program-grid">
                 {group.programs.map((program, groupIndex) => {
                   const index = programs.indexOf(program);
@@ -558,6 +542,7 @@ const initialQuery = Astro.url.searchParams.get('q') ?? '';
 .program-catalog { display: grid; gap: 58px; }
 .catalog-group { position: relative; }
 .catalog-group[hidden] { display: none; }
+.catalog-group > .training-group { width: 100vw; margin: 0 0 18px calc(50% - 50vw); overflow: hidden; border-radius: 0; box-shadow: 0 18px 42px rgb(25 53 44 / 8%); }
 .catalog-group__header { display: grid; grid-template-columns: minmax(0, 1fr) minmax(220px, .8fr) auto; align-items: end; gap: 28px; margin-bottom: 18px; padding: 0 4px 4px; }
 .catalog-group__header h3 { margin: 12px 0 0; color: #183b32; font-size: clamp(1.55rem, 2.6vw, 2.35rem); line-height: 1.05; letter-spacing: -.055em; }
 .catalog-group__header p { max-width: 360px; margin: 0; color: #718078; font-size: .79rem; line-height: 1.65; }
