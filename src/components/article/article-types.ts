@@ -32,6 +32,8 @@ export interface ArticleSubsection {
   elements?: ArticleElement[];
 }
 
+export type ArticleSectionType = 'article-content-section' | 'article-definition-section' | 'article-facts-section' | 'article-process-section' | 'article-requirements-section' | 'article-risk-section' | 'article-faq-section';
+
 export interface ArticleBlock {
   type?: string;
   id?: string;
