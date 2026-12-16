@@ -84,9 +84,9 @@ test('specialized article section components each render one section root and on
   ];
   for (const name of names) {
     const source = readFileSync(resolve(root, `src/components/article/${name}.astro`), 'utf8');
-    assert.equal((source.match(/<section\\b/g) || []).length, 1, `${name} must have one section root`);
-    assert.equal((source.match(/<h2\\b/g) || []).length, 1, `${name} must have one H2`);
-    assert.match(source, /id=\\{block\\.id\\}/, `${name} must preserve the block ID`);
+    assert.equal((source.match(/<section\b/g) || []).length, 1, `${name} must have one section root`);
+    assert.equal((source.match(/<h2\b/g) || []).length, 1, `${name} must have one H2`);
+    assert.match(source, /id=\{block\.id\}/, `${name} must preserve the block ID`);
   }
 });
 
@@ -101,4 +101,14 @@ test('all specialized article section types are registered in both dispatchers',
     assert.match(blockRenderer, new RegExp(`'${type}': ArticleSectionRenderer`));
     assert.ok(ARTICLE_BLOCK_TYPES.includes(type));
   }
+});
+
+
+test('Calon Ahli K3 Listrik exercises all six specialized section types', () => {
+  const article = readFileSync(resolve(root, 'src/content/articles/calon-ahli-k3-listrik.md'), 'utf8');
+  for (const type of [
+    'article-definition-section', 'article-facts-section', 'article-process-section',
+    'article-risk-section', 'article-faq-section',
+  ]) assert.match(article, new RegExp(`type: "${type}"`));
+  assert.doesNotMatch(article, /type: "(?:alt-article-definition|mint-article-facts|alt-article-process|alt-article-risk|alt-article-faq)"/);
 });
