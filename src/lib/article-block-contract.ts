@@ -1,4 +1,5 @@
 export const ARTICLE_BLOCK_TYPES = [
+  'article-content-section',
   'article-intro',
   'alt-article-intro',
   'base-article-definition',
@@ -133,6 +134,37 @@ function validateItems(
 }
 
 function validateBlockShape(type: string, block: UnknownBlock, where: string, issues: string[]): void {
+  if (type === 'article-content-section') {
+    if (!isText(block.title)) {
+      issues.push(`${where}: title wajib diisi sebagai H2 section.`);
+    }
+    if (!Array.isArray(block.paragraphs) || block.paragraphs.length === 0 || !block.paragraphs.every(isText)) {
+      issues.push(`${where}: paragraphs wajib berisi minimal satu paragraf setelah H2.`);
+    }
+    if (block.subsections !== undefined) {
+      if (!Array.isArray(block.subsections)) {
+        issues.push(`${where}: subsections harus berupa array.`);
+      } else {
+        block.subsections.forEach((subsection, subsectionIndex) => {
+          const subsectionWhere = `${where}, subsection ke-${subsectionIndex + 1}`;
+          if (!subsection || typeof subsection !== 'object' || Array.isArray(subsection)) {
+            issues.push(`${subsectionWhere}: subsection harus berupa object.`);
+            return;
+          }
+          const record = subsection as UnknownBlock;
+          if (!isText(record.title)) {
+            issues.push(`${subsectionWhere}: title wajib diisi sebagai H3.`);
+          }
+          if (record.paragraphs !== undefined &&
+            (!Array.isArray(record.paragraphs) || !record.paragraphs.every(isText))) {
+            issues.push(`${subsectionWhere}: paragraphs harus berupa array teks yang valid.`);
+          }
+        });
+      }
+    }
+    return;
+  }
+
   if (!isText(block.title)) {
     issues.push(`${where}: title wajib diisi.`);
   }
