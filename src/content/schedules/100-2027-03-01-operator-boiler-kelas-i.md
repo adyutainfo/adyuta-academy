@@ -30,6 +30,23 @@ venue:
   name: "Adyuta Academy"
   address: "Griya Sambirata Permai 2 No. 3, Cibeber, Cilegon, Banten 42423"
 blocks:
+  -
+    type: "training-detail-intro"
+    component: "ocla-notice-panel"
+    id: "informasi-pelatihan"
+    eyebrow: "GAMBARAN PROGRAM"
+    title: "Mengenal Operator Boiler Kelas I"
+    description: "Program Operator Boiler Kelas I membahas pengoperasian boiler sesuai ruang lingkup kelas, dengan perhatian pada prinsip kerja, pemeriksaan sistem, pengendalian parameter operasi, penanganan kondisi tidak normal, dan keselamatan pengoperasian."
+    items:
+      -
+        title: "Prinsip kerja dan sistem utama boiler"
+        description: "Memahami ruang lingkup dan potensi bahaya yang berkaitan dengan pekerjaan."
+      -
+        title: "Pemeriksaan kesiapan serta pengendalian parameter operasi"
+        description: "Mengenali pemeriksaan, persiapan, serta pengendalian risiko sesuai prosedur."
+      -
+        title: "Respons terhadap gangguan dan prosedur keselamatan"
+        description: "Menerapkan koordinasi, komunikasi, dan tindak lanjut kondisi tidak aman."
   - type: training-content-section
     component: ocla-numbered-list
     id: cara-mendaftar
