@@ -40,6 +40,7 @@ Bagian ini mencatat kelompok komponen artikel yang sudah diregistrasikan atau di
 |---|---|---|
 | Pengantar | `ArticleIntroPanel`, `AltArticleIntroPanel` | Pembuka artikel dan pengantar topik |
 | Section editorial | `ArticleSectionRenderer`, `ArticleContentSection` | Dispatcher section dan wadah editorial dengan satu H2, paragraf pengantar, nested elements, serta subsection H3 |
+| Element renderer | `ArticleElementRenderer` | Merender tabel, checklist, kutipan, notice, proses, timeline, risiko, FAQ, glosarium, dan fakta tanpa section/H2 baru |
 | Definisi | `ArticleDefinitionBlock`, `AltArticleDefinitionBlock`, `CerryArticleDefinition`, `GumArticleDefinition`, `AlfaArticleDefinition`, `MintArticleDefinition`, `SlateArticleDefinition`, `VoidArticleDefinition`, `NovaArticleDefinition`, `LumaArticleDefinition`, `PikoArticleDefinition`, `TeraArticleDefinition`, `OrixArticleDefinition`, `VeraArticleDefinition` | Menjelaskan definisi istilah atau konsep utama |
 | Fakta | `ArticleKeyFacts`, `AltArticleKeyFacts`, `CerryArticleKeyFacts`, `GumArticleKeyFacts`, `AlfaArticleKeyFacts`, `MintArticleKeyFacts`, `NovaArticleKeyFacts`, `LumaArticleKeyFacts`, `PikoArticleKeyFacts` | Menyajikan ringkasan fakta atau poin penting |
 | Tabel | `ArticleComparisonTable`, `AltArticleComparisonTable` | Menyajikan data tabular atau perbandingan |
@@ -96,11 +97,11 @@ Komponen ini menghasilkan satu `<section id="...">`, tepat satu H2, dan H3 hanya
 | Section editorial | `article-content-section` | Add; section generik baru |
 | Definition | `*-article-definition` | Keep sementara; audit visual dan props sebelum merge |
 | Fakta | `*-article-facts` | Keep sebagai facts panel, bukan pengganti section editorial |
-| Tabel | `article-table`, `alt-article-table` | Keep sebagai elemen/block tabel |
-| Proses/timeline | `article-process`, `article-timeline` dan alt | Keep; evaluasi menjadi elemen di dalam section |
-| Checklist/risiko | `article-checklist`, `article-risk` dan alt | Keep; elemen pendukung |
-| Notice/quote | `article-notice`, `article-quote` dan alt | Keep; elemen pendukung |
-| FAQ/glossary | `article-faq`, `article-glossary` dan alt | Keep; section khusus atau elemen sesuai markup aktual |
+| Tabel | `article-table`, `alt-article-table`; nested `table` | Pertahankan block lama; gunakan nested Element untuk isi di dalam Section |
+| Proses/timeline | `article-process`, `article-timeline` dan alt; nested `process`, `timeline` | Pertahankan block lama; nested Element tersedia untuk Section |
+| Checklist/risiko | `article-checklist`, `article-risk` dan alt; nested `checklist`, `risk` | Pertahankan block lama; nested Element tersedia untuk Section |
+| Notice/quote | `article-notice`, `article-quote` dan alt; nested `notice`, `quote` | Pertahankan block lama; nested Element tersedia untuk Section |
+| FAQ/glossary | `article-faq`, `article-glossary` dan alt; nested `faq`, `glossary` | Pertahankan block lama; nested Element tersedia untuk Section |
 | Relasi/CTA | `article-related-training`, `article-training-cta` dan alt | Keep; elemen konversi/relasi |
 
 ## Aturan heading
@@ -114,12 +115,12 @@ Komponen ini menghasilkan satu `<section id="...">`, tepat satu H2, dan H3 hanya
 
 ## Tahapan pengerjaan
 
-1. Selesai: dokumentasikan kondisi, keputusan arsitektur, dan matriks awal.
-2. Selesai: tambahkan `ArticleContentSection` serta type dan validasi dasarnya.
-3. Berikutnya: migrasikan artikel contoh ke section generik tanpa mengubah isi substansial.
-4. Berikutnya: audit semua komponen varian untuk menentukan mana yang benar-benar berbeda secara visual/fungsional.
-5. Berikutnya: pindahkan elemen pendukung menjadi nested elements di dalam section setelah kontrak data dan tes disiapkan.
-6. Berikutnya: tambahkan tes heading hierarchy dan paragraph placement pada hasil HTML.
+1. Selesai: dokumentasikan kondisi, keputusan arsitektur, dan inventaris komponen.
+2. Selesai: pisahkan `ArticleSectionRenderer` dan `ArticleElementRenderer`.
+3. Selesai tahap awal: tambahkan kontrak nested Element untuk 10 tipe dan validasi bentuk datanya.
+4. Selesai tahap awal: migrasikan tabel pada artikel `calon-ahli-k3-umum` menjadi Element di dalam Section tanpa mengubah isi informasinya.
+5. Berikutnya: audit komponen varian untuk menentukan mana yang benar-benar berbeda secara visual/fungsional.
+6. Berikutnya: perluas tes ke hasil HTML terbangun untuk memastikan hierarki heading dan penempatan paragraf.
 
 ## Batasan
 
