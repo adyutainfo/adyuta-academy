@@ -39,7 +39,7 @@ Bagian ini mencatat kelompok komponen artikel yang sudah diregistrasikan atau di
 | Kelompok | Komponen yang tersedia | Fungsi |
 |---|---|---|
 | Pengantar | `ArticleIntroPanel`, `AltArticleIntroPanel` | Pembuka artikel dan pengantar topik |
-| Section editorial | `ArticleContentSection` | Wadah section editorial dengan satu H2, paragraf pengantar, dan subsection H3 |
+| Section editorial | `ArticleSectionRenderer`, `ArticleContentSection` | Dispatcher section dan wadah editorial dengan satu H2, paragraf pengantar, nested elements, serta subsection H3 |
 | Definisi | `ArticleDefinitionBlock`, `AltArticleDefinitionBlock`, `CerryArticleDefinition`, `GumArticleDefinition`, `AlfaArticleDefinition`, `MintArticleDefinition`, `SlateArticleDefinition`, `VoidArticleDefinition`, `NovaArticleDefinition`, `LumaArticleDefinition`, `PikoArticleDefinition`, `TeraArticleDefinition`, `OrixArticleDefinition`, `VeraArticleDefinition` | Menjelaskan definisi istilah atau konsep utama |
 | Fakta | `ArticleKeyFacts`, `AltArticleKeyFacts`, `CerryArticleKeyFacts`, `GumArticleKeyFacts`, `AlfaArticleKeyFacts`, `MintArticleKeyFacts`, `NovaArticleKeyFacts`, `LumaArticleKeyFacts`, `PikoArticleKeyFacts` | Menyajikan ringkasan fakta atau poin penting |
 | Tabel | `ArticleComparisonTable`, `AltArticleComparisonTable` | Menyajikan data tabular atau perbandingan |
@@ -54,13 +54,27 @@ Bagian ini mencatat kelompok komponen artikel yang sudah diregistrasikan atau di
 | Pelatihan terkait | `ArticleRelatedTraining`, `AltArticleRelatedTraining` | Menghubungkan artikel dengan pelatihan yang relevan |
 | CTA pelatihan | `ArticleTrainingCta`, `AltArticleTrainingCta` | Mengarahkan pembaca ke tindakan atau informasi pelatihan |
 
+### Renderer dan kontrak data
+
+Alur render artikel saat ini:
+
+`ArticleBlockRenderer` → `ArticleSectionRenderer` → `ArticleContentSection` → `ArticleElementRenderer`.
+
+- `ArticleBlockRenderer` tetap menangani registry block tingkat artikel dan mempertahankan pemetaan block lama.
+- `ArticleSectionRenderer` menjadi dispatcher untuk tipe Section. Saat ini `article-content-section` adalah Section generik yang tersedia.
+- `ArticleContentSection` menghasilkan satu elemen `<section>` dengan satu H2. Di dalamnya dapat dirender paragraf, Element, serta subsection H3.
+- `ArticleElementRenderer` merender Element tanpa membuat elemen `<section>` atau H2 baru.
+- `article-block-contract.ts` memvalidasi tipe Section, isi paragraf, subsection, dan bentuk data Element sebelum konten diterima.
+
+Tipe Element yang didukung pada tahap ini: `table`, `checklist`, `quote`, `notice`, `timeline`, `process`, `risk`, `faq`, `glossary`, dan `facts`.
+
 ### Catatan membaca inventaris
 
 1. Komponen dengan awalan `Alt` merupakan varian implementasi, bukan otomatis jenis konten yang berbeda. Perbedaan markup, props, CSS, dan hasil tampilannya masih perlu diaudit sebelum varian digabung.
 2. Varian definisi dan fakta (Cerry, Gum, Alfa, Mint, Slate, Void, Nova, Luma, Piko, Tera, Orix, dan Vera) dicatat sebagai komponen yang tersedia. Inventaris ini tidak menyatakan seluruh varian memiliki fungsi atau kualitas yang identik.
 3. `ArticleContentSection` adalah section editorial generik. Komponen fakta seperti `ArticleKeyFacts` adalah panel ringkasan/fakta dan tidak boleh dianggap sebagai pengganti section editorial.
 4. Daftar ini merupakan inventaris komponen artikel yang diketahui dari registry artikel, bukan daftar seluruh komponen situs. Komponen khusus layanan dan pelatihan berada di luar inventaris ini.
-5. Keberadaan komponen dalam registry belum berarti komponen tersebut sudah mendukung nested elements. Untuk saat ini, dukungan nested pada `ArticleContentSection` terbatas pada paragraf dan subsection sederhana sesuai kontrak yang didokumentasikan di atas.
+5. Komponen section lama seperti tabel, checklist, timeline, FAQ, dan glosarium masih dirender sebagai block tingkat artikel dan dapat menghasilkan `<section>`/H2 sendiri. Untuk penggunaan nested, gunakan tipe Element melalui `ArticleElementRenderer`, bukan komponen block lama secara langsung.
 
 ## Komponen yang ditambahkan pada tahap pertama
 
@@ -70,9 +84,9 @@ Bagian ini mencatat kelompok komponen artikel yang sudah diregistrasikan atau di
 - `id`: ID block unik
 - `title`: teks H2 wajib
 - `paragraphs`: satu atau lebih paragraf pengantar section
-- `subsections`: opsional; setiap item memiliki `title` (H3) dan `paragraphs` (paragraf di bawah H3)
+- `elements`: opsional; daftar Element pendukung yang dirender tanpa `<section>` atau H2 tambahan\n- `subsections`: opsional; setiap item memiliki `title` (H3), serta minimal satu paragraf atau satu Element
 
-Komponen ini menghasilkan satu `<section id="...">`, tepat satu H2, dan H3 hanya untuk subsections. Implementasi tahap pertama sengaja tidak mencoba merender semua elemen kompleks bersarang; tabel/checklist/callout tetap dapat memakai block khusus sampai kontrak nested elements ditetapkan.
+Komponen ini menghasilkan satu `<section id="...">`, tepat satu H2, dan H3 hanya untuk subsections. Element dirender oleh `ArticleElementRenderer` dan tidak membuat section/H2 baru. Kontrak Element memvalidasi tipe, tabel, daftar item, kutipan, dan pemberitahuan.
 
 ## Matriks keputusan komponen
 
