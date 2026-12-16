@@ -127,3 +127,27 @@ Komponen ini menghasilkan satu `<section id="...">`, tepat satu H2, dan H3 hanya
 ## Batasan
 
 Dokumen ini tidak menyatakan semua komponen lama telah selesai diaudit satu per satu. Keputusan merge/hapus varian harus didasarkan pada pemeriksaan markup, props, CSS, penggunaan aktual, dan hasil render. Perubahan tahap pertama bersifat aditif agar tidak memutus artikel yang sudah ada.
+
+
+## Implementasi Section khusus
+
+Audit markup dan CSS pada varian definisi dan fakta menunjukkan bahwa variasi visual memang nyata (panel terang/gelap, split layout, rail, grid, daftar bernomor, dan kartu). Karena itu, varian lama dipertahankan untuk konten yang masih menggunakannya; tidak ada penghapusan atau pemaksaan satu gaya visual.
+
+Untuk konten baru, Section khusus menggunakan kontrak semantik yang konsisten:
+- `article-definition-section`: definisi dengan lead dan paragraf penjelas.
+- `article-facts-section`: fakta ringkas, dirender sebagai Element `facts`.
+- `article-process-section`: urutan proses, dirender sebagai Element `process`.
+- `article-requirements-section`: persyaratan, dirender sebagai Element `checklist`.
+- `article-risk-section`: risiko, dirender sebagai Element `risk`.
+- `article-faq-section`: tanya jawab, dirender sebagai Element `faq`.
+
+Setiap Section khusus memiliki satu root `<section id>` dan satu H2. Item headings yang dihasilkan Element renderer tetap H3, dan Section tidak menggandakan markup Element lama. Section khusus didaftarkan di `ArticleSectionRenderer`; `ArticleBlockRenderer` hanya mendelegasikan tipe Section tersebut.
+
+### Keputusan audit varian
+
+- Definisi: komponen Base/Alt/Cerry/Gum/Alfa/Mint/Slate/Void/Nova/Luma/Piko/Tera/Orix/Vera memiliki variasi markup/CSS yang cukup berbeda; semua dipertahankan sebagai varian legacy.
+- Fakta: Base/Alt/Cerry/Gum/Alfa/Mint/Nova/Luma/Piko menampilkan layout berbeda; semua dipertahankan sebagai varian legacy.
+- Alias `*-article-section` yang sudah ada tetap dipertahankan sebagai alias facts-panel untuk backward compatibility. Jangan gunakan alias ini untuk Section khusus baru.
+- Komponen legacy Process/Requirements/Risk/FAQ juga tetap didukung oleh registry. Tipe Section khusus baru menjadi pola yang disarankan untuk konten baru.
+
+Status tahap: enam Section khusus telah dibuat dan didaftarkan; migrasi artikel sampel dan verifikasi rendered HTML masih menjadi bagian dari pengujian sebelum menandai tahap ini selesai.
