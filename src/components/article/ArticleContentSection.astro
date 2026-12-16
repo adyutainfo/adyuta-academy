@@ -7,12 +7,12 @@ const { block } = Astro.props as { block: ArticleBlock };
 <section id={block.id} class="article-content-section">
   <h2>{block.title}</h2>
   {block.paragraphs?.map((paragraph) => <p>{paragraph}</p>)}
-  {block.elements?.length ? <ArticleElementRenderer elements={block.elements} /> : null}
+  {block.elements?.length ? <ArticleElementRenderer elements={block.elements} headingLevel={3} /> : null}
   {block.subsections?.map((subsection) => (
     <div class="article-subsection">
       <h3>{subsection.title}</h3>
       {subsection.paragraphs?.map((paragraph) => <p>{paragraph}</p>)}
-      {subsection.elements?.length ? <ArticleElementRenderer elements={subsection.elements} /> : null}
+      {subsection.elements?.length ? <ArticleElementRenderer elements={subsection.elements} headingLevel={4} /> : null}
     </div>
   ))}
 </section>
