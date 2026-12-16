@@ -195,3 +195,26 @@ test('rejects duplicate IDs between article blocks and nested elements', () => {
   const issues = collectArticleBlockIssues(article([validIntro, section]));
   assert.ok(issues.some((issue) => issue.includes('id "intro-artikel" berulang')));
 });
+
+
+test('accepts all six specialized article section contracts', () => {
+  const blocks = [
+    { type: 'article-definition-section', id: 'definisi', title: 'Definisi', description: 'Makna istilah.' },
+    { type: 'article-facts-section', id: 'fakta', title: 'Fakta', items: [{ label: 'Status', value: 'Aktif' }] },
+    { type: 'article-process-section', id: 'proses', title: 'Proses', items: [{ title: 'Tahap satu', description: 'Penjelasan tahap.' }] },
+    { type: 'article-requirements-section', id: 'persyaratan', title: 'Persyaratan', items: [{ title: 'Dokumen', description: 'Dokumen pendukung.' }] },
+    { type: 'article-risk-section', id: 'risiko', title: 'Risiko', items: [{ title: 'Bahaya', description: 'Dampak yang mungkin terjadi.' }] },
+    { type: 'article-faq-section', id: 'faq', title: 'FAQ', items: [{ question: 'Apa?', answer: 'Ini jawaban.' }] },
+  ];
+  assert.deepEqual(collectArticleBlockIssues(article([validIntro, ...blocks])), []);
+});
+
+test('rejects incomplete specialized section content', () => {
+  const issues = collectArticleBlockIssues(article([
+    validIntro,
+    { type: 'article-definition-section', id: 'definisi', title: 'Definisi' },
+    { type: 'article-facts-section', id: 'fakta', title: 'Fakta', items: [{ label: 'Label' }] },
+  ]));
+  assert.ok(issues.some((issue) => issue.includes('definition section wajib')));
+  assert.ok(issues.some((issue) => issue.includes('value/description wajib diisi')));
+});
