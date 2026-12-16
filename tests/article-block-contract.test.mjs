@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { collectArticleBlockIssues, assertArticleBlockContract } from '../src/lib/article-block-contract.ts';
 import { createArticleGraph } from '../src/lib/structured-data.ts';
+import { collectArticleImageIssues } from '../src/lib/article-image-contract.ts';
 
 const article = (blocks, definedTerm = { name: 'Istilah utama', description: 'Definisi istilah utama.' }) => [{ id: 1, slug: 'contoh-artikel', title: 'Contoh artikel', definedTerm, blocks }];
 const validIntro = {
@@ -44,6 +45,19 @@ test('builds Article JSON-LD with the frontmatter DefinedTerm', () => {
   assert.equal(nodes.filter((node) => node['@type'] === 'Article').length, 1);
   assert.equal(nodes.filter((node) => node['@type'] === 'DefinedTerm').length, 1);
   assert.equal(nodes.find((node) => node['@type'] === 'DefinedTerm').name, 'Istilah utama');
+});
+
+test('validates article image filename, suffix, and title-aware alt text', () => {
+  assert.deepEqual(collectArticleImageIssues([{
+    slug: 'contoh-artikel',
+    title: 'Contoh Artikel',
+    images: [{ src: '/images/hero/contoh-artikel-01.webp', alt: 'Contoh Artikel menjelaskan topik utama.' }],
+  }]), []);
+  assert.ok(collectArticleImageIssues([{
+    slug: 'contoh-artikel',
+    title: 'Contoh Artikel',
+    images: [{ src: '/images/hero/gambar-utama.webp', alt: 'Gambar situasi lapangan.' }],
+  }]).length > 0);
 });
 
 test('requires a kebab-case ID and title on every block', () => {

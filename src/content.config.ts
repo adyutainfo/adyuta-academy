@@ -245,6 +245,10 @@ const articles = defineCollection({
     }),
     draft: z.boolean().default(false),
     image: z.string().optional(),
+    images: z.array(z.object({
+      src: z.string().trim().min(1),
+      alt: z.string().trim().min(1),
+    })).default([]),
     trainingId: z.number().int().positive().optional(),
     serviceId: z.number().int().positive().optional(),
     blocks: contentBlocks,

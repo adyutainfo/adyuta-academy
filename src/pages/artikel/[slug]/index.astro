@@ -25,7 +25,8 @@ export async function getStaticPaths() {
 }
 
 const { article, serviceTitle, relatedTraining, otherArticles = [] } = Astro.props;
-const articleImageAlt = `Adyuta Academy menjelaskan ${article.title.toLocaleLowerCase('id-ID')} dalam konteks keselamatan kerja.`;
+const heroImage = article.images?.[0] ?? (article.image ? { src: article.image, alt: `Adyuta Academy menjelaskan ${article.title.toLocaleLowerCase('id-ID')}.` } : undefined);
+const articleImageAlt = heroImage?.alt;
 const articleUrl = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : Astro.url.href;
 const jsonLd = createArticleGraph({
   url: articleUrl,
@@ -34,14 +35,14 @@ const jsonLd = createArticleGraph({
   pubDate: article.pubDate,
   updatedDate: article.updatedDate,
   author: article.author,
-  image: article.image,
+  image: heroImage?.src,
   definedTerm: article.definedTerm,
 });
 ---
 
-<SiteLayout title={`${article.title} | Adyuta Academy`} description={article.description} serviceTitle={serviceTitle} image={article.image} imageAlt={articleImageAlt} jsonLd={jsonLd}>
+<SiteLayout title={`${article.title} | Adyuta Academy`} description={article.description} serviceTitle={serviceTitle} image={heroImage?.src} imageAlt={articleImageAlt} jsonLd={jsonLd}>
   <Breadcrumb items={[{ label: 'Beranda', href: '/' }, { label: 'Artikel', href: '/artikel/' }, { label: article.title }]} />
-  <PageHero eyebrow={article.category} title={article.title} description={article.description} fullBleed featuredImage={article.image ? { src: article.image, alt: articleImageAlt } : undefined} />
+  <PageHero eyebrow={article.category} title={article.title} description={article.description} fullBleed featuredImage={heroImage} />
   <div class="container article-layout">
     <article class="article-detail">
       <ArticleBlockRenderer blocks={article.blocks} relatedTraining={relatedTraining} />
