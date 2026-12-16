@@ -38,12 +38,35 @@ const trainingGroups = [
   { key: 'ketinggian-ruang-terbatas', number: '05', title: 'Ketinggian & Ruang Terbatas', description: 'Pelatihan untuk pekerjaan dengan risiko khusus, termasuk akses, perancah, penyelamatan, dan ruang terbatas.', image: '/images/sections/pelatihan-ketinggian-ruang-terbatas-kemnaker-01.webp', width: 1817, height: 866, alt: 'Pelatihan Ketinggian dan Ruang Terbatas adalah pembelajaran pengendalian risiko akses, pekerjaan, dan penyelamatan di area khusus.' },
 ];
 const programsByGroup = trainingGroups.map((group) => ({ ...group, programs: programs.filter((program) => program.category === group.key) }));
+const catalogFaq = [
+  { question: 'Bagaimana program di katalog ini dikelompokkan?', answer: 'Program dibagi menjadi lima kelompok kompetensi: K3 Umum dan Listrik, Pesawat Uap dan Bejana Tekanan, Alat Angkat dan Angkut, Proteksi Kebakaran, serta Ketinggian dan Ruang Terbatas.' },
+  { question: 'Bagaimana cara menemukan program tertentu?', answer: 'Gunakan kolom pencarian untuk mencari nama, bidang, atau kompetensi, atau pilih filter kelompok yang paling sesuai.' },
+  { question: 'Apa yang saya lihat di halaman detail program?', answer: 'Halaman detail menjelaskan ruang lingkup program dan informasi pembelajaran yang tersedia. Jadwal pelaksanaannya dapat ditelusuri melalui tautan jadwal terkait.' },
+];
+const catalogHowTo = [
+  { name: 'Pilih kelompok kompetensi', text: 'Mulai dari lima kelompok katalog untuk mempersempit bidang yang ingin Anda pelajari.' },
+  { name: 'Gunakan pencarian atau filter', text: 'Cari nama program atau aktifkan filter agar daftar yang tampil lebih relevan.' },
+  { name: 'Buka detail program', text: 'Pelajari ruang lingkup program, lalu lanjutkan ke jadwal yang tersedia bila sudah sesuai.' },
+];
 const initialQuery = Astro.url.searchParams.get('q') ?? '';
 ---
 
 <script is:inline>document.documentElement.classList.add('js');</script>
 
 <SiteLayout title="Program Pelatihan K3 | Adyuta Academy" description="Jelajahi 28 program pelatihan K3 Adyuta Academy untuk pengembangan kompetensi tenaga kerja di berbagai bidang industri.">
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: catalogFaq.map((item) => ({ '@type': 'Question', name: item.question, acceptedAnswer: { '@type': 'Answer', text: item.answer } })),
+    })} />
+    <script type="application/ld+json" set:html={JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'HowTo',
+      name: 'Cara menggunakan katalog pelatihan K3 Adyuta Academy',
+      step: catalogHowTo.map((item, index) => ({ '@type': 'HowToStep', position: index + 1, name: item.name, text: item.text })),
+    })} />
+  </Fragment>
   <div class="training-page">
     <Breadcrumb items={[{ label: 'Beranda', href: '/' }, { label: 'Pelatihan' }]} />
 
@@ -209,6 +232,27 @@ const initialQuery = Astro.url.searchParams.get('q') ?? '';
           ))}
         </div>
         <div class="no-results" id="catalog-no-results" hidden><span>✳</span><h3>Belum menemukan programnya?</h3><p>Coba kata kunci lain atau pilih bidang yang berbeda.</p><button type="button" id="reset-catalog">Reset pencarian</button></div>
+      </div>
+    </section>
+
+    <section class="catalog-help-section" aria-labelledby="catalog-help-title">
+      <div class="container catalog-help-heading" data-reveal>
+        <div><span class="section-kicker">PANDUAN KATALOG <b>— 04</b></span><h2 id="catalog-help-title">Mulai dari <em>peta yang jelas.</em></h2></div>
+        <p>Gunakan katalog ini untuk menemukan jalur kompetensi sebelum membaca detail setiap program.</p>
+      </div>
+      <div class="container catalog-help-grid">
+        <div class="catalog-faq-panel" data-reveal>
+          <div class="catalog-help-label"><span>FAQ</span><b>03 JAWABAN</b></div>
+          <div class="catalog-faq-cards">
+            {catalogFaq.map((item, index) => <article class:list={['catalog-faq-card', { 'catalog-faq-card--featured': index === 0 }]}><span class="catalog-help-index">0{index + 1}</span><h3>{item.question}</h3><p>{item.answer}</p></article>)}
+          </div>
+        </div>
+        <div class="catalog-howto-panel" data-reveal>
+          <div class="catalog-help-label"><span>HOW TO</span><b>03 LANGKAH</b></div>
+          <ol class="catalog-howto-list">
+            {catalogHowTo.map((item, index) => <li><span class="catalog-howto-number">0{index + 1}</span><div><h3>{item.name}</h3><p>{item.text}</p></div></li>)}
+          </ol>
+        </div>
       </div>
     </section>
 
@@ -557,6 +601,29 @@ const initialQuery = Astro.url.searchParams.get('q') ?? '';
 .no-results h3 { margin: 10px 0 5px; color: #1c3831; }
 .no-results p { color: #718078; font-size: .85rem; }
 .no-results button { padding: 10px 16px; border: 0; border-radius: 999px; color: white; background: #173e3c; font-size: .8rem; font-weight: 800; cursor: pointer; }
+.catalog-help-section { position: relative; padding: 112px 0 120px; overflow: hidden; background: #14232d; color: #f4faf6; }
+.catalog-help-section::before { position: absolute; inset: 0; opacity: .08; content: ''; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E"); pointer-events: none; }
+.catalog-help-heading { position: relative; z-index: 1; display: flex; align-items: end; justify-content: space-between; gap: 40px; margin-bottom: 48px; }
+.catalog-help-heading h2 { margin: 17px 0 0; font-size: clamp(2.5rem, 4.4vw, 4.25rem); line-height: 1.02; letter-spacing: -.065em; }
+.catalog-help-heading h2 em { color: #87ebc9; font-style: normal; }
+.catalog-help-heading > p { max-width: 330px; margin: 0 0 5px; color: rgb(237 249 243 / 68%); font-size: .9rem; line-height: 1.7; }
+.catalog-help-grid { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(300px, .88fr); gap: 16px; }
+.catalog-faq-panel,.catalog-howto-panel { padding: 23px; border: 1px solid rgb(255 255 255 / 18%); border-radius: 26px; background: rgb(255 255 255 / 7%); box-shadow: inset 0 1px 1px rgb(255 255 255 / 13%), 0 22px 55px rgb(0 0 0 / 15%); backdrop-filter: blur(18px); }
+.catalog-help-label { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 18px; color: #91efd0; font-size: .64rem; font-weight: 850; letter-spacing: .14em; }
+.catalog-help-label b { color: rgb(241 250 246 / 52%); font-size: .55rem; }
+.catalog-faq-cards { display: grid; grid-template-columns: 1.15fr .85fr; grid-template-rows: 1fr 1fr; gap: 10px; }
+.catalog-faq-card { position: relative; min-height: 170px; padding: 20px; overflow: hidden; border: 1px solid rgb(255 255 255 / 16%); border-radius: 19px; background: rgb(255 255 255 / 7%); box-shadow: inset 0 1px 0 rgb(255 255 255 / 10%); transition: transform .3s ease, border-color .3s ease, background .3s ease; }
+.catalog-faq-card:hover,.catalog-faq-card:focus-within { transform: translateY(-4px); border-color: rgb(126 239 205 / 70%); background: radial-gradient(circle at 85% 10%, rgb(65 224 176 / 20%), transparent 42%), rgb(255 255 255 / 9%); }
+.catalog-faq-card--featured { grid-row: span 2; min-height: 350px; background: radial-gradient(circle at 80% 14%, rgb(73 227 181 / 22%), transparent 38%), rgb(255 255 255 / 8%); }
+.catalog-help-index { color: #88edcb; font-size: .66rem; font-weight: 900; letter-spacing: .12em; }
+.catalog-faq-card h3 { max-width: 310px; margin: 36px 0 12px; color: #f4faf6; font-size: 1.18rem; line-height: 1.2; letter-spacing: -.035em; }
+.catalog-faq-card p { margin: 0; color: rgb(234 247 240 / 67%); font-size: .95rem; line-height: 1.7; }
+.catalog-howto-list { display: grid; gap: 0; margin: 0; padding: 0; list-style: none; }
+.catalog-howto-list li { display: grid; grid-template-columns: 54px minmax(0, 1fr); gap: 15px; padding: 22px 0; border-top: 1px solid rgb(255 255 255 / 15%); }
+.catalog-howto-list li:first-child { border-top: 0; }
+.catalog-howto-number { display: grid; width: 43px; height: 43px; place-items: center; border: 1px solid rgb(132 239 204 / 46%); border-radius: 14px; color: #102d31; background: linear-gradient(145deg, #a1f4d6, #53d5af); box-shadow: inset 2px 2px 5px rgb(255 255 255 / 55%), 0 9px 20px rgb(24 218 167 / 18%); font-size: .74rem; font-weight: 900; }
+.catalog-howto-list h3 { margin: 0 0 6px; color: #f4faf6; font-size: 1rem; }
+.catalog-howto-list p { margin: 0; color: rgb(234 247 240 / 66%); font-size: .95rem; line-height: 1.65; }
 .closing-cta { position: relative; display: flex; align-items: center; justify-content: space-between; min-height: 390px; margin-block: 100px; padding: 54px 7%; overflow: hidden; border: 1px solid rgb(255 255 255 / 20%); border-radius: 30px; color: white; background: radial-gradient(ellipse at 90% 20%, rgb(50 208 158 / 38%), transparent 38%), linear-gradient(125deg, #132d3a, #0d3c3c 70%, #174b46); box-shadow: 0 25px 65px rgb(24 62 49 / 15%), inset 0 1px 1px rgb(255 255 255 / 20%); }
 .cta-glow { position: absolute; top: -150px; right: -70px; width: 440px; aspect-ratio: 1; border: 1px solid rgb(143 240 206 / 28%); border-radius: 50%; box-shadow: 0 0 0 35px rgb(143 240 206 / 4%), 0 0 0 75px rgb(143 240 206 / 3%), inset 0 0 70px rgb(143 240 206 / 8%); }
 .cta-content { position: relative; z-index: 1; max-width: 590px; }
@@ -584,4 +651,5 @@ const initialQuery = Astro.url.searchParams.get('q') ?? '';
 @media(prefers-reduced-motion:reduce) { .aurora-hero__mesh { animation: none; } .aurora-orb { transform: none !important; } .training-group__media img { transform: scale(1.04); } [data-reveal] { opacity: 1; transform: none; transition: none; } .bento-tile,.program-card,.hero-button,.cta-button { transition: none; } }
 @media(max-width:700px) { .catalog-hero-slider { min-height: 305px; } .catalog-hero-slide h1,.catalog-hero-slide h2 { font-size: clamp(2.8rem, 12vw, 4.3rem); } .catalog-hero-controls { margin-bottom: 21px; } }
 @media(prefers-reduced-motion:reduce) { .catalog-hero-slide.is-active .hero-reveal-line > span,.catalog-hero-slide.is-active .hero-description > span { animation: none; } }
+@media(max-width:700px) { .catalog-help-section { padding: 76px 0 82px; } .catalog-help-heading { display: block; margin-bottom: 32px; } .catalog-help-heading > p { margin-top: 18px; } .catalog-help-grid { grid-template-columns: 1fr; } .catalog-faq-panel,.catalog-howto-panel { padding: 18px; border-radius: 21px; } .catalog-faq-cards { grid-template-columns: 1fr; grid-template-rows: auto; } .catalog-faq-card,.catalog-faq-card--featured { min-height: 0; } .catalog-faq-card--featured { grid-row: auto; } }
 </style>
