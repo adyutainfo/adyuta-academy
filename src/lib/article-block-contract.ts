@@ -207,6 +207,38 @@ function validateNestedElements(elements: unknown, where: string, issues: string
   });
 }
 
+function validateNestedElementIds(
+  block: UnknownBlock,
+  where: string,
+  seenIds: Map<string, number>,
+  blockIndex: number,
+  issues: string[],
+): void {
+  const groups: Array<{ elements: unknown; label: string }> = [
+    { elements: block.elements, label: 'elements' },
+    ...((Array.isArray(block.subsections) ? block.subsections : []).map((subsection, index) => ({
+      elements: subsection && typeof subsection === 'object' && !Array.isArray(subsection)
+        ? (subsection as UnknownBlock).elements : undefined,
+      label: `subsection ke-${index + 1}, elements`,
+    }))),
+  ];
+  for (const group of groups) {
+    if (!Array.isArray(group.elements)) continue;
+    group.elements.forEach((element, elementIndex) => {
+      if (!element || typeof element !== 'object' || Array.isArray(element)) return;
+      const id = (element as UnknownBlock).id;
+      if (!isText(id) || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id)) return;
+      const firstId = seenIds.get(id);
+      const elementWhere = `${where}, ${group.label}, element ke-${elementIndex + 1}`;
+      if (firstId !== undefined) {
+        issues.push(`${elementWhere}: id "${id}" berulang (pertama di block/element ke-${firstId}).`);
+      } else {
+        seenIds.set(id, blockIndex);
+      }
+    });
+  }
+}
+
 function validateBlockShape(type: string, block: UnknownBlock, where: string, issues: string[]): void {
   if (type === 'article-content-section') {
     if (!isText(block.title)) issues.push(`${where}: title wajib diisi sebagai H2 section.`);
@@ -366,6 +398,7 @@ export function collectArticleBlockIssues(articles: ArticleRecord[]): string[] {
       }
 
       validateBlockShape(type, block, where, issues);
+      validateNestedElementIds(block, where, seenIds, index + 1, issues);
 
       const firstType = seenTypes.get(type);
       if (firstType !== undefined) {
