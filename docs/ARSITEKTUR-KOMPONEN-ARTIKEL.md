@@ -31,6 +31,37 @@ Menetapkan struktur komponen artikel agar konten dapat berkembang menjadi artike
 | Contract | Memvalidasi tipe, ID, bentuk data, DefinedTerm, dan pembuka | Tambahkan validasi untuk section konten generik; perluasan validasi struktur heading dilakukan bertahap |
 | Reuse | Service renderer memakai beberapa komponen artikel | Komponen yang benar-benar generik boleh dipakai lintas koleksi, dengan kontrak props yang jelas |
 
+
+## Inventaris komponen artikel yang tersedia
+
+Bagian ini mencatat kelompok komponen artikel yang sudah diregistrasikan atau digunakan oleh arsitektur artikel. Nama komponen di bawah adalah nama implementasi, sedangkan nama `type` adalah nilai block yang dipakai konten dan dipetakan oleh `ArticleBlockRenderer.astro`.
+
+| Kelompok | Komponen yang tersedia | Fungsi |
+|---|---|---|
+| Pengantar | `ArticleIntroPanel`, `AltArticleIntroPanel` | Pembuka artikel dan pengantar topik |
+| Section editorial | `ArticleContentSection` | Wadah section editorial dengan satu H2, paragraf pengantar, dan subsection H3 |
+| Definisi | `ArticleDefinitionBlock`, `AltArticleDefinitionBlock`, `CerryArticleDefinition`, `GumArticleDefinition`, `AlfaArticleDefinition`, `MintArticleDefinition`, `SlateArticleDefinition`, `VoidArticleDefinition`, `NovaArticleDefinition`, `LumaArticleDefinition`, `PikoArticleDefinition`, `TeraArticleDefinition`, `OrixArticleDefinition`, `VeraArticleDefinition` | Menjelaskan definisi istilah atau konsep utama |
+| Fakta | `ArticleKeyFacts`, `AltArticleKeyFacts`, `CerryArticleKeyFacts`, `GumArticleKeyFacts`, `AlfaArticleKeyFacts`, `MintArticleKeyFacts`, `NovaArticleKeyFacts`, `LumaArticleKeyFacts`, `PikoArticleKeyFacts` | Menyajikan ringkasan fakta atau poin penting |
+| Tabel | `ArticleComparisonTable`, `AltArticleComparisonTable` | Menyajikan data tabular atau perbandingan |
+| Proses | `ArticleProcessSteps`, `AltArticleProcessSteps` | Menjelaskan tahapan atau prosedur secara berurutan |
+| Timeline | `ArticleTimeline`, `AltArticleTimeline` | Menampilkan urutan tahapan berdasarkan alur atau waktu |
+| Checklist | `ArticleRequirementsChecklist`, `AltArticleRequirementsChecklist` | Merangkum persyaratan atau dokumen yang perlu dipenuhi |
+| Risiko | `ArticleRiskGrid`, `AltArticleRiskGrid` | Mengelompokkan potensi bahaya atau risiko |
+| Pemberitahuan | `ArticleLegalNotice`, `AltArticleLegalNotice` | Menampilkan catatan regulasi, batasan, atau perhatian penting |
+| FAQ | `ArticleFaqAccordion`, `AltArticleFaqAccordion` | Menyajikan pertanyaan dan jawaban umum |
+| Glosarium | `ArticleGlossary`, `AltArticleGlossary` | Menjelaskan istilah pendukung dalam artikel |
+| Kutipan/callout | `ArticleQuoteCallout`, `AltArticleQuoteCallout` | Menonjolkan kutipan atau pesan penting |
+| Pelatihan terkait | `ArticleRelatedTraining`, `AltArticleRelatedTraining` | Menghubungkan artikel dengan pelatihan yang relevan |
+| CTA pelatihan | `ArticleTrainingCta`, `AltArticleTrainingCta` | Mengarahkan pembaca ke tindakan atau informasi pelatihan |
+
+### Catatan membaca inventaris
+
+1. Komponen dengan awalan `Alt` merupakan varian implementasi, bukan otomatis jenis konten yang berbeda. Perbedaan markup, props, CSS, dan hasil tampilannya masih perlu diaudit sebelum varian digabung.
+2. Varian definisi dan fakta (Cerry, Gum, Alfa, Mint, Slate, Void, Nova, Luma, Piko, Tera, Orix, dan Vera) dicatat sebagai komponen yang tersedia. Inventaris ini tidak menyatakan seluruh varian memiliki fungsi atau kualitas yang identik.
+3. `ArticleContentSection` adalah section editorial generik. Komponen fakta seperti `ArticleKeyFacts` adalah panel ringkasan/fakta dan tidak boleh dianggap sebagai pengganti section editorial.
+4. Daftar ini merupakan inventaris komponen artikel yang diketahui dari registry artikel, bukan daftar seluruh komponen situs. Komponen khusus layanan dan pelatihan berada di luar inventaris ini.
+5. Keberadaan komponen dalam registry belum berarti komponen tersebut sudah mendukung nested elements. Untuk saat ini, dukungan nested pada `ArticleContentSection` terbatas pada paragraf dan subsection sederhana sesuai kontrak yang didokumentasikan di atas.
+
 ## Komponen yang ditambahkan pada tahap pertama
 
 `ArticleContentSection.astro` menjadi section editorial generik. Kontrak datanya:
