@@ -1,94 +1,587 @@
 ---
 import SiteLayout from '@/layouts/SiteLayout.astro';
-import PageHero from '@/components/PageHero.astro';
 import Breadcrumb from '@/components/Breadcrumb.astro';
 import { getValidatedContent } from '@/lib/content';
 import { approvedTrainingPrograms } from '@/lib/approved-training-programs';
 
 const { trainings } = await getValidatedContent();
 const published = trainings.filter(({ data }) => !data.draft);
-const programs = approvedTrainingPrograms
-  .map((program) => {
-    const entry = published.find(({ data }) => data.trainingSlug === program.slug);
-    return {
-      ...program,
-      entrySlug: entry?.data.slug,
-      description: entry?.data.description ?? 'Materi program sedang melalui proses audit dan penyusunan untuk Adyuta Academy.',
-      available: Boolean(entry),
-    };
-  })
-;
+const programs = approvedTrainingPrograms.map((program) => {
+  const entry = published.find(({ data }) => data.trainingSlug === program.slug);
+  const slug = program.slug;
+  const category =
+    slug.startsWith('calon-ahli') || slug === 'teknisi-k3-listrik' ? 'umum-listrik' :
+    ['operator-boiler-kelas-i', 'operator-boiler-kelas-ii', 'operator-penggerak-mula-i', 'operator-penggerak-mula-ii', 'operator-ptp-i', 'operator-ptp-ii'].includes(slug) ? 'pesawat-tekanan' :
+    ['juru-ikat-rigger', 'operator-alat-berat', 'operator-crane-kelas-i', 'operator-crane-kelas-ii', 'operator-crane-kelas-iii', 'operator-forklift-kelas-ii'].includes(slug) ? 'angkat-angkut' :
+    slug.startsWith('petugas-damkar') ? 'kebakaran' : 'ketinggian-ruang-terbatas';
+  return {
+    ...program,
+    entrySlug: entry?.data.slug,
+    description: entry?.data.description ?? 'Informasi program sedang disiapkan oleh tim Adyuta Academy.',
+    available: Boolean(entry),
+    category,
+  };
+});
+const categoryCounts = {
+  semua: programs.length,
+  'umum-listrik': programs.filter(({ category }) => category === 'umum-listrik').length,
+  'pesawat-tekanan': programs.filter(({ category }) => category === 'pesawat-tekanan').length,
+  'angkat-angkut': programs.filter(({ category }) => category === 'angkat-angkut').length,
+  kebakaran: programs.filter(({ category }) => category === 'kebakaran').length,
+  'ketinggian-ruang-terbatas': programs.filter(({ category }) => category === 'ketinggian-ruang-terbatas').length,
+};
+const trainingGroups = [
+  { key: 'umum-listrik', number: '01', title: 'K3 Umum & Listrik', description: 'Fondasi kompetensi ahli dan teknisi untuk memahami prinsip K3 serta keselamatan kelistrikan.', image: '/images/sections/pelatihan-k3-umum-listrik-kemnaker-01.webp', width: 1796, height: 876, alt: 'Pelatihan K3 Umum dan Listrik adalah pembelajaran kompetensi keselamatan kerja dan kelistrikan dengan praktik terarah.' },
+  { key: 'pesawat-tekanan', number: '02', title: 'Pesawat Uap & Bejana Tekanan', description: 'Program teknis untuk memahami pengoperasian dan keselamatan peralatan bertekanan di lingkungan kerja.', image: '/images/sections/pelatihan-pesawat-uap-bejana-tekanan-kemnaker-01.webp', width: 2172, height: 724, alt: 'Pelatihan Pesawat Uap dan Bejana Tekanan adalah pembelajaran pemeriksaan dan pengoperasian peralatan bertekanan secara aman.' },
+  { key: 'angkat-angkut', number: '03', title: 'Alat Angkat & Angkut', description: 'Bangun keterampilan pengoperasian, pengikatan, dan pengendalian risiko pada aktivitas angkat dan angkut.', image: '/images/sections/pelatihan-alat-angkat-angkut-kemnaker-01.webp', width: 1817, height: 866, alt: 'Pelatihan Alat Angkat dan Angkut adalah pembelajaran kompetensi pengoperasian dan pengendalian risiko peralatan kerja.' },
+  { key: 'kebakaran', number: '04', title: 'Proteksi Kebakaran', description: 'Kembangkan kesiapan menghadapi kebakaran melalui pemahaman peran, prosedur, dan latihan terkendali.', image: '/images/sections/pelatihan-proteksi-kebakaran-kemnaker-01.webp', width: 2172, height: 724, alt: 'Pelatihan Proteksi Kebakaran adalah pembelajaran kesiapsiagaan dan penanganan kebakaran dalam lingkungan kerja.' },
+  { key: 'ketinggian-ruang-terbatas', number: '05', title: 'Ketinggian & Ruang Terbatas', description: 'Pelatihan untuk pekerjaan dengan risiko khusus, termasuk akses, perancah, penyelamatan, dan ruang terbatas.', image: '/images/sections/pelatihan-ketinggian-ruang-terbatas-kemnaker-01.webp', width: 1817, height: 866, alt: 'Pelatihan Ketinggian dan Ruang Terbatas adalah pembelajaran pengendalian risiko akses, pekerjaan, dan penyelamatan di area khusus.' },
+];
+const programsByGroup = trainingGroups.map((group) => ({ ...group, programs: programs.filter((program) => program.category === group.key) }));
+const initialQuery = Astro.url.searchParams.get('q') ?? '';
 ---
-<SiteLayout title="Katalog Pelatihan | Adyuta Academy" description="Jelajahi 28 program pelatihan resmi Adyuta Academy.">
-  <Breadcrumb items={[{ label: 'Beranda', href: '/' }, { label: 'Pelatihan' }]} />
-  <PageHero eyebrow="28 program resmi" title="Katalog program pelatihan K3 Adyuta Academy" titleLines={['Katalog', 'program pelatihan K3', 'Adyuta Academy']} accentTitleText="Adyuta Academy" description="Pilih program pengembangan kompetensi sesuai bidang pekerjaan dan kebutuhan keselamatan kerja." fullBleed featuredImage={{ src: '/images/hero/katalog-layanan-pelatihan-k3-adyuta-academy.webp', alt: 'Katalog program pelatihan K3 Adyuta Academy' }} />
-  <section class="container catalog-content">
-    <form action="/pelatihan/" method="get" role="search" class="catalog-search">
-      <label for="catalog-query">Cari program pelatihan</label>
-      <div><input id="catalog-query" name="q" type="search" placeholder="Masukkan nama program" /><button type="submit">Cari ↗</button></div>
-    </form>
-    <p class="catalog-count" aria-live="polite">Menampilkan <strong id="catalog-visible-count">{programs.length}</strong> dari 28 program resmi.</p>
-    {programs.length > 0 ? (
-      <div class="program-grid">
-        {programs.map((program, index) => (
-          <article data-program-card class:list={['program-card', { 'is-pending': !program.available }]}>
-            <span class="program-number">{String(index + 1).padStart(2, '0')}</span>
-            <div class="program-body">
-              <span class="eyebrow">{program.available ? 'Materi tersedia' : 'Dalam persiapan'}</span>
-              <h2>{program.name}</h2>
-              <p>{program.description}</p>
-              {program.available ? (
-                <a class="card-link" href={'/pelatihan/' + program.entrySlug + '/'}>Lihat detail <b>↗</b></a>
-              ) : (
-                <span class="card-status">Detail program segera disiapkan</span>
-              )}
+
+<script is:inline>document.documentElement.classList.add('js');</script>
+
+<SiteLayout title="Program Pelatihan K3 | Adyuta Academy" description="Jelajahi 28 program pelatihan K3 Adyuta Academy untuk pengembangan kompetensi tenaga kerja di berbagai bidang industri.">
+  <div class="training-page">
+    <Breadcrumb items={[{ label: 'Beranda', href: '/' }, { label: 'Pelatihan' }]} />
+
+    <section class="aurora-hero" aria-labelledby="catalog-title">
+      <div class="aurora-hero__mesh" aria-hidden="true"></div>
+      <div class="aurora-hero__grain" aria-hidden="true"></div>
+      <div class="aurora-orb aurora-orb--one" data-parallax="0.12" aria-hidden="true"></div>
+      <div class="aurora-orb aurora-orb--two" data-parallax="0.2" aria-hidden="true"></div>
+      <div class="aurora-orb aurora-orb--three" data-parallax="0.08" aria-hidden="true"></div>
+      <div class="container aurora-hero__inner">
+        <div class="aurora-copy" data-reveal>
+          <span class="hero-kicker"><i></i> ADYUTA ACADEMY <b>·</b> LEARNING & COMPETENCY</span>
+          <p class="hero-overline">Temukan jalur kompetensi Anda</p>
+          <div class="catalog-hero-slider" data-catalog-hero-slider aria-roledescription="carousel" aria-label="Pesan utama katalog pelatihan">
+            <article class="catalog-hero-slide is-active" data-catalog-hero-slide role="group" aria-roledescription="slide" aria-label="1 dari 4">
+              <h1 id="catalog-title"><span class="hero-reveal-line"><span>Program Pelatihan K3</span></span><span class="hero-reveal-line"><span><em>Kemnaker</em> untuk Berbagai Bidang Kerja.</span></span></h1>
+              <p class="hero-description"><span>Jelajahi program untuk membangun keterampilan, kesiapan kerja, dan budaya keselamatan di lingkungan industri.</span></p>
+            </article>
+            <article class="catalog-hero-slide" data-catalog-hero-slide role="group" aria-roledescription="slide" aria-label="2 dari 4" aria-hidden="true">
+              <h2><span class="hero-reveal-line"><span>Bangun kompetensi</span></span><span class="hero-reveal-line"><span>untuk bekerja <em>lebih aman.</em></span></span></h2>
+              <p class="hero-description"><span>Mulai dari pengetahuan yang tepat, lalu kembangkan kesiapan untuk mengambil keputusan di lingkungan kerja.</span></p>
+            </article>
+            <article class="catalog-hero-slide" data-catalog-hero-slide role="group" aria-roledescription="slide" aria-label="3 dari 4" aria-hidden="true">
+              <h2><span class="hero-reveal-line"><span>Pahami risiko</span></span><span class="hero-reveal-line"><span>sebelum masuk ke <em>lapangan.</em></span></span></h2>
+              <p class="hero-description"><span>Pelajari konteks, ruang lingkup, dan langkah kerja yang membantu Anda bertindak lebih terukur.</span></p>
+            </article>
+            <article class="catalog-hero-slide" data-catalog-hero-slide role="group" aria-roledescription="slide" aria-label="4 dari 4" aria-hidden="true">
+              <h2><span class="hero-reveal-line"><span>Temukan jalur belajar</span></span><span class="hero-reveal-line"><span>sesuai <em>peran Anda.</em></span></span></h2>
+              <p class="hero-description"><span>Dari ahli K3, teknisi, hingga operator industri, pilih kompetensi yang paling dekat dengan kebutuhan kerja Anda.</span></p>
+            </article>
+          </div>
+          <div class="catalog-hero-controls" data-catalog-hero-controls aria-label="Kontrol pesan utama">
+            <button type="button" data-catalog-hero-prev aria-label="Pesan sebelumnya">←</button>
+            <div class="catalog-hero-dots" role="tablist" aria-label="Pilih pesan utama">
+              <button type="button" class="is-active" data-catalog-hero-dot="0" role="tab" aria-selected="true" aria-label="Pesan 1"></button>
+              <button type="button" data-catalog-hero-dot="1" role="tab" aria-selected="false" aria-label="Pesan 2"></button>
+              <button type="button" data-catalog-hero-dot="2" role="tab" aria-selected="false" aria-label="Pesan 3"></button>
+              <button type="button" data-catalog-hero-dot="3" role="tab" aria-selected="false" aria-label="Pesan 4"></button>
+            </div>
+            <button type="button" data-catalog-hero-next aria-label="Pesan berikutnya">→</button>
+          </div>
+          <div class="hero-actions">
+            <a class="hero-button hero-button--primary" href="#daftar-program">Jelajahi program <span aria-hidden="true">↘</span></a>
+            <a class="hero-button hero-button--ghost" href="/jadwal/">Lihat jadwal <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+
+        <div class="hero-showcase" data-reveal aria-label="Ringkasan katalog pelatihan">
+          <div class="showcase-glow" aria-hidden="true"></div>
+          <figure class="hero-image-frame">
+            <img src="/images/hero/katalog-layanan-pelatihan-k3-adyuta-academy.webp" alt="Pelatihan K3 Adyuta Academy adalah pembelajaran kompetensi keselamatan kerja bagi peserta dari berbagai bidang industri." width="2172" height="724" fetchpriority="high" />
+            <figcaption><span>28 PROGRAM / ADYUTA ACADEMY</span><b>↗</b></figcaption>
+          </figure>
+          <div class="floating-note floating-note--top"><span class="note-dot"></span><span>Belajar dengan tujuan</span></div>
+          <div class="floating-note floating-note--bottom"><span class="note-icon">↗</span><span>Temukan program yang tepat</span></div>
+        </div>
+      </div>
+      <div class="hero-footer container"><span>01 / DISCOVER</span><span>PELATIHAN · KOMPETENSI · KESELAMATAN</span><a href="#jelajahi">SCROLL TO EXPLORE <b>↓</b></a></div>
+    </section>
+
+    <section class="catalog-intro container" id="jelajahi" aria-labelledby="intro-title">
+      <div class="intro-heading" data-reveal>
+        <span class="section-kicker">PETA PROGRAM <b>— 01</b></span>
+        <h2 id="intro-title">Satu tempat untuk<br /><em>bertumbuh lebih jauh.</em></h2>
+      </div>
+      <p class="intro-copy" data-reveal>Mulai dari keahlian K3, pengoperasian peralatan, hingga kompetensi proteksi kebakaran dan pekerjaan khusus. Pilih bidang yang paling dekat dengan peran dan tujuan profesional Anda.</p>
+      <div class="bento-grid" data-reveal>
+        <a class="bento-tile bento-tile--featured" href="#daftar-program" data-filter-link="angkat-angkut">
+          <span class="tile-index">01 / LIFTING & TRANSPORT</span>
+          <div class="tile-visual tile-visual--orbit" aria-hidden="true"><span></span><i></i><b></b></div>
+          <div class="tile-bottom"><div><strong>{categoryCounts['angkat-angkut'].toString().padStart(2, '0')}</strong><span>Alat Angkat & Angkut</span></div><span class="tile-arrow">↗</span></div>
+        </a>
+        <a class="bento-tile bento-tile--mint" href="#daftar-program" data-filter-link="umum-listrik">
+          <span class="tile-index">02 / GENERAL & ELECTRICAL</span>
+          <div class="tile-icon tile-icon--shield" aria-hidden="true">✳</div>
+          <div class="tile-bottom"><div><strong>K3 Umum & Listrik</strong><span>{categoryCounts['umum-listrik']} program</span></div><span class="tile-arrow">↗</span></div>
+        </a>
+        <a class="bento-tile bento-tile--violet" href="#daftar-program" data-filter-link="pesawat-tekanan">
+          <span class="tile-index">03 / PRESSURE EQUIPMENT</span>
+          <div class="tile-icon tile-icon--machine" aria-hidden="true"><span></span><span></span><span></span></div>
+          <div class="tile-bottom"><div><strong>Pesawat Uap & Bejana</strong><span>{categoryCounts['pesawat-tekanan']} program</span></div><span class="tile-arrow">↗</span></div>
+        </a>
+        <a class="bento-tile bento-tile--dark" href="#daftar-program" data-filter-link="kebakaran">
+          <span class="tile-index">04 / FIRE SAFETY</span>
+          <div class="tile-icon tile-icon--flame" aria-hidden="true">〽</div>
+          <div class="tile-bottom"><div><strong>Proteksi Kebakaran</strong><span>{categoryCounts.kebakaran} program</span></div><span class="tile-arrow">↗</span></div>
+        </a>
+        <a class="bento-tile bento-tile--sand" href="#daftar-program" data-filter-link="ketinggian-ruang-terbatas">
+          <span class="tile-index">05 / HEIGHT & CONFINED SPACE</span>
+          <div class="tile-icon tile-icon--height" aria-hidden="true"><span></span><span></span><span></span></div>
+          <div class="tile-bottom"><div><strong>Ketinggian & Ruang Terbatas</strong><span>{categoryCounts['ketinggian-ruang-terbatas']} program</span></div><span class="tile-arrow">↗</span></div>
+        </a>
+      </div>
+    </section>
+
+    <section class="training-groups" aria-labelledby="groups-title">
+      <div class="container training-groups__heading" data-reveal>
+        <div><span class="section-kicker">LIMA JALUR KOMPETENSI <b>— 02</b></span><h2 id="groups-title">Program yang mengikuti<br /><em>kebutuhan lapangan.</em></h2></div>
+        <p>Setiap kelompok memiliki konteks kerja dan risiko yang berbeda. Kenali jalurnya sebelum memilih program.</p>
+      </div>
+      <div class="training-groups__list">
+        {trainingGroups.map((group, index) => (
+          <article class:list={['training-group', { 'training-group--reverse': index % 2 === 1, 'training-group--parallax': index === 2 || index === 4 }]}>
+            <div class="training-group__media">
+              <img src={group.image} alt={group.alt} width={group.width} height={group.height} loading={index === 0 ? 'eager' : 'lazy'} data-parallax={index === 2 || index === 4 ? '0.035' : undefined} />
+              <span class="training-group__number">{group.number}</span>
+            </div>
+            <div class="training-group__copy">
+              <span class="section-kicker">{group.number} / {group.key.replaceAll('-', ' ').toUpperCase()}</span>
+              <h3>{group.title}</h3>
+              <p>{group.description}</p>
+              <div class="training-group__meta"><span>{categoryCounts[group.key as keyof typeof categoryCounts]} program</span><a href={`#daftar-program`} data-filter-link={group.key}>Lihat program <b>↗</b></a></div>
             </div>
           </article>
         ))}
       </div>
-    ) : null}
-    <div class="no-results" id="catalog-no-results" hidden><h2>Program tidak ditemukan</h2><p>Coba kata kunci atau nama program yang berbeda.</p></div>
-  </section>
+    </section>
+
+    <section class="program-section" id="daftar-program" aria-labelledby="program-title">
+      <div class="container">
+        <div class="program-heading" data-reveal>
+          <div><span class="section-kicker">THE PROGRAM LIBRARY <b>— 03</b></span><h2 id="program-title">Pilih langkah <em>berikutnya.</em></h2></div>
+          <p>Gunakan pencarian atau filter bidang untuk menemukan program yang sesuai.</p>
+        </div>
+
+        <div class="catalog-toolbar" data-reveal>
+          <label class="catalog-search"><span aria-hidden="true">⌕</span><input id="catalog-query" type="search" value={initialQuery} placeholder="Cari nama program, bidang, atau kompetensi..." autocomplete="off" /><kbd>/</kbd></label>
+          <div class="filter-list" role="group" aria-label="Filter bidang pelatihan">
+            <button class="filter-chip is-active" type="button" data-filter="semua" aria-pressed="true">Semua <span>{categoryCounts.semua}</span></button>
+            <button class="filter-chip" type="button" data-filter="umum-listrik" aria-pressed="false">K3 Umum & Listrik <span>{categoryCounts['umum-listrik']}</span></button>
+            <button class="filter-chip" type="button" data-filter="pesawat-tekanan" aria-pressed="false">Pesawat Uap & Bejana <span>{categoryCounts['pesawat-tekanan']}</span></button>
+            <button class="filter-chip" type="button" data-filter="angkat-angkut" aria-pressed="false">Alat Angkat & Angkut <span>{categoryCounts['angkat-angkut']}</span></button>
+            <button class="filter-chip" type="button" data-filter="kebakaran" aria-pressed="false">Kebakaran <span>{categoryCounts.kebakaran}</span></button>
+            <button class="filter-chip" type="button" data-filter="ketinggian-ruang-terbatas" aria-pressed="false">Ketinggian & Ruang Terbatas <span>{categoryCounts['ketinggian-ruang-terbatas']}</span></button>
+          </div>
+        </div>
+
+        <div class="results-meta"><p>Menampilkan <strong id="catalog-visible-count">{programs.length}</strong> dari {programs.length} program</p><span>DIKURASI UNTUK DUNIA KERJA</span></div>
+        <div class="program-catalog" id="program-grid">
+          {programsByGroup.map((group) => (
+            <section class:list={['catalog-group', `catalog-group--${group.key}`]} data-group-section={group.key} aria-labelledby={`group-title-${group.key}`}>
+              <header class="catalog-group__header">
+                <div><span class="section-kicker">{group.number} / {group.key.replaceAll('-', ' ').toUpperCase()}</span><h3 id={`group-title-${group.key}`}>{group.title}</h3></div>
+                <p>{group.description}</p>
+                <span class="catalog-group__count">{group.programs.length.toString().padStart(2, '0')} PROGRAM</span>
+              </header>
+              <div class="program-grid">
+                {group.programs.map((program, groupIndex) => {
+                  const index = programs.indexOf(program);
+                  return <article data-program-card data-category={program.category} data-search={`${program.name} ${program.description} ${program.category}`.toLocaleLowerCase('id')} class:list={['program-card', { 'is-pending': !program.available, 'program-card--featured': groupIndex === 0, 'program-card--wide': group.key === 'pesawat-tekanan' && groupIndex === 1 }]} style={`--card-index: ${index}`}>
+                    <div class="program-card__top"><span class="program-index">{String(index + 1).padStart(2, '0')}</span><span class:list={['availability', { 'availability--pending': !program.available }]}><i></i>{program.available ? 'Materi tersedia' : 'Segera hadir'}</span></div>
+                    <div class="program-card__art" aria-hidden="true"><span class="art-ring"></span><span class="art-core">{String(index + 1).padStart(2, '0')}</span><span class="art-spark">✳</span></div>
+                    <div class="program-card__content">
+                      <span class="program-category">{program.category === 'umum-listrik' ? 'K3 UMUM & LISTRIK' : program.category === 'pesawat-tekanan' ? 'PESAWAT UAP & BEJANA' : program.category === 'angkat-angkut' ? 'ALAT ANGKAT & ANGKUT' : program.category === 'kebakaran' ? 'PROTEKSI KEBAKARAN' : 'KETINGGIAN & RUANG TERBATAS'}</span>
+                      <h4>{program.name}</h4>
+                      <p>{program.description}</p>
+                      {program.available ? <a class="program-link" href={'/pelatihan/' + program.entrySlug + '/'}>Jelajahi program <span aria-hidden="true">↗</span></a> : <span class="program-pending">Informasi program sedang disiapkan</span>}
+                    </div>
+                  </article>;
+                })}
+              </div>
+            </section>
+          ))}
+        </div>
+        <div class="no-results" id="catalog-no-results" hidden><span>✳</span><h3>Belum menemukan programnya?</h3><p>Coba kata kunci lain atau pilih bidang yang berbeda.</p><button type="button" id="reset-catalog">Reset pencarian</button></div>
+      </div>
+    </section>
+
+    <section class="closing-cta container" data-reveal>
+      <div class="cta-glow" aria-hidden="true"></div>
+      <div class="cta-content"><span class="section-kicker">YOUR NEXT STEP <b>— 04</b></span><h2>Belum yakin program<br />mana yang Anda butuhkan?</h2><p>Diskusikan kebutuhan kompetensi tim Anda bersama Adyuta Academy. Kami siap membantu menemukan titik awal yang tepat.</p><a href="/kontak/" class="cta-button">Konsultasikan kebutuhan <span>↗</span></a></div>
+      <div class="cta-mark" aria-hidden="true"><span>A</span><i></i><b></b></div>
+    </section>
+  </div>
 
   <script>
+    const catalogHero = document.querySelector<HTMLElement>('[data-catalog-hero-slider]');
+    const catalogHeroSlides = Array.from(document.querySelectorAll<HTMLElement>('[data-catalog-hero-slide]'));
+    const catalogHeroDots = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-catalog-hero-dot]'));
+    const catalogHeroPrevious = document.querySelector<HTMLButtonElement>('[data-catalog-hero-prev]');
+    const catalogHeroNext = document.querySelector<HTMLButtonElement>('[data-catalog-hero-next]');
+    const catalogHeroReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    let catalogHeroIndex = 0;
+    let catalogHeroTimer: number | undefined;
+
+    function showCatalogHeroSlide(nextIndex: number) {
+      if (!catalogHeroSlides.length) return;
+      catalogHeroIndex = (nextIndex + catalogHeroSlides.length) % catalogHeroSlides.length;
+      catalogHeroSlides.forEach((slide, index) => {
+        const active = index === catalogHeroIndex;
+        slide.classList.toggle('is-active', active);
+        slide.setAttribute('aria-hidden', String(!active));
+      });
+      catalogHeroDots.forEach((dot, index) => {
+        const active = index === catalogHeroIndex;
+        dot.classList.toggle('is-active', active);
+        dot.setAttribute('aria-selected', String(active));
+      });
+    }
+
+    function stopCatalogHeroTimer() {
+      if (catalogHeroTimer) window.clearInterval(catalogHeroTimer);
+      catalogHeroTimer = undefined;
+    }
+
+    function startCatalogHeroTimer() {
+      stopCatalogHeroTimer();
+      if (!catalogHero || catalogHeroReducedMotion.matches || catalogHeroSlides.length < 2) return;
+      catalogHeroTimer = window.setInterval(() => showCatalogHeroSlide(catalogHeroIndex + 1), 6200);
+    }
+
+    catalogHeroPrevious?.addEventListener('click', () => { showCatalogHeroSlide(catalogHeroIndex - 1); startCatalogHeroTimer(); });
+    catalogHeroNext?.addEventListener('click', () => { showCatalogHeroSlide(catalogHeroIndex + 1); startCatalogHeroTimer(); });
+    catalogHeroDots.forEach((dot) => dot.addEventListener('click', () => {
+      showCatalogHeroSlide(Number(dot.dataset.catalogHeroDot ?? 0));
+      startCatalogHeroTimer();
+    }));
+    catalogHero?.addEventListener('mouseenter', stopCatalogHeroTimer);
+    catalogHero?.addEventListener('mouseleave', startCatalogHeroTimer);
+    catalogHero?.addEventListener('focusin', stopCatalogHeroTimer);
+    catalogHero?.addEventListener('focusout', startCatalogHeroTimer);
+    catalogHeroReducedMotion.addEventListener?.('change', startCatalogHeroTimer);
+    startCatalogHeroTimer();
+
     const searchInput = document.querySelector<HTMLInputElement>('#catalog-query');
     const cards = Array.from(document.querySelectorAll<HTMLElement>('[data-program-card]'));
+    const filterButtons = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-filter]'));
     const count = document.querySelector<HTMLElement>('#catalog-visible-count');
     const empty = document.querySelector<HTMLElement>('#catalog-no-results');
-    document.querySelector('form.catalog-search')?.addEventListener('submit', (event) => event.preventDefault());
-    searchInput?.addEventListener('input', () => {
-      const term = searchInput.value.trim().toLocaleLowerCase('id');
+    const reset = document.querySelector<HTMLButtonElement>('#reset-catalog');
+    const groupSections = Array.from(document.querySelectorAll<HTMLElement>('[data-group-section]'));
+    let activeFilter = 'semua';
+
+    function filterPrograms() {
+      const term = searchInput?.value.trim().toLocaleLowerCase('id') ?? '';
       let visible = 0;
       for (const card of cards) {
-        const matches = card.textContent.toLocaleLowerCase('id').includes(term);
-        card.hidden = !matches;
-        if (matches) visible += 1;
+        const matchesText = (card.dataset.search ?? '').includes(term);
+        const matchesCategory = activeFilter === 'semua' || card.dataset.category === activeFilter;
+        const show = matchesText && matchesCategory;
+        card.hidden = !show;
+        if (show) visible += 1;
       }
       if (count) count.textContent = String(visible);
       if (empty) empty.hidden = visible > 0;
+      groupSections.forEach((section) => {
+        section.hidden = !section.querySelector('[data-program-card]:not([hidden])');
+      });
+    }
+
+    searchInput?.addEventListener('input', filterPrograms);
+    filterButtons.forEach((button) => button.addEventListener('click', () => {
+      activeFilter = button.dataset.filter ?? 'semua';
+      filterButtons.forEach((item) => {
+        const active = item === button;
+        item.classList.toggle('is-active', active);
+        item.setAttribute('aria-pressed', String(active));
+      });
+      filterPrograms();
+    }));
+    document.querySelectorAll<HTMLAnchorElement>('[data-filter-link]').forEach((link) => link.addEventListener('click', () => {
+      const target = link.dataset.filterLink ?? 'semua';
+      const button = filterButtons.find((item) => item.dataset.filter === target);
+      button?.click();
+    }));
+    reset?.addEventListener('click', () => {
+      if (searchInput) searchInput.value = '';
+      filterButtons.find((button) => button.dataset.filter === 'semua')?.click();
+      searchInput?.focus();
     });
+    document.addEventListener('keydown', (event) => {
+      if (event.key === '/' && !(event.target instanceof HTMLInputElement) && !(event.target instanceof HTMLTextAreaElement)) {
+        event.preventDefault();
+        searchInput?.focus();
+      }
+      if (event.key === 'Escape' && document.activeElement === searchInput) {
+        if (searchInput) searchInput.value = '';
+        filterPrograms();
+        searchInput?.blur();
+      }
+    });
+
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const parallaxLayers = Array.from(document.querySelectorAll<HTMLElement>('[data-parallax]'));
+    if (!reducedMotion && parallaxLayers.length) {
+      let ticking = false;
+      const updateParallax = () => {
+        const scrollY = window.scrollY;
+        parallaxLayers.forEach((layer) => {
+          const speed = Number(layer.dataset.parallax ?? 0.1);
+          layer.style.setProperty('--parallax-y', `${scrollY * speed}px`);
+        });
+        ticking = false;
+      };
+      window.addEventListener('scroll', () => {
+        if (!ticking) {
+          window.requestAnimationFrame(updateParallax);
+          ticking = true;
+        }
+      }, { passive: true });
+      updateParallax();
+    }
+
+    if (!reducedMotion && 'IntersectionObserver' in window) {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      document.querySelectorAll('[data-reveal]').forEach((element) => observer.observe(element));
+    } else {
+      document.querySelectorAll('[data-reveal]').forEach((element) => element.classList.add('is-visible'));
+    }
+    filterPrograms();
   </script>
 </SiteLayout>
+
 <style>
-.catalog-content { padding-block: 42px 100px; }
-[hidden] { display: none !important; }
-.catalog-search { max-width: 620px; margin-bottom: 20px; }
-.catalog-search label { display: block; margin-bottom: 8px; font-size: .8rem; font-weight: 800; }
-.catalog-search div { display: flex; background: white; border: 1px solid var(--color-line); }
-.catalog-search input { flex: 1; min-width: 0; padding: 14px 16px; border: 0; background: transparent; }
-.catalog-search button { padding: 0 22px; color: white; border: 0; background: var(--color-ink); font-weight: 750; cursor: pointer; }
-.catalog-count { margin: 0 0 24px; color: var(--color-muted); font-size: .88rem; }
-.program-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
-.program-card { display: grid; grid-template-columns: 42px minmax(0, 1fr); gap: 16px; min-height: 220px; padding: 24px; background: white; border: 1px solid var(--color-line); }
-.program-number { color: var(--color-orange); font-size: .82rem; font-weight: 850; }
-.program-body { display: flex; flex-direction: column; align-items: flex-start; }
-.program-body h2 { margin: 12px 0 8px; font-size: 1.2rem; line-height: 1.25; letter-spacing: -.03em; }
-.program-body p { margin: 0 0 18px; color: var(--color-muted); font-size: .9rem; }
-.eyebrow { font-size: .7rem; font-weight: 850; letter-spacing: .08em; text-transform: uppercase; }
-.card-link,.card-status { display: flex; justify-content: space-between; gap: 12px; margin-top: auto; padding-top: 12px; font-size: .82rem; font-weight: 800; }
-.card-link b { color: var(--color-orange); }
-.card-status { color: var(--color-muted); font-weight: 650; }
-.no-results { padding: 48px 24px; border: 1px solid var(--color-line); text-align: center; }
-.no-results p { color: var(--color-muted); }
-@media(max-width:650px) { .program-grid { grid-template-columns: 1fr; } .program-card { min-height: 190px; } }
+.training-page { overflow: clip; background: #f5f6f3; }
+.aurora-hero { position: relative; isolation: isolate; min-height: 690px; overflow: hidden; color: #f7fbf8; background: #071c28; }
+.aurora-hero__mesh { position: absolute; z-index: -3; inset: -20%; background: radial-gradient(ellipse at 73% 25%, rgb(10 224 165 / 78%) 0%, transparent 27%), radial-gradient(ellipse at 28% 68%, rgb(83 75 201 / 66%) 0%, transparent 31%), radial-gradient(ellipse at 56% 85%, rgb(7 129 151 / 62%) 0%, transparent 35%), radial-gradient(ellipse at 87% 76%, rgb(3 89 95 / 65%) 0%, transparent 27%), linear-gradient(130deg, #10152e 0%, #092e3a 48%, #071c28 100%); filter: blur(34px); transform: scale(1.12); animation: aurora-drift 20s ease-in-out infinite alternate; }
+.aurora-hero__grain { position: absolute; z-index: -1; inset: 0; opacity: .13; pointer-events: none; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E"); }
+.aurora-hero::after { position: absolute; z-index: -2; inset: 0; content: ''; background: linear-gradient(90deg, rgb(4 19 31 / 68%) 0%, rgb(4 19 31 / 38%) 48%, rgb(4 19 31 / 5%) 100%), linear-gradient(0deg, #071c28 0%, transparent 22%); }
+.aurora-orb { position: absolute; z-index: -1; width: 390px; aspect-ratio: 1; border: 1px solid rgb(255 255 255 / 12%); border-radius: 50%; background: radial-gradient(circle at 35% 35%, rgb(255 255 255 / 16%), rgb(255 255 255 / 2%) 42%, transparent 70%); box-shadow: inset 0 0 70px rgb(255 255 255 / 5%), 0 0 90px rgb(32 225 173 / 10%); transform: translate3d(0, var(--parallax-y, 0), 0); pointer-events: none; }
+.aurora-orb--one { top: 3%; right: 4%; width: 430px; }
+.aurora-orb--two { bottom: -30%; right: 31%; width: 300px; border-color: rgb(159 140 255 / 20%); }
+.aurora-orb--three { top: 27%; left: 40%; width: 160px; }
+.aurora-hero__inner { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(320px, .9fr); gap: 54px; align-items: center; min-height: 610px; padding-block: 76px 60px; }
+.aurora-copy { max-width: 650px; }
+.hero-kicker,.section-kicker { display: inline-flex; align-items: center; gap: 10px; font-size: .68rem; font-weight: 850; letter-spacing: .15em; }
+.hero-kicker { color: rgb(242 250 247 / 76%); }
+.hero-kicker i { width: 8px; height: 8px; border-radius: 50%; background: #42edb4; box-shadow: 0 0 16px #42edb4; }
+.hero-kicker b { color: #63e9c0; }
+.hero-overline { margin: 60px 0 10px; color: #7ef0cc; font-size: .78rem; font-weight: 750; letter-spacing: .08em; }
+.catalog-hero-slider { position: relative; min-height: 270px; }
+.catalog-hero-slide { display: none; }
+.catalog-hero-slide.is-active { display: block; }
+.catalog-hero-slide h1,.catalog-hero-slide h2 { margin: 0; font-size: clamp(3rem, 6.2vw, 5.8rem); line-height: .99; letter-spacing: -.075em; font-weight: 850; }
+.catalog-hero-slide h2 { font-size: clamp(2.85rem, 5.8vw, 5.35rem); }
+.catalog-hero-slide h1 em,.catalog-hero-slide h2 em { color: #79edc6; font-style: normal; text-shadow: 0 0 42px rgb(71 232 180 / 20%); }
+.hero-reveal-line { display: block; overflow: hidden; }
+.hero-reveal-line > span { display: block; }
+.catalog-hero-slide.is-active .hero-reveal-line > span { animation: catalog-text-reveal .85s cubic-bezier(.16,1,.3,1) both; }
+.catalog-hero-slide.is-active .hero-reveal-line:nth-child(2) > span { animation-delay: .06s; }
+.catalog-hero-slide.is-active .hero-description > span { display: block; animation: catalog-copy-reveal .72s cubic-bezier(.16,1,.3,1) .16s both; }
+.hero-description { max-width: 520px; margin: 25px 0 30px; color: rgb(241 248 245 / 76%); font-size: clamp(1rem, 1.4vw, 1.15rem); line-height: 1.75; }
+.catalog-hero-controls { display: flex; align-items: center; gap: 13px; margin: 3px 0 25px; }
+.catalog-hero-controls button { display: grid; width: 29px; height: 29px; place-items: center; padding: 0; border: 1px solid rgb(255 255 255 / 24%); border-radius: 50%; color: rgb(242 250 247 / 82%); background: rgb(255 255 255 / 6%); cursor: pointer; }
+.catalog-hero-controls button:hover,.catalog-hero-controls button:focus-visible { border-color: #81efca; color: #062b2c; background: #81efca; outline: none; }
+.catalog-hero-dots { display: flex; align-items: center; gap: 6px; }
+.catalog-hero-dots button { width: 7px; height: 7px; border: 0; color: transparent; background: rgb(255 255 255 / 34%); }
+.catalog-hero-dots button.is-active { width: 22px; border-radius: 999px; background: #81efca; }
+@keyframes catalog-text-reveal { from { opacity: 0; transform: translateY(105%); } to { opacity: 1; transform: translateY(0); } }
+@keyframes catalog-copy-reveal { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.hero-button { display: inline-flex; align-items: center; gap: 26px; min-height: 52px; padding: 0 20px; border: 1px solid rgb(255 255 255 / 28%); border-radius: 999px; font-size: .85rem; font-weight: 800; transition: transform .25s ease, box-shadow .25s ease, background .25s ease; }
+.hero-button:hover { transform: translateY(-3px); }
+.hero-button--primary { color: #062b2c; border-color: #81efca; background: linear-gradient(135deg, #a0f7d8, #42dcb4); box-shadow: 0 12px 32px rgb(32 224 171 / 24%), inset 0 1px 0 rgb(255 255 255 / 85%); }
+.hero-button--primary:hover { box-shadow: 0 16px 38px rgb(32 224 171 / 34%), inset 0 1px 0 white; }
+.hero-button--ghost { color: white; background: rgb(255 255 255 / 6%); backdrop-filter: blur(14px); }
+.hero-button span { font-size: 1.1rem; }
+.hero-showcase { position: relative; display: grid; place-items: center; min-height: 440px; }
+.showcase-glow { position: absolute; width: 82%; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle, rgb(43 235 178 / 24%), rgb(80 73 190 / 12%) 45%, transparent 70%); filter: blur(18px); }
+.hero-image-frame { position: relative; width: min(100%, 430px); aspect-ratio: 1.16 / 1; margin: 0; overflow: hidden; border: 1px solid rgb(255 255 255 / 28%); border-radius: 28px; background: #14232d; box-shadow: 0 28px 80px rgb(0 0 0 / 28%), inset 0 1px 1px rgb(255 255 255 / 24%); transform: rotate(3deg); }
+.hero-image-frame::after { position: absolute; inset: 16px; border: 1px solid rgb(255 255 255 / 46%); content: ''; pointer-events: none; }
+.hero-image-frame img { width: 100%; height: 100%; object-fit: cover; object-position: center; filter: saturate(.92) contrast(1.04); }
+.hero-image-frame figcaption { position: absolute; right: 23px; bottom: 20px; left: 23px; z-index: 1; display: flex; align-items: center; justify-content: space-between; gap: 12px; color: #fff; font-size: .62rem; font-weight: 850; letter-spacing: .12em; text-shadow: 0 2px 15px rgb(0 0 0 / 60%); }
+.hero-image-frame figcaption b { color: #8af0d1; font-size: 1rem; }
+.showcase-card { position: relative; width: min(100%, 360px); min-height: 405px; padding: 23px; overflow: hidden; border: 1px solid rgb(255 255 255 / 24%); border-radius: 28px; background: linear-gradient(145deg, rgb(255 255 255 / 17%), rgb(255 255 255 / 5%)); box-shadow: 0 28px 80px rgb(0 0 0 / 28%), inset 0 1px 1px rgb(255 255 255 / 24%), inset 0 -1px 0 rgb(255 255 255 / 8%); backdrop-filter: blur(22px); transform: rotate(3deg); }
+.showcase-topline,.showcase-bottom { display: flex; justify-content: space-between; color: rgb(240 250 246 / 62%); font-size: .57rem; font-weight: 800; letter-spacing: .12em; }
+.showcase-symbol { position: relative; display: flex; align-items: center; justify-content: center; gap: 8px; height: 150px; margin-top: 20px; }
+.showcase-symbol span { display: block; width: 70px; aspect-ratio: 1; border: 1px solid rgb(255 255 255 / 48%); border-radius: 22px; background: linear-gradient(145deg, rgb(135 255 219 / 30%), rgb(255 255 255 / 3%)); box-shadow: inset 0 2px 10px rgb(255 255 255 / 20%), 0 12px 30px rgb(0 0 0 / 15%); transform: rotate(45deg); }
+.showcase-symbol span:nth-child(2) { width: 94px; border-color: rgb(125 243 205 / 70%); background: linear-gradient(145deg, rgb(89 236 191 / 45%), rgb(74 85 185 / 35%)); }
+.showcase-symbol span:nth-child(3) { width: 52px; }
+.showcase-label { margin: 12px 0 0; color: #8af0d1; font-size: .62rem; font-weight: 850; letter-spacing: .18em; }
+.showcase-card > strong { display: block; margin-top: -3px; font-size: 5.5rem; line-height: 1.1; letter-spacing: -.08em; }
+.showcase-card > strong span { color: #82edc8; font-size: 3rem; }
+.showcase-caption { max-width: 200px; margin: 0 0 22px; color: rgb(242 250 247 / 70%); font-size: .83rem; line-height: 1.5; }
+.showcase-bottom { padding-top: 15px; border-top: 1px solid rgb(255 255 255 / 18%); }
+.showcase-bottom span:last-child { color: #80efca; font-size: 1rem; }
+.floating-note { position: absolute; display: inline-flex; align-items: center; gap: 9px; padding: 12px 15px; border: 1px solid rgb(255 255 255 / 24%); border-radius: 14px; color: #f3faf7; background: rgb(12 36 48 / 58%); box-shadow: 0 12px 35px rgb(0 0 0 / 18%), inset 0 1px 0 rgb(255 255 255 / 12%); backdrop-filter: blur(16px); font-size: .72rem; font-weight: 750; }
+.floating-note--top { top: 15%; right: -1%; }
+.floating-note--bottom { bottom: 14%; left: -4%; }
+.note-dot { width: 8px; height: 8px; border-radius: 50%; background: #76eac5; box-shadow: 0 0 12px #76eac5; }
+.note-icon { display: grid; width: 24px; height: 24px; place-items: center; border-radius: 8px; color: #062b2c; background: #8df0cf; }
+.hero-footer { position: relative; z-index: 2; display: flex; justify-content: space-between; gap: 18px; padding-block: 17px; border-top: 1px solid rgb(255 255 255 / 17%); color: rgb(241 248 245 / 57%); font-size: .59rem; font-weight: 800; letter-spacing: .14em; }
+.hero-footer a { color: #8af0d1; }
+.hero-footer b { margin-left: 8px; }
+.catalog-intro { padding-block: 112px 100px; }
+.intro-heading { display: inline-block; width: 52%; vertical-align: top; }
+.section-kicker { color: #438f7c; }
+.section-kicker b { color: #9aa7a0; }
+.intro-heading h2,.program-heading h2 { margin: 18px 0 0; font-size: clamp(2.5rem, 4.4vw, 4.25rem); line-height: 1.02; letter-spacing: -.065em; }
+.intro-heading h2 em,.program-heading h2 em { color: #239d7c; font-style: normal; }
+.intro-copy { display: inline-block; width: 39%; margin: 45px 0 0 7%; color: #62736d; font-size: 1rem; line-height: 1.85; vertical-align: top; }
+.bento-grid { display: grid; grid-template-columns: 1.25fr 1fr 1fr; grid-template-rows: 220px 220px; gap: 16px; margin-top: 58px; }
+.bento-tile { position: relative; display: flex; flex-direction: column; justify-content: space-between; min-width: 0; padding: 22px; overflow: hidden; border: 1px solid rgb(255 255 255 / 72%); border-radius: 25px; box-shadow: 0 15px 35px rgb(25 53 44 / 7%), inset 0 1px 1px rgb(255 255 255 / 85%); transition: transform .35s cubic-bezier(.2,.8,.2,1), box-shadow .35s ease; }
+.bento-tile:hover { transform: translateY(-6px); box-shadow: 0 24px 48px rgb(25 53 44 / 12%), inset 0 1px 1px white; }
+.bento-tile--featured { grid-row: span 2; color: white; border-color: rgb(255 255 255 / 18%); background: radial-gradient(circle at 70% 38%, rgb(36 216 171 / 48%), transparent 40%), linear-gradient(145deg, #142c3a, #0c2430 75%); }
+.bento-tile--mint { color: #123d36; background: linear-gradient(145deg, #d9f5e9, #b8e7d7); }
+.bento-tile--violet { color: #31265f; background: linear-gradient(145deg, #e8e1ff, #d0c4fa); }
+.bento-tile--dark { color: #f6faf8; border-color: #263e43; background: linear-gradient(145deg, #28434a, #152c35); }
+.bento-tile--sand { color: #51422d; background: linear-gradient(145deg, #f3ead8, #e7d9bd); }
+.tile-index { position: relative; z-index: 2; font-size: .58rem; font-weight: 850; letter-spacing: .15em; opacity: .72; }
+.tile-bottom { position: relative; z-index: 2; display: flex; align-items: end; justify-content: space-between; gap: 12px; }
+.tile-bottom div { display: grid; gap: 2px; }
+.tile-bottom strong { font-size: 1.12rem; line-height: 1.2; letter-spacing: -.03em; }
+.bento-tile--featured .tile-bottom strong { font-size: 4.4rem; letter-spacing: -.08em; }
+.tile-bottom span:not(.tile-arrow) { font-size: .73rem; opacity: .72; }
+.tile-arrow { display: grid; width: 38px; height: 38px; place-items: center; border: 1px solid currentColor; border-radius: 50%; font-size: 1.1rem; transition: transform .25s ease, background .25s ease; }
+.bento-tile:hover .tile-arrow { transform: rotate(45deg); background: rgb(255 255 255 / 18%); }
+.tile-visual--orbit { position: absolute; inset: 15% 0 15%; display: grid; place-items: center; }
+.tile-visual--orbit span { width: 190px; aspect-ratio: 1; border: 1px solid rgb(122 241 204 / 44%); border-radius: 50%; box-shadow: 0 0 65px rgb(62 224 177 / 16%), inset 0 0 45px rgb(62 224 177 / 8%); }
+.tile-visual--orbit i,.tile-visual--orbit b { position: absolute; display: block; width: 80px; aspect-ratio: 1; border-radius: 22px; background: linear-gradient(145deg, #8df0d0, #248f89); box-shadow: 0 18px 35px rgb(0 0 0 / 18%), inset 0 2px 8px rgb(255 255 255 / 60%); transform: rotate(45deg); }
+.tile-visual--orbit b { width: 45px; margin: 120px 0 0 140px; background: linear-gradient(145deg, #b4a7ff, #6b5ac4); }
+.tile-icon { position: absolute; top: 43px; right: 34px; display: grid; place-items: center; width: 76px; height: 76px; border-radius: 24px; font-size: 2.1rem; box-shadow: 9px 12px 22px rgb(27 57 47 / 12%), inset 3px 3px 8px rgb(255 255 255 / 90%), inset -4px -5px 9px rgb(40 75 63 / 10%); }
+.tile-icon--shield { color: #237a68; background: linear-gradient(145deg, #f1fff8, #a8dfca); }
+.tile-icon--flame { color: #ffbd89; background: linear-gradient(145deg, #526e73, #203b43); }
+.tile-icon--machine { display: flex; gap: 5px; background: linear-gradient(145deg, #f8f4ff, #c5b7f0); }
+.tile-icon--machine span { width: 9px; height: 34px; border-radius: 8px; background: linear-gradient(#8975db, #4f3f9c); box-shadow: inset 2px 2px 3px rgb(255 255 255 / 65%); }
+.tile-icon--machine span:nth-child(2) { height: 47px; }
+.tile-icon--height { gap: 5px; background: linear-gradient(145deg, #fffaf0, #e1d1ad); }
+.tile-icon--height span { width: 5px; height: 40px; border-radius: 4px; background: #9b8050; transform: rotate(24deg); }
+.tile-icon--height span:nth-child(2) { height: 53px; }
+.training-groups { padding: 112px 0 0; background: #f5f3ed; }
+.training-groups__heading { display: flex; align-items: end; justify-content: space-between; gap: 40px; padding-bottom: 62px; }
+.training-groups__heading h2 { margin: 18px 0 0; font-size: clamp(2.5rem, 4.4vw, 4.25rem); line-height: 1.02; letter-spacing: -.065em; }
+.training-groups__heading h2 em { color: #239d7c; font-style: normal; }
+.training-groups__heading > p { max-width: 330px; margin: 0 0 7px; color: #62736d; font-size: .9rem; line-height: 1.75; }
+.training-group { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(320px, .9fr); min-height: 470px; }
+.training-group--reverse { grid-template-columns: minmax(320px, .9fr) minmax(0, 1.1fr); }
+.training-group__media { position: relative; min-height: 470px; overflow: hidden; background: #14232d; }
+.training-group__media::after { position: absolute; inset: 0; background: linear-gradient(90deg, rgb(20 35 45 / 4%) 0%, rgb(20 35 45 / 12%) 55%, rgb(20 35 45 / 62%) 100%); content: ''; pointer-events: none; }
+.training-group--reverse .training-group__media::after { background: linear-gradient(270deg, rgb(20 35 45 / 4%) 0%, rgb(20 35 45 / 12%) 55%, rgb(20 35 45 / 62%) 100%); }
+.training-group__media img { position: absolute; inset: -6% 0; width: 100%; height: 112%; object-fit: cover; object-position: center; transform: translate3d(0, var(--parallax-y, 0), 0) scale(1.04); will-change: transform; }
+.training-group__number { position: absolute; right: 32px; bottom: 25px; z-index: 1; color: rgb(255 255 255 / 78%); font-size: clamp(4rem, 8vw, 8rem); font-weight: 850; line-height: .8; letter-spacing: -.12em; text-shadow: 0 4px 25px rgb(0 0 0 / 25%); }
+.training-group__copy { display: flex; flex-direction: column; justify-content: center; padding: clamp(35px, 6vw, 88px); background: #fff; }
+.training-group--reverse .training-group__copy { grid-column: 1; grid-row: 1; }
+.training-group--reverse .training-group__media { grid-column: 2; grid-row: 1; }
+.training-group__copy h3 { max-width: 520px; margin: 18px 0 16px; color: #183b32; font-size: clamp(2.2rem, 4vw, 4rem); line-height: .98; letter-spacing: -.065em; }
+.training-group__copy > p { max-width: 500px; margin: 0; color: #62736d; font-size: 1rem; line-height: 1.75; }
+.training-group__meta { display: flex; align-items: center; justify-content: space-between; gap: 20px; max-width: 500px; margin-top: 35px; padding-top: 16px; border-top: 1px solid #dce7e0; color: #438f7c; font-size: .68rem; font-weight: 850; letter-spacing: .1em; text-transform: uppercase; }
+.training-group__meta a { color: #183b32; }
+.training-group__meta b { margin-left: 8px; color: #e66a32; font-size: 1rem; }
+.program-section { padding-block: 104px 112px; background: #eaf0ec; }
+.program-heading { display: flex; align-items: end; justify-content: space-between; gap: 35px; margin-bottom: 42px; }
+.program-heading h2 { font-size: clamp(2.5rem, 4.2vw, 4rem); }
+.program-heading > p { max-width: 330px; margin: 0 0 7px; color: #687a73; font-size: .9rem; }
+.catalog-toolbar { display: grid; gap: 20px; padding: 18px; border: 1px solid rgb(255 255 255 / 90%); border-radius: 22px; background: rgb(255 255 255 / 68%); box-shadow: 0 14px 36px rgb(30 62 49 / 6%), inset 0 1px 1px white; backdrop-filter: blur(12px); }
+.catalog-search { display: flex; align-items: center; gap: 12px; min-height: 50px; padding: 0 15px; border: 1px solid #dce7e0; border-radius: 13px; background: #fbfdfb; box-shadow: inset 2px 2px 5px rgb(28 60 45 / 3%), 0 3px 8px rgb(255 255 255 / 80%); }
+.catalog-search > span { color: #438f7c; font-size: 1.5rem; }
+.catalog-search input { flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; color: #183b32; font-size: .88rem; }
+.catalog-search input::placeholder { color: #8c9a92; }
+.catalog-search kbd { padding: 3px 7px; border: 1px solid #dce7e0; border-radius: 5px; color: #8c9a92; background: white; font-size: .68rem; }
+.filter-list { display: flex; flex-wrap: wrap; gap: 8px; }
+.filter-chip { display: inline-flex; align-items: center; gap: 9px; min-height: 37px; padding: 0 13px; border: 1px solid #d9e4dc; border-radius: 999px; color: #56675f; background: #fff; font-size: .75rem; font-weight: 750; cursor: pointer; transition: .2s ease; }
+.filter-chip span { display: grid; min-width: 20px; height: 20px; place-items: center; border-radius: 50%; color: #6b7b72; background: #eef3ef; font-size: .64rem; }
+.filter-chip:hover { border-color: #72bda5; color: #1e7d65; }
+.filter-chip.is-active { color: white; border-color: #173e3c; background: #173e3c; box-shadow: 0 5px 13px rgb(23 62 60 / 18%); }
+.filter-chip.is-active span { color: #17463c; background: #9be9cc; }
+.results-meta { display: flex; justify-content: space-between; gap: 15px; margin: 26px 2px 17px; color: #6c7d74; font-size: .76rem; }
+.results-meta p { margin: 0; }
+.results-meta strong { color: #183b32; }
+.results-meta > span { font-size: .6rem; font-weight: 850; letter-spacing: .13em; }
+.program-catalog { display: grid; gap: 58px; }
+.catalog-group { position: relative; }
+.catalog-group[hidden] { display: none; }
+.catalog-group__header { display: grid; grid-template-columns: minmax(0, 1fr) minmax(220px, .8fr) auto; align-items: end; gap: 28px; margin-bottom: 18px; padding: 0 4px 4px; }
+.catalog-group__header h3 { margin: 12px 0 0; color: #183b32; font-size: clamp(1.55rem, 2.6vw, 2.35rem); line-height: 1.05; letter-spacing: -.055em; }
+.catalog-group__header p { max-width: 360px; margin: 0; color: #718078; font-size: .79rem; line-height: 1.65; }
+.catalog-group__count { align-self: center; color: #8a9b91; font-size: .61rem; font-weight: 900; letter-spacing: .14em; white-space: nowrap; }
+.program-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-rows: minmax(218px, auto); gap: 15px; }
+.catalog-group--umum-listrik .program-card--featured { grid-row: span 2; }
+.catalog-group--pesawat-tekanan .program-card--featured { grid-column: span 2; }
+.catalog-group--pesawat-tekanan .program-card--wide { grid-column: span 2; }
+.catalog-group--angkat-angkut .program-card--featured { grid-row: span 2; }
+.catalog-group--kebakaran .program-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.catalog-group--ketinggian-ruang-terbatas .program-card--featured { grid-column: span 2; }
+.program-card { position: relative; display: flex; flex-direction: column; min-height: 370px; padding: 20px; overflow: hidden; border: 1px solid rgb(255 255 255 / 95%); border-radius: 21px; background: linear-gradient(145deg, #fff, #f7faf7); box-shadow: 0 12px 28px rgb(26 58 43 / 5%), inset 0 1px 1px white; transition: transform .3s cubic-bezier(.2,.8,.2,1), box-shadow .3s ease, border-color .3s ease; }
+.program-card::before { position: absolute; inset: -35%; z-index: 0; content: ''; opacity: 0; background: radial-gradient(circle at var(--spot-x, 50%) var(--spot-y, 25%), rgb(77 222 174 / 24%), transparent 28%); transition: opacity .3s ease; pointer-events: none; }
+.program-card:hover { transform: translateY(-6px); border-color: #b8e8d5; box-shadow: 0 22px 42px rgb(26 58 43 / 11%), inset 0 1px 1px white; }
+.program-card:hover::before,.program-card:focus-within::before { opacity: 1; }
+.program-card > * { position: relative; z-index: 1; }
+.program-card--featured { min-height: 430px; background: linear-gradient(145deg, #fafffd, #eaf8f1); }
+.program-card--featured .program-card__art { height: 145px; }
+.program-card[hidden] { display: none !important; }
+.program-card__top { position: relative; z-index: 1; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.program-index { color: #9baaa1; font-size: .69rem; font-weight: 850; letter-spacing: .1em; }
+.availability { display: inline-flex; align-items: center; gap: 6px; padding: 5px 8px; border: 1px solid #d7eee2; border-radius: 999px; color: #327c61; background: #effaf3; font-size: .61rem; font-weight: 750; }
+.availability i { width: 6px; height: 6px; border-radius: 50%; background: #42b982; }
+.availability--pending { color: #8a7250; border-color: #eee3cf; background: #faf5e9; }
+.availability--pending i { background: #d6a85e; }
+.program-card__art { position: relative; display: grid; place-items: center; height: 112px; margin: 6px 0 10px; overflow: hidden; }
+.art-ring { position: absolute; width: 94px; aspect-ratio: 1; border: 1px solid #bfe9d8; border-radius: 50%; box-shadow: 0 0 0 12px rgb(191 233 216 / 18%), 0 0 0 25px rgb(191 233 216 / 10%); transition: transform .4s ease; }
+.program-card:hover .art-ring { transform: scale(1.14) rotate(18deg); }
+.art-core { display: grid; width: 66px; height: 66px; place-items: center; border: 1px solid rgb(255 255 255 / 90%); border-radius: 22px; color: #f6fffa; background: linear-gradient(145deg, #3cbd98, #176b68); box-shadow: 7px 10px 20px rgb(29 124 96 / 20%), inset 2px 2px 7px rgb(255 255 255 / 40%), inset -3px -4px 7px rgb(9 74 66 / 22%); font-size: .9rem; font-weight: 850; transform: rotate(-8deg); }
+.art-spark { position: absolute; margin: -64px 0 0 102px; color: #d59a56; font-size: 1.25rem; }
+.program-card__content { display: flex; flex: 1; flex-direction: column; align-items: flex-start; }
+.program-category { color: #388c73; font-size: .59rem; font-weight: 900; letter-spacing: .15em; }
+.program-card h4 { margin: 9px 0 8px; color: #1c3831; font-size: 1.12rem; line-height: 1.25; letter-spacing: -.035em; }
+.program-card__content > p { margin: 0 0 17px; color: #718078; font-size: .98rem; line-height: 1.65; }
+.program-link,.program-pending { display: flex; align-items: center; justify-content: space-between; gap: 10px; width: 100%; margin-top: auto; padding-top: 13px; border-top: 1px solid #e7eee8; color: #247d66; font-size: .75rem; font-weight: 850; }
+.program-link span { font-size: 1rem; transition: transform .2s ease; }
+.program-link:hover span { transform: translate(3px,-3px); }
+.program-pending { color: #9b886a; }
+.no-results { padding: 60px 20px; border: 1px dashed #b9cec1; border-radius: 20px; text-align: center; }
+.no-results > span { color: #48a98a; font-size: 2rem; }
+.no-results h3 { margin: 10px 0 5px; color: #1c3831; }
+.no-results p { color: #718078; font-size: .85rem; }
+.no-results button { padding: 10px 16px; border: 0; border-radius: 999px; color: white; background: #173e3c; font-size: .8rem; font-weight: 800; cursor: pointer; }
+.closing-cta { position: relative; display: flex; align-items: center; justify-content: space-between; min-height: 390px; margin-block: 100px; padding: 54px 7%; overflow: hidden; border: 1px solid rgb(255 255 255 / 20%); border-radius: 30px; color: white; background: radial-gradient(ellipse at 90% 20%, rgb(50 208 158 / 38%), transparent 38%), linear-gradient(125deg, #132d3a, #0d3c3c 70%, #174b46); box-shadow: 0 25px 65px rgb(24 62 49 / 15%), inset 0 1px 1px rgb(255 255 255 / 20%); }
+.cta-glow { position: absolute; top: -150px; right: -70px; width: 440px; aspect-ratio: 1; border: 1px solid rgb(143 240 206 / 28%); border-radius: 50%; box-shadow: 0 0 0 35px rgb(143 240 206 / 4%), 0 0 0 75px rgb(143 240 206 / 3%), inset 0 0 70px rgb(143 240 206 / 8%); }
+.cta-content { position: relative; z-index: 1; max-width: 590px; }
+.cta-content .section-kicker { color: #8ce8c9; }
+.cta-content h2 { margin: 19px 0 13px; font-size: clamp(2rem, 4vw, 3.5rem); line-height: 1.05; letter-spacing: -.055em; }
+.cta-content p { max-width: 500px; margin: 0 0 24px; color: rgb(241 249 245 / 72%); font-size: .9rem; }
+.cta-button { display: inline-flex; align-items: center; gap: 28px; min-height: 48px; padding: 0 18px; border-radius: 999px; color: #10352f; background: linear-gradient(135deg, #a2f3d5, #57d6b0); box-shadow: 0 9px 25px rgb(64 218 172 / 20%), inset 0 1px 0 white; font-size: .8rem; font-weight: 850; transition: transform .2s ease; }
+.cta-button:hover { transform: translateY(-3px); }
+.cta-button span { font-size: 1.1rem; }
+.cta-mark { position: relative; display: grid; width: 190px; height: 190px; place-items: center; margin-right: 3%; border: 1px solid rgb(143 240 206 / 35%); border-radius: 50%; color: #8ce8c9; box-shadow: 0 0 0 22px rgb(143 240 206 / 4%), inset 0 0 45px rgb(143 240 206 / 10%); }
+.cta-mark span { font-size: 6rem; font-weight: 850; letter-spacing: -.1em; text-shadow: 0 0 40px rgb(95 228 185 / 35%); }
+.cta-mark i,.cta-mark b { position: absolute; width: 15px; height: 15px; border-radius: 50%; background: #8ce8c9; box-shadow: 0 0 20px #8ce8c9; }
+.cta-mark i { top: 15px; right: 32px; }
+.cta-mark b { bottom: 20px; left: 18px; width: 9px; height: 9px; background: #b3a7ff; }
+[data-reveal] { opacity: 1; transform: none; transition: opacity .7s ease, transform .7s cubic-bezier(.2,.8,.2,1); }
+.js [data-reveal] { opacity: 0; transform: translateY(22px); }
+.js [data-reveal].is-visible { opacity: 1; transform: translateY(0); }
+@keyframes aurora-drift { 0% { transform: scale(1.12) translate3d(-2%, -1%, 0); } 100% { transform: scale(1.2) translate3d(2%, 2%, 0); } }
+@media(max-width:1000px) { .aurora-hero__inner { grid-template-columns: 1fr .8fr; gap: 20px; } .catalog-hero-slide h1,.catalog-hero-slide h2 { font-size: clamp(3rem, 6vw, 4.7rem); } .bento-grid { grid-template-columns: 1fr 1fr; grid-template-rows: 220px 190px 190px; } .bento-tile--featured { grid-row: span 2; } .program-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } .catalog-group__header { grid-template-columns: minmax(0, 1fr) minmax(190px, .8fr); } .catalog-group__count { grid-column: 2; justify-self: end; } }
+@media(max-width:700px) { .aurora-hero { min-height: auto; } .aurora-hero__inner { grid-template-columns: 1fr; gap: 10px; min-height: auto; padding-block: 64px 25px; } .hero-overline { margin-top: 42px; } .aurora-copy h1 { font-size: clamp(2.8rem, 12vw, 4.3rem); } .hero-description { font-size: .95rem; } .hero-showcase { min-height: 370px; margin-top: 10px; } .showcase-card { width: min(82%, 310px); min-height: 345px; } .showcase-symbol { height: 110px; } .showcase-symbol span { width: 53px; } .showcase-symbol span:nth-child(2) { width: 72px; } .showcase-symbol span:nth-child(3) { width: 42px; } .showcase-card > strong { font-size: 4.5rem; } .floating-note--top { right: 0; top: 8%; } .floating-note--bottom { left: 0; bottom: 8%; } .hero-footer { flex-wrap: wrap; font-size: .53rem; } .hero-footer span:nth-child(2) { display: none; } .catalog-intro { padding-block: 76px 70px; } .intro-heading,.intro-copy { display: block; width: 100%; } .intro-heading h2 { font-size: 2.75rem; } .intro-copy { margin: 20px 0 0; font-size: .9rem; } .bento-grid { grid-template-columns: 1fr 1fr; grid-template-rows: 240px 190px 190px; gap: 10px; margin-top: 35px; } .bento-tile { padding: 15px; border-radius: 19px; } .bento-tile--featured { grid-row: span 2; } .tile-bottom strong { font-size: .95rem; } .bento-tile--featured .tile-bottom strong { font-size: 3.4rem; } .tile-icon { top: 38px; right: 20px; width: 60px; height: 60px; border-radius: 19px; } .tile-visual--orbit span { width: 130px; } .tile-visual--orbit i { width: 58px; } .tile-visual--orbit b { width: 34px; margin: 90px 0 0 100px; } .program-section { padding-block: 75px; } .program-heading { display: block; margin-bottom: 28px; } .program-heading h2 { font-size: 2.8rem; } .program-heading > p { margin-top: 15px; } .catalog-toolbar { padding: 12px; border-radius: 17px; } .filter-list { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 4px; scrollbar-width: thin; } .filter-chip { flex-shrink: 0; } .results-meta > span { display: none; } .program-catalog { gap: 42px; } .catalog-group__header { display: block; margin-bottom: 14px; } .catalog-group__header p { margin-top: 12px; } .catalog-group__count { display: block; margin-top: 14px; } .program-grid { grid-template-columns: 1fr; gap: 12px; } .catalog-group .program-card--featured,.catalog-group .program-card--wide { grid-column: auto; grid-row: auto; } .program-card,.program-card--featured { min-height: 330px; } .closing-cta { min-height: 380px; margin-block: 70px; padding: 35px 25px; border-radius: 23px; } .cta-mark { position: absolute; right: -40px; bottom: -45px; width: 150px; height: 150px; opacity: .45; } .cta-mark span { font-size: 4.5rem; } }
+@media(max-width:380px) { .bento-grid { grid-template-columns: 1fr; grid-template-rows: repeat(5, 170px); } .bento-tile--featured { grid-row: auto; } .hero-button { gap: 12px; padding-inline: 15px; font-size: .78rem; } }
+@media(hover:none) { .bento-tile:hover,.program-card:hover,.hero-button:hover,.cta-button:hover { transform: none; } }
+@media(max-width:1000px) { .training-group { grid-template-columns: 1fr 1fr; } .training-group--reverse { grid-template-columns: 1fr 1fr; } .training-group__media,.training-group__copy { min-width: 0; } }
+@media(max-width:700px) { .hero-image-frame { width: min(88%, 350px); aspect-ratio: 1 / 1.05; } .training-groups { padding-top: 76px; } .training-groups__heading { display: block; padding-bottom: 38px; } .training-groups__heading > p { margin-top: 18px; } .training-group,.training-group--reverse { display: flex; flex-direction: column; min-height: 0; } .training-group__media,.training-group--reverse .training-group__media { order: 1; min-height: 300px; } .training-group__copy,.training-group--reverse .training-group__copy { order: 2; padding: 42px 24px 48px; } .training-group__number { right: 22px; bottom: 20px; font-size: 5rem; } }
+@media(prefers-reduced-motion:reduce) { .aurora-hero__mesh { animation: none; } .aurora-orb { transform: none !important; } .training-group__media img { transform: scale(1.04); } [data-reveal] { opacity: 1; transform: none; transition: none; } .bento-tile,.program-card,.hero-button,.cta-button { transition: none; } }
+@media(max-width:700px) { .catalog-hero-slider { min-height: 305px; } .catalog-hero-slide h1,.catalog-hero-slide h2 { font-size: clamp(2.8rem, 12vw, 4.3rem); } .catalog-hero-controls { margin-bottom: 21px; } }
+@media(prefers-reduced-motion:reduce) { .catalog-hero-slide.is-active .hero-reveal-line > span,.catalog-hero-slide.is-active .hero-description > span { animation: none; } }
 </style>

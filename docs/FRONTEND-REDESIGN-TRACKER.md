@@ -848,3 +848,60 @@ Catatan progres: keputusan ini telah dimasukkan ke model konten dan dokumen arah
 
 
 **Verifikasi akhir tahap 23/28:** master Juru Ikat telah masuk whitelist sebagai program ke-23 setelah audit sumber dan persetujuan tahap ini. Workflow run `48773402320` pada commit `2c55f5c` sukses: unit tests, Astro/TypeScript check + production build, rendered HTML tests, dan smoke test development server. Fixture kini mencakup 23 halaman training dan 275 ID section. Penggantian featured image fallback dan visual QA masih menjadi pekerjaan lanjutan.
+
+
+## Keputusan desain — narasi slider teks untuk katalog pelatihan (2026-12-16)
+
+Slider teks dapat digunakan sebagai lapisan narasi pembuka halaman katalog untuk memperkaya kosakata yang relevan tanpa mengulang frasa “pelatihan K3” secara monoton. Slider bukan pengganti katalog bento; 28 program tetap harus tersedia dan terbaca di section katalog berdasarkan lima kelompok kompetensi.
+
+### Struktur semantik dan SEO
+
+- Hanya ada satu `H1` pada halaman katalog: `Program Pelatihan K3 Kemnaker untuk Berbagai Bidang Kerja`.
+- Slide berikutnya menggunakan `H2` untuk tema kompetensi yang berbeda, bukan pengulangan H1.
+- Setiap slide memiliki satu paragraf pendukung yang tetap berada di HTML dan tidak dihasilkan melalui gambar, canvas, atau text scramble.
+- Semua isi slide tersedia di DOM agar dapat dibaca mesin pencari, pembaca layar, dan pengguna yang tidak menjalankan JavaScript.
+- Kosakata pendukung dapat mencakup kompetensi kerja, keselamatan kerja, sertifikasi Kemnaker, ahli K3, teknisi, operator, proteksi kebakaran, alat angkat dan angkut, pekerjaan di ketinggian, dan ruang terbatas.
+
+### Arah motion design
+
+- Gunakan **Masked Text Reveal** sebagai transisi utama: teks lama keluar ke balik mask dan teks baru muncul dari bawah atau samping.
+- Gunakan stagger singkat sekitar `0.03–0.08s` untuk baris judul dan paragraf.
+- Gunakan easing `cubic-bezier(0.16, 1, 0.3, 1)` untuk gerak cepat di awal dan berhenti halus.
+- Gunakan **Kinetic Typography** secara ringan hanya pada kata aksen; hindari stretch, skew, dan pantulan berlebihan pada isi utama.
+- **Infinite Marquee** hanya boleh menjadi elemen dekoratif terpisah, bukan satu-satunya tempat informasi penting.
+- Text scramble, split-flap, dan motion blur tidak diprioritaskan untuk headline karena berisiko mengurangi keterbacaan dan aksesibilitas.
+
+### Interaksi dan aksesibilitas
+
+- Slider harus memiliki tombol sebelumnya/berikutnya, indikator posisi, urutan keyboard yang logis, dan focus state yang terlihat.
+- Autoplay tidak boleh menjadi satu-satunya cara untuk membaca slide; sediakan pause dan hentikan atau kurangi gerakan saat `prefers-reduced-motion: reduce` aktif.
+- Konten aktif boleh dianimasikan, tetapi konten nonaktif tidak boleh menghapus informasi penting dari DOM atau menyebabkan layout bergeser secara berlebihan.
+
+**Status:** keputusan desain dicatat sebagai acuan implementasi; slider teks belum dianggap selesai sampai implementasi dan QA desktop/mobile dilakukan.
+
+
+## Inventaris gaya visual dan efek UI (2026-12-16)
+
+Selain glassmorphism dan grain texture, gaya berikut dicatat sebagai pilihan visual yang dapat digunakan secara selektif pada beranda dan katalog Adyuta Academy.
+
+| Gaya / efek | Kesan visual | Penggunaan yang sesuai |
+| --- | --- | --- |
+| Aurora & mesh gradient | Futuristik, halus, dinamis | Hero, latar pembuka, atau transisi utama landing page |
+| Bento Grid UI | Rapi, terstruktur, modern | Katalog program, kelompok kompetensi, dan panel informasi |
+| Claymorphism | Empuk, ramah, playful | Kartu interaktif, ikon, tombol, atau aksen edukasi ringan |
+| Neubrutalism | Berani, mentah, kontras | Kampanye khusus atau elemen promosi; bukan bahasa visual utama K3 |
+| Glow & spotlight border | Elegan, high-tech, fokus | Hover, focus, kartu unggulan, dan elemen aktif |
+
+### Pedoman penerapan pada Adyuta Academy
+
+- Aurora mesh gradient menjadi efek utama untuk membangun suasana hero yang dinamis, tetapi tidak digunakan sebagai latar semua section.
+- Bento grid menjadi struktur katalog lima kelompok kompetensi karena membantu pengguna memahami hubungan antara kategori dan program.
+- Claymorphism hanya digunakan secara ringan pada kartu atau kontrol tertentu. Bayangan dan inset tidak boleh mengurangi kontras, keterbacaan, atau kesan profesional bidang K3.
+- Neubrutalism dicatat sebagai opsi eksperimen, bukan gaya default. Border tebal, hard shadow, dan warna sangat kontras harus memiliki tujuan kampanye yang jelas sebelum digunakan.
+- Glow dan spotlight border dipakai sebagai penanda interaksi, bukan dekorasi permanen pada semua kartu.
+- Glassmorphism tetap dibatasi pada panel yang memiliki latar belakang cukup kontras dan tidak mengandung teks panjang.
+- Grain texture berfungsi sebagai tekstur atmosferik dengan opacity rendah; tidak boleh menambah noise pada teks, kontrol, atau gambar pelatihan.
+- Setiap efek harus memiliki fungsi desain yang jelas: orientasi, pengelompokan, kedalaman, penekanan, atau umpan balik interaksi.
+- Semua efek gerak wajib memiliki fallback `prefers-reduced-motion`, dan seluruh informasi penting harus tetap tersedia tanpa animasi.
+
+**Arah visual saat ini:** kombinasi aurora mesh gradient, bento grid, glassmorphism terbatas, grain texture, claymorphism ringan, dan glow spotlight pada state interaktif. Neubrutalism disimpan sebagai opsi eksplorasi terpisah.
