@@ -1,0 +1,88 @@
+---
+import type { ArticleElement } from './article-types';
+
+interface Props { elements: ArticleElement[] }
+const { elements } = Astro.props as Props;
+---
+<div class="article-elements">
+  {elements.map((element, index) => {
+    switch (element.type) {
+      case 'table':
+        return <div class="element element-table" data-element="table">
+          {element.description && <p class="element-description">{element.description}</p>}
+          <div class="table-scroll" role="region" aria-label="Tabel informasi" tabindex="0">
+            <table>
+              <thead><tr>{element.table?.columns?.map((column) => <th scope="col">{column}</th>)}</tr></thead>
+              <tbody>{element.table?.rows?.map((row) => <tr>{row.map((cell) => <td>{cell}</td>)}</tr>)}</tbody>
+            </table>
+          </div>
+        </div>;
+      case 'checklist':
+        return <div class="element element-checklist" data-element="checklist">
+          {element.description && <p class="element-description">{element.description}</p>}
+          <ul>{element.items?.map((item) => <li><span aria-hidden="true">✓</span><div><h4>{item.title}</h4><p>{item.description}</p></div></li>)}</ul>
+        </div>;
+      case 'quote':
+        return <figure class="element element-quote" data-element="quote"><blockquote>“{element.quote || element.text}”</blockquote>{element.attribution && <figcaption>{element.attribution}</figcaption>}</figure>;
+      case 'notice':
+        return <aside class="element element-notice" role="note" data-element="notice"><span>Catatan verifikasi</span><p>{element.text || element.description}</p></aside>;
+      case 'timeline':
+      case 'process':
+        return <div class="element element-steps" data-element={element.type}>
+          {element.description && <p class="element-description">{element.description}</p>}
+          <ol>{element.items?.map((item, itemIndex) => <li><span>{String(itemIndex + 1).padStart(2, '0')}</span><div><h4>{item.title}</h4><p>{item.description}</p></div></li>)}</ol>
+        </div>;
+      case 'risk':
+        return <div class="element element-risk" data-element="risk">
+          {element.description && <p class="element-description">{element.description}</p>}
+          <div class="risk-grid">{element.items?.map((item) => <article><h4>{item.title}</h4><p>{item.description}</p></article>)}</div>
+        </div>;
+      case 'faq':
+        return <div class="element element-faq" data-element="faq">
+          {element.description && <p class="element-description">{element.description}</p>}
+          <div>{element.items?.map((item) => <details><summary>{item.question || item.title}</summary><p>{item.answer || item.description}</p></details>)}</div>
+        </div>;
+      case 'glossary':
+        return <dl class="element element-glossary" data-element="glossary">
+          {element.items?.map((item) => <div><dt>{item.term || item.title}</dt><dd>{item.definition || item.description}</dd></div>)}
+        </dl>;
+      case 'facts':
+        return <div class="element element-facts" data-element="facts">
+          {element.description && <p class="element-description">{element.description}</p>}
+          <div class="facts-grid">{element.items?.map((item) => <div><span>{item.label || item.title}</span><p>{item.value || item.description}</p>{item.detail && <small>{item.detail}</small>}</div>)}</div>
+        </div>;
+      default:
+        throw new Error(`Article element type "${element.type}" tidak dikenal pada element ke-${index + 1}.`);
+    }
+  })}
+</div>
+<style>
+  .article-elements { display: grid; gap: 22px; margin-top: 22px; }
+  .element-description { margin: 0 0 16px; color: var(--color-muted); line-height: 1.7; }
+  .table-scroll { overflow-x: auto; border: 1px solid var(--color-line); background: white; }
+  table { width: 100%; min-width: 560px; border-collapse: collapse; text-align: left; }
+  th, td { padding: 13px 15px; border-bottom: 1px solid var(--color-line); vertical-align: top; }
+  th { color: var(--color-ink); background: #f6f3ed; font-size: .75rem; text-transform: uppercase; letter-spacing: .06em; }
+  td { color: var(--color-muted); line-height: 1.55; }
+  .element-checklist ul, .element-steps ol { display: grid; gap: 0; margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--color-line); }
+  .element-checklist li, .element-steps li { display: grid; grid-template-columns: 28px 1fr; gap: 12px; padding: 15px 0; border-bottom: 1px solid var(--color-line); }
+  .element-checklist li > span { color: var(--color-orange); font-weight: 900; }
+  .element-steps li { grid-template-columns: 42px 1fr; }
+  .element-steps li > span { color: var(--color-orange); font-weight: 900; font-size: 1.2rem; }
+  h4 { margin: 0 0 5px; color: var(--color-ink); font-size: .98rem; }
+  .element p { margin: 0; color: var(--color-muted); line-height: 1.6; }
+  .element-quote { margin: 0; padding: 20px 22px; border-left: 4px solid var(--color-orange); background: #fffaf5; }
+  blockquote { margin: 0; color: var(--color-ink); font-size: 1.15rem; font-weight: 750; line-height: 1.45; }
+  figcaption { margin-top: 10px; color: var(--color-muted); font-size: .8rem; }
+  .element-notice { padding: 18px 20px; border-left: 4px solid var(--color-orange); background: #fff8f2; }
+  .element-notice > span { display: block; margin-bottom: 7px; color: var(--color-orange); font-size: .7rem; font-weight: 850; letter-spacing: .08em; text-transform: uppercase; }
+  .risk-grid, .facts-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .risk-grid article, .facts-grid > div { padding: 17px; border: 1px solid var(--color-line); background: #fffaf5; }
+  .element-glossary { margin: 0; border-top: 1px solid var(--color-line); }
+  .element-glossary > div { display: grid; grid-template-columns: minmax(120px, .35fr) 1fr; gap: 16px; padding: 13px 0; border-bottom: 1px solid var(--color-line); }
+  .element-glossary dt { color: var(--color-ink); font-weight: 800; }
+  .element-glossary dd { margin: 0; color: var(--color-muted); line-height: 1.55; }
+  .facts-grid span { color: var(--color-orange); font-size: .7rem; font-weight: 850; text-transform: uppercase; }
+  .facts-grid small { color: var(--color-muted); line-height: 1.5; }
+  @media(max-width:600px) { .risk-grid, .facts-grid { grid-template-columns: 1fr; } .element-glossary > div { grid-template-columns: 1fr; gap: 5px; } }
+</style>
