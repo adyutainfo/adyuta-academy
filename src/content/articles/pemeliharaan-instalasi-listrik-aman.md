@@ -29,7 +29,7 @@ blocks:
     paragraphs:
       - "Pemeliharaan instalasi listrik adalah kegiatan terencana untuk menjaga atau memulihkan kondisi instalasi, perlengkapan, dan peralatan listrik agar berfungsi sesuai persyaratan teknis dan keselamatan. Kegiatannya dapat meliputi pemeriksaan kondisi, pembersihan yang sesuai, penggantian komponen, pengetesan tertentu, serta pencatatan hasil."
       - "Pekerjaan pemeliharaan memiliki risiko karena pekerja dapat berhadapan dengan sumber listrik, energi tersimpan, bagian bergerak, panas, dan kondisi ruang kerja yang tidak ideal. Karena itu, pekerjaan harus direncanakan, dilakukan oleh personel kompeten, serta mengikuti prosedur dan kewenangan yang berlaku. Artikel ini membahas prinsip umum, bukan panduan untuk melakukan pekerjaan listrik tanpa pelatihan dan otorisasi."
-  - type: "article-content-section"
+  - type: "article-requirements-section"
     id: "jenis-pemeliharaan-listrik"
     title: "Jenis kegiatan pemeliharaan instalasi listrik"
     description: "Metode pemeliharaan dipilih berdasarkan kondisi peralatan, rekomendasi pabrikan, tingkat risiko, dan strategi pemeliharaan fasilitas."
@@ -88,9 +88,10 @@ blocks:
       - label: "Hasil"
         value: "Catatan pemeliharaan"
         detail: "Simpan temuan, pengukuran, penggantian komponen, dan tindak lanjut."
-  - type: "article-content-section"
+  - type: "article-definition-section"
     id: "kompetensi-teknisi-k3-listrik"
     title: "Kompetensi personel dan batas kewenangan"
+    description: "Pemeliharaan instalasi, perlengkapan, dan peralatan listrik memerlukan pemahaman tentang karakteristik sistem, bahaya, prosedur isolasi energi, alat kerja, alat ukur, APD, dan dokumentasi."
     paragraphs:
       - "Pemeliharaan instalasi, perlengkapan, dan peralatan listrik memerlukan pemahaman tentang karakteristik sistem, bahaya, prosedur isolasi energi, alat kerja, alat ukur, APD, dan dokumentasi. Dalam konteks K3 ketenagalistrikan, ruang lingkup Teknisi K3 Listrik berkaitan dengan pemasangan dan pemeliharaan sesuai kompetensi serta lisensi yang dipersyaratkan. Pekerjaan pemeriksaan dan pengujian formal tidak boleh dianggap otomatis termasuk dalam kewenangan setiap teknisi."
       - "Pelatihan Teknisi K3 Listrik relevan bagi personel yang terlibat dalam pekerjaan pemasangan dan pemeliharaan. Materi pembelajaran dapat membantu peserta memahami identifikasi bahaya, persiapan kerja, LOTO, penggunaan APD dan alat ukur, serta praktik kerja aman. Program pelatihan bukan pengganti penugasan, lisensi, prosedur perusahaan, atau persyaratan teknis yang berlaku."
