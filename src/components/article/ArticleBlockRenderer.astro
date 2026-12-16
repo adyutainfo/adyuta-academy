@@ -57,6 +57,12 @@ const { blocks: rawBlocks, relatedTraining } = Astro.props as Props;
 const blocks = rawBlocks as ArticleBlock[];
 const componentRegistry = {
   'article-content-section': ArticleSectionRenderer,
+  'article-definition-section': ArticleSectionRenderer,
+  'article-facts-section': ArticleSectionRenderer,
+  'article-process-section': ArticleSectionRenderer,
+  'article-requirements-section': ArticleSectionRenderer,
+  'article-risk-section': ArticleSectionRenderer,
+  'article-faq-section': ArticleSectionRenderer,
   'article-intro': ArticleIntroPanel,
   'alt-article-intro': AltArticleIntroPanel,
   'base-article-definition': ArticleDefinitionBlock,
