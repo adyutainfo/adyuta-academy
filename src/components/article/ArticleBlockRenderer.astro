@@ -1,5 +1,6 @@
 ---
 import ArticleComparisonTable from './ArticleComparisonTable.astro';
+import ArticleContentSection from './ArticleContentSection.astro';
 import ArticleDefinitionBlock from './ArticleDefinitionBlock.astro';
 import ArticleFaqAccordion from './ArticleFaqAccordion.astro';
 import ArticleGlossary from './ArticleGlossary.astro';
@@ -55,6 +56,7 @@ interface Props {
 const { blocks: rawBlocks, relatedTraining } = Astro.props as Props;
 const blocks = rawBlocks as ArticleBlock[];
 const componentRegistry = {
+  'article-content-section': ArticleContentSection,
   'article-intro': ArticleIntroPanel,
   'alt-article-intro': AltArticleIntroPanel,
   'base-article-definition': ArticleDefinitionBlock,
