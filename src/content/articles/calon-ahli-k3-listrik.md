@@ -29,32 +29,35 @@ blocks:
     paragraphs:
       - "Calon Ahli K3 Listrik adalah tenaga teknis yang sedang mengikuti pembinaan, pelatihan, dan proses sertifikasi untuk memenuhi kualifikasi Ahli Keselamatan dan Kesehatan Kerja bidang listrik. Istilah calon menunjukkan bahwa proses tersebut belum sama dengan penunjukan resmi sebagai Ahli K3 oleh Kementerian Ketenagakerjaan Republik Indonesia."
       - "Pembinaan, sertifikasi kompetensi, penerbitan lisensi atau kartu kewenangan, dan penunjukan merupakan tahapan yang perlu dibedakan. Karena itu, mengikuti pelatihan saja tidak otomatis memberikan kewenangan untuk bertindak sebagai Ahli K3 bidang listrik atau melakukan pemeriksaan dan pengujian di tempat kerja."
-  - type: "alt-article-table"
+  - type: "article-content-section"
     id: "tahapan-kualifikasi"
     title: "Bedakan tahapan kualifikasi"
-    description: "Setiap tahap memiliki fungsi berbeda dan tidak boleh dipahami sebagai kewenangan yang sama."
-    table:
-      columns:
-        - "Tahap"
-        - "Makna"
-        - "Catatan kewenangan"
-      rows:
-        -
-          - "Pembinaan"
-          - "Proses belajar dan pengembangan kemampuan K3 bidang listrik."
-          - "Belum otomatis menjadi penunjukan resmi."
-        -
-          - "Sertifikasi"
-          - "Proses penilaian atau pengakuan kompetensi sesuai skema yang digunakan."
-          - "Mengikuti skema dan lembaga yang berwenang."
-        -
-          - "Lisensi atau kartu kewenangan"
-          - "Dokumen kewenangan yang diterbitkan sesuai prosedur yang berlaku."
-          - "Syarat dan cakupannya harus diverifikasi."
-        -
-          - "Penunjukan"
-          - "Penetapan resmi untuk menjalankan peran tertentu."
-          - "Bergantung pada ketentuan dan penugasan yang sah."
+    paragraphs:
+      - "Setiap tahap memiliki fungsi berbeda dan tidak boleh dipahami sebagai kewenangan yang sama."
+    elements:
+      - type: "table"
+        table:
+          columns:
+            - "Tahap"
+            - "Makna"
+            - "Catatan kewenangan"
+          rows:
+            -
+              - "Pembinaan"
+              - "Proses belajar dan pengembangan kemampuan K3 bidang listrik."
+              - "Belum otomatis menjadi penunjukan resmi."
+            -
+              - "Sertifikasi"
+              - "Proses penilaian atau pengakuan kompetensi sesuai skema yang digunakan."
+              - "Mengikuti skema dan lembaga yang berwenang."
+            -
+              - "Lisensi atau kartu kewenangan"
+              - "Dokumen kewenangan yang diterbitkan sesuai prosedur yang berlaku."
+              - "Syarat dan cakupannya harus diverifikasi."
+            -
+              - "Penunjukan"
+              - "Penetapan resmi untuk menjalankan peran tertentu."
+              - "Bergantung pada ketentuan dan penugasan yang sah."
   - type: "alt-article-section"
     id: "persyaratan-umum-calon-peserta"
     title: "Persyaratan umum calon peserta"
