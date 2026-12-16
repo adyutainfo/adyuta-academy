@@ -75,3 +75,30 @@ test('Calon Ahli K3 Listrik sample uses a nested table element', () => {
   assert.match(article, /type: "article-content-section"[\s\S]*?elements:[\s\S]*?type: "table"/);
   assert.doesNotMatch(article, /type: "alt-article-table"/);
 });
+
+
+test('specialized article section components each render one section root and one H2', () => {
+  const names = [
+    'ArticleDefinitionSection', 'ArticleFactsSection', 'ArticleProcessSection',
+    'ArticleRequirementsSection', 'ArticleRiskSection', 'ArticleFaqSection',
+  ];
+  for (const name of names) {
+    const source = readFileSync(resolve(root, `src/components/article/${name}.astro`), 'utf8');
+    assert.equal((source.match(/<section\\b/g) || []).length, 1, `${name} must have one section root`);
+    assert.equal((source.match(/<h2\\b/g) || []).length, 1, `${name} must have one H2`);
+    assert.match(source, /id=\\{block\\.id\\}/, `${name} must preserve the block ID`);
+  }
+});
+
+test('all specialized article section types are registered in both dispatchers', () => {
+  const sectionRenderer = readFileSync(resolve(root, 'src/components/article/ArticleSectionRenderer.astro'), 'utf8');
+  const blockRenderer = readFileSync(rendererPath, 'utf8');
+  for (const type of [
+    'article-definition-section', 'article-facts-section', 'article-process-section',
+    'article-requirements-section', 'article-risk-section', 'article-faq-section',
+  ]) {
+    assert.match(sectionRenderer, new RegExp(`'${type}':`));
+    assert.match(blockRenderer, new RegExp(`'${type}': ArticleSectionRenderer`));
+    assert.ok(ARTICLE_BLOCK_TYPES.includes(type));
+  }
+});
