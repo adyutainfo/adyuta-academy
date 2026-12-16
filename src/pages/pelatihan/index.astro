@@ -190,7 +190,7 @@ const initialQuery = Astro.url.searchParams.get('q') ?? '';
                   <img src={group.image} alt={group.alt} width={group.width} height={group.height} loading={groupIndex === 0 ? 'eager' : 'lazy'} />
                   <span class="training-group__number">{group.number}</span>
                 </div>
-                <div class="training-group__copy">
+                <div class="training-group__copy" data-reveal>
                   <span class="section-kicker">{group.number} / {group.key.replaceAll('-', ' ').toUpperCase()}</span>
                   <h3 id={`group-title-${group.key}`}>{group.title}</h3>
                   <p>{group.description}</p>
@@ -519,6 +519,23 @@ const initialQuery = Astro.url.searchParams.get('q') ?? '';
 .training-group__meta { display: flex; align-items: center; justify-content: space-between; gap: 20px; max-width: 500px; margin-top: 35px; padding-top: 16px; border-top: 1px solid #dce7e0; color: #438f7c; font-size: .68rem; font-weight: 850; letter-spacing: .1em; text-transform: uppercase; }
 .training-group__meta a { color: #183b32; }
 .training-group__meta b { margin-left: 8px; color: #e66a32; font-size: 1rem; }
+.training-group__copy { position: relative; }
+.training-group__copy::before { position: absolute; top: clamp(35px, 6vw, 88px); bottom: clamp(35px, 6vw, 88px); left: 0; width: 3px; border-radius: 999px; content: ''; background: linear-gradient(180deg, #e66a32, #7ee7c2); transform: scaleY(0); transform-origin: top; transition: transform .75s cubic-bezier(.16,1,.3,1); }
+.training-group--reverse .training-group__copy::before { right: 0; left: auto; transform-origin: bottom; }
+.js .training-group__copy[data-reveal] { transform: translateX(28px); }
+.js .training-group--reverse .training-group__copy[data-reveal] { transform: translateX(-28px); }
+.js .training-group__copy[data-reveal] > * { opacity: 0; transform: translateX(12px); }
+.js .training-group--reverse .training-group__copy[data-reveal] > * { transform: translateX(-12px); }
+.js .training-group__copy[data-reveal].is-visible { transform: translateX(0); }
+.js .training-group__copy[data-reveal].is-visible::before { transform: scaleY(1); }
+.js .training-group__copy[data-reveal].is-visible > * { animation: group-copy-in .62s cubic-bezier(.16,1,.3,1) both; }
+.js .training-group__copy[data-reveal].is-visible > *:nth-child(1) { animation-delay: .05s; }
+.js .training-group__copy[data-reveal].is-visible > *:nth-child(2) { animation-delay: .11s; }
+.js .training-group__copy[data-reveal].is-visible > *:nth-child(3) { animation-delay: .17s; }
+.js .training-group__copy[data-reveal].is-visible > *:nth-child(4) { animation-delay: .23s; }
+@keyframes group-copy-in { from { opacity: 0; transform: translateX(12px); } to { opacity: 1; transform: translateX(0); } }
+.training-group--reverse .training-group__copy[data-reveal].is-visible > * { animation-name: group-copy-in-reverse; }
+@keyframes group-copy-in-reverse { from { opacity: 0; transform: translateX(-12px); } to { opacity: 1; transform: translateX(0); } }
 .program-section { padding-block: 104px 112px; background: #eaf0ec; }
 .program-heading { display: flex; align-items: end; justify-content: space-between; gap: 35px; margin-bottom: 42px; }
 .program-heading h2 { font-size: clamp(2.5rem, 4.2vw, 4rem); }
@@ -637,4 +654,7 @@ const initialQuery = Astro.url.searchParams.get('q') ?? '';
 @media(max-width:700px) { .catalog-hero-slider { min-height: 305px; } .catalog-hero-slide h1,.catalog-hero-slide h2 { font-size: clamp(2.8rem, 12vw, 4.3rem); } .catalog-hero-controls { margin-bottom: 21px; } }
 @media(prefers-reduced-motion:reduce) { .catalog-hero-slide.is-active .hero-reveal-line > span,.catalog-hero-slide.is-active .hero-description > span { animation: none; } }
 @media(max-width:700px) { .catalog-help-section { padding: 76px 0 82px; } .catalog-help-heading { display: block; margin-bottom: 32px; } .catalog-help-heading > p { margin-top: 18px; } .catalog-help-grid { grid-template-columns: 1fr; } .catalog-faq-panel,.catalog-howto-panel { padding: 18px; border-radius: 21px; } .catalog-faq-cards { grid-template-columns: 1fr; grid-template-rows: auto; } .catalog-faq-card,.catalog-faq-card--featured { min-height: 0; } .catalog-faq-card--featured { grid-row: auto; } }
+@media(max-width:700px) { .js .training-group__copy[data-reveal],.js .training-group--reverse .training-group__copy[data-reveal] { transform: translateY(22px); } .js .training-group__copy[data-reveal] > *, .js .training-group--reverse .training-group__copy[data-reveal] > * { transform: translateY(12px); } .js .training-group--reverse .training-group__copy[data-reveal].is-visible > * { animation-name: group-copy-in-mobile; } }
+@keyframes group-copy-in-mobile { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+@media(prefers-reduced-motion:reduce) { .js [data-reveal] { opacity: 1; transform: none; transition: none; } .training-group__copy[data-reveal]::before { transform: scaleY(1); transition: none; } .training-group__copy[data-reveal] > * { opacity: 1; transform: none; animation: none !important; } }
 </style>
