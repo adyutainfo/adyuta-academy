@@ -2,8 +2,12 @@
 import SiteLayout from '@/layouts/SiteLayout.astro';
 import Breadcrumb from '@/components/Breadcrumb.astro';
 import PageHero from '@/components/PageHero.astro';
+import TrainingBlockRenderer from '@/components/TrainingBlockRenderer.astro';
 import { getValidatedContent } from '@/lib/content';
 import { resolveScheduleVenue } from '@/lib/schedule';
+import { createPageGraph } from '@/lib/structured-data';
+
+type ContentBlock = Record<string, unknown>;
 
 export async function getStaticPaths() {
   const { schedules, trainings } = await getValidatedContent();
@@ -23,11 +27,71 @@ export async function getStaticPaths() {
 const { schedule, training } = Astro.props;
 const venue = resolveScheduleVenue(schedule.venue);
 const sourceLabel = schedule.source === 'paa' ? 'Pesawat Angkat dan Angkut' : 'Pelatihan K3';
+const blocks: ContentBlock[] = Array.isArray(schedule.blocks) ? schedule.blocks : [];
+const faqItems = blocks
+  .filter((block) => block.type === 'training-faq' && Array.isArray(block.items))
+  .flatMap((block) => block.items as ContentBlock[])
+  .filter((item) => typeof item.question === 'string' && typeof item.answer === 'string')
+  .map((item) => ({ question: String(item.question), answer: String(item.answer) }));
+const howToBlock = blocks.find((block) => block.id === 'cara-mendaftar' && Array.isArray(block.items));
+const howToSteps = howToBlock
+  ? (howToBlock.items as ContentBlock[])
+      .filter((item) => typeof item.title === 'string' && typeof item.description === 'string')
+      .map((item) => ({ name: String(item.title), text: String(item.description) }))
+  : [];
+const siteUrl = Astro.site ?? Astro.url;
+const canonical = new URL(Astro.url.pathname, siteUrl).href;
+const breadcrumbs = [
+  { name: 'Beranda', item: new URL('/', siteUrl).href },
+  { name: 'Jadwal', item: new URL('/jadwal/', siteUrl).href },
+  { name: schedule.title, item: canonical },
+];
+const jsonLd = createPageGraph({
+  url: canonical,
+  title: schedule.title + ' | Adyuta Academy',
+  description: schedule.description,
+  breadcrumbs,
+  primaryEntity: {
+    '@type': 'Event',
+    '@id': canonical + '#event',
+    name: schedule.title,
+    description: schedule.description,
+    startDate: schedule.startDate,
+    endDate: schedule.endDate,
+    eventStatus: schedule.status === 'cancelled'
+      ? 'https://schema.org/EventCancelled'
+      : schedule.status === 'postponed'
+        ? 'https://schema.org/EventPostponed'
+        : 'https://schema.org/EventScheduled',
+    eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
+    location: {
+      '@type': 'Place',
+      name: venue.name,
+      address: { '@type': 'PostalAddress', streetAddress: venue.address, addressCountry: 'ID' },
+    },
+    organizer: { '@id': new URL('/', siteUrl).href + '#organization' },
+    performer: training ? { '@type': 'Course', name: training.title, url: new URL('/pelatihan/' + training.trainingSlug + '/', siteUrl).href } : undefined,
+  },
+  howTo: howToSteps.length
+    ? { name: 'Cara mendaftar ' + (training?.title ?? schedule.program ?? schedule.title), description: 'Tahapan pendaftaran untuk mengikuti jadwal pelatihan ini.', steps: howToSteps }
+    : undefined,
+});
+if (faqItems.length) {
+  (jsonLd['@graph'] as Record<string, unknown>[]).push({
+    '@type': 'FAQPage',
+    '@id': canonical + '#faq',
+    mainEntity: faqItems.map((faq) => ({
+      '@type': 'Question',
+      name: faq.question,
+      acceptedAnswer: { '@type': 'Answer', text: faq.answer },
+    })),
+  });
+}
 ---
 
-<SiteLayout title={`${schedule.title} | Adyuta Academy`} description={schedule.description} serviceTitle={training?.title}>
+<SiteLayout title={schedule.title + ' | Adyuta Academy'} description={schedule.description} serviceTitle={training?.title} jsonLd={jsonLd}>
   <Breadcrumb items={[{ label: 'Beranda', href: '/' }, { label: 'Jadwal', href: '/jadwal/' }, { label: schedule.title }]} />
-  <PageHero eyebrow="Detail jadwal" title={schedule.title} description={schedule.description} />
+  <PageHero eyebrow="Detail jadwal pelatihan" title={schedule.title} description={schedule.description} />
   <section class="container schedule-detail">
     <div class="schedule-detail__main">
       <div class="schedule-detail__label">{sourceLabel}{schedule.field ? ` · ${schedule.field}` : ''}</div>
@@ -37,21 +101,26 @@ const sourceLabel = schedule.source === 'paa' ? 'Pesawat Angkat dan Angkut' : 'P
         {schedule.days && <div><dt>Hari</dt><dd>{schedule.days}</dd></div>}
         {schedule.duration && <div><dt>Durasi</dt><dd>{schedule.duration} hari</dd></div>}
         {schedule.jp && <div><dt>Beban pembelajaran</dt><dd>{schedule.jp} JP</dd></div>}
-        <div><dt>Status</dt><dd>{schedule.status === 'ongoing' ? 'Sedang berlangsung' : schedule.status === 'completed' ? 'Selesai' : 'Terjadwal'}</dd></div>
+        <div><dt>Status</dt><dd>{schedule.status === 'ongoing' ? 'Sedang berlangsung' : schedule.status === 'completed' ? 'Selesai' : schedule.status === 'postponed' ? 'Ditunda' : schedule.status === 'cancelled' ? 'Dibatalkan' : 'Terjadwal'}</dd></div>
       </dl>
       {schedule.note && <p class="schedule-detail__note">{schedule.note}</p>}
     </div>
     <aside class="schedule-detail__aside">
-      <span class="eyebrow">Venue</span>
+      <span class="eyebrow">Lokasi pelaksanaan</span>
       <h2>{venue.name}</h2>
       <p>{venue.address}</p>
       {training && <a class="button button-outline" href={`/pelatihan/${training.trainingSlug}/`}>Lihat program pelatihan <span aria-hidden="true">↗</span></a>}
     </aside>
   </section>
+  {blocks.length > 0 && (
+    <section class="container schedule-content">
+      <TrainingBlockRenderer blocks={blocks} />
+    </section>
+  )}
 </SiteLayout>
 
 <style>
-  .schedule-detail { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(260px, .65fr); gap: 18px; padding-block: 54px 110px; }
+  .schedule-detail { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(260px, .65fr); gap: 18px; padding-block: 54px 54px; }
   .schedule-detail__main, .schedule-detail__aside { padding: 30px; border: 1px solid var(--color-line); background: var(--color-white); }
   .schedule-detail__main { border-top: 4px solid var(--color-orange); }
   .schedule-detail__label { color: var(--color-orange); font-size: .76rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
@@ -64,6 +133,7 @@ const sourceLabel = schedule.source === 'paa' ? 'Pesawat Angkat dan Angkut' : 'P
   .schedule-detail__aside { align-self: start; background: #fffaf5; }
   .schedule-detail__aside h2 { margin-bottom: 8px; }
   .schedule-detail__aside p { margin: 0 0 24px; }
-  @media (max-width: 700px) { .schedule-detail { grid-template-columns: 1fr; padding-block: 36px 80px; } }
+  .schedule-content { padding-bottom: 100px; }
+  @media (max-width: 700px) { .schedule-detail { grid-template-columns: 1fr; padding-block: 36px 36px; } }
   @media (max-width: 480px) { .schedule-detail__main, .schedule-detail__aside { padding: 22px; } .schedule-detail__facts { grid-template-columns: 1fr; } }
 </style>
