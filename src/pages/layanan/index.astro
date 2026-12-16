@@ -21,14 +21,20 @@ const groups = [
   { id: 'operator', label: 'Lisensi Operator', title: 'Lisensi K3 dan SIO Operator', description: 'Pilih layanan berdasarkan jenis pesawat, alat, kapasitas, dan kelas lisensi.', match: (category: string) => category.toLowerCase().includes('operator') || category.toLowerCase().includes('rigger') || category.toLowerCase().includes('ptp') },
   { id: 'technical', label: 'Teknisi & Petugas', title: 'Lisensi Teknisi dan Petugas K3', description: 'Informasi dan konsultasi perpanjangan lisensi teknisi atau petugas sesuai bidang.', match: (category: string) => category.toLowerCase().includes('teknisi') || category.toLowerCase().includes('petugas') },
   { id: 'guide', label: 'Panduan', title: 'Panduan memilih layanan', description: 'Halaman panduan untuk membantu mengidentifikasi dokumen dan jalur layanan yang tepat.', match: (_category: string, activation: string) => activation === 'guide' },
+  { id: 'other', label: 'Layanan lainnya', title: 'Layanan K3 lainnya', description: 'Kategori layanan lain yang tercantum di manifest dan dapat dikonsultasikan dengan tim Adyuta.', match: (_category: string, _activation: string) => false },
 ];
 
 const serviceCards = publishedServices.map(({ data }) => {
   const manifest = getServiceManifestEntry(data.serviceSlug);
   const tariff = getPublicServiceTariff(data.serviceSlug);
-  const group = groups.find((item) => item.match(manifest.category, manifest.activation)) ?? groups[3];
-  return { service: data, manifest, tariff, groupId: group.id };
+  const group = groups.find((item) => item.match(manifest.category, manifest.activation));
+  return { service: data, manifest, tariff, groupId: group?.id ?? 'other' };
 });
+
+const prioritySlugs = ['perpanjangan-skp-ahli-k3', 'perpanjangan-sio-operator'];
+const priorityCards = prioritySlugs
+  .map((serviceSlug) => serviceCards.find(({ service }) => service.serviceSlug === serviceSlug))
+  .filter((card) => card && card.manifest.activation === 'active');
 
 const activeCount = serviceCards.filter(({ manifest }) => manifest.activation === 'active').length;
 const consultationCount = serviceCards.filter(({ manifest }) => manifest.activation === 'consultation').length;
@@ -71,7 +77,7 @@ const guideCount = serviceCards.filter(({ manifest }) => manifest.activation ===
         <p>Dua layanan prioritas dengan tarif publik. Kategori lain tetap dapat dikonsultasikan untuk pemeriksaan kelayakan dan penawaran.</p>
       </div>
       <div class="priority-grid">
-        {serviceCards.filter(({ manifest }) => manifest.activation === 'active').map(({ service, tariff }, index) => (
+        {priorityCards.map(({ service, tariff }, index) => (
           <article class:list={['priority-card', index === 0 && 'priority-card--featured']}>
             <div class="priority-card__top"><span>{index === 0 ? '01 / PRIORITAS' : '02 / PRIORITAS'}</span><span class="priority-card__status">Layanan aktif</span></div>
             <div class="priority-card__main">
