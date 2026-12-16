@@ -71,22 +71,22 @@ const sourceLabel = (source: ScheduleDirectoryItem['source']) => source === 'paa
       <div class="schedule-hero-slider" data-schedule-hero-slider aria-roledescription="carousel" aria-label="Informasi jadwal pelatihan">
         <article class="schedule-hero-slide is-active" data-schedule-hero-slide role="group" aria-roledescription="slide" aria-label="1 dari 4">
           <p class="schedule-hero__overline">Kalender pelaksanaan program kompetensi</p>
-          <h1 id="schedule-title"><span class="schedule-reveal-line schedule-reveal-line--orange"><span>Jadwal Pelatihan K3</span></span><span class="schedule-reveal-line schedule-reveal-line--green"><span><em>Kemnaker</em>.</span></span></h1>
+          <h1 id="schedule-title"><span class="schedule-reveal-line schedule-reveal-line--orange"><span>Jadwal Pelatihan K3</span></span>{' '}<span class="schedule-reveal-line schedule-reveal-line--green"><span><em>Kemnaker</em>.</span></span></h1>
           <p class="schedule-hero__lead"><span>Temukan informasi pelaksanaan 28 program pelatihan K3 Adyuta Academy yang dikelompokkan dalam lima bidang kompetensi. Telusuri kalender, pilih kelompok pelatihan, dan temukan program yang sesuai dengan kebutuhan pengembangan kompetensi Anda. Informasi tanggal pelaksanaan serta ketersediaan jadwal dapat dikonfirmasi langsung kepada tim Adyuta Academy.</span></p>
         </article>
         <article class="schedule-hero-slide" data-schedule-hero-slide role="group" aria-roledescription="slide" aria-label="2 dari 4" aria-hidden="true">
           <p class="schedule-hero__overline">Atur rencana pengembangan kompetensi</p>
-          <h2><span class="schedule-reveal-line schedule-reveal-line--orange"><span>Temukan waktu yang tepat</span></span><span class="schedule-reveal-line schedule-reveal-line--green"><span>untuk <em>belajar.</em></span></span></h2>
+          <h2><span class="schedule-reveal-line schedule-reveal-line--orange"><span>Temukan waktu yang tepat</span></span>{' '}<span class="schedule-reveal-line schedule-reveal-line--green"><span>untuk <em>belajar.</em></span></span></h2>
           <p class="schedule-hero__lead"><span>Gunakan kalender untuk menelusuri tanggal pelaksanaan, melihat program yang tersedia pada periode tertentu, dan menyusun rencana pelatihan yang selaras dengan kebutuhan pekerjaan maupun pengembangan karier.</span></p>
         </article>
         <article class="schedule-hero-slide" data-schedule-hero-slide role="group" aria-roledescription="slide" aria-label="3 dari 4" aria-hidden="true">
           <p class="schedule-hero__overline">Lima kelompok kompetensi</p>
-          <h2><span class="schedule-reveal-line schedule-reveal-line--orange"><span>Beragam bidang keahlian</span></span><span class="schedule-reveal-line schedule-reveal-line--green"><span>dalam satu <em>kalender.</em></span></span></h2>
+          <h2><span class="schedule-reveal-line schedule-reveal-line--orange"><span>Beragam bidang keahlian</span></span>{' '}<span class="schedule-reveal-line schedule-reveal-line--green"><span>dalam satu <em>kalender.</em></span></span></h2>
           <p class="schedule-hero__lead"><span>Jelajahi kelompok Ahli K3, teknisi, operator, proteksi kebakaran, serta kompetensi pekerjaan khusus. Penyusunan kelompok membantu Anda mempersempit pilihan dan menemukan jadwal yang paling relevan.</span></p>
         </article>
         <article class="schedule-hero-slide" data-schedule-hero-slide role="group" aria-roledescription="slide" aria-label="4 dari 4" aria-hidden="true">
           <p class="schedule-hero__overline">Mulai dari kebutuhan Anda</p>
-          <h2><span class="schedule-reveal-line schedule-reveal-line--orange"><span>Rencanakan kompetensi</span></span><span class="schedule-reveal-line schedule-reveal-line--green"><span>untuk langkah <em>berikutnya.</em></span></span></h2>
+          <h2><span class="schedule-reveal-line schedule-reveal-line--orange"><span>Rencanakan kompetensi</span></span>{' '}<span class="schedule-reveal-line schedule-reveal-line--green"><span>untuk langkah <em>berikutnya.</em></span></span></h2>
           <p class="schedule-hero__lead"><span>Bandingkan pilihan program, periksa informasi tanggal dan lokasi, lalu hubungi tim Adyuta Academy untuk memastikan detail pelaksanaan sebelum mendaftar.</span></p>
         </article>
       </div>
@@ -285,7 +285,7 @@ const sourceLabel = (source: ScheduleDirectoryItem['source']) => source === 'paa
       button.textContent = String(day);
       button.dataset.day = date;
       button.disabled = count === 0;
-      button.setAttribute('aria-label', count ? `${day} ${calendarMonthLabel(month.value)}, ${count} jadwal dimulai` : `${day} ${monthLabel(month.value)}, tidak ada jadwal dimulai`);
+      button.setAttribute('aria-label', count ? `${day} ${calendarMonthLabel(month.value)}, ${count} jadwal dimulai` : `${day} ${calendarMonthLabel(month.value)}, tidak ada jadwal dimulai`);
       button.setAttribute('aria-pressed', String(selectedDay === date));
       if (count) button.classList.add('has-schedule');
       if (selectedDay === date) button.classList.add('is-selected');
