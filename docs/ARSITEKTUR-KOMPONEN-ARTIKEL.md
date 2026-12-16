@@ -39,7 +39,7 @@ Bagian ini mencatat kelompok komponen artikel yang sudah diregistrasikan atau di
 | Kelompok | Komponen yang tersedia | Fungsi |
 |---|---|---|
 | Pengantar | `ArticleIntroPanel`, `AltArticleIntroPanel` | Pembuka artikel dan pengantar topik |
-| Section editorial | `ArticleSectionRenderer`, `ArticleContentSection` | Dispatcher section dan wadah editorial dengan satu H2, paragraf pengantar, nested elements, serta subsection H3 |
+| Section editorial | `ArticleSectionRenderer`, `ArticleContentSection`, `ArticleDefinitionSection`, `ArticleFactsSection`, `ArticleProcessSection`, `ArticleRequirementsSection`, `ArticleRiskSection`, `ArticleFaqSection` | Dispatcher Section dan enam Section khusus dengan satu H2; Section generik juga mendukung nested elements serta subsection H3 |
 | Element renderer | `ArticleElementRenderer` | Merender tabel, checklist, kutipan, notice, proses, timeline, risiko, FAQ, glosarium, dan fakta tanpa section/H2 baru |
 | Definisi | `ArticleDefinitionBlock`, `AltArticleDefinitionBlock`, `CerryArticleDefinition`, `GumArticleDefinition`, `AlfaArticleDefinition`, `MintArticleDefinition`, `SlateArticleDefinition`, `VoidArticleDefinition`, `NovaArticleDefinition`, `LumaArticleDefinition`, `PikoArticleDefinition`, `TeraArticleDefinition`, `OrixArticleDefinition`, `VeraArticleDefinition` | Menjelaskan definisi istilah atau konsep utama |
 | Fakta | `ArticleKeyFacts`, `AltArticleKeyFacts`, `CerryArticleKeyFacts`, `GumArticleKeyFacts`, `AlfaArticleKeyFacts`, `MintArticleKeyFacts`, `NovaArticleKeyFacts`, `LumaArticleKeyFacts`, `PikoArticleKeyFacts` | Menyajikan ringkasan fakta atau poin penting |
@@ -59,10 +59,10 @@ Bagian ini mencatat kelompok komponen artikel yang sudah diregistrasikan atau di
 
 Alur render artikel saat ini:
 
-`ArticleBlockRenderer` → `ArticleSectionRenderer` → `ArticleContentSection` → `ArticleElementRenderer`.
+`ArticleBlockRenderer` → `ArticleSectionRenderer` → salah satu Section (generik/khusus) → `ArticleElementRenderer` bila memerlukan Element.
 
 - `ArticleBlockRenderer` tetap menangani registry block tingkat artikel dan mempertahankan pemetaan block lama.
-- `ArticleSectionRenderer` menjadi dispatcher untuk tipe Section. Saat ini `article-content-section` adalah Section generik yang tersedia.
+- `ArticleSectionRenderer` menjadi dispatcher untuk Section generik dan enam Section khusus: Definition, Facts, Process, Requirements, Risk, serta FAQ.
 - `ArticleContentSection` menghasilkan satu elemen `<section>` dengan satu H2. Di dalamnya dapat dirender paragraf, Element, serta subsection H3.
 - `ArticleElementRenderer` merender Element tanpa membuat elemen `<section>` atau H2 baru. Heading item menggunakan H3 saat Element berada langsung di dalam Section dan H4 saat Element berada di dalam subsection H3.
 - ID Element bersifat opsional; jika diisi, formatnya slug dan harus unik terhadap ID block serta Element lain dalam artikel.
@@ -95,7 +95,8 @@ Komponen ini menghasilkan satu `<section id="...">`, tepat satu H2, dan H3 hanya
 | Kelompok | Komponen/type | Keputusan |
 |---|---|---|
 | Pembuka | `article-intro`, `alt-article-intro` | Keep; khusus pembuka |
-| Section editorial | `article-content-section` | Add; section generik baru |
+| Section editorial | `article-content-section` | Keep; Section generik dengan nested Element dan subsection |
+| Section khusus | `article-definition-section`, `article-facts-section`, `article-process-section`, `article-requirements-section`, `article-risk-section`, `article-faq-section` | Add; gunakan untuk konten baru sesuai semantik masing-masing |
 | Definition | `*-article-definition` | Keep sementara; audit visual dan props sebelum merge |
 | Fakta | `*-article-facts` | Keep sebagai facts panel, bukan pengganti section editorial |
 | Tabel | `article-table`, `alt-article-table`; nested `table` | Pertahankan block lama; gunakan nested Element untuk isi di dalam Section |
@@ -129,7 +130,7 @@ Komponen ini menghasilkan satu `<section id="...">`, tepat satu H2, dan H3 hanya
 
 ## Batasan
 
-Dokumen ini tidak menyatakan semua komponen lama telah selesai diaudit satu per satu. Keputusan merge/hapus varian harus didasarkan pada pemeriksaan markup, props, CSS, penggunaan aktual, dan hasil render. Perubahan tahap pertama bersifat aditif agar tidak memutus artikel yang sudah ada.
+Audit menyeluruh dalam tahap ini mencakup seluruh varian definisi dan fakta yang terdaftar. Varian legacy dari kelompok komponen lain belum menjadi target audit visual pada tahap ini. Keputusan merge/hapus komponen kelompok lain tetap harus didasarkan pada pemeriksaan markup, props, CSS, penggunaan aktual, dan hasil render. Perubahan bersifat aditif agar tidak memutus artikel yang sudah ada.
 
 
 ## Implementasi Section khusus
