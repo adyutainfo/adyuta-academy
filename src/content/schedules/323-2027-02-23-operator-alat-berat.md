@@ -29,4 +29,134 @@ note: ""
 venue:
   name: "Adyuta Academy"
   address: "Griya Sambirata Permai 2 No. 3, Cibeber, Cilegon, Banten 42423"
+
+blocks:
+  [
+    {
+      "component": "ocla-program-brief",
+      "id": "program-overview",
+      "eyebrow": "Gambaran program",
+      "title": "Operator Alat Berat adalah pembinaan kompetensi pengoperasian alat berat dengan perhatian pada keselamatan, pemeriksaan, dan prosedur kerja.",
+      "description": "Operator Alat Berat adalah pembinaan kompetensi pengoperasian alat berat dengan perhatian pada keselamatan, pemeriksaan, dan prosedur kerja. Informasi berikut merujuk pada jadwal yang tercantum dan bukan pengganti silabus resmi.",
+      "items": [
+        {
+          "label": "Jadwal",
+          "value": "23–26 Februari 2027",
+          "detail": "Durasi terjadwal 4 hari (Selasa – Jumat)."
+        },
+        {
+          "label": "Bidang",
+          "value": "PAA",
+          "detail": "Lokasi: Adyuta Academy, Cilegon."
+        },
+        {
+          "label": "Jam pelajaran",
+          "value": "40 JP",
+          "detail": "Rincian pelaksanaan dikonfirmasi kepada penyelenggara."
+        }
+      ]
+    },
+    {
+      "component": "ocla-objective-path",
+      "id": "learning-outcomes",
+      "eyebrow": "Fokus pembelajaran",
+      "title": "Pokok pembelajaran Operator Alat Berat",
+      "description": "Garis besar berikut merupakan orientasi materi; rincian dan urutan pembelajaran mengikuti silabus serta arahan instruktur.",
+      "items": [
+        {
+          "title": "Dasar kompetensi",
+          "description": "Pengenalan fungsi dan kendali alat berat"
+        },
+        {
+          "title": "Pemeriksaan dan persiapan",
+          "description": "Pemeriksaan kondisi unit sebelum digunakan"
+        },
+        {
+          "title": "Penerapan di tempat kerja",
+          "description": "Pengoperasian dan koordinasi di area kerja"
+        }
+      ]
+    },
+    {
+      "component": "ocla-numbered-list",
+      "id": "registration",
+      "eyebrow": "Alur pendaftaran",
+      "title": "Tahapan pendaftaran Operator Alat Berat",
+      "items": [
+        {
+          "title": "Hubungi penyelenggara",
+          "description": "Sampaikan minat mengikuti Operator Alat Berat pada 23–26 Februari 2027."
+        },
+        {
+          "title": "Konfirmasi persyaratan",
+          "description": "Tanyakan ketentuan peserta, dokumen administrasi, serta kebutuhan perlengkapan atau APD."
+        },
+        {
+          "title": "Lengkapi administrasi",
+          "description": "Ikuti petunjuk tim administrasi untuk pengisian data dan pengiriman dokumen."
+        },
+        {
+          "title": "Pastikan agenda",
+          "description": "Konfirmasikan lokasi, durasi 4 hari, jam pelajaran, dan waktu kehadiran."
+        }
+      ]
+    },
+    {
+      "component": "cerry-audience-grid",
+      "id": "readiness",
+      "eyebrow": "Persiapan peserta",
+      "title": "Persiapan sebelum mengikuti Operator Alat Berat",
+      "description": "Ketentuan rinci peserta dan perlengkapan ditetapkan oleh penyelenggara sesuai program.",
+      "items": [
+        {
+          "label": "Administrasi",
+          "value": "Siapkan identitas dan dokumen sesuai daftar dari penyelenggara."
+        },
+        {
+          "label": "Kesiapan",
+          "value": "Pastikan memahami ketentuan peserta dan ruang lingkup program."
+        },
+        {
+          "label": "Perlengkapan",
+          "value": "Konfirmasikan pakaian kerja, APD, dan perlengkapan praktik yang perlu dibawa."
+        },
+        {
+          "label": "Kehadiran",
+          "value": "Atur waktu untuk mengikuti rangkaian 23–26 Februari 2027."
+        }
+      ]
+    },
+    {
+      "component": "cerry-accordion",
+      "id": "faq",
+      "eyebrow": "FAQ",
+      "title": "Pertanyaan umum Operator Alat Berat",
+      "items": [
+        {
+          "question": "Kapan program dilaksanakan?",
+          "answer": "Program dijadwalkan 23–26 Februari 2027 (Selasa – Jumat) dengan durasi 4 hari."
+        },
+        {
+          "question": "Di mana lokasi pelaksanaan?",
+          "answer": "Jadwal mencantumkan Adyuta Academy, Cilegon. Konfirmasikan kembali lokasi dan teknis kehadiran sebelum hari pertama."
+        },
+        {
+          "question": "Apa saja yang perlu disiapkan?",
+          "answer": "Siapkan dokumen administrasi dan tanyakan kebutuhan pakaian kerja, APD, serta perlengkapan praktik kepada penyelenggara."
+        },
+        {
+          "question": "Bagaimana memastikan rincian program?",
+          "answer": "Hubungi Adyuta Academy untuk mengonfirmasi persyaratan, agenda, kuota, dan rincian pelaksanaan terbaru."
+        }
+      ]
+    },
+    {
+      "component": "cerry-contact-banner",
+      "id": "registration-cta",
+      "eyebrow": "Informasi dan pendaftaran",
+      "title": "Daftar Operator Alat Berat",
+      "description": "Jadwal Operator Alat Berat berlangsung 23–26 Februari 2027. Hubungi tim Adyuta Academy untuk memastikan ketersediaan tempat, persyaratan, administrasi, dan rincian pelaksanaan sebelum mendaftar.",
+      "actionLabel": "Hubungi Adyuta Academy"
+    }
+  ]
 ---
