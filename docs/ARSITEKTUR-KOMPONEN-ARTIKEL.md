@@ -119,9 +119,10 @@ Komponen ini menghasilkan satu `<section id="...">`, tepat satu H2, dan H3 hanya
 1. Selesai: dokumentasikan kondisi, keputusan arsitektur, dan inventaris komponen.
 2. Selesai: pisahkan `ArticleSectionRenderer` dan `ArticleElementRenderer`.
 3. Selesai tahap awal: tambahkan kontrak nested Element untuk 10 tipe dan validasi bentuk datanya.
-4. Selesai tahap awal: migrasikan tabel pada artikel `calon-ahli-k3-umum` menjadi Element di dalam Section tanpa mengubah isi informasinya.
-5. Berikutnya: audit komponen varian untuk menentukan mana yang benar-benar berbeda secara visual/fungsional.
-6. Berikutnya: perluas tes ke hasil HTML terbangun untuk memastikan hierarki heading dan penempatan paragraf.
+4. Selesai: migrasikan tabel pada artikel `calon-ahli-k3-umum` menjadi Element di dalam Section tanpa mengubah isi informasinya.
+5. Selesai: migrasikan tabel tahapan kualifikasi pada artikel `calon-ahli-k3-listrik` menjadi Element di dalam Section; seluruh kolom, baris, dan catatan kewenangan dipertahankan.
+6. Berikutnya: audit komponen varian untuk menentukan mana yang benar-benar berbeda secara visual/fungsional.
+7. Berikutnya: perluas tes ke hasil HTML terbangun untuk memastikan hierarki heading dan penempatan paragraf.
 
 ## Batasan
 
