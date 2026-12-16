@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { ARTICLE_BLOCK_TYPES } from '../src/lib/article-block-contract.ts';
+import { ARTICLE_BLOCK_TYPES, ARTICLE_ELEMENT_TYPES } from '../src/lib/article-block-contract.ts';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const rendererPath = resolve(root, 'src/components/article/ArticleBlockRenderer.astro');
@@ -41,4 +41,28 @@ test('every registered renderer is imported from an existing component file', ()
   for (const componentName of imports.keys()) {
     assert.ok(registeredComponents.has(componentName), `Imported component "${componentName}" is not registered`);
   }
+});
+
+
+test('section renderer and element renderer preserve the section-element boundary', () => {
+  const sectionPath = resolve(root, 'src/components/article/ArticleContentSection.astro');
+  const elementPath = resolve(root, 'src/components/article/ArticleElementRenderer.astro');
+  const section = readFileSync(sectionPath, 'utf8');
+  const elements = readFileSync(elementPath, 'utf8');
+  const sectionRendererPath = resolve(root, 'src/components/article/ArticleSectionRenderer.astro');
+
+  assert.ok(existsSync(sectionRendererPath), 'ArticleSectionRenderer must exist');
+  assert.equal((section.match(/<section\b/g) || []).length, 1, 'generic section must render exactly one section element');
+  assert.equal((section.match(/<h2\b/g) || []).length, 1, 'generic section must render exactly one H2');
+  assert.ok(section.includes('ArticleElementRenderer'), 'generic section must delegate nested elements');
+  assert.ok(!/<section\b|<h2\b/.test(elements), 'nested elements must not create section wrappers or H2 headings');
+
+  const renderedElementTypes = [...elements.matchAll(/case '([^']+)':/g)].map(([, type]) => type);
+  assert.deepEqual([...renderedElementTypes].sort(), [...ARTICLE_ELEMENT_TYPES].sort());
+});
+
+test('Calon Ahli K3 Umum sample uses a nested table element', () => {
+  const articlePath = resolve(root, 'src/content/articles/calon-ahli-k3-umum.md');
+  const article = readFileSync(articlePath, 'utf8');
+  assert.match(article, /type: "article-content-section"[\s\S]*?elements:[\s\S]*?type: "table"/);
 });
