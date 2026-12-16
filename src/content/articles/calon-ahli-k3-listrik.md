@@ -14,6 +14,9 @@ tags:
   - "K3 listrik"
   - "Ahli K3"
   - "ketenagalistrikan"
+definedTerm:
+  name: "Ahli K3 bidang listrik"
+  description: "Tenaga teknis yang memiliki keahlian K3 listrik dan menjalankan peran sesuai penunjukan serta ketentuan yang berlaku."
 draft: false
 trainingId: 1
 blocks:

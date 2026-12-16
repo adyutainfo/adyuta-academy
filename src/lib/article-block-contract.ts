@@ -87,7 +87,13 @@ function componentGroup(type: string): string {
   return COMPONENT_GROUP[type] ?? type;
 }
 
-type ArticleRecord = { id: number; slug: string; title: string; blocks?: Record<string, unknown>[] };
+type ArticleRecord = {
+  id: number;
+  slug: string;
+  title: string;
+  definedTerm?: { name?: unknown; description?: unknown };
+  blocks?: Record<string, unknown>[];
+};
 
 type UnknownBlock = Record<string, unknown>;
 
@@ -219,6 +225,12 @@ export function collectArticleBlockIssues(articles: ArticleRecord[]): string[] {
   const issues: string[] = [];
   for (const article of articles) {
     const blocks = article.blocks ?? [];
+    if (!article.definedTerm || !isText(article.definedTerm.name) || !isText(article.definedTerm.description)) {
+      issues.push(`Artikel ${article.slug} (id ${article.id}): definedTerm wajib memiliki tepat satu name dan description yang terisi.`);
+    }
+    if (blocks.length === 0 || (blocks[0]?.type !== 'article-intro' && blocks[0]?.type !== 'alt-article-intro')) {
+      issues.push(`Artikel ${article.slug} (id ${article.id}): block pertama wajib berupa article-intro atau alt-article-intro sebagai paragraf pembuka.`);
+    }
     const seenTypes = new Map<string, number>();
     const seenComponents = new Map<string, string>();
     const seenIds = new Map<string, number>();

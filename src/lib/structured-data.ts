@@ -1,4 +1,4 @@
-import { organization } from './organization';
+import { organization } from './organization.ts';
 
 export interface StructuredDataBreadcrumb {
   name: string;
@@ -64,6 +64,20 @@ export interface CreateCourseGraphOptions extends CreatePageGraphOptions {
     image?: string;
     instances?: StructuredDataCourseInstance[];
     faqs?: { question: string; answer: string }[];
+  };
+}
+
+export interface CreateArticleGraphOptions {
+  url: string;
+  title: string;
+  description: string;
+  pubDate: string;
+  updatedDate: string;
+  author: string;
+  image?: string;
+  definedTerm: {
+    name: string;
+    description: string;
   };
 }
 
@@ -260,4 +274,45 @@ export function createServiceGraph({
     breadcrumbs,
     primaryEntity: serviceNode,
   });
+}
+
+/** Membuat grafik JSON-LD artikel dari metadata dan DefinedTerm pada frontmatter. */
+export function createArticleGraph({
+  url,
+  title,
+  description,
+  pubDate,
+  updatedDate,
+  author,
+  image,
+  definedTerm,
+}: CreateArticleGraphOptions): Record<string, unknown> {
+  const siteUrl = new URL('/', url).href;
+  const articleId = `${url}#article`;
+  const termId = `${url}#defined-term`;
+  const article: Record<string, unknown> = {
+    '@type': 'Article',
+    '@id': articleId,
+    headline: title,
+    description,
+    url,
+    mainEntityOfPage: { '@id': `${url}#webpage` },
+    datePublished: pubDate,
+    dateModified: updatedDate,
+    author: { '@type': 'Person', name: author },
+    publisher: { '@id': `${siteUrl}#organization` },
+    inLanguage: 'id-ID',
+    about: { '@id': termId },
+    ...(image ? { image: new URL(image, siteUrl).href } : {}),
+  };
+
+  const graph = createPageGraph({ url, title, description, primaryEntity: article });
+  (graph['@graph'] as Record<string, unknown>[]).push({
+    '@type': 'DefinedTerm',
+    '@id': termId,
+    name: definedTerm.name,
+    description: definedTerm.description,
+    inDefinedTermSet: { '@id': `${siteUrl}#article-defined-terms` },
+  });
+  return graph;
 }

@@ -1,8 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { collectArticleBlockIssues, assertArticleBlockContract } from '../src/lib/article-block-contract.ts';
+import { createArticleGraph } from '../src/lib/structured-data.ts';
 
-const article = (blocks) => [{ id: 1, slug: 'contoh-artikel', title: 'Contoh artikel', blocks }];
+const article = (blocks, definedTerm = { name: 'Istilah utama', description: 'Definisi istilah utama.' }) => [{ id: 1, slug: 'contoh-artikel', title: 'Contoh artikel', definedTerm, blocks }];
 const validIntro = {
   type: 'article-intro',
   id: 'intro-artikel',
@@ -12,6 +13,37 @@ const validIntro = {
 
 test('accepts a valid intro block with a stable ID', () => {
   assert.deepEqual(collectArticleBlockIssues(article([validIntro])), []);
+});
+
+test('requires exactly one populated DefinedTerm in article metadata', () => {
+  const issues = collectArticleBlockIssues(article([validIntro], { name: '', description: '' }));
+  assert.ok(issues.some((issue) => issue.includes('definedTerm wajib')));
+});
+
+test('requires the intro block to be first', () => {
+  const issues = collectArticleBlockIssues(article([
+    { type: 'article-faq', id: 'faq', title: 'FAQ', items: [{ question: 'Q', answer: 'A' }] },
+    validIntro,
+  ]));
+  assert.ok(issues.some((issue) => issue.includes('block pertama wajib')));
+});
+
+test('builds Article JSON-LD with the frontmatter DefinedTerm', () => {
+  const graph = createArticleGraph({
+    url: 'https://www.adyuta-academy.id/artikel/contoh-artikel/',
+    title: 'Contoh artikel',
+    description: 'Deskripsi artikel.',
+    pubDate: '2026-12-11T00:00:00Z',
+    updatedDate: '2026-12-11T00:00:01Z',
+    author: 'Tim Editorial Adyuta',
+    image: '/images/hero/contoh.webp',
+    definedTerm: { name: 'Istilah utama', description: 'Definisi istilah utama.' },
+  });
+  const nodes = graph['@graph'];
+  assert.ok(Array.isArray(nodes));
+  assert.equal(nodes.filter((node) => node['@type'] === 'Article').length, 1);
+  assert.equal(nodes.filter((node) => node['@type'] === 'DefinedTerm').length, 1);
+  assert.equal(nodes.find((node) => node['@type'] === 'DefinedTerm').name, 'Istilah utama');
 });
 
 test('requires a kebab-case ID and title on every block', () => {

@@ -239,6 +239,10 @@ const articles = defineCollection({
     author: z.string().min(1),
     category: z.string().min(1),
     tags: z.array(z.string()).default([]),
+    definedTerm: z.object({
+      name: z.string().trim().min(1),
+      description: z.string().trim().min(1),
+    }),
     draft: z.boolean().default(false),
     image: z.string().optional(),
     trainingId: z.number().int().positive().optional(),

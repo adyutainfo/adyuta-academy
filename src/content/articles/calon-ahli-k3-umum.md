@@ -14,6 +14,9 @@ tags:
   - "K3 umum"
   - "Ahli K3"
   - "keselamatan kerja"
+definedTerm:
+  name: "Calon Ahli K3 Umum"
+  description: "Peserta yang sedang mengikuti pembinaan dan proses sertifikasi kompetensi untuk mempersiapkan peran Ahli K3 Umum."
 draft: false
 trainingId: 2
 blocks:
