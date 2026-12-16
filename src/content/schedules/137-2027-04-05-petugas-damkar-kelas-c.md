@@ -29,4 +29,120 @@ note: "Kelas bersama Kelas D, C, B, A. Ujian Kelas C: Senin, 12 Apr."
 venue:
   name: "Adyuta Academy"
   address: "Griya Sambirata Permai 2 No. 3, Cibeber, Cilegon, Banten 42423"
+blocks:
+  [
+    {
+      "type": "training-detail-intro",
+      "component": "ocla-program-brief",
+      "id": "informasi-program",
+      "eyebrow": "GAMBARAN PROGRAM",
+      "title": "Mengenal Petugas Damkar Kelas C",
+      "description": "Petugas Damkar Kelas C adalah program pembinaan bidang Kebakaran yang membangun pemahaman dan keterampilan sesuai ruang lingkup tugas. Materi diarahkan pada prinsip dasar kebakaran, kelas kebakaran, dan potensi bahaya di tempat kerja, pengenalan sarana proteksi, pemeriksaan peralatan, dan kesiapan respons awal, serta prosedur pemadaman sesuai kelas dan kondisi kebakaran serta koordinasi keadaan darurat.",
+      "items": [
+        {
+          "title": "Dasar kebakaran",
+          "description": "Pengenalan unsur api, klasifikasi kebakaran, dan karakteristik bahaya"
+        },
+        {
+          "title": "Sarana proteksi dan kesiapan",
+          "description": "Pemeriksaan alat pemadam dan sarana proteksi sesuai lingkup tugas"
+        },
+        {
+          "title": "Respons dan prosedur pemadaman",
+          "description": "Teknik respons awal, keselamatan personel, dan koordinasi keadaan darurat"
+        }
+      ]
+    },
+    {
+      "type": "training-content-section",
+      "component": "ocla-numbered-list",
+      "id": "alur-pendaftaran",
+      "eyebrow": "LANGKAH PENDAFTARAN",
+      "title": "Cara mendaftar Petugas Damkar Kelas C",
+      "description": "Lakukan pemeriksaan awal bersama penyelenggara agar kesesuaian peserta, dokumen, dan jadwal jelas sebelum pendaftaran dikonfirmasi.",
+      "items": [
+        {
+          "title": "Hubungi penyelenggara",
+          "description": "Sebutkan Petugas Damkar Kelas C dan jadwal 5–12 April 2027 saat menghubungi Adyuta Academy."
+        },
+        {
+          "title": "Sampaikan latar belakang",
+          "description": "Jelaskan jabatan, pengalaman, penugasan, dan lingkungan kerja peserta agar kesesuaian program dapat diperiksa."
+        },
+        {
+          "title": "Periksa persyaratan dan agenda",
+          "description": "Konfirmasikan persyaratan formal, dokumen administrasi, materi, evaluasi, serta kebutuhan praktik dan APD."
+        },
+        {
+          "title": "Konfirmasi pendaftaran",
+          "description": "Kirim dokumen sesuai arahan admin dan tunggu konfirmasi tertulis mengenai status pendaftaran serta rincian pelaksanaan."
+        }
+      ]
+    },
+    {
+      "type": "training-content-section",
+      "component": "ocla-requirements-checklist",
+      "id": "persiapan-peserta",
+      "eyebrow": "PERSIAPAN PESERTA",
+      "title": "Dokumen dan persiapan sebelum pelatihan",
+      "description": "Daftar ini merupakan persiapan awal. Persyaratan formal dan dokumen final mengikuti ketentuan program serta konfirmasi penyelenggara.",
+      "items": [
+        {
+          "title": "Identitas diri",
+          "description": "Siapkan identitas peserta yang masih berlaku untuk administrasi."
+        },
+        {
+          "title": "Pendidikan dan pengalaman",
+          "description": "Siapkan bukti atau informasi pendidikan, jabatan, pengalaman, dan penugasan yang relevan dengan Petugas Damkar Kelas C."
+        },
+        {
+          "title": "Dokumen perusahaan",
+          "description": "Siapkan surat penugasan atau dokumen pendukung perusahaan apabila dipersyaratkan."
+        },
+        {
+          "title": "Kesiapan pembelajaran",
+          "description": "Konfirmasikan kebutuhan praktik, APD, perlengkapan, serta ketentuan kesehatan kepada penyelenggara."
+        },
+        {
+          "title": "Verifikasi persyaratan",
+          "description": "Pastikan seluruh persyaratan formal telah diperiksa oleh penyelenggara sebelum keberangkatan."
+        }
+      ]
+    },
+    {
+      "type": "training-faq",
+      "component": "cerry-accordion",
+      "id": "faq-jadwal",
+      "eyebrow": "INFORMASI JADWAL",
+      "title": "Pertanyaan tentang Petugas Damkar Kelas C",
+      "description": "Pelaksanaan 5–12 April 2027; durasi tercatat 6 hari.",
+      "items": [
+        {
+          "question": "Apa fokus pembelajaran Petugas Damkar Kelas C?",
+          "answer": "Pembelajaran mencakup prinsip dasar kebakaran, kelas kebakaran, dan potensi bahaya di tempat kerja, pengenalan sarana proteksi, pemeriksaan peralatan, dan kesiapan respons awal, dan prosedur pemadaman sesuai kelas dan kondisi kebakaran serta koordinasi keadaan darurat."
+        },
+        {
+          "question": "Bagaimana jadwal dan catatan pelaksanaannya?",
+          "answer": "Jadwal berlangsung 5–12 April 2027. Durasi yang tercatat pada data jadwal adalah 6 hari. Catatan penyelenggaraan: Kelas bersama Kelas D, C, B, A. Ujian Kelas C: Senin, 12 Apr."
+        },
+        {
+          "question": "Apa yang perlu disiapkan peserta?",
+          "answer": "Siapkan identitas, informasi pendidikan dan pengalaman, serta dokumen administrasi. Kebutuhan praktik dan APD mengikuti arahan penyelenggara."
+        },
+        {
+          "question": "Apakah pelatihan otomatis memberikan lisensi atau kewenangan kerja?",
+          "answer": "Tidak otomatis. Penetapan kompetensi, sertifikasi, lisensi, atau kewenangan formal mengikuti persyaratan dan proses instansi berwenang."
+        }
+      ]
+    },
+    {
+      "type": "training-cta",
+      "component": "cerry-contact-banner",
+      "id": "cta-pendaftaran",
+      "eyebrow": "KONSULTASI & PENDAFTARAN",
+      "title": "Siapkan keikutsertaan Petugas Damkar Kelas C",
+      "description": "Hubungi Adyuta Academy untuk memeriksa kesesuaian peserta, persyaratan, agenda, biaya, dan ketersediaan tempat pada jadwal 5–12 April 2027.",
+      "actionLabel": "Tanyakan jadwal ini"
+    }
+  ]
 ---
