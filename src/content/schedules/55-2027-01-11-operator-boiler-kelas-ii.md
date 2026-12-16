@@ -29,7 +29,6 @@ note: "Kelas bersama Kelas II, I. Ujian Kelas II: Kamis, 14 Jan."
 venue:
   name: "Adyuta Academy"
   address: "Griya Sambirata Permai 2 No. 3, Cibeber, Cilegon, Banten 42423"
----
 blocks:
   - type: "training-content-section"
     component: "ocla-numbered-list"
@@ -102,3 +101,4 @@ blocks:
     title: "Rencanakan keikutsertaan Operator Boiler Kelas II"
     description: "Hubungi tim Adyuta Academy untuk memeriksa kualifikasi, dokumen, biaya, perlengkapan, dan ketersediaan tempat pada jadwal 11–14 Januari 2027."
     actionLabel: "Tanyakan jadwal ini"
+---

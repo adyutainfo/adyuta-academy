@@ -29,7 +29,6 @@ note: ""
 venue:
   name: "Adyuta Academy"
   address: "Griya Sambirata Permai 2 No. 3, Cibeber, Cilegon, Banten 42423"
----
 blocks:
   - type: "training-content-section"
     component: "ocla-numbered-list"
@@ -52,7 +51,7 @@ blocks:
         title: "Lengkapi pendaftaran"
         description: "Kirim dokumen yang telah diperiksa dan tunggu konfirmasi tertulis status pendaftaran."
   - type: "training-content-section"
-    component: "ocla-audience-grid"
+    component: "cerry-audience-grid"
     id: "persyaratan-peserta"
     variant: "default"
     eyebrow: "PERSIAPAN PESERTA"
@@ -102,3 +101,4 @@ blocks:
     title: "Rencanakan keikutsertaan Teknisi K3 Listrik"
     description: "Hubungi tim Adyuta Academy untuk memeriksa kesesuaian peserta, dokumen, biaya, dan ketersediaan tempat pada jadwal 18–26 Januari 2027."
     actionLabel: "Tanyakan jadwal ini"
+---

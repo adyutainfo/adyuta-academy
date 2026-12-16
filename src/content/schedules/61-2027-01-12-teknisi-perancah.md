@@ -29,7 +29,6 @@ note: ""
 venue:
   name: "Adyuta Academy"
   address: "Griya Sambirata Permai 2 No. 3, Cibeber, Cilegon, Banten 42423"
----
 blocks:
   - type: "training-content-section"
     component: "ocla-numbered-list"
@@ -102,3 +101,4 @@ blocks:
     title: "Rencanakan keikutsertaan Teknisi Perancah"
     description: "Hubungi tim Adyuta Academy untuk memeriksa kesesuaian peserta, dokumen, biaya, dan ketersediaan tempat pada jadwal 12–15 Januari 2027."
     actionLabel: "Tanyakan jadwal ini"
+---
