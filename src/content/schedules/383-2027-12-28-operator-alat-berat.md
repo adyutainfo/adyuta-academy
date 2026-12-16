@@ -29,4 +29,142 @@ note: ""
 venue:
   name: "Adyuta Academy"
   address: "Griya Sambirata Permai 2 No. 3, Cibeber, Cilegon, Banten 42423"
+
+blocks:
+  [
+    {
+      "component": "ocla-program-brief",
+      "id": "program-overview",
+      "eyebrow": "Informasi program",
+      "title": "Operator Alat Berat adalah program pembinaan kompetensi yang membahas pengetahuan, prosedur kerja, dan aspek keselamatan sesuai lingkup tugas. Materi serta kegiatan praktik mengikuti silabus dan arahan instruktur.",
+      "description": "Program Operator Alat Berat memberikan pembekalan mengenai prinsip kerja dan keselamatan yang relevan dengan kegiatan operasional. Rincian materi, metode pembelajaran, dan praktik mengacu pada silabus program.",
+      "items": [
+        {
+          "label": "Tanggal",
+          "value": "28–31 Desember 2027",
+          "detail": "Hari pelaksanaan: Selasa – Jumat."
+        },
+        {
+          "label": "Durasi",
+          "value": "4 hari",
+          "detail": "40 jam pelajaran (JP) sesuai data jadwal."
+        },
+        {
+          "label": "Lokasi",
+          "value": "Adyuta Academy",
+          "detail": "Griya Sambirata Permai 2 No. 3, Cibeber, Cilegon, Banten 42423. Bidang: PAA."
+        }
+      ]
+    },
+    {
+      "component": "cerry-program-outcomes",
+      "id": "learning-outcomes",
+      "eyebrow": "Fokus pembelajaran",
+      "title": "Pokok kompetensi Operator Alat Berat",
+      "description": "Gambaran fokus pembelajaran; susunan dan kedalaman materi mengacu pada silabus program.",
+      "items": [
+        {
+          "title": "Pengenalan alat berat",
+          "description": "Mengenali fungsi dan karakteristik alat berat sesuai ruang lingkup pembelajaran."
+        },
+        {
+          "title": "Pemeriksaan kesiapan unit",
+          "description": "Memahami pemeriksaan awal unit, kondisi lokasi, dan potensi bahaya sekitar."
+        },
+        {
+          "title": "Pengoperasian sesuai prosedur",
+          "description": "Mempelajari prinsip pengoperasian sesuai prosedur dan arahan instruktur."
+        },
+        {
+          "title": "Pengendalian risiko pekerjaan",
+          "description": "Memahami koordinasi kerja, pengendalian risiko, serta penghentian operasi saat kondisi tidak aman."
+        }
+      ]
+    },
+    {
+      "component": "ocla-numbered-list",
+      "id": "registration",
+      "eyebrow": "Alur pendaftaran",
+      "title": "Tahapan mengikuti Operator Alat Berat",
+      "items": [
+        {
+          "title": "Hubungi penyelenggara",
+          "description": "Sampaikan minat mengikuti Operator Alat Berat pada jadwal 28–31 Desember 2027."
+        },
+        {
+          "title": "Konfirmasi ketentuan",
+          "description": "Tanyakan ketersediaan tempat, persyaratan peserta, dokumen administrasi, dan ketentuan program."
+        },
+        {
+          "title": "Lengkapi administrasi",
+          "description": "Kirimkan data dan dokumen sesuai arahan tim administrasi."
+        },
+        {
+          "title": "Pastikan jadwal",
+          "description": "Konfirmasikan tanggal 28–31 Desember 2027, durasi 4 hari, lokasi, dan informasi teknis sebelum hadir."
+        }
+      ]
+    },
+    {
+      "component": "ocla-requirements-checklist",
+      "id": "readiness",
+      "eyebrow": "Persiapan peserta",
+      "title": "Persiapan sebelum hari pelaksanaan",
+      "description": "Persyaratan final, perlengkapan, dan ketentuan kehadiran perlu dikonfirmasi kepada penyelenggara.",
+      "items": [
+        {
+          "label": "Kesesuaian program",
+          "value": "Jenis unit dan ruang lingkup praktik perlu dikonfirmasi kepada penyelenggara sebelum pendaftaran."
+        },
+        {
+          "label": "Administrasi",
+          "value": "Siapkan identitas dan dokumen administrasi sesuai daftar penyelenggara."
+        },
+        {
+          "label": "Kesiapan waktu",
+          "value": "Atur waktu untuk mengikuti kegiatan selama 4 hari (40 JP)."
+        },
+        {
+          "label": "Pakaian dan APD",
+          "value": "Konfirmasikan pakaian kerja, APD, dan perlengkapan praktik yang diperlukan."
+        }
+      ]
+    },
+    {
+      "component": "cerry-accordion",
+      "id": "faq",
+      "eyebrow": "Pertanyaan umum",
+      "title": "FAQ Operator Alat Berat",
+      "items": [
+        {
+          "question": "Kapan program dilaksanakan?",
+          "answer": "Jadwal tercatat 28–31 Desember 2027 (Selasa – Jumat), selama 4 hari."
+        },
+        {
+          "question": "Berapa jam pelajarannya?",
+          "answer": "Data jadwal mencantumkan 40 JP."
+        },
+        {
+          "question": "Apa fokus pembelajarannya?",
+          "answer": "Fokus umum mencakup pengenalan alat berat, pemeriksaan kesiapan unit, pengoperasian sesuai prosedur, pengendalian risiko pekerjaan. Materi rinci mengikuti silabus dan arahan instruktur."
+        },
+        {
+          "question": "Apa yang perlu disiapkan?",
+          "answer": "Konfirmasikan dokumen, pakaian kerja, APD, serta perlengkapan praktik kepada tim Adyuta Academy."
+        },
+        {
+          "question": "Apakah jadwal perlu dikonfirmasi kembali?",
+          "answer": "Ya. Pastikan kuota, persyaratan, lokasi, dan teknis pelaksanaan terbaru kepada penyelenggara."
+        }
+      ]
+    },
+    {
+      "component": "cerry-contact-banner",
+      "id": "registration-cta",
+      "eyebrow": "Konsultasi dan pendaftaran",
+      "title": "Tanyakan ketersediaan Operator Alat Berat",
+      "description": "Jadwal tercatat 28–31 Desember 2027. Hubungi tim Adyuta Academy untuk mengonfirmasi kuota, persyaratan peserta, dokumen, perlengkapan, dan rincian pelaksanaan sebelum mendaftar.",
+      "actionLabel": "Hubungi Adyuta Academy"
+    }
+  ]
 ---
