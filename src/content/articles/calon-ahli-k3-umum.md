@@ -29,28 +29,31 @@ blocks:
     paragraphs:
       - "Calon Ahli K3 Umum adalah peserta yang sedang mengikuti pembinaan dan proses sertifikasi kompetensi untuk mempersiapkan diri menjalankan peran Ahli Keselamatan dan Kesehatan Kerja umum. Fokusnya mencakup prinsip K3 lintas bidang, pengawasan, pengendalian risiko, dan penerapan program K3 di tempat kerja."
       - "Status calon tidak sama dengan penunjukan resmi. Sertifikat calon Ahli K3 merupakan bagian dari proses, sedangkan Keputusan Penunjukan sebagai Ahli K3 di perusahaan atau tempat kerja mengikuti persyaratan dan keputusan pejabat yang berwenang."
-  - type: "article-table"
+  - type: "article-content-section"
     id: "tahapan-dan-kewenangan"
     title: "Bedakan pembinaan, sertifikasi, dan penunjukan"
-    description: "Ketiga istilah ini saling berkaitan, tetapi memiliki fungsi dan konsekuensi yang berbeda."
-    table:
-      columns:
-        - "Tahap"
-        - "Fungsi"
-        - "Hasil atau status"
-      rows:
-        -
-          - "Pembinaan"
-          - "Mempelajari dasar hukum, teori, dan aplikasi pengawasan K3."
-          - "Peserta mengikuti proses belajar dan evaluasi."
-        -
-          - "Sertifikasi kompetensi"
-          - "Menilai pemahaman atau kompetensi calon sesuai pedoman dan skema yang digunakan."
-          - "Peserta yang lulus dapat memperoleh sertifikat sesuai ketentuan."
-        -
-          - "Penunjukan"
-          - "Menetapkan seseorang untuk menjalankan peran Ahli K3 di perusahaan atau tempat kerja."
-          - "Bukan akibat otomatis dari keikutsertaan pelatihan."
+    paragraphs:
+      - "Ketiga istilah ini saling berkaitan, tetapi memiliki fungsi dan konsekuensi yang berbeda."
+    elements:
+      - type: "table"
+        table:
+          columns:
+            - "Tahap"
+            - "Fungsi"
+            - "Hasil atau status"
+          rows:
+            -
+              - "Pembinaan"
+              - "Mempelajari dasar hukum, teori, dan aplikasi pengawasan K3."
+              - "Peserta mengikuti proses belajar dan evaluasi."
+            -
+              - "Sertifikasi kompetensi"
+              - "Menilai pemahaman atau kompetensi calon sesuai pedoman dan skema yang digunakan."
+              - "Peserta yang lulus dapat memperoleh sertifikat sesuai ketentuan."
+            -
+              - "Penunjukan"
+              - "Menetapkan seseorang untuk menjalankan peran Ahli K3 di perusahaan atau tempat kerja."
+              - "Bukan akibat otomatis dari keikutsertaan pelatihan."
   - type: "article-section"
     id: "fokus-pembinaan"
     title: "Fokus pembinaan Calon Ahli K3 Umum"
