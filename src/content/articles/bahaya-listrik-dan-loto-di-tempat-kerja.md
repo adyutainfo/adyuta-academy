@@ -29,9 +29,10 @@ blocks:
     paragraphs:
       - "Bahaya listrik di tempat kerja adalah kondisi yang dapat menyebabkan sengatan, luka bakar, busur api, kebakaran, atau cedera lain akibat paparan energi listrik dan kegagalan sistem. Bahaya tersebut tidak selalu terlihat dari luar; instalasi yang tampak normal tetap dapat memiliki bagian bertegangan, energi tersimpan, atau sumber suplai lain."
       - "Salah satu pengendalian penting ketika pekerjaan memerlukan pemisahan sumber energi adalah Lockout Tagout (LOTO). LOTO bukan sekadar memasang gembok atau label, melainkan bagian dari prosedur pengendalian energi yang harus direncanakan, dilakukan, dan diverifikasi oleh personel yang ditugaskan."
-  - type: "article-content-section"
+  - type: "article-risk-section"
     id: "sumber-bahaya-listrik"
     title: "Sumber bahaya listrik di tempat kerja"
+    description: "Bahaya listrik dapat berasal dari bagian bertegangan, kegagalan sistem, energi tersimpan, dan kondisi lingkungan."
     items:
       - title: "Kontak langsung"
         description: "Terjadi ketika seseorang menyentuh bagian konduktif yang bertegangan. Penutup, penghalang, jarak aman, dan pengendalian akses merupakan bagian penting dari pencegahan."
@@ -89,9 +90,10 @@ blocks:
       - label: "Gangguan"
         value: "Penanganan kerusakan"
         detail: "Jangan memulai pekerjaan sebelum status energi dan tanggung jawab jelas."
-  - type: "article-content-section"
+  - type: "article-definition-section"
     id: "pelatihan-dan-kompetensi-pengendalian-listrik"
     title: "Peran pelatihan dalam membangun kompetensi K3 listrik"
+    description: "Penerapan pengendalian energi membutuhkan pemahaman tentang sistem kelistrikan, diagram, identifikasi sumber, perangkat isolasi, alat ukur, APD, komunikasi, dan prosedur tanggap darurat."
     paragraphs:
       - "Penerapan pengendalian energi membutuhkan pemahaman tentang sistem kelistrikan, diagram, identifikasi sumber, perangkat isolasi, alat ukur, APD, komunikasi, dan prosedur tanggap darurat. Pengetahuan tersebut perlu disertai latihan yang sesuai dengan peralatan dan risiko di tempat kerja."
       - "Pelatihan Teknisi K3 Listrik relevan bagi personel yang terlibat dalam pemasangan dan pemeliharaan instalasi, perlengkapan, serta peralatan listrik. Materinya dapat mencakup identifikasi bahaya, persiapan pekerjaan, isolasi energi dan LOTO, penggunaan alat kerja, serta respons awal kecelakaan listrik. Untuk peran yang lebih luas dalam pengawasan, perencanaan, pemeriksaan, atau pengujian, pembaca perlu memahami jalur kompetensi dan kewenangan Ahli K3 bidang Listrik yang berbeda."
