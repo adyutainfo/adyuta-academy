@@ -188,6 +188,8 @@ const sourceLabel = (source: ScheduleDirectoryItem['source']) => source === 'paa
   const groupButtons = [...document.querySelectorAll<HTMLButtonElement>('[data-group-filter]')];
   let selectedDay = '';
 
+  const calendarMonthLabel = (value: string) => new Intl.DateTimeFormat('id-ID', { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${value}-01T12:00:00Z`));
+
   const renderCalendar = () => {
     if (!calendar || !month?.value) return;
     const [year, monthNumber] = month.value.split('-').map(Number);
@@ -215,7 +217,7 @@ const sourceLabel = (source: ScheduleDirectoryItem['source']) => source === 'paa
       button.textContent = String(day);
       button.dataset.day = date;
       button.disabled = count === 0;
-      button.setAttribute('aria-label', count ? `${day} ${monthLabel(month.value)}, ${count} jadwal dimulai` : `${day} ${monthLabel(month.value)}, tidak ada jadwal dimulai`);
+      button.setAttribute('aria-label', count ? `${day} ${calendarMonthLabel(month.value)}, ${count} jadwal dimulai` : `${day} ${monthLabel(month.value)}, tidak ada jadwal dimulai`);
       button.setAttribute('aria-pressed', String(selectedDay === date));
       if (count) button.classList.add('has-schedule');
       if (selectedDay === date) button.classList.add('is-selected');
