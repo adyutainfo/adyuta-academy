@@ -58,6 +58,12 @@ export const ARTICLE_BLOCK_TYPES = [
   'alt-article-training-cta',
 ] as const;
 
+export const ARTICLE_ELEMENT_TYPES = [
+  'table', 'checklist', 'quote', 'notice', 'timeline', 'process', 'risk', 'faq', 'glossary', 'facts',
+] as const;
+
+const validElementTypes = new Set<string>(ARTICLE_ELEMENT_TYPES);
+
 export type ArticleBlockType = (typeof ARTICLE_BLOCK_TYPES)[number];
 
 const validTypes = new Set<string>(ARTICLE_BLOCK_TYPES);
@@ -133,14 +139,81 @@ function validateItems(
   });
 }
 
+function validateNestedElements(elements: unknown, where: string, issues: string[]): void {
+  if (elements === undefined) return;
+  if (!Array.isArray(elements) || elements.length === 0) {
+    issues.push(`${where}: elements harus berupa array yang tidak kosong jika dicantumkan.`);
+    return;
+  }
+  elements.forEach((element, index) => {
+    const elementWhere = `${where}, element ke-${index + 1}`;
+    if (!element || typeof element !== 'object' || Array.isArray(element)) {
+      issues.push(`${elementWhere}: element harus berupa object.`);
+      return;
+    }
+    const record = element as UnknownBlock;
+    const elementType = typeof record.type === 'string' ? record.type : '';
+    if (!validElementTypes.has(elementType)) {
+      issues.push(`${elementWhere}: type "${elementType}" tidak dikenal sebagai article element.`);
+      return;
+    }
+    if (record.id !== undefined && (!isText(record.id) || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(record.id))) {
+      issues.push(`${elementWhere}: id harus berupa slug unik dengan huruf kecil, angka, dan tanda hubung.`);
+    }
+    if (elementType === 'table') {
+      const table = record.table;
+      if (!table || typeof table !== 'object' || Array.isArray(table)) {
+        issues.push(`${elementWhere}: table wajib berupa object.`);
+      } else {
+        const { columns, rows } = table as { columns?: unknown; rows?: unknown };
+        if (!Array.isArray(columns) || columns.length < 2 || !columns.every(isText)) {
+          issues.push(`${elementWhere}: table.columns wajib berisi minimal dua kolom teks.`);
+        }
+        if (!Array.isArray(rows) || rows.length === 0) {
+          issues.push(`${elementWhere}: table.rows wajib berisi minimal satu baris.`);
+        } else if (Array.isArray(columns)) {
+          rows.forEach((row, rowIndex) => {
+            if (!Array.isArray(row) || row.length !== columns.length || !row.every(isText)) {
+              issues.push(`${elementWhere}: table.rows[${rowIndex}] harus memiliki jumlah sel sesuai kolom dan seluruh sel terisi.`);
+            }
+          });
+        }
+      }
+      return;
+    }
+    if (elementType === 'quote' && !hasAnyText(record, ['quote', 'text'])) {
+      issues.push(`${elementWhere}: quote wajib memiliki quote atau text.`);
+      return;
+    }
+    if (elementType === 'notice' && !hasAnyText(record, ['text', 'description'])) {
+      issues.push(`${elementWhere}: notice wajib memiliki text atau description.`);
+      return;
+    }
+    if (elementType === 'checklist' || elementType === 'timeline' || elementType === 'process' || elementType === 'risk') {
+      validateItems(record.items, elementWhere, issues, { primary: ['title'], secondary: ['description'] });
+      return;
+    }
+    if (elementType === 'faq') {
+      validateItems(record.items, elementWhere, issues, { primary: ['question', 'title'], secondary: ['answer', 'description'] });
+      return;
+    }
+    if (elementType === 'glossary') {
+      validateItems(record.items, elementWhere, issues, { primary: ['term', 'title'], secondary: ['definition', 'description'] });
+      return;
+    }
+    if (elementType === 'facts') {
+      validateItems(record.items, elementWhere, issues, { primary: ['label', 'title'], secondary: ['value', 'description'] });
+    }
+  });
+}
+
 function validateBlockShape(type: string, block: UnknownBlock, where: string, issues: string[]): void {
   if (type === 'article-content-section') {
-    if (!isText(block.title)) {
-      issues.push(`${where}: title wajib diisi sebagai H2 section.`);
-    }
+    if (!isText(block.title)) issues.push(`${where}: title wajib diisi sebagai H2 section.`);
     if (!Array.isArray(block.paragraphs) || block.paragraphs.length === 0 || !block.paragraphs.every(isText)) {
       issues.push(`${where}: paragraphs wajib berisi minimal satu paragraf setelah H2.`);
     }
+    validateNestedElements(block.elements, `${where}, elements`, issues);
     if (block.subsections !== undefined) {
       if (!Array.isArray(block.subsections)) {
         issues.push(`${where}: subsections harus berupa array.`);
@@ -152,13 +225,15 @@ function validateBlockShape(type: string, block: UnknownBlock, where: string, is
             return;
           }
           const record = subsection as UnknownBlock;
-          if (!isText(record.title)) {
-            issues.push(`${subsectionWhere}: title wajib diisi sebagai H3.`);
-          }
+          if (!isText(record.title)) issues.push(`${subsectionWhere}: title wajib diisi sebagai H3.`);
           if (record.paragraphs !== undefined &&
             (!Array.isArray(record.paragraphs) || !record.paragraphs.every(isText))) {
             issues.push(`${subsectionWhere}: paragraphs harus berupa array teks yang valid.`);
           }
+          const hasParagraphs = Array.isArray(record.paragraphs) && record.paragraphs.length > 0 && record.paragraphs.every(isText);
+          const hasElements = Array.isArray(record.elements) && record.elements.length > 0;
+          if (!hasParagraphs && !hasElements) issues.push(`${subsectionWhere}: subsection wajib memiliki paragraphs atau elements.`);
+          validateNestedElements(record.elements, `${subsectionWhere}, elements`, issues);
         });
       }
     }
