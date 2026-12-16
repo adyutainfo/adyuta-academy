@@ -64,7 +64,8 @@ Alur render artikel saat ini:
 - `ArticleBlockRenderer` tetap menangani registry block tingkat artikel dan mempertahankan pemetaan block lama.
 - `ArticleSectionRenderer` menjadi dispatcher untuk tipe Section. Saat ini `article-content-section` adalah Section generik yang tersedia.
 - `ArticleContentSection` menghasilkan satu elemen `<section>` dengan satu H2. Di dalamnya dapat dirender paragraf, Element, serta subsection H3.
-- `ArticleElementRenderer` merender Element tanpa membuat elemen `<section>` atau H2 baru.
+- `ArticleElementRenderer` merender Element tanpa membuat elemen `<section>` atau H2 baru. Heading item menggunakan H3 saat Element berada langsung di dalam Section dan H4 saat Element berada di dalam subsection H3.
+- ID Element bersifat opsional; jika diisi, formatnya slug dan harus unik terhadap ID block serta Element lain dalam artikel.
 - `article-block-contract.ts` memvalidasi tipe Section, isi paragraf, subsection, dan bentuk data Element sebelum konten diterima.
 
 Tipe Element yang didukung pada tahap ini: `table`, `checklist`, `quote`, `notice`, `timeline`, `process`, `risk`, `faq`, `glossary`, dan `facts`.
