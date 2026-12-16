@@ -1,8 +1,8 @@
 ---
 import type { ArticleElement } from './article-types';
 
-interface Props { elements: ArticleElement[] }
-const { elements } = Astro.props as Props;
+interface Props { elements: ArticleElement[]; headingLevel?: 3 | 4 }
+const { elements, headingLevel = 3 } = Astro.props as Props;
 ---
 <div class="article-elements">
   {elements.map((element, index) => {
@@ -20,7 +20,7 @@ const { elements } = Astro.props as Props;
       case 'checklist':
         return <div class="element element-checklist" data-element="checklist">
           {element.description && <p class="element-description">{element.description}</p>}
-          <ul>{element.items?.map((item) => <li><span aria-hidden="true">✓</span><div><h4>{item.title}</h4><p>{item.description}</p></div></li>)}</ul>
+          <ul>{element.items?.map((item) => <li><span aria-hidden="true">✓</span><div>{headingLevel === 4 ? <h4>{item.title}</h4> : <h3>{item.title}</h3>}<p>{item.description}</p></div></li>)}</ul>
         </div>;
       case 'quote':
         return <figure class="element element-quote" data-element="quote"><blockquote>“{element.quote || element.text}”</blockquote>{element.attribution && <figcaption>{element.attribution}</figcaption>}</figure>;
@@ -30,12 +30,12 @@ const { elements } = Astro.props as Props;
       case 'process':
         return <div class="element element-steps" data-element={element.type}>
           {element.description && <p class="element-description">{element.description}</p>}
-          <ol>{element.items?.map((item, itemIndex) => <li><span>{String(itemIndex + 1).padStart(2, '0')}</span><div><h4>{item.title}</h4><p>{item.description}</p></div></li>)}</ol>
+          <ol>{element.items?.map((item, itemIndex) => <li><span>{String(itemIndex + 1).padStart(2, '0')}</span><div>{headingLevel === 4 ? <h4>{item.title}</h4> : <h3>{item.title}</h3>}<p>{item.description}</p></div></li>)}</ol>
         </div>;
       case 'risk':
         return <div class="element element-risk" data-element="risk">
           {element.description && <p class="element-description">{element.description}</p>}
-          <div class="risk-grid">{element.items?.map((item) => <article><h4>{item.title}</h4><p>{item.description}</p></article>)}</div>
+          <div class="risk-grid">{element.items?.map((item) => <article>{headingLevel === 4 ? <h4>{item.title}</h4> : <h3>{item.title}</h3>}<p>{item.description}</p></article>)}</div>
         </div>;
       case 'faq':
         return <div class="element element-faq" data-element="faq">
@@ -69,7 +69,7 @@ const { elements } = Astro.props as Props;
   .element-checklist li > span { color: var(--color-orange); font-weight: 900; }
   .element-steps li { grid-template-columns: 42px 1fr; }
   .element-steps li > span { color: var(--color-orange); font-weight: 900; font-size: 1.2rem; }
-  h4 { margin: 0 0 5px; color: var(--color-ink); font-size: .98rem; }
+  h3, h4 { margin: 0 0 5px; color: var(--color-ink); font-size: .98rem; }
   .element p { margin: 0; color: var(--color-muted); line-height: 1.6; }
   .element-quote { margin: 0; padding: 20px 22px; border-left: 4px solid var(--color-orange); background: #fffaf5; }
   blockquote { margin: 0; color: var(--color-ink); font-size: 1.15rem; font-weight: 750; line-height: 1.45; }
