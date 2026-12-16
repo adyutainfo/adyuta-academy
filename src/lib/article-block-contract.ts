@@ -1,5 +1,11 @@
 export const ARTICLE_BLOCK_TYPES = [
   'article-content-section',
+  'article-definition-section',
+  'article-facts-section',
+  'article-process-section',
+  'article-requirements-section',
+  'article-risk-section',
+  'article-faq-section',
   'article-intro',
   'alt-article-intro',
   'base-article-definition',
@@ -269,6 +275,28 @@ function validateBlockShape(type: string, block: UnknownBlock, where: string, is
         });
       }
     }
+    return;
+  }
+
+  if (type === 'article-definition-section') {
+    if (!isText(block.title)) issues.push(`${where}: title wajib diisi sebagai H2 section.`);
+    if (!hasAnyText(block, ['description', 'text'])) issues.push(`${where}: definition section wajib memiliki description atau text.`);
+    if (block.paragraphs !== undefined && (!Array.isArray(block.paragraphs) || !block.paragraphs.every(isText))) {
+      issues.push(`${where}: paragraphs harus berupa array teks yang valid.`);
+    }
+    return;
+  }
+
+  const sectionItemRules: Record<string, { primary: string[]; secondary: string[] }> = {
+    'article-facts-section': { primary: ['label', 'title'], secondary: ['value', 'description'] },
+    'article-process-section': { primary: ['title'], secondary: ['description'] },
+    'article-requirements-section': { primary: ['title'], secondary: ['description'] },
+    'article-risk-section': { primary: ['title'], secondary: ['description'] },
+    'article-faq-section': { primary: ['question', 'title'], secondary: ['answer', 'description'] },
+  };
+  if (sectionItemRules[type]) {
+    if (!isText(block.title)) issues.push(`${where}: title wajib diisi sebagai H2 section.`);
+    validateItems(block.items, where, issues, sectionItemRules[type]);
     return;
   }
 
