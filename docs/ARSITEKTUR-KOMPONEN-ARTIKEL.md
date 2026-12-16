@@ -121,8 +121,11 @@ Komponen ini menghasilkan satu `<section id="...">`, tepat satu H2, dan H3 hanya
 3. Selesai tahap awal: tambahkan kontrak nested Element untuk 10 tipe dan validasi bentuk datanya.
 4. Selesai: migrasikan tabel pada artikel `calon-ahli-k3-umum` menjadi Element di dalam Section tanpa mengubah isi informasinya.
 5. Selesai: migrasikan tabel tahapan kualifikasi pada artikel `calon-ahli-k3-listrik` menjadi Element di dalam Section; seluruh kolom, baris, dan catatan kewenangan dipertahankan.
-6. Berikutnya: audit komponen varian untuk menentukan mana yang benar-benar berbeda secara visual/fungsional.
-7. Berikutnya: perluas tes ke hasil HTML terbangun untuk memastikan hierarki heading dan penempatan paragraf.
+6. Selesai: audit 14 varian definisi dan 9 varian fakta dari markup, props, serta CSS; varian yang berbeda dipertahankan sebagai legacy visual.
+7. Selesai: bangun enam Section khusus (Definition, Facts, Process, Requirements, Risk, FAQ), daftarkan pada kedua dispatcher, dan validasi kontrak datanya.
+8. Selesai: migrasikan satu artikel sampel (`calon-ahli-k3-listrik`) ke keenam Section khusus tanpa mengubah isi item, serta mempertahankan ID block.
+9. Selesai: tambahkan tes kontrak, registry, struktur root Section/H2, ID, dan penggunaan keenam tipe pada artikel sampel.
+10. Verifikasi akhir: jalankan CI lengkap, termasuk build, rendered HTML, dan smoke test; hasil CI terbaru menjadi penentu status selesai.
 
 ## Batasan
 
@@ -151,3 +154,18 @@ Setiap Section khusus memiliki satu root `<section id>` dan satu H2. Item headin
 - Komponen legacy Process/Requirements/Risk/FAQ juga tetap didukung oleh registry. Tipe Section khusus baru menjadi pola yang disarankan untuk konten baru.
 
 Status tahap: enam Section khusus telah dibuat dan didaftarkan; migrasi artikel sampel dan verifikasi rendered HTML masih menjadi bagian dari pengujian sebelum menandai tahap ini selesai.
+
+
+### Audit visual: ringkasan hasil
+
+Audit dilakukan pada seluruh komponen definisi dan fakta yang terdaftar di `ArticleBlockRenderer`, bukan hanya pada nama file:
+- 14 definisi: Base, Alt, Cerry, Gum, Alfa, Mint, Slate, Void, Nova, Luma, Piko, Tera, Orix, dan Vera.
+- 9 fakta: Base, Alt, Cerry, Gum, Alfa, Mint, Nova, Luma, dan Piko.
+
+Variasi yang ditemukan meliputi panel terang/gelap, panel dua kolom, rail vertikal, badge, grid kartu, daftar bernomor, tabel baris, kolom nilai-detail, serta penekanan lead. Karena variasi ini berpengaruh pada komposisi visual, semua komponen lama dipertahankan dan tidak digabung secara paksa. Section khusus yang baru adalah kontrak semantik untuk konten baru, bukan pengganti otomatis semua gaya lama.
+
+### Artikel uji migrasi enam Section
+
+Artikel `calon-ahli-k3-listrik` menjadi sampel migrasi. Lima blok lama definisi, fakta, persyaratan, proses, risiko, dan FAQ dialihkan ke tipe Section khusus yang sesuai. Isi judul, uraian, item, jawaban, serta ID dipertahankan. Section tabel tetap menggunakan `article-content-section` dengan nested Element `table`.
+
+Artikel `calon-ahli-k3-umum` tetap menjadi contoh kompatibilitas untuk Section generik dan Element tabel. Tidak semua artikel lama dimigrasikan sekaligus; komponen lama tetap tersedia agar migrasi berikutnya bisa dilakukan terukur.
