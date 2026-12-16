@@ -58,7 +58,7 @@ blocks:
               - "Penunjukan"
               - "Penetapan resmi untuk menjalankan peran tertentu."
               - "Bergantung pada ketentuan dan penugasan yang sah."
-  - type: "alt-article-section"
+  - type: "article-requirements-section"
     id: "persyaratan-umum-calon-peserta"
     title: "Persyaratan umum calon peserta"
     description: "Persyaratan aktual mengikuti ketentuan pembinaan dan verifikasi penyelenggara. Daftar berikut adalah gambaran umum yang perlu dikonfirmasi sebelum pendaftaran."
