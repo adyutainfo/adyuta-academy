@@ -1,6 +1,5 @@
 ---
 import SiteLayout from '@/layouts/SiteLayout.astro';
-import PageHero from '@/components/PageHero.astro';
 import Breadcrumb from '@/components/Breadcrumb.astro';
 import ScheduleDirectory from '@/components/schedule/ScheduleDirectory.astro';
 import { getValidatedContent } from '@/lib/content';
@@ -31,11 +30,11 @@ const publishedSchedules = schedules
   }));
 const venue = resolveScheduleVenue({ name: organization.academyName, address: organization.address });
 ---
-<SiteLayout title="Jadwal Pelatihan | Adyuta Academy" description="Informasi jadwal pelaksanaan program pelatihan Adyuta Academy.">
+
+<SiteLayout title="Jadwal Pelatihan K3 2027 | Adyuta Academy" description="Jelajahi jadwal 28 program pelatihan K3 Adyuta Academy dalam lima kelompok kompetensi. Cari tanggal, bidang, dan batch pelatihan yang sesuai." image="/images/hero/jadwal-pelatihan-2027-adyuta-academy.webp" imageAlt="Kalender jadwal pelatihan K3 Adyuta Academy untuk berbagai bidang kompetensi.">
   <Breadcrumb items={[{ label: 'Beranda', href: '/' }, { label: 'Jadwal' }]} />
-  <PageHero eyebrow="Training schedule" title="Jadwal pelatihan" description="Baca kalender pelaksanaan program K3 dan Pesawat Angkat dan Angkut Adyuta Academy. Pilih program, periksa tanggal, lalu konfirmasikan ketersediaannya kepada tim kami." fullBleed featuredImage={{ src: '/images/hero/jadwal-pelatihan-2027-adyuta-academy.webp', alt: 'Jadwal pelatihan 2027 Adyuta Academy dalam presentasi kantor' }} />
   <section class="container page-content">
     <ScheduleDirectory schedules={publishedSchedules} venue={venue} />
   </section>
 </SiteLayout>
-<style>.page-content { padding-block: 60px 110px; }</style>
+<style>.page-content { padding-block: 28px 100px; }</style>
