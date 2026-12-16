@@ -61,9 +61,9 @@ blocks:
         description: "Personel kompeten harus melakukan verifikasi sesuai prosedur, termasuk pemeriksaan alat uji dan pembuktian kondisi bebas tegangan dengan metode yang ditetapkan. Jangan menganggap peralatan aman hanya karena sakelar berada pada posisi OFF."
       - title: "Pulihkan energi melalui otorisasi"
         description: "Sebelum energi dipulihkan, pastikan pekerjaan selesai, peralatan dan pelindung terpasang, personel berada di tempat aman, serta penguncian dilepas sesuai prosedur dan otorisasi."
-  - type: "article-risk-section"
+  - type: "article-requirements-section"
     id: "kesalahan-penerapan-loto"
-    title: "Kesalahan yang perlu dihindari"
+    title: "Pengendalian yang perlu dipastikan saat menerapkan LOTO"
     items:
       - title: "Hanya mematikan tombol kontrol"
         description: "Tombol kontrol tidak selalu memisahkan sumber energi. Identifikasi dan gunakan perangkat isolasi yang tepat."
