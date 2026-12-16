@@ -34,11 +34,11 @@ interface Props {
 const { schedules, venue } = Astro.props;
 const today = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Jakarta' });
 const groups = [
-  { key: 'umum-listrik', number: '01', title: 'K3 Umum & Listrik', short: 'General & Electrical', description: 'Kompetensi ahli dan teknisi untuk keselamatan kerja serta kelistrikan.', tone: 'mint', icon: '✳' },
-  { key: 'pesawat-tekanan', number: '02', title: 'Pesawat Uap & Bejana Tekanan', short: 'Pressure Equipment', description: 'Pengoperasian dan keselamatan peralatan pesawat uap dan bejana tekanan.', tone: 'violet', icon: '◉' },
-  { key: 'angkat-angkut', number: '03', title: 'Alat Angkat & Angkut', short: 'Lifting & Transport', description: 'Pengoperasian, pengikatan, dan pengendalian risiko alat angkat dan angkut.', tone: 'orange', icon: '↗' },
-  { key: 'kebakaran', number: '04', title: 'Proteksi Kebakaran', short: 'Fire Safety', description: 'Kesiapsiagaan, pencegahan, dan penanganan kebakaran di tempat kerja.', tone: 'dark', icon: '⌁' },
-  { key: 'ketinggian-ruang-terbatas', number: '05', title: 'Ketinggian & Ruang Terbatas', short: 'Height & Confined Space', description: 'Kompetensi kerja di ketinggian, perancah, dan ruang terbatas.', tone: 'sand', icon: '⌖' },
+  { key: 'umum-listrik', number: '01', title: 'K3 Umum & Listrik', short: 'General & Electrical', description: 'Kompetensi ahli dan teknisi untuk keselamatan kerja serta kelistrikan.', tone: 'mint', icon: '✳', image: '/images/sections/jadwal-pelatihan-k3-umum-listrik-kemnaker-01.webp', width: 1817, height: 866 },
+  { key: 'pesawat-tekanan', number: '02', title: 'Pesawat Uap & Bejana Tekanan', short: 'Pressure Equipment', description: 'Pengoperasian dan keselamatan peralatan pesawat uap dan bejana tekanan.', tone: 'violet', icon: '◉', image: '/images/sections/jadwal-pelatihan-pesawat-uap-bejana-tekanan-kemnaker-01.webp', width: 1817, height: 866 },
+  { key: 'angkat-angkut', number: '03', title: 'Alat Angkat & Angkut', short: 'Lifting & Transport', description: 'Pengoperasian, pengikatan, dan pengendalian risiko alat angkat dan angkut.', tone: 'orange', icon: '↗', image: '/images/sections/jadwal-pelatihan-alat-angkat-angkut-kemnaker-01.webp', width: 1916, height: 821 },
+  { key: 'kebakaran', number: '04', title: 'Proteksi Kebakaran', short: 'Fire Safety', description: 'Kesiapsiagaan, pencegahan, dan penanganan kebakaran di tempat kerja.', tone: 'dark', icon: '⌁', image: '/images/sections/jadwal-pelatihan-proteksi-kebakaran-kemnaker-01.webp', width: 1913, height: 822 },
+  { key: 'ketinggian-ruang-terbatas', number: '05', title: 'Ketinggian & Ruang Terbatas', short: 'Height & Confined Space', description: 'Kompetensi kerja di ketinggian, perancah, dan ruang terbatas.', tone: 'sand', icon: '⌖', image: '/images/sections/jadwal-pelatihan-ketinggian-ruang-terbatas-kemnaker-01.webp', width: 1817, height: 866 },
 ] as const;
 
 const groupFor = (slug: string) =>
@@ -52,6 +52,7 @@ const programsByGroup = groups.map((group) => ({
   programs: approvedTrainingPrograms.filter((program) => groupFor(program.slug) === group.key),
   scheduleCount: schedules.filter((schedule) => groupFor(schedule.trainingSlug) === group.key).length,
 }));
+const initialGroup = groupFor(schedules.find((schedule) => schedule.endDate.slice(0, 10) >= today)?.trainingSlug ?? approvedTrainingPrograms[0]?.slug ?? '');
 const months = [...new Set(schedules.map((schedule) => schedule.startDate.slice(0, 7)))].sort();
 const monthLabel = (month: string) => new Intl.DateTimeFormat('id-ID', { month: 'long', year: 'numeric', timeZone: 'UTC' })
   .format(new Date(`${month}-01T12:00:00Z`));
@@ -163,37 +164,49 @@ const sourceLabel = (source: ScheduleDirectoryItem['source']) => source === 'paa
         </div>
         <form class="schedule-filters" aria-label="Filter jadwal pelatihan">
           <label class="schedule-search"><span class="visually-hidden">Cari program</span><span aria-hidden="true">⌕</span><input id="schedule-search" type="search" placeholder="Cari nama program..." autocomplete="off" /></label>
-          <label><span class="visually-hidden">Kelompok kompetensi</span><select id="schedule-group"><option value="">Semua kelompok</option>{groups.map((group) => <option value={group.key}>{group.title}</option>)}</select></label>
+          <label><span class="visually-hidden">Kelompok kompetensi</span><select id="schedule-group"><option value="">Semua kelompok</option>{groups.map((group) => <option value={group.key} selected={group.key === initialGroup}>{group.title}</option>)}</select></label>
           <label><span class="visually-hidden">Status jadwal</span><select id="schedule-status"><option value="">Semua status</option><option value="Akan datang">Akan datang</option><option value="Berlangsung">Berlangsung</option><option value="Selesai">Selesai</option></select></label>
           <button type="reset" class="schedule-reset" id="schedule-reset">Reset</button>
         </form>
-        <div class="schedule-entry-list" id="schedule-list">
-          {schedules.map((schedule) => {
-            const status = statusOf(schedule);
-            const group = groupFor(schedule.trainingSlug);
-            const searchText = [schedule.program, schedule.field, schedule.note, sourceLabel(schedule.source), groups.find((item) => item.key === group)?.title].join(' ').toLocaleLowerCase('id');
-            return (
-              <article class="schedule-card" data-search={searchText} data-month={schedule.startDate.slice(0, 7)} data-start={schedule.startDate.slice(0, 10)} data-group={group} data-status={status}>
-                <div class="schedule-card__date"><strong>{schedule.startDate.slice(8, 10)}</strong><span>{new Intl.DateTimeFormat('id-ID', { month: 'short', timeZone: 'UTC' }).format(new Date(`${schedule.startDate.slice(0, 10)}T12:00:00Z`))}</span><small>{schedule.startDate.slice(0, 4)}</small></div>
-                <div class="schedule-card__main">
-                  <div class="schedule-card__meta"><span>{groups.find((item) => item.key === group)?.title}</span><b class:list={{ 'is-upcoming': status !== 'Selesai', 'is-done': status === 'Selesai' }}>{status}</b></div>
-                  <h4><a href={schedulePath(schedule)}>{schedule.program}</a></h4>
-                  <p class="schedule-card__date-label">{schedule.dateLabel}{schedule.days && ` · ${schedule.days}`}</p>
-                  <p class="schedule-card__venue">{schedule.venue.name} · {schedule.venue.address}</p>
-                  {schedule.note && <p class="schedule-card__note">{schedule.note}</p>}
-                </div>
-                <div class="schedule-card__facts">
-                  {schedule.duration && <span><strong>{schedule.duration}</strong> hari</span>}
-                  {schedule.jp && <span><strong>{schedule.jp}</strong> JP</span>}
-                  <a href={schedulePath(schedule)}>Detail <span aria-hidden="true">↗</span></a>
-                </div>
-              </article>
-            );
-          })}
-        </div>
-        <div class="schedule-empty" id="schedule-empty" hidden><strong>Belum ada jadwal yang cocok.</strong><span>Ubah kelompok, periode, atau kata kunci pencarian.</span></div>
       </div>
     </div>
+    <div class="schedule-entry-groups" id="schedule-list">
+          {groups.map((scheduleGroup) => (
+            <section class:list={['schedule-entry-group', `is-${scheduleGroup.tone}`]} data-schedule-entry-group={scheduleGroup.key} aria-labelledby={`schedule-entry-group-${scheduleGroup.key}`}>
+              <header class="schedule-entry-group__heading schedule-entry-group__hero">
+                <img class="schedule-entry-group__hero-media" src={scheduleGroup.image} alt={`Pelatihan ${scheduleGroup.title} adalah ${scheduleGroup.description.toLocaleLowerCase('id')}`} width={scheduleGroup.width} height={scheduleGroup.height} loading="lazy" decoding="async" />
+                <div class="schedule-entry-group__hero-copy"><span class="schedule-eyebrow">{scheduleGroup.number} / {scheduleGroup.short}</span><h4 id={`schedule-entry-group-${scheduleGroup.key}`}>{scheduleGroup.title}</h4><p>{scheduleGroup.description}</p></div>
+                <span>{scheduleGroup.scheduleCount} jadwal</span>
+              </header>
+              <div class="schedule-entry-list">
+                {schedules.filter((schedule) => groupFor(schedule.trainingSlug) === scheduleGroup.key).map((schedule, scheduleIndex) => {
+                  const status = statusOf(schedule);
+                  const group = groupFor(schedule.trainingSlug);
+                  const searchText = [schedule.program, schedule.field, schedule.note, sourceLabel(schedule.source), groups.find((item) => item.key === group)?.title].join(' ').toLocaleLowerCase('id');
+                  return (
+                    <article class="schedule-card" data-search={searchText} data-month={schedule.startDate.slice(0, 7)} data-start={schedule.startDate.slice(0, 10)} data-group={group} data-group-index={scheduleIndex} data-status={status}>
+                      <div class="schedule-card__date"><strong>{schedule.startDate.slice(8, 10)}</strong><span>{new Intl.DateTimeFormat('id-ID', { month: 'short', timeZone: 'UTC' }).format(new Date(`${schedule.startDate.slice(0, 10)}T12:00:00Z`))}</span><small>{schedule.startDate.slice(0, 4)}</small></div>
+                      <div class="schedule-card__main">
+                        <div class="schedule-card__meta"><span>{scheduleGroup.title}</span><b class:list={{ 'is-upcoming': status !== 'Selesai', 'is-done': status === 'Selesai' }}>{status}</b></div>
+                        <h5><a href={schedulePath(schedule)}>{schedule.program}</a></h5>
+                        <p class="schedule-card__date-label">{schedule.dateLabel}{schedule.days && ` · ${schedule.days}`}</p>
+                        <p class="schedule-card__venue">{schedule.venue.name} · {schedule.venue.address}</p>
+                        {schedule.note && <p class="schedule-card__note">{schedule.note}</p>}
+                      </div>
+                      <div class="schedule-card__facts">
+                        {schedule.duration && <span><strong>{schedule.duration}</strong> hari</span>}
+                        {schedule.jp && <span><strong>{schedule.jp}</strong> JP</span>}
+                        <a href={schedulePath(schedule)}>Detail <span aria-hidden="true">↗</span></a>
+                      </div>
+                    </article>
+                  );
+                })}
+              </div>
+              {scheduleGroup.scheduleCount > 8 && <button class="schedule-entry-more" type="button" data-schedule-more={scheduleGroup.key}>Tampilkan jadwal lain <span aria-hidden="true">↘</span></button>}
+            </section>
+          ))}
+    </div>
+    <div class="schedule-empty" id="schedule-empty" hidden><strong>Belum ada jadwal yang cocok.</strong><span>Ubah kelompok, periode, atau kata kunci pencarian.</span></div>
   </section>
 
   <aside class="schedule-venue">
@@ -237,7 +250,10 @@ const sourceLabel = (source: ScheduleDirectoryItem['source']) => source === 'paa
   const result = document.querySelector<HTMLElement>('#schedule-result');
   const empty = document.querySelector<HTMLElement>('#schedule-empty');
   const entries = [...document.querySelectorAll<HTMLElement>('.schedule-card')];
+  const entryGroups = [...document.querySelectorAll<HTMLElement>('[data-schedule-entry-group]')];
+  const moreButtons = [...document.querySelectorAll<HTMLButtonElement>('[data-schedule-more]')];
   const groupButtons = [...document.querySelectorAll<HTMLButtonElement>('[data-group-filter]')];
+  const expandedGroups = new Set<string>();
   let selectedDay = '';
 
   const calendarMonthLabel = (value: string) => new Intl.DateTimeFormat('id-ID', { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${value}-01T12:00:00Z`));
@@ -297,8 +313,21 @@ const sourceLabel = (source: ScheduleDirectoryItem['source']) => source === 'paa
         && (!group?.value || entry.dataset.group === group.value)
         && (!status?.value || entry.dataset.status === status.value)
         && (!selectedDay || entry.dataset.start === selectedDay);
-      entry.hidden = !matches;
-      if (matches) visible += 1;
+      const isExpanded = expandedGroups.has(entry.dataset.group ?? '');
+      const inPreview = Number(entry.dataset.groupIndex ?? 0) < 8;
+      const showAllMatches = Boolean(query || selectedDay || status?.value);
+      const shouldShow = matches && (isExpanded || inPreview || showAllMatches);
+      entry.hidden = !shouldShow;
+      if (shouldShow) visible += 1;
+    });
+    entryGroups.forEach((entryGroup) => {
+      entryGroup.hidden = !entryGroup.querySelector('.schedule-card:not([hidden])');
+    });
+    moreButtons.forEach((button) => {
+      const groupKey = button.dataset.scheduleMore ?? '';
+      const expanded = expandedGroups.has(groupKey);
+      button.classList.toggle('is-expanded', expanded);
+      button.innerHTML = expanded ? 'Ringkas jadwal <span aria-hidden="true">↗</span>' : 'Tampilkan jadwal lain <span aria-hidden="true">↘</span>';
     });
     if (result) result.textContent = `${visible} dari ${entries.length} jadwal`;
     if (empty) empty.hidden = visible > 0;
@@ -317,20 +346,34 @@ const sourceLabel = (source: ScheduleDirectoryItem['source']) => source === 'paa
   search?.addEventListener('input', filterEntries);
   month?.addEventListener('change', () => {
     selectedDay = '';
+    entryGroups.forEach((entryGroup) => expandedGroups.add(entryGroup.dataset.scheduleEntryGroup ?? ''));
     renderCalendar();
     filterEntries();
   });
   group?.addEventListener('change', filterEntries);
   status?.addEventListener('change', filterEntries);
   clearDay?.addEventListener('click', clearSelectedDay);
+  moreButtons.forEach((button) => button.addEventListener('click', () => {
+    const groupKey = button.dataset.scheduleMore ?? '';
+    if (expandedGroups.has(groupKey)) expandedGroups.delete(groupKey);
+    else expandedGroups.add(groupKey);
+    filterEntries();
+  }));
+  groupButtons.forEach((button) => button.addEventListener('pointermove', (event) => {
+    const bounds = button.getBoundingClientRect();
+    button.style.setProperty('--spot-x', `${event.clientX - bounds.left}px`);
+    button.style.setProperty('--spot-y', `${event.clientY - bounds.top}px`);
+  }));
   groupButtons.forEach((button) => button.addEventListener('click', () => {
     if (!group) return;
     group.value = group.value === button.dataset.groupFilter ? '' : button.dataset.groupFilter ?? '';
+    expandedGroups.clear();
     filterEntries();
     document.querySelector('#jadwal-terdekat')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }));
   reset?.addEventListener('click', () => requestAnimationFrame(() => {
     selectedDay = '';
+    expandedGroups.clear();
     renderCalendar();
     filterEntries();
   }));
@@ -392,10 +435,13 @@ const sourceLabel = (source: ScheduleDirectoryItem['source']) => source === 'paa
   .schedule-section-heading h2 { margin: 8px 0 0; font-size: clamp(2rem, 4vw, 3.25rem); line-height: 1.02; letter-spacing: -.055em; }
   .schedule-section-heading > p { max-width: 410px; margin: 0 0 4px; color: var(--color-muted); font-size: .9rem; }
   .schedule-group-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; }
-  .schedule-group-card { grid-column: span 2; min-width: 0; display: flex; flex-direction: column; align-items: stretch; padding: 20px; border: 1px solid transparent; border-radius: 10px; text-align: left; cursor: pointer; transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
+  .schedule-group-card { position: relative; grid-column: span 2; min-width: 0; display: flex; flex-direction: column; align-items: stretch; padding: 20px; overflow: hidden; border: 1px solid transparent; border-radius: 10px; text-align: left; cursor: pointer; transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
   .schedule-group-card:nth-child(4) { grid-column: 2 / span 2; }
   .schedule-group-card:nth-child(5) { grid-column: 4 / span 2; }
-  .schedule-group-card:hover, .schedule-group-card[aria-pressed="true"] { transform: translateY(-4px); box-shadow: 0 16px 36px rgb(20 35 45 / 12%); border-color: var(--schedule-orange); }
+  .schedule-group-card::before { position: absolute; inset: -35%; content: ''; opacity: 0; background: radial-gradient(circle at var(--spot-x, 50%) var(--spot-y, 20%), rgb(255 255 255 / 62%), transparent 30%); transition: opacity .25s ease; pointer-events: none; }
+  .schedule-group-card > * { position: relative; z-index: 1; }
+  .schedule-group-card:hover, .schedule-group-card[aria-pressed="true"] { transform: translateY(-4px); box-shadow: 0 16px 36px rgb(20 35 45 / 12%), 0 0 0 3px rgb(230 106 50 / 16%); border-color: var(--schedule-orange); }
+  .schedule-group-card:hover::before, .schedule-group-card[aria-pressed="true"]::before { opacity: 1; }
   .schedule-group-card.is-mint { color: #173e38; background: #dff5eb; }
   .schedule-group-card.is-violet { color: #322b4b; background: #e9e5f8; }
   .schedule-group-card.is-orange { color: #4b2b1c; background: #ffeadc; }
@@ -410,6 +456,9 @@ const sourceLabel = (source: ScheduleDirectoryItem['source']) => source === 'paa
   .schedule-group-card__bottom strong { font-size: 1.15rem; }
   .schedule-group-card__bottom i { flex: 1; }
   .schedule-group-card__arrow { margin-left: 4px; font-size: 1rem; }
+  .schedule-group-card:nth-child(1) { grid-column: span 4; min-height: 258px; }
+  .schedule-group-card:nth-child(2) { grid-column: span 2; min-height: 258px; }
+  .schedule-group-card:nth-child(3), .schedule-group-card:nth-child(4), .schedule-group-card:nth-child(5) { grid-column: span 2; min-height: 214px; }
   .schedule-planner { padding-top: 74px; scroll-margin-top: 28px; }
   .schedule-planner__layout { display: grid; grid-template-columns: minmax(270px, .78fr) minmax(0, 1.6fr); gap: 24px; align-items: start; }
   .schedule-calendar { position: sticky; top: 24px; padding: 20px; border: 1px solid var(--color-line); border-radius: 10px; background: #fff; }
@@ -437,7 +486,26 @@ const sourceLabel = (source: ScheduleDirectoryItem['source']) => source === 'paa
   .schedule-search > span { color: var(--color-muted); font-size: 1.3rem; }
   .schedule-search input { width: 100%; min-width: 0; min-height: 40px; border: 0; outline: 0; background: transparent; font-size: .78rem; }
   .schedule-reset { min-height: 40px; padding: 0 12px; border: 1px solid var(--color-line); border-radius: 5px; background: transparent; font-size: .75rem; font-weight: 800; cursor: pointer; }
-  .schedule-entry-list { border-top: 1px solid var(--color-line); }
+  .schedule-entry-groups { display: grid; gap: 0; width: 100vw; margin-left: calc(50% - 50vw); }
+  .schedule-entry-group[hidden] { display: none; }
+  .schedule-entry-group { padding-bottom: 44px; background: var(--color-paper); }
+  .schedule-entry-group__heading { display: flex; justify-content: space-between; align-items: end; gap: 18px; }
+  .schedule-entry-group__hero { position: relative; isolation: isolate; min-height: 300px; margin-bottom: 30px; padding: clamp(42px, 8vw, 92px) max(24px, calc((100vw - var(--container)) / 2)); overflow: hidden; color: #fff; background: #203743; }
+  .schedule-entry-group__hero-media { position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; }
+  .schedule-entry-group__hero::before { position: absolute; z-index: -1; inset: 0; content: ''; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.34'/%3E%3C/svg%3E"), linear-gradient(100deg, rgb(10 27 35 / 56%), rgb(13 42 45 / 26%) 54%, rgb(14 38 43 / 8%)); background-size: 180px 180px, auto; background-blend-mode: soft-light, normal; }
+  .schedule-entry-group__hero::after { position: absolute; z-index: -1; right: 8%; bottom: -70px; width: 260px; aspect-ratio: 1; border: 1px solid rgb(255 255 255 / 24%); border-radius: 50%; content: ''; box-shadow: 0 0 0 28px rgb(255 255 255 / 6%), 0 0 0 58px rgb(255 255 255 / 4%); }
+  .schedule-entry-group__hero > div { position: relative; z-index: 1; }
+  .schedule-entry-group__hero-copy { max-width: 700px; padding: 22px 25px; border: 1px solid rgb(255 255 255 / 28%); border-radius: 20px; background: rgb(20 35 45 / 24%); box-shadow: inset 0 1px 0 rgb(255 255 255 / 28%), 0 18px 40px rgb(5 20 25 / 12%); backdrop-filter: blur(10px); }
+  .schedule-entry-group__hero h4 { margin: 7px 0 6px; font-size: clamp(2rem, 4vw, 3.6rem); letter-spacing: -.06em; }
+  .schedule-entry-group:not([hidden]) .schedule-entry-group__hero h4 { animation: schedule-group-heading-reveal .8s cubic-bezier(.16,1,.3,1) both; }
+  @keyframes schedule-group-heading-reveal { from { opacity: 0; clip-path: inset(0 0 100% 0); transform: translateY(18px); } to { opacity: 1; clip-path: inset(0); transform: translateY(0); } }
+  .schedule-entry-group__hero p { max-width: 560px; margin: 0; color: rgb(255 255 255 / 78%); font-size: .9rem; line-height: 1.6; }
+  .schedule-entry-group__hero > span { position: relative; z-index: 1; align-self: end; padding: 10px 13px; border: 1px solid rgb(255 255 255 / 28%); border-radius: 999px; color: #9de8ca; background: rgb(20 35 45 / 24%); box-shadow: inset 0 1px 0 rgb(255 255 255 / 22%); backdrop-filter: blur(10px); font-size: .75rem; font-weight: 850; white-space: nowrap; }
+  .schedule-entry-list { width: min(var(--container), calc(100% - 48px)); max-height: 680px; margin-inline: auto; overflow-y: auto; border-top: 1px solid var(--color-line); scrollbar-color: var(--schedule-green) transparent; }
+  .schedule-entry-more { display: flex; align-items: center; gap: 12px; width: min(var(--container), calc(100% - 48px)); margin: 14px auto 0; padding: 0; border: 0; color: var(--schedule-green); background: transparent; font-size: .75rem; font-weight: 850; cursor: pointer; }
+  .schedule-entry-more span { font-size: 1rem; transition: transform .2s ease; }
+  .schedule-entry-more:hover span { transform: translateY(3px); }
+  .schedule-entry-more.is-expanded:hover span { transform: translateY(-3px); }
   .schedule-card { display: grid; grid-template-columns: 64px minmax(0, 1fr) 66px; gap: 13px; align-items: center; padding: 16px 0; border-bottom: 1px solid var(--color-line); }
   .schedule-card[hidden] { display: none; }
   .schedule-card__date { display: grid; justify-items: center; align-content: center; min-height: 72px; border-radius: 7px; color: #9d4a25; background: #fff0e6; }
@@ -447,8 +515,8 @@ const sourceLabel = (source: ScheduleDirectoryItem['source']) => source === 'paa
   .schedule-card__meta { display: flex; flex-wrap: wrap; gap: 7px; align-items: center; color: var(--color-muted); font-size: .62rem; font-weight: 850; letter-spacing: .06em; text-transform: uppercase; }
   .schedule-card__meta b { padding: 2px 7px; border-radius: 20px; color: #8a5c28; background: #fff2d9; font-size: .58rem; letter-spacing: 0; }
   .schedule-card__meta b.is-done { color: #5d666a; background: #edf0ef; }
-  .schedule-card h4 { margin: 5px 0 2px; font-size: .98rem; line-height: 1.2; }
-  .schedule-card h4 a:hover { color: var(--schedule-orange); }
+  .schedule-card h5 { margin: 5px 0 2px; font-size: .98rem; line-height: 1.2; }
+  .schedule-card h5 a:hover { color: var(--schedule-orange); }
   .schedule-card__date-label, .schedule-card__venue, .schedule-card__note { margin: 0; color: var(--color-muted); font-size: .72rem; }
   .schedule-card__venue { margin-top: 2px; font-size: .66rem; }
   .schedule-card__facts { display: grid; justify-items: end; gap: 3px; color: var(--color-muted); font-size: .68rem; text-align: right; }
@@ -479,7 +547,7 @@ const sourceLabel = (source: ScheduleDirectoryItem['source']) => source === 'paa
     .schedule-overview { grid-template-columns: repeat(2, 1fr); padding-bottom: 34px; }
     .schedule-section-heading { display: grid; gap: 10px; }
     .schedule-group-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .schedule-group-card, .schedule-group-card:nth-child(4), .schedule-group-card:nth-child(5) { grid-column: auto; }
+    .schedule-group-card, .schedule-group-card:nth-child(1), .schedule-group-card:nth-child(2), .schedule-group-card:nth-child(3), .schedule-group-card:nth-child(4), .schedule-group-card:nth-child(5) { grid-column: auto; }
     .schedule-group-card:last-child { grid-column: 1 / -1; }
     .schedule-group-card__title { min-height: 0; }
     .schedule-group-card__description { min-height: 0; }
@@ -505,6 +573,12 @@ const sourceLabel = (source: ScheduleDirectoryItem['source']) => source === 'paa
     .schedule-calendar { padding: 14px; }
     .schedule-calendar__heading { align-items: start; flex-direction: column; }
     .schedule-calendar__heading select { width: 100%; }
+    .schedule-entry-groups { gap: 0; }
+    .schedule-entry-group__heading { display: block; }
+    .schedule-entry-group__heading > span { display: block; margin-top: 10px; }
+    .schedule-entry-group__hero { min-height: 260px; padding: 48px 24px 42px; }
+    .schedule-entry-list { width: calc(100% - 32px); max-height: 620px; }
+    .schedule-entry-more { width: calc(100% - 32px); }
     .schedule-card { grid-template-columns: 54px minmax(0, 1fr); gap: 10px; }
     .schedule-card__date { min-height: 66px; }
     .schedule-card__facts { grid-column: 2; display: flex; justify-content: flex-start; align-items: center; gap: 12px; text-align: left; }
@@ -512,6 +586,7 @@ const sourceLabel = (source: ScheduleDirectoryItem['source']) => source === 'paa
   }
   @media (prefers-reduced-motion: reduce) {
     .schedule-group-card, .schedule-hero__actions a, .schedule-hero-dots button { transition: none; }
+    .schedule-entry-group:not([hidden]) .schedule-entry-group__hero h4 { animation: none; }
     .schedule-hero-slide.is-active .schedule-reveal-line > span, .schedule-hero-slide.is-active .schedule-hero__lead > span { animation: none; }
   }
 </style>
