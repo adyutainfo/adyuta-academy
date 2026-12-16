@@ -55,6 +55,8 @@ test('section renderer and element renderer preserve the section-element boundar
   assert.equal((section.match(/<section\b/g) || []).length, 1, 'generic section must render exactly one section element');
   assert.equal((section.match(/<h2\b/g) || []).length, 1, 'generic section must render exactly one H2');
   assert.ok(section.includes('ArticleElementRenderer'), 'generic section must delegate nested elements');
+  assert.ok(section.includes('headingLevel={3}'), 'direct elements must use H3 item headings');
+  assert.ok(section.includes('headingLevel={4}'), 'subsection elements must use H4 item headings');
   assert.ok(!/<section\b|<h2\b/.test(elements), 'nested elements must not create section wrappers or H2 headings');
 
   const renderedElementTypes = [...elements.matchAll(/case '([^']+)':/g)].map(([, type]) => type);
