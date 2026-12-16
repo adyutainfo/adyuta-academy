@@ -39,21 +39,48 @@ const priorityCards = prioritySlugs
 const activeCount = serviceCards.filter(({ manifest }) => manifest.activation === 'active').length;
 const consultationCount = serviceCards.filter(({ manifest }) => manifest.activation === 'consultation').length;
 const guideCount = serviceCards.filter(({ manifest }) => manifest.activation === 'guide').length;
+const serviceFaq = [
+  { question: 'Apakah Adyuta Academy menerbitkan SKP atau Lisensi K3?', answer: 'Tidak. Adyuta Academy merupakan PJK3 Pembinaan yang membantu konsultasi dan pendampingan sesuai cakupan layanan. Verifikasi, persetujuan, dan penerbitan tetap menjadi kewenangan Kemnaker atau instansi terkait.' },
+  { question: 'Informasi apa yang perlu disiapkan saat konsultasi?', answer: 'Mulai dengan nama dokumen, jenis alat atau bidang pekerjaan, kelas lisensi bila ada, serta tanggal masa berlaku. Anda tidak perlu langsung mengirim salinan dokumen pribadi melalui WhatsApp.' },
+  { question: 'Apakah semua layanan memiliki tarif yang sama?', answer: 'Tidak. Tarif bergantung pada kategori dan ruang lingkup layanan. Layanan yang memiliki tarif publik ditampilkan pada kartu prioritas; kategori lain diperiksa terlebih dahulu dan dijelaskan melalui penawaran tertulis.' },
+];
+const serviceHowTo = [
+  { name: 'Identifikasi dokumen', text: 'Sampaikan nama dokumen, jenis alat atau bidang, kelas, dan masa berlaku.' },
+  { name: 'Pemeriksaan awal', text: 'Tim mencocokkan kebutuhan dengan kategori, rujukan, dan cakupan pendampingan.' },
+  { name: 'Penawaran tertulis', text: 'Jika sesuai, ruang lingkup proses dan biaya dijelaskan sebelum Anda menyetujui langkah berikutnya.' },
+];
 ---
 
 <SiteLayout
   title="Layanan Perpanjangan SKP dan Lisensi K3 | Adyuta Academy"
   description="Jelajahi layanan perpanjangan SKP Ahli K3 dan Lisensi K3/SIO operator. Konsultasi awal gratis bersama Rita pukul 09.00–17.00 WIB."
 >
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: serviceFaq.map((item) => ({ '@type': 'Question', name: item.question, acceptedAnswer: { '@type': 'Answer', text: item.answer } })),
+    })} />
+    <script type="application/ld+json" set:html={JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'HowTo',
+      name: 'Cara memulai konsultasi layanan K3 Adyuta Academy',
+      step: serviceHowTo.map((item, index) => ({ '@type': 'HowToStep', position: index + 1, name: item.name, text: item.text })),
+    })} />
+  </Fragment>
   <Breadcrumb items={[{ label: 'Beranda', href: '/' }, { label: 'Layanan' }]} />
 
-  <PageHero
-    eyebrow="Layanan K3 · Konsultasi awal gratis"
-    title="Urus perpanjangan dokumen K3 dengan lebih terarah."
-    description="Temukan jalur layanan untuk SKP Ahli K3, Lisensi K3, dan SIO operator. Mulai dengan pemeriksaan dokumen bersama tim Adyuta Academy sebagai PJK3 Pembinaan."
-    fullBleed
-    featuredImage={{ src: '/images/hero/katalog-layanan-pelatihan-k3-adyuta-academy-v2.webp', alt: 'Pendampingan layanan administrasi K3 Adyuta Academy' }}
-  />
+  <div class="service-page">
+    <div class="service-hero-frame">
+      <PageHero
+        eyebrow="Layanan K3 · Konsultasi awal gratis"
+        title="Urus perpanjangan dokumen K3 dengan lebih terarah."
+        description="Temukan jalur layanan untuk SKP Ahli K3, Lisensi K3, dan SIO operator. Mulai dengan pemeriksaan dokumen bersama tim Adyuta Academy sebagai PJK3 Pembinaan."
+        fullBleed
+        featuredImage={{ src: '/images/hero/katalog-layanan-pelatihan-k3-adyuta-academy-v2.webp', alt: 'Pendampingan layanan administrasi K3 Adyuta Academy' }}
+      />
+      <div class="service-hero-index" aria-hidden="true"><span>01</span><i></i><span>LAYANAN K3</span></div>
+    </div>
 
   <section class="service-intro">
     <div class="container service-intro__inner">
@@ -78,7 +105,7 @@ const guideCount = serviceCards.filter(({ manifest }) => manifest.activation ===
       </div>
       <div class="priority-grid">
         {priorityCards.map(({ service, tariff }, index) => (
-          <article class:list={['priority-card', index === 0 && 'priority-card--featured']}>
+          <article class:list={['priority-card', index === 0 && 'priority-card--featured', index === 1 && 'priority-card--supporting']}>
             <div class="priority-card__top"><span>{index === 0 ? '01 / PRIORITAS' : '02 / PRIORITAS'}</span><span class="priority-card__status">Layanan aktif</span></div>
             <div class="priority-card__main">
               <span class="eyebrow">{service.serviceSlug.includes('skp') ? 'SKP AHLI K3' : 'LISENSI K3 / SIO'}</span>
@@ -126,8 +153,8 @@ const guideCount = serviceCards.filter(({ manifest }) => manifest.activation ===
                 <span class="service-group__count">{String(cards.length).padStart(2, '0')} HALAMAN</span>
               </header>
               <div class="service-card-grid">
-                {cards.map(({ service, manifest, tariff }) => (
-                  <article class="service-card" data-service-card data-search={(service.title + ' ' + service.description + ' ' + manifest.category).toLocaleLowerCase('id-ID')} data-category={group.id}>
+                {cards.map(({ service, manifest, tariff }, index) => (
+                  <article class:list={['service-card', index === 0 && 'service-card--lead']} data-service-card data-search={(service.title + ' ' + service.description + ' ' + manifest.category).toLocaleLowerCase('id-ID')} data-category={group.id}>
                     <div class="service-card__meta">
                       <span>{manifest.category}</span>
                       <span class:list={['service-state', 'service-state--' + manifest.activation]}>{manifest.activation === 'active' ? 'Aktif' : manifest.activation === 'consultation' ? 'Konsultasi' : 'Panduan'}</span>
@@ -149,6 +176,27 @@ const guideCount = serviceCards.filter(({ manifest }) => manifest.activation ===
     </div>
   </section>
 
+  <section class="service-process" aria-labelledby="service-process-title">
+    <div class="container">
+      <div class="service-process__heading">
+        <div><span class="eyebrow">How to · Jalur konsultasi</span><h2 id="service-process-title">Mulai dari informasi yang paling mudah Anda siapkan.</h2></div>
+        <p>Anda tidak perlu langsung mengirim seluruh dokumen. Konsultasi awal membantu mengidentifikasi kategori, kelengkapan, dan batas pendampingan yang relevan.</p>
+      </div>
+      <ol class="service-process__steps">
+        {serviceHowTo.map((item, index) => <li><span>{String(index + 1).padStart(2, '0')}</span><div><h3>{item.name}</h3><p>{item.text}</p></div></li>)}
+      </ol>
+    </div>
+  </section>
+
+  <section class="service-faq" aria-labelledby="service-faq-title">
+    <div class="container">
+      <div class="service-faq__heading"><div><span class="eyebrow">FAQ · Batas layanan</span><h2 id="service-faq-title">Sebelum menghubungi kami.</h2></div><p>Jawaban singkat untuk membantu Anda menentukan informasi awal yang aman dan relevan untuk dibawa ke konsultasi.</p></div>
+      <div class="service-faq__grid">
+        {serviceFaq.map((item, index) => <article class:list={['service-faq-card', index === 0 && 'service-faq-card--featured']}><span>{String(index + 1).padStart(2, '0')}</span><h3>{item.question}</h3><p>{item.answer}</p></article>)}
+      </div>
+    </div>
+  </section>
+
   <section class="service-assurance">
     <div class="container service-assurance__inner">
       <div><span class="eyebrow">Langkah pertama tanpa biaya</span><h2>Belum yakin dokumen Anda masuk kategori yang mana?</h2><p>Kirimkan nama dokumen, jenis alat atau bidang, kelas, dan tanggal berlakunya. Rita membantu konsultasi awal gratis setiap hari kerja pukul 09.00–17.00 WIB.</p></div>
@@ -159,6 +207,7 @@ const guideCount = serviceCards.filter(({ manifest }) => manifest.activation ===
   <section class="service-boundary">
     <div class="container"><strong>Ruang lingkup dan kewenangan</strong><p>Adyuta Academy merupakan PJK3 Pembinaan dan menyediakan pendampingan proses administrasi/pengajuan sesuai cakupan, SOP, akses resmi, serta ketentuan yang berlaku. Adyuta Academy bukan instansi penerbit; verifikasi, persetujuan, dan penerbitan dokumen tetap menjadi kewenangan Kemnaker atau instansi terkait. Kelayakan setiap dokumen diperiksa sebelum penawaran dan proses dimulai.</p></div>
   </section>
+  </div>
 </SiteLayout>
 
 <script>
@@ -212,8 +261,15 @@ const guideCount = serviceCards.filter(({ manifest }) => manifest.activation ===
 </script>
 
 <style>
+  .service-page { --service-orange: #e66a32; --service-green: #3f8d68; overflow: clip; }
+  .service-hero-frame { position: relative; }
+  .service-hero-frame::after { position: absolute; right: clamp(20px, 5vw, 76px); bottom: 26px; width: min(360px, 30vw); height: 1px; content: ''; background: rgb(255 255 255 / 50%); }
+  .service-hero-index { position: absolute; right: clamp(20px, 5vw, 76px); bottom: 36px; z-index: 2; display: flex; align-items: center; gap: 12px; color: white; font-size: .62rem; font-weight: 850; letter-spacing: .14em; }
+  .service-hero-index span:first-child { color: var(--service-orange); font-size: 1.35rem; letter-spacing: -.04em; }
+  .service-hero-index i { width: 68px; height: 1px; background: rgb(255 255 255 / 55%); }
   .eyebrow { display: inline-block; color: var(--color-orange); font-size: .68rem; font-weight: 850; letter-spacing: .13em; text-transform: uppercase; }
-  .service-intro { padding-block: clamp(48px, 7vw, 86px); background: var(--color-paper, #f5f3ed); }
+  .service-intro { position: relative; padding-block: clamp(58px, 8vw, 104px); background: var(--color-paper, #f5f3ed); }
+  .service-intro::before { position: absolute; top: 0; left: 0; width: clamp(80px, 14vw, 220px); height: 4px; content: ''; background: linear-gradient(90deg, var(--service-orange), var(--service-green)); }
   .service-intro__inner { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(280px, .8fr); gap: clamp(32px, 7vw, 100px); align-items: end; }
   .service-intro h2, .section-heading h2 { max-width: 720px; margin: 12px 0 14px; color: var(--color-ink); font-size: clamp(2rem, 4vw, 3.25rem); line-height: 1.02; letter-spacing: -.055em; }
   .service-intro p, .section-heading > p { max-width: 66ch; margin: 0; color: var(--color-muted); font-size: .96rem; line-height: 1.75; }
@@ -222,31 +278,34 @@ const guideCount = serviceCards.filter(({ manifest }) => manifest.activation ===
   .service-stats div + div { padding-left: 16px; border-left: 1px solid var(--color-line); }
   .service-stats strong { color: var(--color-ink); font-size: clamp(1.7rem, 3vw, 2.35rem); line-height: 1; letter-spacing: -.06em; }
   .service-stats span { color: var(--color-muted); font-size: .68rem; line-height: 1.3; }
-  .service-priorities { padding-block: clamp(58px, 7vw, 92px); background: #fff; }
+  .service-priorities { padding-block: clamp(62px, 8vw, 106px); color: white; background: var(--color-deep, #203743); }
+  .service-priorities .eyebrow, .service-priorities .section-heading > p { color: #b9cbc5; }
+  .service-priorities .section-heading h2 { color: white; }
   .section-heading { display: flex; justify-content: space-between; gap: 34px; align-items: end; margin-bottom: 30px; }
   .section-heading h2 { margin-bottom: 0; }
   .section-heading > p { max-width: 390px; font-size: .86rem; }
-  .priority-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
-  .priority-card { display: flex; flex-direction: column; min-height: 340px; padding: clamp(22px, 3vw, 32px); border: 1px solid var(--color-line); background: var(--color-paper, #f5f3ed); }
-  .priority-card--featured { color: #fff; border-color: var(--color-ink); background: var(--color-ink); }
+  .priority-grid { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(280px, .65fr); gap: 16px; align-items: stretch; }
+  .priority-card { display: flex; flex-direction: column; min-height: 370px; padding: clamp(22px, 3vw, 36px); border: 1px solid rgb(255 255 255 / 18%); background: rgb(255 255 255 / 8%); box-shadow: inset 0 1px rgb(255 255 255 / 10%); }
+  .priority-card--featured { min-height: 450px; color: #fff; border-color: var(--service-orange); background: linear-gradient(145deg, rgb(230 106 50 / 95%), rgb(152 67 38 / 92%)); }
+  .priority-card--supporting { margin-top: 58px; }
   .priority-card__top, .priority-card__bottom { display: flex; justify-content: space-between; align-items: center; gap: 14px; }
-  .priority-card__top { color: var(--color-muted); font-size: .65rem; font-weight: 850; letter-spacing: .1em; }
-  .priority-card--featured .priority-card__top { color: #bdc9c9; }
+  .priority-card__top { color: #b9cbc5; font-size: .65rem; font-weight: 850; letter-spacing: .1em; }
+  .priority-card--featured .priority-card__top { color: #fff0e6; }
   .priority-card__status { padding: 6px 9px; color: #236b4b; background: #e2f1e8; font-size: .65rem; letter-spacing: 0; }
   .priority-card__main { margin-block: auto; padding-block: 32px; }
   .priority-card__main h3 { max-width: 520px; margin: 12px 0; font-size: clamp(1.55rem, 2.7vw, 2.3rem); line-height: 1.06; letter-spacing: -.05em; }
-  .priority-card__main p { max-width: 58ch; margin: 0; color: var(--color-muted); font-size: .88rem; line-height: 1.65; }
+  .priority-card__main p { max-width: 58ch; margin: 0; color: #c9d8d2; font-size: .88rem; line-height: 1.65; }
   .priority-card--featured .priority-card__main p { color: #c4d0d0; }
-  .priority-card__bottom { padding-top: 20px; border-top: 1px solid var(--color-line); }
-  .priority-card--featured .priority-card__bottom { border-color: #52616a; }
+  .priority-card__bottom { padding-top: 20px; border-top: 1px solid rgb(255 255 255 / 22%); }
+  .priority-card--featured .priority-card__bottom { border-color: rgb(255 255 255 / 30%); }
   .priority-card__bottom > div { display: grid; gap: 4px; }
   .priority-card__bottom > div > span, .priority-card__bottom small { color: var(--color-muted); font-size: .68rem; }
-  .priority-card--featured .priority-card__bottom > div > span, .priority-card--featured .priority-card__bottom small { color: #bdc9c9; }
+  .priority-card--featured .priority-card__bottom > div > span, .priority-card--featured .priority-card__bottom small { color: #fff0e6; }
   .priority-card__bottom strong { font-size: 1.3rem; letter-spacing: -.04em; }
   .priority-card__bottom a { display: inline-flex; gap: 12px; align-items: center; color: var(--color-ink); font-size: .78rem; font-weight: 850; }
   .priority-card--featured .priority-card__bottom a { color: #ffb17f; }
   .priority-card__bottom a:hover { text-decoration: underline; text-underline-offset: 4px; }
-  .service-directory { padding-block: clamp(58px, 7vw, 94px); background: var(--color-paper, #f5f3ed); }
+  .service-directory { padding-block: clamp(62px, 8vw, 108px); background: var(--color-paper, #f5f3ed); }
   .section-heading--directory { margin-bottom: 26px; }
   .directory-controls { display: grid; gap: 18px; margin-bottom: 42px; padding: 18px; border: 1px solid var(--color-line); background: #fff; }
   .service-search { display: flex; align-items: center; gap: 12px; min-height: 50px; padding: 0 14px; border: 1px solid var(--color-line); background: var(--color-paper, #f5f3ed); }
@@ -257,14 +316,16 @@ const guideCount = serviceCards.filter(({ manifest }) => manifest.activation ===
   .service-filters button { display: inline-flex; align-items: center; gap: 9px; padding: 9px 12px; border: 1px solid var(--color-line); color: var(--color-muted); background: white; font: inherit; font-size: .74rem; font-weight: 750; cursor: pointer; }
   .service-filters button span { color: var(--color-orange); font-size: .68rem; }
   .service-filters button:hover, .service-filters button.is-active { border-color: var(--color-ink); color: white; background: var(--color-ink); }
-  .service-group { margin-top: 42px; }
+  .service-group { position: relative; margin-top: 58px; padding-left: clamp(0px, 3vw, 44px); }
+  .service-group::before { position: absolute; top: 0; bottom: 0; left: 0; width: 3px; content: ''; background: linear-gradient(var(--service-orange), var(--service-green)); opacity: .65; }
   .service-group__heading { display: flex; justify-content: space-between; align-items: end; gap: 24px; margin-bottom: 18px; padding-bottom: 16px; border-bottom: 1px solid var(--color-line); }
   .service-group__heading h3 { margin: 8px 0 5px; color: var(--color-ink); font-size: clamp(1.45rem, 2.5vw, 2rem); letter-spacing: -.045em; }
   .service-group__heading p { max-width: 65ch; margin: 0; color: var(--color-muted); font-size: .83rem; line-height: 1.6; }
   .service-group__count { flex: 0 0 auto; color: var(--color-muted); font-size: .63rem; font-weight: 850; letter-spacing: .12em; }
   .service-card-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
   .service-card { display: flex; flex-direction: column; min-height: 270px; padding: 20px; border: 1px solid var(--color-line); background: #fff; transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; }
-  .service-card:hover { transform: translateY(-3px); border-color: #c7a18b; box-shadow: 0 14px 30px rgb(20 35 45 / 7%); }
+  .service-card:hover { transform: translateY(-5px); border-color: var(--service-orange); box-shadow: 0 18px 34px rgb(20 35 45 / 10%); }
+  .service-card--lead { grid-column: span 2; min-height: 236px; background: linear-gradient(135deg, #fff, #f8efe8); }
   .service-card__meta { display: flex; justify-content: space-between; align-items: start; gap: 8px; color: var(--color-muted); font-size: .62rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }
   .service-state { flex: 0 0 auto; padding: 4px 6px; color: #59656b; background: #edf0ef; font-size: .58rem; letter-spacing: 0; }
   .service-state--active { color: #236b4b; background: #e2f1e8; }
@@ -279,6 +340,29 @@ const guideCount = serviceCards.filter(({ manifest }) => manifest.activation ===
   .service-card__footer a { display: inline-flex; gap: 8px; color: var(--color-ink); font-size: .72rem; font-weight: 850; white-space: nowrap; }
   .service-card__footer a span { color: var(--color-orange); }
   .service-no-results { padding: 28px; border: 1px dashed var(--color-line); color: var(--color-muted); text-align: center; }
+  .service-process { position: relative; padding-block: clamp(62px, 8vw, 104px); color: white; background: #162c35; }
+  .service-process::before { position: absolute; top: 0; right: 0; width: 33%; height: 100%; content: ''; opacity: .3; background: radial-gradient(circle at 70% 30%, rgb(63 141 104 / 45%), transparent 65%); pointer-events: none; }
+  .service-process__heading { position: relative; z-index: 1; display: flex; justify-content: space-between; gap: 34px; align-items: end; margin-bottom: 52px; }
+  .service-process h2 { max-width: 680px; margin: 12px 0 0; color: white; font-size: clamp(2rem, 4.2vw, 3.5rem); line-height: 1; letter-spacing: -.06em; }
+  .service-process__heading p { max-width: 390px; margin: 0; color: #bfd0ca; font-size: .86rem; line-height: 1.7; }
+  .service-process__steps { position: relative; z-index: 1; display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin: 0; padding: 0; list-style: none; }
+  .service-process__steps::before { position: absolute; top: 21px; right: 10%; left: 0; height: 1px; content: ''; background: rgb(255 255 255 / 24%); }
+  .service-process__steps li { position: relative; }
+  .service-process__steps li > span { display: grid; place-items: center; width: 43px; height: 43px; margin-bottom: 22px; color: var(--service-orange); border: 1px solid var(--service-orange); background: #162c35; font-size: .72rem; font-weight: 850; }
+  .service-process__steps h3 { margin: 0 0 8px; color: white; font-size: 1.1rem; letter-spacing: -.03em; }
+  .service-process__steps p { max-width: 24ch; margin: 0; color: #b8c9c4; font-size: .78rem; line-height: 1.65; }
+  .service-faq { padding-block: clamp(62px, 8vw, 104px); background: #f7f4ed; }
+  .service-faq__heading { display: flex; justify-content: space-between; gap: 34px; align-items: end; margin-bottom: 34px; }
+  .service-faq h2 { margin: 12px 0 0; color: var(--color-ink); font-size: clamp(2rem, 4vw, 3.25rem); line-height: 1; letter-spacing: -.06em; }
+  .service-faq__heading > p { max-width: 390px; margin: 0; color: var(--color-muted); font-size: .86rem; line-height: 1.7; }
+  .service-faq__grid { display: grid; grid-template-columns: 1.2fr .9fr .9fr; gap: 12px; }
+  .service-faq-card { position: relative; min-height: 270px; padding: 24px; border: 1px solid var(--color-line); background: white; box-shadow: 8px 8px 0 rgb(20 35 45 / 5%); }
+  .service-faq-card--featured { color: white; border-color: var(--color-ink); background: var(--color-ink); }
+  .service-faq-card > span { color: var(--service-orange); font-size: .72rem; font-weight: 850; letter-spacing: .12em; }
+  .service-faq-card h3 { max-width: 30ch; margin: 48px 0 14px; color: var(--color-ink); font-size: 1.2rem; line-height: 1.18; letter-spacing: -.035em; }
+  .service-faq-card p { margin: 0; color: var(--color-muted); font-size: .84rem; line-height: 1.7; }
+  .service-faq-card--featured h3 { color: white; font-size: clamp(1.3rem, 2.4vw, 1.8rem); }
+  .service-faq-card--featured p { color: #c4d0d0; }
   .service-assurance { padding-block: clamp(42px, 6vw, 70px); color: white; background: var(--color-deep, #203743); }
   .service-assurance__inner { display: flex; justify-content: space-between; align-items: center; gap: 32px; }
   .service-assurance h2 { max-width: 660px; margin: 10px 0; font-size: clamp(1.8rem, 3.3vw, 2.7rem); line-height: 1.05; letter-spacing: -.05em; }
@@ -290,7 +374,7 @@ const guideCount = serviceCards.filter(({ manifest }) => manifest.activation ===
   .service-boundary p { max-width: 110ch; margin: 6px 0 0; color: var(--color-muted); font-size: .75rem; line-height: 1.65; }
   .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
   [hidden] { display: none !important; }
-  @media(max-width:900px) { .service-intro__inner { grid-template-columns: 1fr; gap: 28px; } .service-card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-  @media(max-width:650px) { .section-heading, .service-group__heading, .service-assurance__inner { align-items: start; flex-direction: column; } .section-heading { gap: 12px; } .priority-grid, .service-card-grid { grid-template-columns: 1fr; } .priority-card { min-height: 300px; } .service-group__count { margin-top: 8px; } .service-assurance a { width: 100%; justify-content: space-between; } .service-stats span { max-width: 90px; } }
+  @media(max-width:900px) { .service-intro__inner { grid-template-columns: 1fr; gap: 28px; } .service-card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .service-process__steps { grid-template-columns: repeat(2, 1fr); row-gap: 36px; } .service-process__steps::before { display: none; } .service-faq__grid { grid-template-columns: 1fr 1fr; } .service-faq-card--featured { grid-column: span 2; } }
+  @media(max-width:650px) { .service-hero-index, .service-hero-frame::after { display: none; } .section-heading, .service-group__heading, .service-assurance__inner, .service-process__heading, .service-faq__heading { align-items: start; flex-direction: column; } .section-heading { gap: 12px; } .priority-grid, .service-card-grid, .service-process__steps, .service-faq__grid { grid-template-columns: 1fr; } .priority-card, .priority-card--featured { min-height: 300px; } .priority-card--supporting { margin-top: 0; } .service-group { padding-left: 18px; } .service-group__count { margin-top: 8px; } .service-card--lead { grid-column: auto; min-height: 270px; } .service-faq-card, .service-faq-card--featured { grid-column: auto; min-height: 0; } .service-faq-card h3 { margin-top: 34px; } .service-assurance a { width: 100%; justify-content: space-between; } .service-stats span { max-width: 90px; } }
   @media(prefers-reduced-motion:reduce) { .service-card { transition: none; } .service-card:hover { transform: none; } }
 </style>
