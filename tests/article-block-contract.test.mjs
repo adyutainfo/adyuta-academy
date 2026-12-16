@@ -140,3 +140,45 @@ test('validates generic content section heading and paragraph hierarchy', () => 
   assert.ok(issues.some((issue) => issue.includes('paragraphs wajib berisi minimal satu paragraf setelah H2')));
   assert.ok(issues.some((issue) => issue.includes('title wajib diisi sebagai H3')));
 });
+
+
+test('accepts nested article elements inside a generic content section', () => {
+  const section = {
+    type: 'article-content-section',
+    id: 'pembinaan-dan-penunjukan',
+    title: 'Pembinaan dan penunjukan',
+    paragraphs: ['Penjelasan pengantar sebelum elemen tabel.'],
+    elements: [{
+      type: 'table',
+      table: { columns: ['Tahap', 'Fungsi'], rows: [['Pembinaan', 'Proses belajar.']] },
+    }, {
+      type: 'quote',
+      quote: 'Keselamatan kerja membutuhkan proses yang konsisten.',
+      attribution: 'Catatan editorial',
+    }],
+    subsections: [{
+      title: 'Dokumen yang perlu diperiksa',
+      paragraphs: ['Periksa dokumen sesuai persyaratan program.'],
+      elements: [{ type: 'checklist', items: [{ title: 'Identitas', description: 'Pastikan data sesuai.' }] }],
+    }],
+  };
+  assert.deepEqual(collectArticleBlockIssues(article([validIntro, section])), []);
+});
+
+test('rejects unknown or malformed nested article elements', () => {
+  const section = {
+    type: 'article-content-section',
+    id: 'section-elemen-invalid',
+    title: 'Section dengan elemen invalid',
+    paragraphs: ['Paragraf pengantar.'],
+    elements: [{ type: 'unknown-element' }, {
+      type: 'table',
+      table: { columns: ['Satu', 'Dua'], rows: [['Satu sel']] },
+    }],
+    subsections: [{ title: 'Subsection kosong' }],
+  };
+  const issues = collectArticleBlockIssues(article([validIntro, section]));
+  assert.ok(issues.some((issue) => issue.includes('tidak dikenal sebagai article element')));
+  assert.ok(issues.some((issue) => issue.includes('jumlah sel sesuai kolom')));
+  assert.ok(issues.some((issue) => issue.includes('subsection wajib memiliki paragraphs atau elements')));
+});
