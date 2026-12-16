@@ -38,9 +38,12 @@ export interface StructuredDataCourseInstance {
 
 export interface StructuredDataScheduleItem {
   name: string;
+  description: string;
   url: string;
   startDate: string;
   endDate: string;
+  status: 'scheduled' | 'ongoing';
+  image?: string;
   venue: {
     name: string;
     address: string;
@@ -120,9 +123,13 @@ export function createPageGraph({
           '@type': 'Event',
           '@id': `${schedule.url}#event`,
           name: schedule.name,
+          description: schedule.description,
           url: schedule.url,
           startDate: schedule.startDate,
           endDate: schedule.endDate,
+          eventStatus: 'https://schema.org/EventScheduled',
+          organizer: { '@id': `${new URL('/', url).href}#organization` },
+          ...(schedule.image ? { image: schedule.image } : {}),
           location: {
             '@type': 'Place',
             name: schedule.venue.name,

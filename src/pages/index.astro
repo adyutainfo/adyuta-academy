@@ -3,11 +3,13 @@ import SiteLayout from '@/layouts/SiteLayout.astro';
 import SectionHeading from '@/components/SectionHeading.astro';
 import HomeSchedulePreview from '@/components/home/HomeSchedulePreview.astro';
 import { getValidatedContent } from '@/lib/content';
+import { resolveTrainingFeaturedImage } from '@/lib/featured-image';
 import { resolveScheduleVenue } from '@/lib/schedule';
 import { schedulePath } from '@/lib/schedule-path';
 import { createPageGraph } from '@/lib/structured-data';
 
-const { schedules } = await getValidatedContent();
+const { schedules, trainings } = await getValidatedContent();
+const siteUrl = Astro.site ?? Astro.url;
 const homepageSchedules = schedules
   .filter(({ data }) => !data.draft && ['scheduled', 'ongoing'].includes(data.status))
   .filter(({ data }) => data.endDate.slice(0, 10) >= new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Jakarta' }))
@@ -16,6 +18,7 @@ const homepageSchedules = schedules
   .map(({ data }) => ({
     title: data.title,
     program: data.program ?? data.title,
+    description: data.description,
     dateLabel: data.dateLabel,
     startDate: data.startDate,
     endDate: data.endDate,
@@ -28,6 +31,12 @@ const homepageSchedules = schedules
     slug: data.slug,
     scheduleSlug: data.scheduleSlug,
     venue: resolveScheduleVenue(data.venue),
+    image: (() => {
+      const training = trainings.find(({ data: candidate }) => candidate.trainingSlug === data.trainingSlug && !candidate.draft)?.data;
+      return training
+        ? new URL(resolveTrainingFeaturedImage(training.title, training.featuredImage, training.image).src, siteUrl).href
+        : undefined;
+    })(),
   }));
 const homepageFaq = [
   { question: 'Apa yang disediakan Adyuta Academy?', answer: 'Adyuta Academy adalah PJK3 Kemnaker yang menyelenggarakan pelatihan dan sertifikasi K3.' },
@@ -42,14 +51,17 @@ const homepageHowTo = [
 const pageTitle = 'Adyuta Academy - Lembaga Pelatihan dan Sertifikasi K3 Kemnaker';
 const pageDescription = 'Adyuta Academy adalah PJK3 Kemnaker penyelenggara pelatihan dan sertifikasi k3';
 const jsonLd = createPageGraph({
-  url: new URL('/', Astro.site ?? Astro.url).href,
+  url: new URL('/', siteUrl).href,
   title: pageTitle,
   description: pageDescription,
   scheduleItems: homepageSchedules.map((schedule) => ({
     name: schedule.program,
-    url: new URL(schedulePath(schedule), Astro.site ?? Astro.url).href,
+    description: schedule.description,
+    url: new URL(schedulePath(schedule), siteUrl).href,
     startDate: schedule.startDate,
     endDate: schedule.endDate,
+    status: schedule.status,
+    ...(schedule.image ? { image: schedule.image } : {}),
     venue: schedule.venue,
   })),
 });
