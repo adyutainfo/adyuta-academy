@@ -72,6 +72,6 @@ test('Calon Ahli K3 Umum sample uses a nested table element', () => {
 test('Calon Ahli K3 Listrik sample uses a nested table element', () => {
   const articlePath = resolve(root, 'src/content/articles/calon-ahli-k3-listrik.md');
   const article = readFileSync(articlePath, 'utf8');
-  assert.match(article, /type: "article-content-section"[\\s\\S]*?elements:[\\s\\S]*?type: "table"/);
+  assert.match(article, /type: "article-content-section"[\s\S]*?elements:[\s\S]*?type: "table"/);
   assert.doesNotMatch(article, /type: "alt-article-table"/);
 });
