@@ -13,6 +13,25 @@ export interface ArticleTable {
   rows?: string[][];
 }
 
+export type ArticleElementType = 'table' | 'checklist' | 'quote' | 'notice' | 'timeline' | 'process' | 'risk' | 'faq' | 'glossary' | 'facts';
+
+export interface ArticleElement {
+  type: ArticleElementType;
+  id?: string;
+  description?: string;
+  text?: string;
+  quote?: string;
+  attribution?: string;
+  table?: ArticleTable;
+  items?: ArticleItem[];
+}
+
+export interface ArticleSubsection {
+  title: string;
+  paragraphs?: string[];
+  elements?: ArticleElement[];
+}
+
 export interface ArticleBlock {
   type?: string;
   id?: string;
@@ -29,4 +48,6 @@ export interface ArticleBlock {
   items?: ArticleItem[];
   table?: ArticleTable;
   href?: string;
+  elements?: ArticleElement[];
+  subsections?: ArticleSubsection[];
 }
