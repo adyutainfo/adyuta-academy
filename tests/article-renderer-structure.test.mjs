@@ -108,7 +108,7 @@ test('Calon Ahli K3 Listrik exercises all six specialized section types', () => 
   const article = readFileSync(resolve(root, 'src/content/articles/calon-ahli-k3-listrik.md'), 'utf8');
   for (const type of [
     'article-definition-section', 'article-facts-section', 'article-process-section',
-    'article-risk-section', 'article-faq-section',
+    'article-requirements-section', 'article-risk-section', 'article-faq-section',
   ]) assert.match(article, new RegExp(`type: "${type}"`));
-  assert.doesNotMatch(article, /type: "(?:alt-article-definition|mint-article-facts|alt-article-process|alt-article-risk|alt-article-faq)"/);
+  assert.doesNotMatch(article, /type: "(?:alt-article-definition|alt-article-section|mint-article-facts|alt-article-process|alt-article-risk|alt-article-faq)"/);
 });
