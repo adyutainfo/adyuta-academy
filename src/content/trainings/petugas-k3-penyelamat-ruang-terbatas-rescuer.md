@@ -14,6 +14,22 @@ pubDate: "2026-12-10T17:00:26Z"
 updatedDate: "2026-12-10T17:00:27Z"
 draft: false
 blocks:
+  - type: training-content-section
+    component: ocla-objective-path
+    id: cara-mendaftar
+    variant: learning-path
+    eyebrow: "PENDAFTARAN"
+    title: "Cara mendaftar Petugas K3 Penyelamat Ruang Terbatas (Rescuer)"
+    description: "Ikuti langkah berikut untuk meminta informasi dan mendaftar program Petugas K3 Penyelamat Ruang Terbatas (Rescuer) di Adyuta Academy."
+    items:
+      - title: "Pilih program Petugas K3 Penyelamat Ruang Terbatas (Rescuer)"
+        description: "Pastikan program ini sesuai dengan kebutuhan kompetensi K3 yang ingin Anda kembangkan."
+      - title: "Periksa jadwal Petugas K3 Penyelamat Ruang Terbatas (Rescuer)"
+        description: "Buka bagian jadwal pada halaman ini dan pilih pelaksanaan yang masih tersedia."
+      - title: "Hubungi Adyuta Academy"
+        description: "Sampaikan nama program Petugas K3 Penyelamat Ruang Terbatas (Rescuer) dan jadwal yang diminati melalui kanal kontak yang tersedia."
+      - title: "Konfirmasi persyaratan pendaftaran"
+        description: "Tanyakan persyaratan, dokumen, biaya, dan ketersediaan angkatan kepada admin sebelum melanjutkan pendaftaran."
   - type: training-detail-intro
     component: ocla-notice-panel
     id: pengantar-program

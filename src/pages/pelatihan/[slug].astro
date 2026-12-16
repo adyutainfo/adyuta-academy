@@ -91,6 +91,14 @@ const faqItems = blocks
   .filter((item): item is { question: string; answer: string } =>
     typeof item === 'object' && item !== null && typeof item.question === 'string' && typeof item.answer === 'string',
   );
+const registrationBlock = blocks.find((block) => block.id === 'cara-mendaftar' && Array.isArray(block.items));
+const registrationSteps = registrationBlock
+  ? registrationBlock.items
+      .filter((item): item is { title: string; description: string } =>
+        typeof item === 'object' && item !== null && typeof item.title === 'string' && typeof item.description === 'string',
+      )
+      .map((item) => ({ name: item.title, text: item.description }))
+  : [];
 const jsonLd = kind === 'training'
   ? createCourseGraph({
       url: canonical,
@@ -109,6 +117,22 @@ const jsonLd = kind === 'training'
         })),
         faqs: faqItems,
       },
+      scheduleItems: upcomingSchedules.map((schedule) => ({
+        name: schedule.title,
+        description,
+        url: new URL(schedulePath(schedule), siteUrl).href,
+        startDate: schedule.startDate,
+        endDate: schedule.endDate,
+        image: featuredImage?.src ? new URL(featuredImage.src, canonical).href : undefined,
+        venue: schedule.venue,
+      })),
+      howTo: registrationSteps.length
+        ? {
+            name: `Cara mendaftar ${title}`,
+            description: `Langkah pendaftaran program ${title} di Adyuta Academy.`,
+            steps: registrationSteps,
+          }
+        : undefined,
     })
   : createPageGraph({
       url: canonical,

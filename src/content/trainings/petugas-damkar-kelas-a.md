@@ -14,6 +14,22 @@ pubDate: "2026-12-10T17:00:18Z"
 updatedDate: "2026-12-10T17:00:19Z"
 draft: false
 blocks:
+  - type: training-content-section
+    component: ocla-objective-path
+    id: cara-mendaftar
+    variant: learning-path
+    eyebrow: "PENDAFTARAN"
+    title: "Cara mendaftar Petugas Damkar Kelas A"
+    description: "Ikuti langkah berikut untuk meminta informasi dan mendaftar program Petugas Damkar Kelas A di Adyuta Academy."
+    items:
+      - title: "Pilih program Petugas Damkar Kelas A"
+        description: "Pastikan program ini sesuai dengan kebutuhan kompetensi K3 yang ingin Anda kembangkan."
+      - title: "Periksa jadwal Petugas Damkar Kelas A"
+        description: "Buka bagian jadwal pada halaman ini dan pilih pelaksanaan yang masih tersedia."
+      - title: "Hubungi Adyuta Academy"
+        description: "Sampaikan nama program Petugas Damkar Kelas A dan jadwal yang diminati melalui kanal kontak yang tersedia."
+      - title: "Konfirmasi persyaratan pendaftaran"
+        description: "Tanyakan persyaratan, dokumen, biaya, dan ketersediaan angkatan kepada admin sebelum melanjutkan pendaftaran."
   - type: training-detail-intro
     component: ocla-notice-panel
     id: pengantar-program

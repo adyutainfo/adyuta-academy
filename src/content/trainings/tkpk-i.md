@@ -14,6 +14,22 @@ pubDate: "2026-12-10T17:00:42Z"
 updatedDate: "2026-12-10T17:00:43Z"
 draft: false
 blocks:
+  - type: training-content-section
+    component: ocla-objective-path
+    id: cara-mendaftar
+    variant: learning-path
+    eyebrow: "PENDAFTARAN"
+    title: "Cara mendaftar TKPK I"
+    description: "Ikuti langkah berikut untuk meminta informasi dan mendaftar program TKPK I di Adyuta Academy."
+    items:
+      - title: "Pilih program TKPK I"
+        description: "Pastikan program ini sesuai dengan kebutuhan kompetensi K3 yang ingin Anda kembangkan."
+      - title: "Periksa jadwal TKPK I"
+        description: "Buka bagian jadwal pada halaman ini dan pilih pelaksanaan yang masih tersedia."
+      - title: "Hubungi Adyuta Academy"
+        description: "Sampaikan nama program TKPK I dan jadwal yang diminati melalui kanal kontak yang tersedia."
+      - title: "Konfirmasi persyaratan pendaftaran"
+        description: "Tanyakan persyaratan, dokumen, biaya, dan ketersediaan angkatan kepada admin sebelum melanjutkan pendaftaran."
   - type: training-detail-intro
     component: ocla-notice-panel
     id: pengantar-program

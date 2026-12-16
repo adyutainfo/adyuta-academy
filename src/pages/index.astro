@@ -60,7 +60,6 @@ const jsonLd = createPageGraph({
     url: new URL(schedulePath(schedule), siteUrl).href,
     startDate: schedule.startDate,
     endDate: schedule.endDate,
-    status: schedule.status,
     ...(schedule.image ? { image: schedule.image } : {}),
     venue: schedule.venue,
   })),

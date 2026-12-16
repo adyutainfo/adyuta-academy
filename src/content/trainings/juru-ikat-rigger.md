@@ -14,6 +14,22 @@ pubDate: "2026-12-10T17:00:04Z"
 updatedDate: "2026-12-10T17:00:05Z"
 draft: false
 blocks:
+  - type: training-content-section
+    component: ocla-objective-path
+    id: cara-mendaftar
+    variant: learning-path
+    eyebrow: "PENDAFTARAN"
+    title: "Cara mendaftar Juru Ikat (Rigger)"
+    description: "Ikuti langkah berikut untuk meminta informasi dan mendaftar program Juru Ikat (Rigger) di Adyuta Academy."
+    items:
+      - title: "Pilih program Juru Ikat (Rigger)"
+        description: "Pastikan program ini sesuai dengan kebutuhan kompetensi K3 yang ingin Anda kembangkan."
+      - title: "Periksa jadwal Juru Ikat (Rigger)"
+        description: "Buka bagian jadwal pada halaman ini dan pilih pelaksanaan yang masih tersedia."
+      - title: "Hubungi Adyuta Academy"
+        description: "Sampaikan nama program Juru Ikat (Rigger) dan jadwal yang diminati melalui kanal kontak yang tersedia."
+      - title: "Konfirmasi persyaratan pendaftaran"
+        description: "Tanyakan persyaratan, dokumen, biaya, dan ketersediaan angkatan kepada admin sebelum melanjutkan pendaftaran."
   - type: training-detail-intro
     component: ocla-notice-panel
     id: pengantar-program

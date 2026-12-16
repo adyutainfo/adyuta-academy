@@ -14,6 +14,22 @@ pubDate: "2026-12-11T00:11:16Z"
 updatedDate: "2026-12-11T00:11:17Z"
 draft: false
 blocks:
+  - type: training-content-section
+    component: ocla-objective-path
+    id: cara-mendaftar
+    variant: learning-path
+    eyebrow: "PENDAFTARAN"
+    title: "Cara mendaftar Operator Alat Berat"
+    description: "Ikuti langkah berikut untuk meminta informasi dan mendaftar program Operator Alat Berat di Adyuta Academy."
+    items:
+      - title: "Pilih program Operator Alat Berat"
+        description: "Pastikan program ini sesuai dengan kebutuhan kompetensi K3 yang ingin Anda kembangkan."
+      - title: "Periksa jadwal Operator Alat Berat"
+        description: "Buka bagian jadwal pada halaman ini dan pilih pelaksanaan yang masih tersedia."
+      - title: "Hubungi Adyuta Academy"
+        description: "Sampaikan nama program Operator Alat Berat dan jadwal yang diminati melalui kanal kontak yang tersedia."
+      - title: "Konfirmasi persyaratan pendaftaran"
+        description: "Tanyakan persyaratan, dokumen, biaya, dan ketersediaan angkatan kepada admin sebelum melanjutkan pendaftaran."
   - type: training-detail-intro
     component: ocla-notice-panel
     id: pengantar-program

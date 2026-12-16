@@ -15,6 +15,7 @@ export interface CreatePageGraphOptions {
   pageType?: StructuredDataPageType;
   primaryEntity?: Record<string, unknown>;
   scheduleItems?: StructuredDataScheduleItem[];
+  howTo?: StructuredDataHowTo;
 }
 
 export interface CreateServiceGraphOptions extends CreatePageGraphOptions {
@@ -42,12 +43,17 @@ export interface StructuredDataScheduleItem {
   url: string;
   startDate: string;
   endDate: string;
-  status: 'scheduled' | 'ongoing';
   image?: string;
   venue: {
     name: string;
     address: string;
   };
+}
+
+export interface StructuredDataHowTo {
+  name: string;
+  description: string;
+  steps: { name: string; text: string }[];
 }
 
 export interface CreateCourseGraphOptions extends CreatePageGraphOptions {
@@ -94,6 +100,7 @@ export function createPageGraph({
   pageType = 'WebPage',
   primaryEntity,
   scheduleItems = [],
+  howTo,
 }: CreatePageGraphOptions): Record<string, unknown> {
   const graph: Record<string, unknown>[] = [organizationNode(url)];
 
@@ -144,6 +151,21 @@ export function createPageGraph({
     });
   }
 
+  if (howTo?.steps.length) {
+    graph.push({
+      '@type': 'HowTo',
+      '@id': `${url}#howto-registration`,
+      name: howTo.name,
+      description: howTo.description,
+      step: howTo.steps.map((step, index) => ({
+        '@type': 'HowToStep',
+        position: index + 1,
+        name: step.name,
+        text: step.text,
+      })),
+    });
+  }
+
   return { '@context': 'https://schema.org', '@graph': graph };
 }
 
@@ -153,6 +175,8 @@ export function createCourseGraph({
   title,
   description,
   breadcrumbs = [],
+  scheduleItems = [],
+  howTo,
   course,
 }: CreateCourseGraphOptions): Record<string, unknown> {
   const courseId = `${url}#course`;
@@ -161,6 +185,8 @@ export function createCourseGraph({
     title,
     description,
     breadcrumbs,
+    scheduleItems,
+    howTo,
     primaryEntity: {
       '@type': 'Course',
       '@id': courseId,
