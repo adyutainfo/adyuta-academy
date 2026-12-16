@@ -182,3 +182,16 @@ test('rejects unknown or malformed nested article elements', () => {
   assert.ok(issues.some((issue) => issue.includes('jumlah sel sesuai kolom')));
   assert.ok(issues.some((issue) => issue.includes('subsection wajib memiliki paragraphs atau elements')));
 });
+
+
+test('rejects duplicate IDs between article blocks and nested elements', () => {
+  const section = {
+    type: 'article-content-section',
+    id: 'section-id',
+    title: 'Section',
+    paragraphs: ['Pengantar section.'],
+    elements: [{ type: 'quote', id: 'intro-artikel', quote: 'Kutipan penting.' }],
+  };
+  const issues = collectArticleBlockIssues(article([validIntro, section]));
+  assert.ok(issues.some((issue) => issue.includes('id "intro-artikel" berulang')));
+});
