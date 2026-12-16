@@ -1,11 +1,23 @@
 ---
 import ArticleContentSection from './ArticleContentSection.astro';
+import ArticleDefinitionSection from './ArticleDefinitionSection.astro';
+import ArticleFactsSection from './ArticleFactsSection.astro';
+import ArticleProcessSection from './ArticleProcessSection.astro';
+import ArticleRequirementsSection from './ArticleRequirementsSection.astro';
+import ArticleRiskSection from './ArticleRiskSection.astro';
+import ArticleFaqSection from './ArticleFaqSection.astro';
 import type { ArticleBlock } from './article-types';
 
 interface Props { block: ArticleBlock }
 const { block } = Astro.props as Props;
 const sectionRegistry = {
   'article-content-section': ArticleContentSection,
+  'article-definition-section': ArticleDefinitionSection,
+  'article-facts-section': ArticleFactsSection,
+  'article-process-section': ArticleProcessSection,
+  'article-requirements-section': ArticleRequirementsSection,
+  'article-risk-section': ArticleRiskSection,
+  'article-faq-section': ArticleFaqSection,
 } as const;
 const Component = sectionRegistry[block.type as keyof typeof sectionRegistry];
 if (!Component) throw new Error(`Article section type "${block.type}" tidak dikenal.`);
