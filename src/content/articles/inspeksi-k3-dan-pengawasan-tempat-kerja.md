@@ -10,7 +10,7 @@ images:
   - src: "/images/articles/artikel-inspeksi-k3-cara-menemukan-ketidaksesuaian-dan-mendorong-perbaikan-01.webp"
     alt: "Inspeksi K3: Cara Menemukan Ketidaksesuaian dan Mendorong Perbaikan melalui pemeriksaan tempat kerja"
 pubDate: "2026-12-17T03:10:02Z"
-updatedDate: "2026-12-17T03:10:03Z"
+updatedDate: "2026-12-17T03:10:07Z"
 author: "Tim Editorial Adyuta"
 category: "K3 Umum"
 tags:

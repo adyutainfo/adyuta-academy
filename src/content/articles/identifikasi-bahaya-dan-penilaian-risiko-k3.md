@@ -10,7 +10,7 @@ images:
   - src: "/images/articles/artikel-identifikasi-bahaya-dan-penilaian-risiko-k3-di-tempat-kerja-01.webp"
     alt: "Identifikasi Bahaya dan Penilaian Risiko K3 di Tempat Kerja melalui pemeriksaan area kerja yang sistematis"
 pubDate: "2026-12-17T03:10:00Z"
-updatedDate: "2026-12-17T03:10:01Z"
+updatedDate: "2026-12-17T03:10:06Z"
 author: "Tim Editorial Adyuta"
 category: "K3 Umum"
 tags:

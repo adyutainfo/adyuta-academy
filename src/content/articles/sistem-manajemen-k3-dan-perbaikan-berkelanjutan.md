@@ -10,7 +10,7 @@ images:
   - src: "/images/articles/artikel-sistem-manajemen-k3-membangun-pengendalian-yang-berkelanjutan-01.webp"
     alt: "Sistem Manajemen K3: Membangun Pengendalian yang Berkelanjutan melalui evaluasi dan perbaikan bersama"
 pubDate: "2026-12-17T03:10:04Z"
-updatedDate: "2026-12-17T03:10:05Z"
+updatedDate: "2026-12-17T03:10:08Z"
 author: "Tim Editorial Adyuta"
 category: "K3 Umum"
 tags:
