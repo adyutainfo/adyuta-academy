@@ -40,7 +40,11 @@ const pageNumbers = Array.from({ length: totalPages }, (_, index) => index + 1);
                 </li>
               ))}
             </ol>
-            <a class="pagination__direction" href="/artikel/2/" rel="next">Berikutnya →</a>
+            {totalPages > 1 ? (
+              <a class="pagination__direction" href="/artikel/2/" rel="next">Berikutnya →</a>
+            ) : (
+              <span class="pagination__direction is-disabled" aria-disabled="true">Berikutnya →</span>
+            )}
         </nav>
       </>
     ) : (
