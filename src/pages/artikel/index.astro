@@ -29,8 +29,7 @@ const pageNumbers = Array.from({ length: totalPages }, (_, index) => index + 1);
             </article>
           ))}
         </div>
-        {totalPages > 1 && (
-          <nav class="pagination" aria-label="Navigasi halaman artikel">
+        <nav class="pagination" aria-label="Navigasi halaman artikel">
             <span class="pagination__direction is-disabled" aria-disabled="true">← Sebelumnya</span>
             <ol>
               {pageNumbers.map((page) => (
@@ -42,8 +41,7 @@ const pageNumbers = Array.from({ length: totalPages }, (_, index) => index + 1);
               ))}
             </ol>
             <a class="pagination__direction" href="/artikel/2/" rel="next">Berikutnya →</a>
-          </nav>
-        )}
+        </nav>
       </>
     ) : (
       <p class="article-empty">Belum ada artikel editorial yang dipublikasikan.</p>
@@ -69,7 +67,6 @@ const pageNumbers = Array.from({ length: totalPages }, (_, index) => index + 1);
   .pagination__direction { padding: 10px 2px; color: var(--color-ink); font-size: .82rem; font-weight: 800; }
   .pagination__direction:hover { color: var(--color-orange); }
   .pagination__direction.is-disabled { color: var(--color-muted); opacity: .45; }
-  @media(max-width: 960px) { .article-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-  @media(max-width: 760px) { .article-grid { grid-template-columns: 1fr; } .article-card { min-height: 230px; } .pagination { gap: 10px; } .pagination__direction { font-size: .75rem; } }
+  @media(max-width: 640px) { .article-grid { grid-template-columns: 1fr; } .article-card { min-height: 230px; } .pagination { gap: 10px; } .pagination__direction { font-size: .75rem; } }
   @media(max-width: 420px) { .pagination { gap: 8px; } .pagination__number { width: 36px; height: 36px; } }
 </style>
