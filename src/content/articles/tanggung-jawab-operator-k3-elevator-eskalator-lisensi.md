@@ -9,8 +9,8 @@ image: "/images/articles/artikel-tanggung-jawab-operator-k3-elevator-dan-eskalat
 images:
   - src: "/images/articles/artikel-tanggung-jawab-operator-k3-elevator-dan-eskalator-dan-ketentuan-lisensinya-01.webp"
     alt: "Tanggung Jawab Operator K3 Elevator dan Eskalator dan Ketentuan Lisensinya saat mengawasi area pengoperasian"
-pubDate: "2026-12-17T03:12:00Z"
-updatedDate: "2026-12-17T03:12:01Z"
+pubDate: "2026-12-18T03:12:00Z"
+updatedDate: "2026-12-18T03:12:01Z"
 author: "Tim Editorial Adyuta"
 category: "Layanan K3 Elevator dan Eskalator"
 tags:
