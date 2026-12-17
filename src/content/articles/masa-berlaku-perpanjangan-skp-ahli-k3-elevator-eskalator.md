@@ -9,8 +9,8 @@ image: "/images/articles/artikel-masa-berlaku-dan-perpanjangan-skp-ahli-k3-eleva
 images:
   - src: "/images/articles/artikel-masa-berlaku-dan-perpanjangan-skp-ahli-k3-elevator-dan-eskalator-hal-yang-perlu-dipersiapkan-01.webp"
     alt: "Masa Berlaku dan Perpanjangan SKP Ahli K3 Elevator dan Eskalator: Hal yang Perlu Dipersiapkan melalui pemeriksaan dokumen penunjukan Ahli K3."
-pubDate: "2026-12-17T03:10:00Z"
-updatedDate: "2026-12-17T03:10:01Z"
+pubDate: "2026-12-18T03:10:00Z"
+updatedDate: "2026-12-18T03:10:01Z"
 author: "Tim Editorial Adyuta"
 category: "Layanan K3 Elevator dan Eskalator"
 tags:
