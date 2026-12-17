@@ -10,21 +10,41 @@ import { createPageGraph } from '@/lib/structured-data';
 type ContentBlock = Record<string, unknown>;
 
 export async function getStaticPaths() {
-  const { schedules, trainings } = await getValidatedContent();
+  const { schedules, trainings, articles } = await getValidatedContent();
   const trainingBySlug = new Map(trainings.map(({ data }) => [data.trainingSlug, data]));
+  const publishedSchedules = schedules.filter(({ data }) => !data.draft);
+  const publishedArticles = articles.filter(({ data }) => !data.draft && data.type === 'article');
 
-  return schedules.filter(({ data }) => !data.draft).map(({ data }) => ({
+  return publishedSchedules.map(({ data }) => ({
     params: {
       year: data.startDate.slice(0, 4),
       month: data.startDate.slice(5, 7),
       day: data.startDate.slice(8, 10),
       slug: data.scheduleSlug,
     },
-    props: { schedule: data, training: trainingBySlug.get(data.trainingSlug) },
+    props: (() => {
+      const training = trainingBySlug.get(data.trainingSlug);
+      const sameTraining = publishedSchedules
+        .filter(({ data: item }) => item.id !== data.id && item.trainingSlug === data.trainingSlug)
+        .sort((a, b) => a.data.startDate.localeCompare(b.data.startDate));
+      const nextSchedule = sameTraining.find(({ data: item }) => item.startDate > data.startDate);
+      const relatedSchedules = sameTraining
+        .filter(({ data: item }) => item.id !== nextSchedule?.data.id)
+        .slice(0, 3)
+        .map(({ data: item }) => item);
+      const relatedArticles = publishedArticles
+        .filter(({ data: item }) => training && item.trainingId === training.id)
+        .sort((a, b) => b.data.updatedDate.localeCompare(a.data.updatedDate))
+        .slice(0, 3)
+        .map(({ data: item }) => item);
+
+      return { schedule: data, training, nextSchedule: nextSchedule?.data, relatedSchedules, relatedArticles };
+    })(),
   }));
 }
 
-const { schedule, training } = Astro.props;
+const { schedule, training, nextSchedule, relatedSchedules, relatedArticles } = Astro.props;
+const scheduleUrl = (item: typeof schedule) => `/jadwal/${item.startDate.slice(0, 4)}/${item.startDate.slice(5, 7)}/${item.startDate.slice(8, 10)}/${item.scheduleSlug}/`;
 const venue = resolveScheduleVenue(schedule.venue);
 const sourceLabel = schedule.source === 'paa' ? 'Pesawat Angkat dan Angkut' : 'Pelatihan K3';
 const blocks: ContentBlock[] = Array.isArray(schedule.blocks) ? schedule.blocks : [];
@@ -117,6 +137,48 @@ if (faqItems.length) {
       <TrainingBlockRenderer blocks={blocks} />
     </section>
   )}
+  {nextSchedule && (
+    <section class="container schedule-followup schedule-next" aria-labelledby="next-schedule-title">
+      <div class="schedule-followup__heading">
+        <div><span class="eyebrow">Jadwal berikutnya</span><h2 id="next-schedule-title">Angkatan berikutnya untuk program ini</h2></div>
+        <p>Jika jadwal ini tidak sesuai, periksa pelaksanaan berikutnya dari program yang sama.</p>
+      </div>
+      <a class="schedule-followup__featured" href={scheduleUrl(nextSchedule)}>
+        <div><span>{nextSchedule.dateLabel}</span><h3>{nextSchedule.title}</h3><p>{nextSchedule.field || sourceLabel}{nextSchedule.duration ? ` · ${nextSchedule.duration} hari` : ''}</p></div>
+        <strong>Lihat jadwal ↗</strong>
+      </a>
+    </section>
+  )}
+  {relatedSchedules.length > 0 && (
+    <section class="container schedule-followup" aria-labelledby="related-schedules-title">
+      <div class="schedule-followup__heading">
+        <div><span class="eyebrow">Pilihan terkait</span><h2 id="related-schedules-title">Jadwal lain yang relevan</h2></div>
+        <p>Jadwal lain dalam program yang sama untuk membantu Anda membandingkan waktu pelaksanaan.</p>
+      </div>
+      <div class="schedule-followup__grid">
+        {relatedSchedules.map((item) => (
+          <a class="schedule-followup__card" href={scheduleUrl(item)}>
+            <span>{item.dateLabel}</span><h3>{item.title}</h3><small>{item.field || sourceLabel}{item.duration ? ` · ${item.duration} hari` : ''}</small><b>Detail jadwal ↗</b>
+          </a>
+        ))}
+      </div>
+    </section>
+  )}
+  {relatedArticles.length > 0 && (
+    <section class="container schedule-followup schedule-articles" aria-labelledby="related-articles-title">
+      <div class="schedule-followup__heading">
+        <div><span class="eyebrow">Wawasan terkait</span><h2 id="related-articles-title">Artikel yang membantu persiapan</h2></div>
+        <p>Baca penjelasan yang berkaitan dengan program pelatihan ini sebelum menghubungi tim kami.</p>
+      </div>
+      <div class="schedule-followup__grid">
+        {relatedArticles.map((article) => (
+          <a class="schedule-followup__card" href={`/artikel/${article.slug}/`}>
+            <span>{article.category}</span><h3>{article.title}</h3><small>{article.description}</small><b>Baca artikel ↗</b>
+          </a>
+        ))}
+      </div>
+    </section>
+  )}
 </SiteLayout>
 
 <style>
@@ -134,6 +196,24 @@ if (faqItems.length) {
   .schedule-detail__aside h2 { margin-bottom: 8px; }
   .schedule-detail__aside p { margin: 0 0 24px; }
   .schedule-content { padding-bottom: 100px; }
+  .schedule-followup { padding-block: 54px; }
+  .schedule-followup + .schedule-followup { padding-top: 28px; }
+  .schedule-followup__heading { display: flex; align-items: end; justify-content: space-between; gap: 28px; margin-bottom: 24px; }
+  .schedule-followup__heading h2 { max-width: 640px; margin: 8px 0 0; font-size: clamp(1.65rem, 3vw, 2.4rem); line-height: 1.05; letter-spacing: -.045em; }
+  .schedule-followup__heading p { max-width: 390px; margin: 0; color: var(--color-muted); }
+  .schedule-followup__featured, .schedule-followup__card { display: flex; justify-content: space-between; gap: 24px; border: 1px solid var(--color-line); border-top: 3px solid var(--color-orange); background: var(--color-white); }
+  .schedule-followup__featured { align-items: center; padding: 26px 28px; }
+  .schedule-followup__featured:hover, .schedule-followup__card:hover { border-color: var(--color-orange); }
+  .schedule-followup__featured span, .schedule-followup__card > span { color: var(--color-orange); font-size: .74rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+  .schedule-followup h3 { margin: 7px 0 4px; font-size: 1.15rem; line-height: 1.2; }
+  .schedule-followup__featured p, .schedule-followup__card small { margin: 0; color: var(--color-muted); }
+  .schedule-followup__featured strong, .schedule-followup__card b { flex: 0 0 auto; color: var(--color-orange); font-size: .82rem; }
+  .schedule-followup__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .schedule-followup__card { display: flex; flex-direction: column; align-items: flex-start; min-height: 190px; padding: 22px; }
+  .schedule-followup__card b { margin-top: auto; padding-top: 18px; }
+  .schedule-articles { padding-bottom: 100px; }
+  .schedule-articles .schedule-followup__card { border-top-color: var(--color-deep); }
   @media (max-width: 700px) { .schedule-detail { grid-template-columns: 1fr; padding-block: 36px 36px; } }
+  @media (max-width: 700px) { .schedule-followup__heading, .schedule-followup__featured { align-items: flex-start; flex-direction: column; } .schedule-followup__grid { grid-template-columns: 1fr; } }
   @media (max-width: 480px) { .schedule-detail__main, .schedule-detail__aside { padding: 22px; } .schedule-detail__facts { grid-template-columns: 1fr; } }
 </style>

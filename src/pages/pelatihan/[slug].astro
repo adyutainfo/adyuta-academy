@@ -4,6 +4,7 @@ import PageHero from '@/components/PageHero.astro';
 import Breadcrumb from '@/components/Breadcrumb.astro';
 import EmptyState from '@/components/EmptyState.astro';
 import TrainingBlockRenderer from '@/components/TrainingBlockRenderer.astro';
+import RelatedArticlesSection from '@/components/training/RelatedArticlesSection.astro';
 import TrainingPdfSection from '@/components/training/TrainingPdfSection.astro';
 import { getValidatedContent } from '@/lib/content';
 import { resolveTrainingFeaturedImage, type FeaturedImage } from '@/lib/featured-image';
@@ -14,6 +15,7 @@ import { trainingPdfFileName, trainingPdfUrl } from '@/lib/training-pdf';
 
 type ProgramCard = { title: string; slug: string; description: string };
 type ScheduleCard = { startDate: string; endDate: string; scheduleSlug: string; title: string; dateLabel: string; status: string; venue: { name: string; address: string }; isPast: boolean };
+type RelatedArticle = { slug: string; title: string; description: string; category: string; updatedDate: string };
 interface Props {
   kind: 'category' | 'training';
   title: string;
@@ -23,9 +25,10 @@ interface Props {
   programs?: ProgramCard[];
   schedules?: ScheduleCard[];
   blocks?: Record<string, unknown>[];
+  relatedArticles?: RelatedArticle[];
 }
 export async function getStaticPaths() {
-  const { pages, trainings, schedules } = await getValidatedContent();
+  const { pages, trainings, schedules, articles } = await getValidatedContent();
   const publishedTrainings = trainings.filter(({ data }) => !data.draft);
   const publishedSchedules = schedules.filter(({ data }) => !data.draft);
   const today = new Date().toISOString().slice(0, 10);
@@ -58,6 +61,17 @@ export async function getStaticPaths() {
       featuredImage: resolveTrainingFeaturedImage(data.title, data.featuredImage, data.image),
       slug: data.slug,
       blocks: data.blocks,
+      relatedArticles: articles
+        .filter(({ data: article }) => !article.draft && article.type === 'article' && article.trainingId === data.id)
+        .sort((a, b) => b.data.updatedDate.localeCompare(a.data.updatedDate))
+        .slice(0, 3)
+        .map(({ data: article }) => ({
+          slug: article.slug,
+          title: article.title,
+          description: article.description,
+          category: article.category,
+          updatedDate: article.updatedDate,
+        })),
       schedules: publishedSchedules
         .filter(({ data: schedule }) => schedule.trainingSlug === data.trainingSlug)
         .map(({ data: schedule }) => ({
@@ -76,7 +90,10 @@ export async function getStaticPaths() {
 
   return [...categoryPaths, ...trainingPaths];
 }
-const { kind, title, description, featuredImage, slug, programs = [], schedules: upcomingSchedules = [], blocks = [] } = Astro.props;
+const { kind, title, description, featuredImage, slug, programs = [], schedules: upcomingSchedules = [], blocks = [], relatedArticles = [] } = Astro.props;
+const profileIndex = blocks.findIndex((block) => block.type === 'training-detail-intro');
+const profileBlocks = profileIndex >= 0 ? blocks.slice(0, profileIndex + 1) : [];
+const remainingBlocks = profileIndex >= 0 ? blocks.slice(profileIndex + 1) : blocks;
 const trainingPdfAvailable = kind === 'training' && ['calon-ahli-k3-listrik', 'calon-ahli-k3-umum', 'juru-ikat-rigger', 'operator-alat-berat', 'operator-boiler-kelas-i', 'operator-boiler-kelas-ii', 'operator-crane-kelas-i', 'operator-crane-kelas-ii', 'operator-crane-kelas-iii', 'operator-forklift-kelas-ii', 'operator-penggerak-mula-i', 'operator-penggerak-mula-ii', 'operator-ptp-i', 'operator-ptp-ii', 'petugas-damkar-kelas-a', 'petugas-damkar-kelas-b', 'petugas-damkar-kelas-c', 'petugas-damkar-kelas-d', 'petugas-k3-penyelamat-ruang-terbatas', 'supervisi-perancah', 'teknisi-k3-deteksi-gas-ruang-terbatas', 'teknisi-k3-listrik', 'teknisi-k3-ruang-terbatas-cse', 'teknisi-perancah', 'tkbt-i', 'tkbt-ii', 'tkpk-i', 'tkpk-ii'].includes(slug);
 const siteUrl = Astro.site ?? Astro.url;
 const canonical = new URL('/pelatihan/' + slug + '/', siteUrl).href;
@@ -164,7 +181,9 @@ const jsonLd = kind === 'training'
     </section>
   ) : (
     <section class="container detail-content">
-      <TrainingBlockRenderer blocks={blocks} schedules={upcomingSchedules} />
+      <TrainingBlockRenderer blocks={profileBlocks} schedules={upcomingSchedules} />
+      {relatedArticles.length > 0 && <RelatedArticlesSection articles={relatedArticles} />}
+      <TrainingBlockRenderer blocks={remainingBlocks} schedules={upcomingSchedules} />
       {trainingPdfAvailable && <TrainingPdfSection pdfUrl={trainingPdfUrl(slug)} pdfFileName={trainingPdfFileName(slug)} trainingTitle={title} />}
     </section>
   )}
