@@ -1,0 +1,206 @@
+---
+import SiteLayout from '@/layouts/SiteLayout.astro';
+import Breadcrumb from '@/components/Breadcrumb.astro';
+import PageHero from '@/components/PageHero.astro';
+import ArticleBlockRenderer from '@/components/article/ArticleBlockRenderer.astro';
+import { getValidatedContent } from '@/lib/content';
+import { createArticleGraph } from '@/lib/structured-data';
+
+const PAGE_SIZE = 9;
+
+export async function getStaticPaths() {
+  const { articles, trainings } = await getValidatedContent();
+  const trainingById = new Map(trainings.map(({ data }) => [data.id, { title: data.title, slug: data.slug }]));
+  const publishedArticles = articles
+    .filter(({ data }) => !data.draft && data.type === 'article')
+    .sort((a, b) => b.data.updatedDate.localeCompare(a.data.updatedDate));
+  const totalPages = Math.ceil(publishedArticles.length / PAGE_SIZE);
+
+  const articlePaths = publishedArticles.map(({ data }) => ({
+    params: { slug: data.slug },
+    props: {
+      kind: 'article',
+      article: data,
+      serviceTitle: data.trainingId ? trainingById.get(data.trainingId)?.title : undefined,
+      relatedTraining: data.trainingId ? trainingById.get(data.trainingId) : undefined,
+      otherArticles: publishedArticles
+        .filter(({ data: other }) => other.slug !== data.slug)
+        .sort((a, b) => {
+          const aRelated = data.relatedArticleIds?.includes(a.data.id) ? 1 : 0;
+          const bRelated = data.relatedArticleIds?.includes(b.data.id) ? 1 : 0;
+          return bRelated - aRelated || b.data.updatedDate.localeCompare(a.data.updatedDate);
+        })
+        .map(({ data: other }) => ({
+          slug: other.slug,
+          title: other.title,
+          category: other.category,
+          isRelated: data.relatedArticleIds?.includes(other.id) ?? false,
+        })),
+      pageArticles: [],
+      currentPage: 1,
+      totalPages,
+    },
+  }));
+
+  const paginationPaths = Array.from({ length: Math.max(0, totalPages - 1) }, (_, index) => {
+    const currentPage = index + 2;
+    return {
+      params: { slug: String(currentPage) },
+      props: {
+        kind: 'listing',
+        article: null,
+        serviceTitle: undefined,
+        relatedTraining: undefined,
+        otherArticles: [],
+        pageArticles: publishedArticles
+          .slice((currentPage - 1) * PAGE_SIZE, currentPage * PAGE_SIZE)
+          .map(({ data }) => data),
+        currentPage,
+        totalPages,
+      },
+    };
+  });
+
+  return [...articlePaths, ...paginationPaths];
+}
+
+const {
+  kind,
+  article,
+  serviceTitle,
+  relatedTraining,
+  otherArticles = [],
+  pageArticles = [],
+  currentPage = 1,
+  totalPages = 1,
+} = Astro.props;
+const isArticlePage = kind === 'article' && article;
+const heroImage = isArticlePage
+  ? article.images?.[0] ?? (article.image ? { src: article.image, alt: `Adyuta Academy menjelaskan ${article.title.toLocaleLowerCase('id-ID')}.` } : undefined)
+  : undefined;
+const articleImageAlt = heroImage?.alt;
+const articleUrl = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : Astro.url.href;
+const jsonLd = isArticlePage ? createArticleGraph({
+  url: articleUrl,
+  title: article.title,
+  description: article.description,
+  pubDate: article.pubDate,
+  updatedDate: article.updatedDate,
+  author: article.author,
+  image: heroImage?.src,
+  definedTerm: article.definedTerm,
+}) : undefined;
+const listingTitle = currentPage > 1 ? `Artikel & wawasan — halaman ${currentPage} | Adyuta Academy` : 'Artikel & wawasan | Adyuta Academy';
+const listingDescription = currentPage > 1
+  ? `Artikel dan wawasan Adyuta Academy, halaman ${currentPage} dari ${totalPages}.`
+  : 'Artikel dan wawasan seputar pelatihan dan pengembangan kompetensi.';
+const pageNumbers = Array.from({ length: totalPages }, (_, index) => index + 1);
+---
+{isArticlePage ? (
+  <SiteLayout title={`${article.title} | Adyuta Academy`} description={article.description} serviceTitle={serviceTitle} image={heroImage?.src} imageAlt={articleImageAlt} jsonLd={jsonLd}>
+    <Breadcrumb items={[{ label: 'Beranda', href: '/' }, { label: 'Artikel', href: '/artikel/' }, { label: article.title }]} />
+    <PageHero eyebrow={article.category} title={article.title} description={article.description} fullBleed featuredImage={heroImage} />
+    <div class="container article-layout">
+      <article class="article-detail">
+        <ArticleBlockRenderer blocks={article.blocks} relatedTraining={relatedTraining} />
+        <a class="back-link" href="/artikel/">← Kembali ke artikel</a>
+      </article>
+      {otherArticles.length > 0 && (
+        <aside class="article-aside" aria-labelledby="other-articles-title">
+          <span class="eyebrow">Baca juga</span>
+          <h2 id="other-articles-title">Artikel terkait &amp; lainnya</h2>
+          <nav aria-label="Artikel lainnya">
+            {otherArticles.map((other) => (
+              <a class="article-aside__item" href={`/artikel/${other.slug}/`}>
+                <span>{other.isRelated ? 'Artikel terkait' : other.category}</span>
+                <strong>{other.title}</strong>
+                <small>Baca artikel ↗</small>
+              </a>
+            ))}
+          </nav>
+        </aside>
+      )}
+    </div>
+  </SiteLayout>
+) : (
+  <SiteLayout title={listingTitle} description={listingDescription}>
+    <Breadcrumb items={[
+      { label: 'Beranda', href: '/' },
+      { label: 'Artikel', href: '/artikel/' },
+      { label: `Halaman ${currentPage}` },
+    ]} />
+    <PageHero
+      eyebrow="Knowledge & insight"
+      title="Artikel & wawasan"
+      description="Pengetahuan untuk membantu memahami bidang, standar, dan pengembangan kompetensi profesional."
+      fullBleed
+      featuredImage={{ src: '/images/hero/artikel-k3-adyuta-academy.webp', alt: 'Artikel dan wawasan pelatihan K3 Adyuta Academy' }}
+    />
+    <section class="container page-content" aria-label="Daftar artikel">
+      <div class="article-grid">
+        {pageArticles.map((article) => (
+          <article class="article-card">
+            <div class="article-card__meta">
+              <span>Artikel</span>
+              <time datetime={article.updatedDate}>{new Intl.DateTimeFormat('id-ID', { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(article.updatedDate))}</time>
+            </div>
+            <h2><a href={`/artikel/${article.slug}/`}>{article.title}</a></h2>
+            <p>{article.description}</p>
+            <a class="article-card__link" href={`/artikel/${article.slug}/`}>Baca artikel <span aria-hidden="true">↗</span></a>
+          </article>
+        ))}
+      </div>
+      <nav class="pagination" aria-label="Navigasi halaman artikel">
+        {currentPage > 1 ? (
+          <a class="pagination__direction" href={currentPage === 2 ? '/artikel/' : `/artikel/${currentPage - 1}/`} rel="prev">← Sebelumnya</a>
+        ) : <span class="pagination__direction is-disabled" aria-disabled="true">← Sebelumnya</span>}
+        <ol>
+          {pageNumbers.map((page) => (
+            <li>
+              {page === currentPage
+                ? <span class="pagination__number is-current" aria-current="page">{page}</span>
+                : <a class="pagination__number" href={page === 1 ? '/artikel/' : `/artikel/${page}/`} aria-label={`Halaman ${page}`}>{page}</a>}
+            </li>
+          ))}
+        </ol>
+        {currentPage < totalPages ? (
+          <a class="pagination__direction" href={`/artikel/${currentPage + 1}/`} rel="next">Berikutnya →</a>
+        ) : <span class="pagination__direction is-disabled" aria-disabled="true">Berikutnya →</span>}
+      </nav>
+    </section>
+  </SiteLayout>
+)}
+
+<style>
+  .page-content { padding-block: 60px 110px; }
+  .article-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+  .article-card { display: flex; flex-direction: column; min-height: 285px; padding: 26px; border: 1px solid var(--color-line); border-top: 3px solid var(--color-orange); background: var(--color-white); transition: transform .2s ease, box-shadow .2s ease; }
+  .article-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-card); }
+  .article-card__meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; color: var(--color-muted); font-size: .7rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }
+  .article-card__meta span { color: var(--color-orange); }
+  .article-card h2 { margin: 22px 0 10px; font-size: 1.3rem; line-height: 1.18; letter-spacing: -.035em; }
+  .article-card h2 a:hover, .article-card__link:hover { color: var(--color-orange); }
+  .article-card p { margin: 0; color: var(--color-muted); }
+  .article-card__link { display: flex; justify-content: space-between; gap: 12px; margin-top: auto; padding-top: 26px; font-size: .84rem; font-weight: 800; }
+  .pagination { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 16px; margin-top: 42px; }
+  .pagination ol { display: flex; align-items: center; gap: 8px; margin: 0; padding: 0; list-style: none; }
+  .pagination__number { display: grid; width: 42px; height: 42px; place-items: center; border: 1px solid var(--color-line); font-size: .88rem; font-weight: 800; transition: color .2s ease, background .2s ease, border-color .2s ease; }
+  .pagination__number:hover, .pagination__number.is-current { border-color: var(--color-ink); background: var(--color-ink); color: var(--color-white); }
+  .pagination__direction { padding: 10px 2px; color: var(--color-ink); font-size: .82rem; font-weight: 800; }
+  .pagination__direction:hover { color: var(--color-orange); }
+  .pagination__direction.is-disabled { color: var(--color-muted); opacity: .45; }
+  .article-layout { display: grid; grid-template-columns: minmax(0, var(--container-reading)) minmax(230px, 1fr); align-items: start; gap: 48px; padding-block: 56px 110px; }
+  .article-detail { min-width: 0; }
+  .back-link { display: inline-flex; margin-top: 32px; color: var(--color-orange); font-weight: 800; }
+  .article-aside { position: sticky; top: 28px; padding: 24px; border: 1px solid var(--color-line); border-top: 3px solid var(--color-orange); background: var(--color-white); }
+  .article-aside h2 { margin: 10px 0 20px; font-size: 1.45rem; line-height: 1.1; letter-spacing: -.04em; }
+  .article-aside nav { display: grid; }
+  .article-aside__item { display: grid; gap: 7px; padding: 16px 0; border-top: 1px solid var(--color-line); }
+  .article-aside__item span { color: var(--color-orange); font-size: .7rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+  .article-aside__item strong { font-size: .98rem; line-height: 1.25; }
+  .article-aside__item small { color: var(--color-muted); font-size: .75rem; font-weight: 750; }
+  .article-aside__item:hover strong, .article-aside__item:hover small { color: var(--color-orange); }
+  @media(max-width: 960px) { .article-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media(max-width: 760px) { .article-grid { grid-template-columns: 1fr; } .article-card { min-height: 230px; } .pagination { gap: 10px; } .pagination__direction { font-size: .75rem; } .article-layout { grid-template-columns: 1fr; } .article-aside { position: static; } }
+  @media(max-width: 420px) { .pagination { gap: 8px; } .pagination__number { width: 36px; height: 36px; } }
+</style>
