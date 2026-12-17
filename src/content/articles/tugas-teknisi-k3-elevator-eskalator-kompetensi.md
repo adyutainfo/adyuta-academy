@@ -9,8 +9,8 @@ image: "/images/articles/artikel-tugas-teknisi-k3-elevator-dan-eskalator-serta-p
 images:
   - src: "/images/articles/artikel-tugas-teknisi-k3-elevator-dan-eskalator-serta-persyaratan-kompetensinya-01.webp"
     alt: "Tugas Teknisi K3 Elevator dan Eskalator serta Persyaratan Kompetensinya melalui koordinasi teknisi saat pekerjaan pemeliharaan."
-pubDate: "2026-12-17T03:11:00Z"
-updatedDate: "2026-12-17T03:11:01Z"
+pubDate: "2026-12-18T03:11:00Z"
+updatedDate: "2026-12-18T03:11:01Z"
 author: "Tim Editorial Adyuta"
 category: "Layanan K3 Elevator dan Eskalator"
 tags:
