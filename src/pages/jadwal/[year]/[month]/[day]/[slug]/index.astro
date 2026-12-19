@@ -61,6 +61,8 @@ const howToSteps = howToBlock
   : [];
 const siteUrl = Astro.site ?? Astro.url;
 const canonical = new URL(Astro.url.pathname, siteUrl).href;
+const trainingUrl = training ? new URL('/pelatihan/' + training.trainingSlug + '/', siteUrl).href : undefined;
+const eventImage = training?.featuredImage?.src ? new URL(training.featuredImage.src, siteUrl).href : undefined;
 const breadcrumbs = [
   { name: 'Beranda', item: new URL('/', siteUrl).href },
   { name: 'Jadwal', item: new URL('/jadwal/', siteUrl).href },
@@ -78,6 +80,7 @@ const jsonLd = createPageGraph({
     description: schedule.description,
     startDate: schedule.startDate,
     endDate: schedule.endDate,
+    ...(eventImage ? { image: eventImage } : {}),
     eventStatus: schedule.status === 'cancelled'
       ? 'https://schema.org/EventCancelled'
       : schedule.status === 'postponed'
@@ -90,12 +93,23 @@ const jsonLd = createPageGraph({
       address: { '@type': 'PostalAddress', streetAddress: venue.address, addressCountry: 'ID' },
     },
     organizer: { '@id': new URL('/', siteUrl).href + '#organization' },
-    performer: training ? { '@type': 'Course', name: training.title, url: new URL('/pelatihan/' + training.trainingSlug + '/', siteUrl).href } : undefined,
+    about: trainingUrl ? { '@id': trainingUrl + '#course' } : undefined,
   },
   howTo: howToSteps.length
     ? { name: 'Cara mendaftar ' + (training?.title ?? schedule.program ?? schedule.title), description: 'Tahapan pendaftaran untuk mengikuti jadwal pelatihan ini.', steps: howToSteps }
     : undefined,
 });
+if (training && trainingUrl) {
+  (jsonLd['@graph'] as Record<string, unknown>[]).push({
+    '@type': 'Course',
+    '@id': trainingUrl + '#course',
+    name: training.title,
+    description: training.description,
+    url: trainingUrl,
+    provider: { '@id': new URL('/', siteUrl).href + '#organization' },
+    inLanguage: 'id-ID',
+  });
+}
 if (faqItems.length) {
   (jsonLd['@graph'] as Record<string, unknown>[]).push({
     '@type': 'FAQPage',
