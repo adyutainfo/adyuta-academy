@@ -1,10 +1,22 @@
 ---
 import SiteLayout from '@/layouts/SiteLayout.astro';
 import Breadcrumb from '@/components/Breadcrumb.astro';
+import RelatedArticlesSection from '@/components/training/RelatedArticlesSection.astro';
 import { getValidatedContent } from '@/lib/content';
 import { approvedTrainingPrograms } from '@/lib/approved-training-programs';
 
-const { trainings } = await getValidatedContent();
+const { trainings, articles } = await getValidatedContent();
+const latestArticles = articles
+  .filter(({ data }) => !data.draft && data.type === 'article')
+  .sort((a, b) => b.data.updatedDate.localeCompare(a.data.updatedDate))
+  .slice(3, 6)
+  .map(({ data }) => ({
+    slug: data.slug,
+    title: data.title,
+    description: data.description,
+    category: data.category,
+    updatedDate: data.updatedDate,
+  }));
 const published = trainings.filter(({ data }) => !data.draft);
 const programs = approvedTrainingPrograms.map((program) => {
   const entry = published.find(({ data }) => data.trainingSlug === program.slug);
@@ -245,6 +257,18 @@ const initialQuery = Astro.url.searchParams.get('q') ?? '';
       <div class="cta-content"><span class="section-kicker">YOUR NEXT STEP <b>— 04</b></span><h2>Belum yakin program<br />mana yang Anda butuhkan?</h2><p>Diskusikan kebutuhan kompetensi tim Anda bersama Adyuta Academy. Kami siap membantu menemukan titik awal yang tepat.</p><a href="/kontak/" class="cta-button">Konsultasikan kebutuhan <span>↗</span></a></div>
       <div class="cta-mark" aria-hidden="true"><span>A</span><i></i><b></b></div>
     </section>
+    {latestArticles.length > 0 && (
+      <section class="section latest-articles-section" aria-label="Artikel terbaru lanjutan">
+        <div class="container">
+          <RelatedArticlesSection
+            articles={latestArticles}
+            eyebrow="ARTIKEL TERBARU"
+            title="Lanjutkan dengan wawasan"
+            description="Artikel nomor 4–6 dari wawasan terbaru Adyuta Academy."
+          />
+        </div>
+      </section>
+    )}
   </div>
 
   <script>

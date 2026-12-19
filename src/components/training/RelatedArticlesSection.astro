@@ -9,18 +9,21 @@ interface RelatedArticle {
 
 interface Props {
   articles: RelatedArticle[];
+  eyebrow?: string;
+  title?: string;
+  description?: string;
 }
 
-const { articles } = Astro.props;
+const { articles, eyebrow = 'WAWASAN TERKAIT', title = 'Artikel terkait', description = 'Pelajari topik yang berkaitan dengan program pelatihan ini sebelum mendaftar.' } = Astro.props;
 ---
 
 <section class="related-articles" aria-labelledby="related-articles-title">
   <div class="related-articles__heading">
     <div>
-      <span class="eyebrow">WAWASAN TERKAIT</span>
-      <h2 id="related-articles-title">Artikel terkait</h2>
+      <span class="eyebrow">{eyebrow}</span>
+      <h2 id="related-articles-title">{title}</h2>
     </div>
-    <p>Pelajari topik yang berkaitan dengan program pelatihan ini sebelum mendaftar.</p>
+    <p>{description}</p>
   </div>
   <div class="related-articles__grid">
     {articles.map((article) => (

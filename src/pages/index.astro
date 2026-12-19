@@ -2,14 +2,26 @@
 import SiteLayout from '@/layouts/SiteLayout.astro';
 import SectionHeading from '@/components/SectionHeading.astro';
 import HomeSchedulePreview from '@/components/home/HomeSchedulePreview.astro';
+import RelatedArticlesSection from '@/components/training/RelatedArticlesSection.astro';
 import { getValidatedContent } from '@/lib/content';
 import { resolveTrainingFeaturedImage } from '@/lib/featured-image';
 import { resolveScheduleVenue } from '@/lib/schedule';
 import { schedulePath } from '@/lib/schedule-path';
 import { createPageGraph } from '@/lib/structured-data';
 
-const { schedules, trainings } = await getValidatedContent();
+const { schedules, trainings, articles } = await getValidatedContent();
 const siteUrl = Astro.site ?? Astro.url;
+const latestArticles = articles
+  .filter(({ data }) => !data.draft && data.type === 'article')
+  .sort((a, b) => b.data.updatedDate.localeCompare(a.data.updatedDate))
+  .slice(0, 6)
+  .map(({ data }) => ({
+    slug: data.slug,
+    title: data.title,
+    description: data.description,
+    category: data.category,
+    updatedDate: data.updatedDate,
+  }));
 const homepageSchedules = schedules
   .filter(({ data }) => !data.draft && ['scheduled', 'ongoing'].includes(data.status))
   .filter(({ data }) => data.endDate.slice(0, 10) >= new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Jakarta' }))
@@ -188,6 +200,19 @@ const jsonLd = createPageGraph({
   </section>
 
   <HomeSchedulePreview schedules={homepageSchedules} />
+
+  {latestArticles.length > 0 && (
+    <section class="section latest-articles-section" aria-label="Artikel terbaru">
+      <div class="container">
+        <RelatedArticlesSection
+          articles={latestArticles.slice(0, 3)}
+          eyebrow="ARTIKEL TERBARU"
+          title="Baca wawasan terbaru"
+          description="Penjelasan ringkas untuk membantu Anda memahami kompetensi dan keselamatan kerja."
+        />
+      </div>
+    </section>
+  )}
 
   <section class="faq-howto-section section" aria-labelledby="faq-howto-title">
     <div class="container faq-howto-grid">
