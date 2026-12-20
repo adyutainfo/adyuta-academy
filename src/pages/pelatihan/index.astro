@@ -213,14 +213,13 @@ const initialQuery = Astro.url.searchParams.get('q') ?? '';
                 {group.programs.map((program, groupIndex) => {
                   const index = programs.indexOf(program);
                   return <article data-program-card data-category={program.category} data-search={`${program.name} ${program.description} ${program.category}`.toLocaleLowerCase('id')} class:list={['program-card', { 'is-pending': !program.available }]} style={`--card-index: ${index}`}>
-                    <div class="program-card__top"><span class="program-index">{String(index + 1).padStart(2, '0')}</span><span class:list={['availability', { 'availability--pending': !program.available }]}><i></i>{program.available ? 'Materi tersedia' : 'Segera hadir'}</span></div>
-                    
-                    <div class="program-card__content">
-                      <span class="program-category">{program.category === 'umum-listrik' ? 'K3 UMUM & LISTRIK' : program.category === 'pesawat-tekanan' ? 'PESAWAT UAP & BEJANA' : program.category === 'angkat-angkut' ? 'ALAT ANGKAT & ANGKUT' : program.category === 'kebakaran' ? 'PROTEKSI KEBAKARAN' : 'KETINGGIAN & RUANG TERBATAS'}</span>
+                    <div class="program-card__number" aria-hidden="true">{String(index + 1).padStart(2, '0')}</div>
+                    <div class="program-card__body">
+                      <div class="program-card__eyebrow"><span class="program-category">{program.category === 'umum-listrik' ? 'K3 UMUM & LISTRIK' : program.category === 'pesawat-tekanan' ? 'PESAWAT UAP & BEJANA' : program.category === 'angkat-angkut' ? 'ALAT ANGKAT & ANGKUT' : program.category === 'kebakaran' ? 'PROTEKSI KEBAKARAN' : 'KETINGGIAN & RUANG TERBATAS'}</span><span class:list={['availability', { 'availability--pending': !program.available }]}><i></i>{program.available ? 'Materi tersedia' : 'Segera hadir'}</span></div>
                       <h4>{program.name}</h4>
                       <p>{program.description}</p>
-                      {program.available ? <a class="program-link" href={'/pelatihan/' + program.entrySlug + '/'}>Jelajahi program <span aria-hidden="true">↗</span></a> : <span class="program-pending">Informasi program sedang disiapkan</span>}
                     </div>
+                    <div class="program-card__action">{program.available ? <a class="program-link" href={'/pelatihan/' + program.entrySlug + '/'} aria-label={'Jelajahi program ' + program.name}><span aria-hidden="true">↗</span></a> : <span class="program-pending" aria-label="Informasi program sedang disiapkan">—</span>}</div>
                   </article>;
                 })}
               </div>
@@ -593,122 +592,81 @@ const initialQuery = Astro.url.searchParams.get('q') ?? '';
 .catalog-group__count { align-self: center; color: #8a9b91; font-size: .61rem; font-weight: 900; letter-spacing: .14em; white-space: nowrap; }
 .program-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  grid-auto-rows: minmax(0, auto);
-  gap: 15px;
-  align-items: stretch;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 22px;
+  border-top: 1px solid #dce6df;
 }
-/* Setiap kelompok memiliki ritme komposisi berbeda; tidak ada pola 2x2 berulang. */
-.catalog-group--pesawat-tekanan .program-card:nth-child(2) { grid-column: span 2; }
-.catalog-group--angkat-angkut .program-card:nth-child(3) { grid-column: span 2; }
-.catalog-group--kebakaran .program-card:nth-child(4) { grid-column: span 2; }
-.catalog-group--ketinggian-ruang-terbatas .program-card:nth-child(5) { grid-column: span 2; }
-
 .program-card {
-  --card-accent: #187b61;
+  --card-accent: #16765d;
   position: relative;
-  display: flex;
+  display: grid;
+  grid-template-columns: 52px minmax(0, 1fr) 38px;
+  align-items: start;
+  gap: 16px;
   min-width: 0;
-  min-height: 265px;
-  flex-direction: column;
-  padding: 25px 25px 21px;
-  overflow: hidden;
-  isolation: isolate;
-  border: 1px solid #dce9e1;
-  border-radius: 22px;
+  min-height: 174px;
+  padding: 25px 12px 24px 2px;
+  border-bottom: 1px solid #dce6df;
   color: #17382f;
-  background: #fff;
-  box-shadow: 0 8px 24px rgb(20 57 42 / 5%);
-  transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease;
+  background: transparent;
+  transition: background .25s ease, padding .25s ease;
 }
-.program-card::before {
-  position: absolute;
-  z-index: -1;
-  top: 0;
-  right: 0;
-  width: 5px;
-  height: 100%;
-  content: "";
-  background: var(--card-accent);
-  opacity: .85;
-}
-.program-card::after {
-  position: absolute;
-  z-index: -1;
-  top: -55px;
-  right: -55px;
-  width: 150px;
-  height: 150px;
-  border: 1px solid color-mix(in srgb, var(--card-accent) 20%, transparent);
-  border-radius: 50%;
-  box-shadow: 0 0 0 18px color-mix(in srgb, var(--card-accent) 4%, transparent);
-  content: "";
-  pointer-events: none;
-}
-.program-card:hover {
-  transform: translateY(-4px);
-  border-color: color-mix(in srgb, var(--card-accent) 35%, white);
-  box-shadow: 0 18px 38px rgb(20 57 42 / 10%);
-}
-.program-card > * { position: relative; z-index: 1; }
-.program-card__top { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 35px; }
-.program-index {
-  display: inline-grid;
-  min-width: 35px;
-  height: 29px;
-  padding-inline: 8px;
-  place-items: center;
-  border-radius: 8px;
+.catalog-group--pesawat-tekanan .program-card { --card-accent: #a66a32; }
+.catalog-group--angkat-angkut .program-card { --card-accent: #426f9a; }
+.catalog-group--kebakaran .program-card { --card-accent: #b75c43; }
+.catalog-group--ketinggian-ruang-terbatas .program-card { --card-accent: #6b6caa; }
+.program-card:hover { padding-left: 10px; background: #f7faf8; }
+.program-card__number {
+  padding-top: 2px;
   color: var(--card-accent);
-  background: color-mix(in srgb, var(--card-accent) 9%, white);
-  font-size: .68rem;
-  font-weight: 900;
-  letter-spacing: .08em;
+  font-size: 1.75rem;
+  font-weight: 750;
+  line-height: 1;
+  letter-spacing: -.09em;
+  font-variant-numeric: tabular-nums;
 }
+.program-card__body { display: flex; min-width: 0; flex-direction: column; align-items: flex-start; }
+.program-card__eyebrow { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+.program-category { color: var(--card-accent); font-size: .58rem; font-weight: 900; letter-spacing: .13em; }
 .availability {
   display: inline-flex;
   align-items: center;
-  gap: 7px;
-  padding: 7px 10px;
-  border: 1px solid #d5eadd;
-  border-radius: 999px;
-  color: #31765d;
-  background: #f1faf4;
-  font-size: .62rem;
-  font-weight: 800;
+  gap: 6px;
+  color: #557466;
+  font-size: .59rem;
+  font-weight: 750;
   white-space: nowrap;
 }
-.availability i { width: 6px; height: 6px; flex: 0 0 6px; border-radius: 50%; background: #42b982; }
-.availability--pending { color: #8a704d; border-color: #eee0c8; background: #fbf5e9; }
-.availability--pending i { background: #d6a85e; }
-.program-card__content { display: flex; flex: 1; flex-direction: column; align-items: flex-start; }
-.program-category { color: var(--card-accent); font-size: .61rem; font-weight: 900; letter-spacing: .12em; }
+.availability i { width: 6px; height: 6px; flex: 0 0 6px; border-radius: 50%; background: #42a979; }
+.availability--pending { color: #98784e; }
+.availability--pending i { background: #c99b58; }
 .program-card h4 {
-  max-width: 26ch;
-  margin: 11px 0 10px;
+  max-width: 30ch;
+  margin: 12px 0 7px;
   color: #17382f;
-  font-size: clamp(1.2rem, 1.55vw, 1.55rem);
-  line-height: 1.13;
-  letter-spacing: -.045em;
+  font-size: clamp(1.08rem, 1.35vw, 1.32rem);
+  font-weight: 750;
+  line-height: 1.2;
+  letter-spacing: -.04em;
   text-wrap: balance;
 }
-.program-card__content > p { max-width: 50ch; margin: 0 0 22px; color: #6b7c73; font-size: .88rem; line-height: 1.65; }
+.program-card__body > p { max-width: 48ch; margin: 0; color: #718078; font-size: .82rem; line-height: 1.58; }
+.program-card__action { display: flex; justify-content: flex-end; padding-top: 37px; }
 .program-link,.program-pending {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  width: 100%;
-  margin-top: auto;
-  padding-top: 14px;
-  border-top: 1px solid #e6eee8;
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border: 1px solid #dce6df;
+  border-radius: 50%;
   color: var(--card-accent);
-  font-size: .77rem;
-  font-weight: 850;
+  background: white;
+  font-size: 1rem;
+  font-weight: 800;
+  transition: color .2s ease, background .2s ease, transform .2s ease;
 }
-.program-link span { font-size: 1.1rem; transition: transform .2s ease; }
-.program-link:hover span { transform: translate(3px,-3px); }
-.program-pending { color: #9b886a; }
+.program-link:hover { color: white; background: var(--card-accent); transform: translate(2px,-2px); }
+.program-pending { color: #aa987b; }
 .program-card[hidden] { display: none !important; }
 .no-results { padding: 60px 20px; border: 1px dashed #b9cec1; border-radius: 20px; text-align: center; }
 .no-results > span { color: #48a98a; font-size: 2rem; }
