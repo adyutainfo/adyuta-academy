@@ -8,9 +8,9 @@ Centang berarti sudah ada artikel yang secara khusus membahas topik tersebut di 
 
 ## Checklist artikel
 
-- [x] **harga sertifikat bosiet** (105 / 291)
+- [x] **Harga Sertifikat Bosiet** (105 / 291)
   - Kueri pendukung — `sertifikat bosiet harga`, `harga sertifikat bosiet di stip`, `bosiet opito harga`, `harga sertifikasi bosiet`, `bosiet training harga`, `harga bosiet opito`, `harga sertifikat bosiet offshore`, `harga sertifikat bosiet opito`, `biaya sertifikat bosiet`.
-  - [Artikel](../src/content/articles/harga-sertifikat-bosiet.md). Rujukan — [direktori pusat dan kode produk OPITO](https://opito.com/centre-network), [validasi sertifikat OPITO](https://opito.com/for-centres/opito-hub), dan [portal tarif resmi STIP Jakarta](https://diklatpelaut.stipjakarta.ac.id/).
+  - [Artikel](../src/content/articles/harga-sertifikat-bosiet.md). Rujukan — [direktori kode produk OPITO](https://opito.com/centre-network) dan [validasi sertifikat OPITO](https://opito.com/for-centres/opito-hub).
 - [x] **sertifikat ketinggian** (30 / 100)
   - Kueri pendukung — `sertifikasi k3 ketinggian`, `pelatihan k3 ketinggian`, `sertifikasi ketinggian`, `sertifikat kerja di ketinggian`, `training ketinggian`, `k3 bekerja di ketinggian`.
   - Pelatihan terkait — [TKBT I](../src/content/trainings/tkbt-i.md), [TKBT II](../src/content/trainings/tkbt-ii.md), [TKPK I](../src/content/trainings/tkpk-i.md), dan [TKPK II](../src/content/trainings/tkpk-ii.md).
