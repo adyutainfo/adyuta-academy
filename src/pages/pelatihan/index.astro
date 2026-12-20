@@ -212,9 +212,9 @@ const initialQuery = Astro.url.searchParams.get('q') ?? '';
               <div class="program-grid">
                 {group.programs.map((program, groupIndex) => {
                   const index = programs.indexOf(program);
-                  return <article data-program-card data-category={program.category} data-search={`${program.name} ${program.description} ${program.category}`.toLocaleLowerCase('id')} class:list={['program-card', { 'is-pending': !program.available, 'program-card--featured': groupIndex === 0, 'program-card--wide': group.key === 'pesawat-tekanan' && groupIndex === 1 }]} style={`--card-index: ${index}`}>
+                  return <article data-program-card data-category={program.category} data-search={`${program.name} ${program.description} ${program.category}`.toLocaleLowerCase('id')} class:list={['program-card', { 'is-pending': !program.available }]} style={`--card-index: ${index}`}>
                     <div class="program-card__top"><span class="program-index">{String(index + 1).padStart(2, '0')}</span><span class:list={['availability', { 'availability--pending': !program.available }]}><i></i>{program.available ? 'Materi tersedia' : 'Segera hadir'}</span></div>
-                    <div class="program-card__art" aria-hidden="true"><span class="art-ring"></span><span class="art-core">{String(index + 1).padStart(2, '0')}</span><span class="art-spark">✳</span></div>
+                    
                     <div class="program-card__content">
                       <span class="program-category">{program.category === 'umum-listrik' ? 'K3 UMUM & LISTRIK' : program.category === 'pesawat-tekanan' ? 'PESAWAT UAP & BEJANA' : program.category === 'angkat-angkut' ? 'ALAT ANGKAT & ANGKUT' : program.category === 'kebakaran' ? 'PROTEKSI KEBAKARAN' : 'KETINGGIAN & RUANG TERBATAS'}</span>
                       <h4>{program.name}</h4>
@@ -594,84 +594,76 @@ const initialQuery = Astro.url.searchParams.get('q') ?? '';
 .program-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  grid-auto-rows: minmax(230px, auto);
-  grid-auto-flow: dense;
-  gap: 16px;
+  grid-auto-rows: minmax(0, auto);
+  gap: 15px;
+  align-items: stretch;
 }
-.catalog-group .program-card--featured {
-  grid-column: span 2;
-  grid-row: span 2;
-}
-.catalog-group .program-card--wide { grid-column: auto; }
+/* Setiap kelompok memiliki ritme komposisi berbeda; tidak ada pola 2x2 berulang. */
+.catalog-group--pesawat-tekanan .program-card:nth-child(2) { grid-column: span 2; }
+.catalog-group--angkat-angkut .program-card:nth-child(3) { grid-column: span 2; }
+.catalog-group--kebakaran .program-card:nth-child(4) { grid-column: span 2; }
+.catalog-group--ketinggian-ruang-terbatas .program-card:nth-child(5) { grid-column: span 2; }
+
 .program-card {
-  --card-accent: #238b70;
+  --card-accent: #187b61;
   position: relative;
   display: flex;
   min-width: 0;
-  min-height: 250px;
+  min-height: 265px;
   flex-direction: column;
-  padding: 23px;
+  padding: 25px 25px 21px;
   overflow: hidden;
   isolation: isolate;
-  border: 1px solid #e1ebe5;
-  border-radius: 25px;
+  border: 1px solid #dce9e1;
+  border-radius: 22px;
   color: #17382f;
-  background:
-    radial-gradient(ellipse at 95% 5%, rgb(113 213 177 / 19%), transparent 43%),
-    linear-gradient(150deg, #ffffff 0%, #f5faf7 100%);
-  box-shadow: 0 4px 12px rgb(22 55 42 / 3%), 0 18px 42px rgb(22 55 42 / 5%), inset 0 1px 0 #fff;
-  transition: transform .35s cubic-bezier(.2,.8,.2,1), box-shadow .35s ease, border-color .35s ease;
+  background: #fff;
+  box-shadow: 0 8px 24px rgb(20 57 42 / 5%);
+  transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease;
 }
 .program-card::before {
   position: absolute;
   z-index: -1;
-  right: -58px;
-  bottom: -88px;
-  width: 210px;
-  aspect-ratio: 1;
-  border: 1px solid rgb(35 139 112 / 12%);
-  border-radius: 50%;
-  box-shadow: 0 0 0 22px rgb(35 139 112 / 4%), 0 0 0 45px rgb(35 139 112 / 3%);
+  top: 0;
+  right: 0;
+  width: 5px;
+  height: 100%;
   content: "";
-  transition: transform .45s ease;
+  background: var(--card-accent);
+  opacity: .85;
 }
 .program-card::after {
   position: absolute;
   z-index: -1;
-  inset: 0;
-  background: linear-gradient(125deg, rgb(255 255 255 / 35%), transparent 52%);
+  top: -55px;
+  right: -55px;
+  width: 150px;
+  height: 150px;
+  border: 1px solid color-mix(in srgb, var(--card-accent) 20%, transparent);
+  border-radius: 50%;
+  box-shadow: 0 0 0 18px color-mix(in srgb, var(--card-accent) 4%, transparent);
   content: "";
   pointer-events: none;
 }
 .program-card:hover {
-  transform: translateY(-5px);
-  border-color: #b9dfce;
-  box-shadow: 0 12px 24px rgb(22 55 42 / 6%), 0 28px 58px rgb(22 55 42 / 10%);
+  transform: translateY(-4px);
+  border-color: color-mix(in srgb, var(--card-accent) 35%, white);
+  box-shadow: 0 18px 38px rgb(20 57 42 / 10%);
 }
-.program-card:hover::before { transform: scale(1.12) translate(-8px, -5px); }
 .program-card > * { position: relative; z-index: 1; }
-.program-card--featured {
-  min-height: 496px;
-  padding: clamp(25px, 3vw, 38px);
-  border-color: #cde9dc;
-  background:
-    radial-gradient(ellipse at 78% 27%, rgb(105 224 184 / 25%), transparent 38%),
-    radial-gradient(ellipse at 12% 100%, rgb(41 142 111 / 10%), transparent 45%),
-    linear-gradient(145deg, #f8fffb 0%, #e8f6ef 100%);
-}
-.program-card--featured::before {
-  right: -90px;
-  bottom: -115px;
-  width: 340px;
-  border-color: rgb(35 139 112 / 17%);
-  box-shadow: 0 0 0 30px rgb(35 139 112 / 5%), 0 0 0 62px rgb(35 139 112 / 4%), 0 0 0 94px rgb(35 139 112 / 3%);
-}
-.program-card__top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.program-card__top { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 35px; }
 .program-index {
-  color: #789087;
+  display: inline-grid;
+  min-width: 35px;
+  height: 29px;
+  padding-inline: 8px;
+  place-items: center;
+  border-radius: 8px;
+  color: var(--card-accent);
+  background: color-mix(in srgb, var(--card-accent) 9%, white);
   font-size: .68rem;
   font-weight: 900;
-  letter-spacing: .16em;
+  letter-spacing: .08em;
 }
 .availability {
   display: inline-flex;
@@ -681,67 +673,26 @@ const initialQuery = Astro.url.searchParams.get('q') ?? '';
   border: 1px solid #d5eadd;
   border-radius: 999px;
   color: #31765d;
-  background: rgb(239 250 243 / 90%);
+  background: #f1faf4;
   font-size: .62rem;
   font-weight: 800;
   white-space: nowrap;
 }
-.availability i { width: 6px; height: 6px; flex: 0 0 6px; border-radius: 50%; background: #42b982; box-shadow: 0 0 0 3px rgb(66 185 130 / 12%); }
+.availability i { width: 6px; height: 6px; flex: 0 0 6px; border-radius: 50%; background: #42b982; }
 .availability--pending { color: #8a704d; border-color: #eee0c8; background: #fbf5e9; }
-.availability--pending i { background: #d6a85e; box-shadow: 0 0 0 3px rgb(214 168 94 / 13%); }
-.program-card__art {
-  position: relative;
-  display: flex;
-  align-items: center;
-  height: 78px;
-  margin: 19px 0 13px;
-}
-.art-ring {
-  position: absolute;
-  left: 2px;
-  width: 66px;
-  aspect-ratio: 1;
-  border: 1px solid rgb(35 139 112 / 23%);
-  border-radius: 50%;
-  box-shadow: 0 0 0 9px rgb(35 139 112 / 5%), 0 0 0 19px rgb(35 139 112 / 3%);
-  transition: transform .4s ease;
-}
-.program-card:hover .art-ring { transform: scale(1.08) rotate(15deg); }
-.art-core {
-  position: relative;
-  left: 13px;
-  display: grid;
-  width: 49px;
-  height: 49px;
-  place-items: center;
-  border: 1px solid rgb(255 255 255 / 85%);
-  border-radius: 16px;
-  color: #f6fffa;
-  background: linear-gradient(145deg, #49bd94, #176b5d);
-  box-shadow: 0 9px 18px rgb(29 124 96 / 20%), inset 1px 1px 5px rgb(255 255 255 / 35%);
-  font-size: .76rem;
-  font-weight: 900;
-  transform: rotate(-7deg);
-}
-.art-spark { position: absolute; top: 1px; left: 92px; color: #c28a4c; font-size: 1.1rem; }
+.availability--pending i { background: #d6a85e; }
 .program-card__content { display: flex; flex: 1; flex-direction: column; align-items: flex-start; }
-.program-category { color: var(--card-accent); font-size: .59rem; font-weight: 900; letter-spacing: .14em; }
+.program-category { color: var(--card-accent); font-size: .61rem; font-weight: 900; letter-spacing: .12em; }
 .program-card h4 {
-  max-width: 22ch;
-  margin: 10px 0 9px;
-  color: #183a31;
-  font-size: clamp(1.05rem, 1.35vw, 1.3rem);
-  line-height: 1.2;
+  max-width: 26ch;
+  margin: 11px 0 10px;
+  color: #17382f;
+  font-size: clamp(1.2rem, 1.55vw, 1.55rem);
+  line-height: 1.13;
   letter-spacing: -.045em;
   text-wrap: balance;
 }
-.program-card__content > p { max-width: 48ch; margin: 0 0 18px; color: #6d7f75; font-size: .86rem; line-height: 1.65; }
-.program-card--featured .program-card__art { height: 125px; margin: 27px 0 22px; }
-.program-card--featured .art-ring { left: 10px; width: 104px; }
-.program-card--featured .art-core { left: 30px; width: 76px; height: 76px; border-radius: 23px; font-size: 1rem; }
-.program-card--featured .art-spark { top: 0; left: 145px; font-size: 1.5rem; }
-.program-card--featured h4 { max-width: 15ch; font-size: clamp(1.65rem, 2.5vw, 2.45rem); line-height: 1.06; }
-.program-card--featured .program-card__content > p { max-width: 42ch; font-size: .94rem; }
+.program-card__content > p { max-width: 50ch; margin: 0 0 22px; color: #6b7c73; font-size: .88rem; line-height: 1.65; }
 .program-link,.program-pending {
   display: flex;
   align-items: center;
@@ -749,10 +700,10 @@ const initialQuery = Astro.url.searchParams.get('q') ?? '';
   gap: 10px;
   width: 100%;
   margin-top: auto;
-  padding-top: 15px;
-  border-top: 1px solid rgb(35 89 66 / 12%);
-  color: #247d66;
-  font-size: .76rem;
+  padding-top: 14px;
+  border-top: 1px solid #e6eee8;
+  color: var(--card-accent);
+  font-size: .77rem;
   font-weight: 850;
 }
 .program-link span { font-size: 1.1rem; transition: transform .2s ease; }
