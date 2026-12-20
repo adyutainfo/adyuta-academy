@@ -374,7 +374,6 @@ const activationLabel = (activation: 'active' | 'consultation' | 'guide') =>
                     data-category={group.id}
                     data-layout={meta.layout}
                     data-state={manifest.activation}
-                    data-parallax-frame={isLead ? 'lead' : undefined}
                     data-search={searchBlob}
                   >
                     {isLead && (
@@ -387,7 +386,10 @@ const activationLabel = (activation: 'active' | 'consultation' | 'guide') =>
                       </span>
                     </div>
 
-                    <figure class:list={['service-card__media', isLead && 'service-card__backdrop']}>
+                    <figure
+                      class:list={['service-card__media', isLead && 'service-card__backdrop']}
+                      data-parallax-frame={isLead ? 'lead' : undefined}
+                    >
                       <img
                         src={imageSrc}
                         alt={imageAlt}
@@ -503,7 +505,7 @@ const activationLabel = (activation: 'active' | 'consultation' | 'guide') =>
     parallaxTicking = false;
     if (reducedMotionQuery.matches || window.innerWidth <= 700) {
       for (const frame of parallaxFrames) {
-        frame.style.setProperty('--parallax-y', '0%');
+        frame.style.setProperty('--parallax-y', '0px');
       }
       return;
     }
@@ -511,13 +513,13 @@ const activationLabel = (activation: 'active' | 'consultation' | 'guide') =>
     const isSearching = resultsContainer?.hasAttribute('data-searching') ?? false;
     for (const frame of visibleParallaxFrames) {
       if (frame.hidden || (frame.dataset.parallaxFrame === 'lead' && isSearching)) {
-        frame.style.setProperty('--parallax-y', '0%');
+        frame.style.setProperty('--parallax-y', '0px');
         continue;
       }
       const rect = frame.getBoundingClientRect();
-      const progress = (rect.top + rect.height / 2 - vh / 2) / ((vh + rect.height) / 2);
-      const clamped = Math.max(-1, Math.min(1, progress));
-      frame.style.setProperty('--parallax-y', `${(clamped * -10).toFixed(2)}%`);
+      const centerOffset = rect.top + rect.height / 2 - vh / 2;
+      const offset = Math.max(-25, Math.min(25, centerOffset * -0.12));
+      frame.style.setProperty('--parallax-y', `${offset.toFixed(2)}px`);
     }
   }
 
@@ -670,9 +672,9 @@ const activationLabel = (activation: 'active' | 'consultation' | 'guide') =>
   }
   .priority-card__backdrop img {
     position: relative;
-    top: -13%;
+    top: -25%;
     width: 100%;
-    height: 126%;
+    height: 150%;
     object-fit: cover;
     object-position: 70% center;
     translate: 0 var(--parallax-y, 0%);
@@ -1155,8 +1157,8 @@ const activationLabel = (activation: 'active' | 'consultation' | 'guide') =>
   }
   .service-card--lead .service-card__backdrop img {
     position: relative;
-    top: -13%;
-    height: 126%;
+    top: -25%;
+    height: 150%;
     object-position: 70% center;
     translate: 0 var(--parallax-y, 0%);
     scale: 1;
