@@ -6,8 +6,11 @@ serviceSlug: "perpanjangan-sio-paa"
 slug: "perpanjangan-sio-paa"
 title: "Perpanjangan Lisensi K3 PAA"
 description: "Perpanjangan Lisensi K3 PAA adalah layanan informasi dan konsultasi awal untuk memeriksa kategori dokumen, persyaratan, masa berlaku, dan kelayakan pendampingan perpanjangan sesuai ketentuan yang berlaku."
+featuredImage:
+  src: "/images/hero/layanan-perpanjangan-sio-paa.webp"
+  alt: "Layanan Perpanjangan Lisensi K3 PAA Kemnaker bersama Adyuta Academy."
 pubDate: "2026-12-13T11:00:27Z"
-updatedDate: "2026-12-13T11:00:28Z"
+updatedDate: "2026-12-20T17:35:23Z"
 draft: false
 hero:
   eyebrow: "Informasi publik · Konsultasi awal"

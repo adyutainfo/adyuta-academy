@@ -7,8 +7,11 @@ parentSlug: "perpanjangan-lisensi-elevator-eskalator"
 slug: "perpanjangan-skp-ahli-k3-elevator-eskalator"
 title: "Perpanjangan SKP Ahli K3 Elevator dan Eskalator"
 description: "Perpanjangan SKP Ahli K3 Elevator dan Eskalator adalah layanan informasi dan konsultasi awal untuk memeriksa kategori dokumen, persyaratan, masa berlaku, dan kelayakan pendampingan perpanjangan sesuai ketentuan yang berlaku."
+featuredImage:
+  src: "/images/hero/layanan-perpanjangan-skp-ahli-k3-elevator-eskalator.webp"
+  alt: "Layanan Perpanjangan SKP Ahli K3 Elevator dan Eskalator Kemnaker bersama Adyuta Academy."
 pubDate: "2026-12-13T11:00:31Z"
-updatedDate: "2026-12-13T11:00:32Z"
+updatedDate: "2026-12-20T17:35:25Z"
 draft: false
 hero:
   eyebrow: "Informasi layanan · Konsultasi awal gratis"

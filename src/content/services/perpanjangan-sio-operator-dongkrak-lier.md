@@ -6,8 +6,11 @@ serviceSlug: "perpanjangan-sio-operator-dongkrak-lier"
 slug: "perpanjangan-sio-operator-dongkrak-lier"
 title: "Perpanjangan Lisensi K3 Operator Dongkrak dan Lier"
 description: "Perpanjangan Lisensi K3 Operator Dongkrak dan Lier adalah layanan informasi dan konsultasi awal untuk memeriksa kategori dokumen, persyaratan, masa berlaku, dan kelayakan pendampingan perpanjangan sesuai ketentuan yang berlaku."
+featuredImage:
+  src: "/images/hero/layanan-perpanjangan-sio-operator-dongkrak-lier.webp"
+  alt: "Layanan Perpanjangan Lisensi K3 Operator Dongkrak dan Lier Kemnaker bersama Adyuta Academy."
 pubDate: "2026-12-13T11:00:03Z"
-updatedDate: "2026-12-13T11:00:04Z"
+updatedDate: "2026-12-20T17:35:11Z"
 draft: false
 hero:
   eyebrow: "Informasi layanan · Konsultasi awal gratis"

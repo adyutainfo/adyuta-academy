@@ -6,8 +6,11 @@ serviceSlug: "perpanjangan-sio-pesawat-uap"
 slug: "perpanjangan-sio-pesawat-uap"
 title: "Perpanjangan Lisensi K3 Operator Pesawat Uap"
 description: "Perpanjangan Lisensi K3 Operator Pesawat Uap adalah layanan informasi dan konsultasi awal untuk memeriksa kategori dokumen, persyaratan, masa berlaku, dan kelayakan pendampingan perpanjangan sesuai ketentuan yang berlaku."
+featuredImage:
+  src: "/images/hero/layanan-perpanjangan-sio-pesawat-uap.webp"
+  alt: "Layanan Perpanjangan Lisensi K3 Operator Pesawat Uap Kemnaker bersama Adyuta Academy."
 pubDate: "2026-12-13T11:00:29Z"
-updatedDate: "2026-12-13T11:00:30Z"
+updatedDate: "2026-12-20T17:35:24Z"
 draft: false
 hero:
   eyebrow: "Layanan konsultasi perpanjangan Lisensi K3"

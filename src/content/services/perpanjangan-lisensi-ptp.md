@@ -6,8 +6,11 @@ serviceSlug: "perpanjangan-lisensi-ptp"
 slug: "perpanjangan-lisensi-ptp"
 title: "Perpanjangan Lisensi K3 Pesawat Tenaga dan Produksi"
 description: "Perpanjangan Lisensi K3 Pesawat Tenaga dan Produksi adalah layanan informasi dan konsultasi awal untuk memeriksa kategori dokumen, persyaratan, masa berlaku, dan kelayakan pendampingan perpanjangan sesuai ketentuan yang berlaku."
+featuredImage:
+  src: "/images/hero/layanan-perpanjangan-lisensi-ptp.webp"
+  alt: "Layanan Perpanjangan Lisensi K3 Pesawat Tenaga dan Produksi Kemnaker bersama Adyuta Academy."
 pubDate: "2026-12-13T10:00:07Z"
-updatedDate: "2026-12-13T10:00:08Z"
+updatedDate: "2026-12-20T17:35:05Z"
 draft: false
 hero:
   eyebrow: "Informasi layanan · Konsultasi awal gratis"

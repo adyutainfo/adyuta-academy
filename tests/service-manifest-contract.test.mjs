@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readdirSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { serviceManifest, serviceTariffs } from '../src/data/service-manifest.ts';
@@ -80,4 +80,17 @@ test('approved public tariffs remain centralized and unpublished category tariff
   assert.equal(serviceManifest['perpanjangan-skp-ahli-k3-elevator-eskalator'].showTariff, false);
   assert.equal(serviceManifest['perpanjangan-sio-juru-ikat-rigger'].showTariff, false);
   assert.deepEqual(serviceManifest['perpanjangan-lisensi-ptp'].tariffIds, ['sioOperator', 'lisensiTeknisiPetugas']);
+});
+
+test('every service content file defines featuredImage with an existing asset and alt text', () => {
+  for (const name of serviceFiles) {
+    const content = readFileSync(resolve(servicesDir, name), 'utf8');
+    const frontmatter = content.split('---')[1] ?? '';
+    const srcMatch = frontmatter.match(/^featuredImage:\r?\n\s+src:\s*["']([^"'\n]+)["']\s*$/m);
+    const altMatch = frontmatter.match(/^featuredImage:\r?\n\s+src:\s*["'][^"'\n]+["']\r?\n\s+alt:\s*["']([^"'\n]+)["']\s*$/m);
+    assert.ok(srcMatch, `featuredImage.src missing in ${name}`);
+    assert.ok(altMatch && altMatch[1].trim().length > 0, `featuredImage.alt missing in ${name}`);
+    const assetPath = resolve(root, 'public', srcMatch[1].replace(/^\//, ''));
+    assert.ok(existsSync(assetPath), `featuredImage asset missing for ${name}: ${srcMatch[1]}`);
+  }
 });

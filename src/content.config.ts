@@ -267,6 +267,7 @@ const services = defineCollection({
     title: z.string().min(1),
     description: z.string().min(1),
     ...editorial,
+    featuredImage,
     image: z.string().optional(),
     hero: openRecord.optional(),
     sections: z.array(openRecord).default([]),

@@ -6,8 +6,11 @@ serviceSlug: "perpanjangan-sio-operator-robotik-konveyor"
 slug: "perpanjangan-sio-operator-robotik-konveyor"
 title: "Perpanjangan Lisensi K3 Operator Robotik dan Konveyor"
 description: "Perpanjangan Lisensi K3 Operator Robotik dan Konveyor adalah layanan informasi dan konsultasi awal untuk memeriksa kategori dokumen, persyaratan, masa berlaku, dan kelayakan pendampingan perpanjangan sesuai ketentuan yang berlaku."
+featuredImage:
+  src: "/images/hero/layanan-perpanjangan-sio-operator-robotik-konveyor.webp"
+  alt: "Layanan Perpanjangan Lisensi K3 Operator Robotik dan Konveyor Kemnaker bersama Adyuta Academy."
 pubDate: "2026-12-13T11:00:21Z"
-updatedDate: "2026-12-13T11:00:22Z"
+updatedDate: "2026-12-20T17:35:20Z"
 draft: false
 hero:
   eyebrow: "Informasi layanan · Konsultasi awal gratis"

@@ -30,8 +30,8 @@ const hero = service.hero ?? {};
 const heroTitle = typeof hero.title === 'string' ? hero.title : service.title;
 const heroDescription = typeof hero.description === 'string' ? hero.description : service.description;
 const heroEyebrow = typeof hero.eyebrow === 'string' ? hero.eyebrow : 'Layanan Adyuta Academy';
-const heroImage = '/images/hero/layanan-' + service.slug + '.webp';
-const heroAlt = 'Adyuta Academy menyediakan layanan ' + heroTitle.toLocaleLowerCase('id-ID') + ' Kemnaker.';
+const heroImage = service.featuredImage?.src ?? ('/images/hero/layanan-' + service.slug + '.webp');
+const heroAlt = service.featuredImage?.alt ?? ('Layanan ' + heroTitle + ' Kemnaker bersama Adyuta Academy.');
 const actionLabel = typeof hero.actionLabel === 'string' ? hero.actionLabel : undefined;
 const actionMessage = typeof hero.actionMessage === 'string' ? hero.actionMessage : undefined;
 const references = Array.isArray(service.references)
@@ -64,7 +64,7 @@ const jsonLd = createServiceGraph({
   },
 });
 ---
-<SiteLayout title={service.title + ' | Layanan Adyuta Academy'} description={service.description} serviceTitle={service.title} serviceType="service" jsonLd={jsonLd}>
+<SiteLayout title={service.title + ' | Layanan Adyuta Academy'} description={service.description} serviceTitle={service.title} serviceType="service" image={heroImage} imageAlt={heroAlt} jsonLd={jsonLd}>
   <Breadcrumb
     items={[
       { label: 'Beranda', href: '/' },

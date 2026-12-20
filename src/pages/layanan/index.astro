@@ -16,25 +16,165 @@ const formatRupiah = (amount: number) => new Intl.NumberFormat('id-ID', {
   maximumFractionDigits: 0,
 }).format(amount);
 
-const groups = [
-  { id: 'skp', label: 'SKP Ahli K3', title: 'Perpanjangan SKP Ahli K3', description: 'Pendampingan administrasi untuk pemegang Surat Keputusan Penunjukan Ahli K3.', match: (category: string) => category.toLowerCase().includes('skp') },
-  { id: 'operator', label: 'Lisensi Operator', title: 'Lisensi K3 dan SIO Operator', description: 'Pilih layanan berdasarkan jenis pesawat, alat, kapasitas, dan kelas lisensi.', match: (category: string) => category.toLowerCase().includes('operator') || category.toLowerCase().includes('rigger') || category.toLowerCase().includes('ptp') },
-  { id: 'technical', label: 'Teknisi & Petugas', title: 'Lisensi Teknisi dan Petugas K3', description: 'Informasi dan konsultasi perpanjangan lisensi teknisi atau petugas sesuai bidang.', match: (category: string) => category.toLowerCase().includes('teknisi') || category.toLowerCase().includes('petugas') },
-  { id: 'guide', label: 'Panduan', title: 'Panduan memilih layanan', description: 'Halaman panduan untuk membantu mengidentifikasi dokumen dan jalur layanan yang tepat.', match: (_category: string, activation: string) => activation === 'guide' },
-  { id: 'other', label: 'Layanan lainnya', title: 'Layanan K3 lainnya', description: 'Kategori layanan lain yang tercantum di manifest dan dapat dikonsultasikan dengan tim Adyuta.', match: (_category: string, _activation: string) => false },
-];
+const groupDefinitions = [
+  {
+    id: 'skp',
+    number: '01',
+    label: 'SKP Ahli K3',
+    title: 'Perpanjangan SKP Ahli K3',
+    description: 'Pendampingan administrasi untuk pemegang Surat Keputusan Penunjukan Ahli K3 Umum maupun bidang spesialis.',
+    slugs: [
+      'perpanjangan-skp-ahli-k3',
+      'perpanjangan-skp-ahli-k3-paa',
+      'perpanjangan-skp-ahli-k3-elevator-eskalator',
+    ],
+  },
+  {
+    id: 'crane-lifting',
+    number: '02',
+    label: 'Crane & Pengangkatan',
+    title: 'SIO Crane, PAA & Juru Ikat (Rigger)',
+    description: 'Perpanjangan Lisensi K3/SIO operator crane, pesawat angkat dan angkut, serta juru ikat muatan.',
+    slugs: [
+      'perpanjangan-sio-operator',
+      'perpanjangan-sio-paa',
+      'perpanjangan-sio-juru-ikat-rigger',
+      'perpanjangan-sio-operator-mobile-crane',
+      'perpanjangan-sio-operator-overhead-crane',
+      'perpanjangan-sio-operator-tower-crane',
+    ],
+  },
+  {
+    id: 'alat-berat-angkut',
+    number: '03',
+    label: 'Alat Berat & Angkut',
+    title: 'SIO Alat Berat, Angkut & Peralatan Khusus',
+    description: 'Pendampingan perpanjangan SIO untuk alat berat, dump truck, rig pemancangan, dongkrak/lier, pengatur posisi, dan konveyor.',
+    slugs: [
+      'perpanjangan-sio-operator-alat-berat',
+      'perpanjangan-sio-operator-dump-truck',
+      'perpanjangan-sio-operator-hydraulic-drilling-piling',
+      'perpanjangan-sio-operator-dongkrak-lier',
+      'perpanjangan-sio-operator-alat-angkat-pengatur-posisi',
+      'perpanjangan-sio-operator-robotik-konveyor',
+    ],
+  },
+  {
+    id: 'akses-vertikal',
+    number: '04',
+    label: 'Akses Vertikal & Kereta',
+    title: 'SIO Gondola, Passenger Hoist & Kereta',
+    description: 'Konsultasi perpanjangan SIO untuk akses kerja vertikal, pengangkutan personel, dan operasi kereta/wahana.',
+    slugs: [
+      'perpanjangan-sio-operator-gondola',
+      'perpanjangan-sio-operator-passenger-hoist',
+      'perpanjangan-sio-operator-personal-basket',
+      'perpanjangan-sio-operator-kereta',
+    ],
+  },
+  {
+    id: 'uap-ptp-teknisi',
+    number: '05',
+    label: 'Uap, PTP & Teknisi',
+    title: 'Pesawat Uap, PTP & Teknisi K3',
+    description: 'Perpanjangan lisensi operator pesawat uap, pesawat tenaga dan produksi, serta teknisi bejana tekanan dan elevator.',
+    slugs: [
+      'perpanjangan-sio-pesawat-uap',
+      'perpanjangan-lisensi-ptp',
+      'perpanjangan-lisensi-teknisi-bejana-tekanan',
+      'perpanjangan-lisensi-teknisi-k3-elevator-eskalator',
+    ],
+  },
+  {
+    id: 'panduan',
+    number: '06',
+    label: 'Panduan Jalur',
+    title: 'Panduan Klasifikasi & Jalur Lisensi',
+    description: 'Halaman panduan untuk mencocokkan jenis dokumen, kelas lisensi, dan jalur layanan perpanjangan yang tepat.',
+    slugs: [
+      'perpanjangan-lisensi-elevator-eskalator',
+      'perpanjangan-lisensi-operator-crane',
+      'perpanjangan-lisensi-operator-forklift',
+      'perpanjangan-lisensi-operator-k3-elevator-eskalator',
+    ],
+  },
+] as const;
+
+type ServiceBentoLayout = 'lead' | 'split' | 'spec' | 'compact';
+
+function getServiceBentoMeta(groupId: string, itemIndex: number): { layout: ServiceBentoLayout } {
+  if (groupId === 'skp') {
+    return { layout: itemIndex === 0 ? 'lead' : 'split' };
+  }
+  if (groupId === 'crane-lifting' || groupId === 'alat-berat-angkut') {
+    if (itemIndex === 0) return { layout: 'lead' };
+    if (itemIndex <= 2) return { layout: 'split' };
+    return { layout: 'spec' };
+  }
+  if (itemIndex === 0) return { layout: 'lead' };
+  if (itemIndex === 1) return { layout: 'split' };
+  return { layout: 'compact' };
+}
+
+function extractServiceFacts(blocks: Record<string, unknown>[]) {
+  const factsBlock = blocks.find((block) => block.type === 'article-facts');
+  const rawItems = factsBlock && Array.isArray(factsBlock.items) ? factsBlock.items : [];
+  return rawItems
+    .filter((item): item is { label: string; value?: string; description?: string } =>
+      Boolean(item && typeof item === 'object' && typeof (item as { label?: unknown }).label === 'string'),
+    )
+    .map((item) => ({
+      label: item.label,
+      value: typeof item.value === 'string' && item.value.trim().length > 0
+        ? item.value.trim()
+        : typeof item.description === 'string'
+          ? item.description.trim()
+          : '',
+    }))
+    .filter((item) => item.value.length > 0)
+    .slice(0, 2);
+}
+
+const slugToGroup = new Map<string, (typeof groupDefinitions)[number]>();
+for (const group of groupDefinitions) {
+  for (const slug of group.slugs) {
+    slugToGroup.set(slug, group);
+  }
+}
 
 const serviceCards = publishedServices.map(({ data }) => {
   const manifest = getServiceManifestEntry(data.serviceSlug);
   const tariff = getPublicServiceTariff(data.serviceSlug);
-  const group = groups.find((item) => item.match(manifest.category, manifest.activation));
-  return { service: data, manifest, tariff, groupId: group?.id ?? 'other' };
+  const group = slugToGroup.get(data.serviceSlug);
+  if (!group) {
+    throw new Error(`Service "${data.serviceSlug}" is not assigned to a domain group in src/pages/layanan/index.astro.`);
+  }
+  const imageSrc = data.featuredImage?.src ?? ('/images/hero/layanan-' + data.slug + '.webp');
+  const imageAlt = data.featuredImage?.alt ?? ('Layanan ' + data.title + ' Kemnaker bersama Adyuta Academy.');
+  return {
+    service: data,
+    manifest,
+    tariff,
+    groupId: group.id,
+    groupLabel: group.label,
+    imageSrc,
+    imageAlt,
+    facts: extractServiceFacts(data.blocks),
+  };
+});
+
+const groups = groupDefinitions.map((group, index) => {
+  const orderedCards = group.slugs
+    .map((slug) => serviceCards.find((card) => card.service.serviceSlug === slug))
+    .filter((card): card is (typeof serviceCards)[number] => Boolean(card));
+  const theme: 'dark' | 'light' = index % 2 === 0 ? 'dark' : 'light';
+  return { ...group, cards: orderedCards, theme };
 });
 
 const prioritySlugs = ['perpanjangan-skp-ahli-k3', 'perpanjangan-sio-operator'];
 const priorityCards = prioritySlugs
   .map((serviceSlug) => serviceCards.find(({ service }) => service.serviceSlug === serviceSlug))
-  .filter((card) => card && card.manifest.activation === 'active');
+  .filter((card): card is (typeof serviceCards)[number] => Boolean(card && card.manifest.activation === 'active'));
 
 const activeCount = serviceCards.filter(({ manifest }) => manifest.activation === 'active').length;
 const consultationCount = serviceCards.filter(({ manifest }) => manifest.activation === 'consultation').length;
@@ -49,11 +189,16 @@ const serviceHowTo = [
   { name: 'Pemeriksaan awal', text: 'Tim mencocokkan kebutuhan dengan kategori, rujukan, dan cakupan pendampingan.' },
   { name: 'Penawaran tertulis', text: 'Jika sesuai, ruang lingkup proses dan biaya dijelaskan sebelum Anda menyetujui langkah berikutnya.' },
 ];
+
+const activationLabel = (activation: 'active' | 'consultation' | 'guide') =>
+  activation === 'active' ? 'Aktif' : activation === 'consultation' ? 'Konsultasi' : 'Panduan';
 ---
 
 <SiteLayout
   title="Layanan Perpanjangan SKP dan Lisensi K3 | Adyuta Academy"
   description="Jelajahi layanan perpanjangan SKP Ahli K3 dan Lisensi K3/SIO operator. Konsultasi awal gratis bersama Rita pukul 09.00–17.00 WIB."
+  image="/images/hero/katalog-layanan-pelatihan-k3-adyuta-academy-v2.webp"
+  imageAlt="Pendampingan layanan administrasi K3 Adyuta Academy"
 >
   <Fragment slot="head">
     <script type="application/ld+json" set:html={JSON.stringify({
@@ -82,144 +227,331 @@ const serviceHowTo = [
       <div class="service-hero-index" aria-hidden="true"><span>01</span><i></i><span>LAYANAN K3</span></div>
     </div>
 
-  <section class="service-intro">
-    <div class="container service-intro__inner">
-      <div>
-        <span class="eyebrow">Pusat layanan Adyuta</span>
-        <h2>Mulai dari dokumen yang Anda pegang.</h2>
-        <p>SKP Ahli K3, Lisensi Teknisi, dan Lisensi Operator memiliki kategori serta jalur administrasi yang berbeda. Pilih jenis dokumen terlebih dahulu agar konsultasi dan pemeriksaan awal lebih tepat.</p>
-      </div>
-      <div class="service-stats" aria-label="Ringkasan direktori layanan">
-        <div><strong>{publishedServices.length}</strong><span>halaman layanan</span></div>
-        <div><strong>{activeCount}</strong><span>layanan aktif</span></div>
-        <div><strong>{consultationCount + guideCount}</strong><span>konsultasi & panduan</span></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="service-priorities">
-    <div class="container">
-      <div class="section-heading">
-        <div><span class="eyebrow">Layanan utama</span><h2>Mulai dari kebutuhan yang paling umum.</h2></div>
-        <p>Dua layanan prioritas dengan tarif publik. Kategori lain tetap dapat dikonsultasikan untuk pemeriksaan kelayakan dan penawaran.</p>
-      </div>
-      <div class="priority-grid">
-        {priorityCards.map(({ service, tariff }, index) => (
-          <article class:list={['priority-card', index === 0 && 'priority-card--featured', index === 1 && 'priority-card--supporting']}>
-            <div class="priority-card__top"><span>{index === 0 ? '01 / PRIORITAS' : '02 / PRIORITAS'}</span><span class="priority-card__status">Layanan aktif</span></div>
-            <div class="priority-card__main">
-              <span class="eyebrow">{service.serviceSlug.includes('skp') ? 'SKP AHLI K3' : 'LISENSI K3 / SIO'}</span>
-              <h3>{service.title}</h3>
-              <p>{service.description}</p>
-            </div>
-            <div class="priority-card__bottom">
-              <div><span>Tarif layanan</span><strong>{tariff ? formatRupiah(tariff.amount) : 'Konsultasi'}</strong><small>{tariff?.unit ?? 'sesuai kategori'}</small></div>
-              <a href={'/layanan/' + service.slug + '/'} aria-label={'Lihat ' + service.title}>Lihat layanan <span aria-hidden="true">↗</span></a>
-            </div>
-          </article>
-        ))}
-      </div>
-    </div>
-  </section>
-
-  <section class="service-directory" id="direktori-layanan">
-    <div class="container">
-      <div class="section-heading section-heading--directory">
-        <div><span class="eyebrow">Direktori lengkap</span><h2>Temukan layanan sesuai kategori.</h2></div>
-        <p>Gunakan pencarian atau penyaring kategori untuk menemukan halaman yang sesuai dengan dokumen dan jenis pekerjaan Anda.</p>
-      </div>
-
-      <div class="directory-controls">
-        <label class="service-search">
-          <span class="sr-only">Cari layanan</span>
-          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m16 16 4 4"></path></svg>
-          <input id="service-search" type="search" placeholder="Cari SKP, SIO, crane, forklift..." autocomplete="off">
-          <kbd>/</kbd>
-        </label>
-        <div class="service-filters" role="group" aria-label="Filter kategori layanan">
-          <button type="button" class="is-active" data-filter="all" aria-pressed="true">Semua <span>{serviceCards.length}</span></button>
-          {groups.map((group) => <button type="button" data-filter={group.id} aria-pressed="false">{group.label} <span>{serviceCards.filter((card) => card.groupId === group.id).length}</span></button>)}
+    <section class="service-intro">
+      <div class="container service-intro__inner">
+        <div>
+          <span class="eyebrow">Pusat layanan Adyuta</span>
+          <h2>Mulai dari dokumen yang Anda pegang.</h2>
+          <p>SKP Ahli K3, Lisensi Teknisi, dan Lisensi Operator memiliki kategori serta jalur administrasi yang berbeda. Pilih jenis dokumen terlebih dahulu agar konsultasi dan pemeriksaan awal lebih tepat.</p>
+        </div>
+        <div class="service-stats" aria-label="Ringkasan direktori layanan">
+          <div><strong>{publishedServices.length}</strong><span>halaman layanan</span></div>
+          <div><strong>{activeCount}</strong><span>layanan aktif</span></div>
+          <div><strong>{consultationCount + guideCount}</strong><span>konsultasi & panduan</span></div>
         </div>
       </div>
+    </section>
 
-      <div class="service-results" id="service-results" aria-live="polite">
-        {groups.map((group) => {
-          const cards = serviceCards.filter((card) => card.groupId === group.id);
-          if (!cards.length) return null;
-          return (
-            <section class="service-group" data-group={group.id} aria-labelledby={'group-' + group.id}>
-              <header class="service-group__heading">
-                <div><span class="eyebrow">{group.label}</span><h3 id={'group-' + group.id}>{group.title}</h3><p>{group.description}</p></div>
-                <span class="service-group__count">{String(cards.length).padStart(2, '0')} HALAMAN</span>
-              </header>
-              <div class="service-card-grid">
-                {cards.map(({ service, manifest, tariff }, index) => (
-                  <article class:list={['service-card', index === 0 && 'service-card--lead']} data-service-card data-search={(service.title + ' ' + service.description + ' ' + manifest.category).toLocaleLowerCase('id-ID')} data-category={group.id}>
+    <section class="service-priorities" aria-labelledby="service-priorities-title">
+      <div class="container">
+        <div class="section-heading section-heading--dark">
+          <div>
+            <span class="eyebrow eyebrow--mint">Command Deck · Layanan Utama</span>
+            <h2 id="service-priorities-title">Mulai dari kebutuhan yang paling umum.</h2>
+          </div>
+          <p>Dua layanan aktif dengan tarif publik transparan. Kategori lain tetap dapat dikonsultasikan untuk pemeriksaan kelayakan dan penawaran tertulis.</p>
+        </div>
+        <div class="priority-grid">
+          {priorityCards.map(({ service, tariff, imageSrc, imageAlt }, index) => (
+            <article class:list={['priority-card', index === 0 ? 'priority-card--primary' : 'priority-card--secondary']} data-parallax-frame="priority">
+              <figure class="priority-card__backdrop" aria-hidden="true">
+                <img src={imageSrc} alt={imageAlt} width="1672" height="941" loading="eager" decoding="async" />
+              </figure>
+              <div class="priority-card__scrim" aria-hidden="true"></div>
+              <div class="priority-card__content">
+                <div class="priority-card__top">
+                  <span class="priority-card__code">{String(index + 1).padStart(2, '0')} / PRIORITAS</span>
+                  <span class="service-state service-state--active">Aktif · Tarif Publik</span>
+                </div>
+                <div class="priority-card__main">
+                  <span class="priority-card__eyebrow">{service.serviceSlug.includes('skp') ? 'SKP AHLI K3 UMUM' : 'LISENSI K3 / SIO OPERATOR'}</span>
+                  <h3>{service.title}</h3>
+                  <p>{service.description}</p>
+                  {tariff && tariff.includes.length > 0 && (
+                    <ul class="priority-card__includes" aria-label={`Cakupan ${service.title}`}>
+                      {tariff.includes.slice(0, 3).map((item) => (
+                        <li>{item}</li>
+                      ))}
+                    </ul>
+                  )}
+                </div>
+                <div class="priority-card__bottom">
+                  <div class="priority-card__price">
+                    <span>Tarif layanan standar</span>
+                    <strong>{tariff ? formatRupiah(tariff.amount) : 'Konsultasi'}</strong>
+                    <small>{tariff?.unit ?? 'sesuai kategori'} · sudah termasuk PNBP standar</small>
+                  </div>
+                  <a class="priority-card__cta" href={'/layanan/' + service.slug + '/'} aria-label={'Lihat ' + service.title}>
+                    <span>Lihat layanan</span>
+                    <span class="priority-card__arrow" aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="service-directory-header" id="direktori-layanan" aria-labelledby="service-directory-title">
+      <div class="container">
+        <div class="section-heading section-heading--directory">
+          <div>
+            <span class="eyebrow eyebrow--orange-dark">Direktori Terstruktur · 06 Bidang</span>
+            <h2 id="service-directory-title">Temukan layanan sesuai rumpun alat & dokumen.</h2>
+          </div>
+          <p>27 layanan dikelompokkan menjadi 6 bidang agar HR, HSE, dan pemegang lisensi dapat memindai dokumen yang tepat tanpa daftar panjang.</p>
+        </div>
+
+        <div class="directory-controls">
+          <label class="service-search">
+            <span class="sr-only">Cari layanan</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m16 16 4 4"></path></svg>
+            <input id="service-search" type="search" placeholder="Cari SKP, SIO, crane, gondola, boiler, elevator..." autocomplete="off">
+            <kbd>/</kbd>
+          </label>
+          <div class="service-filters" role="group" aria-label="Filter kategori layanan">
+            <button type="button" class="is-active" data-filter="all" aria-pressed="true">Semua <span>{serviceCards.length}</span></button>
+            {groups.map((group) => (
+              <button type="button" data-filter={group.id} aria-pressed="false">
+                {group.label} <span>{group.cards.length}</span>
+              </button>
+            ))}
+          </div>
+        </div>
+
+        <div class="service-results-meta">
+          <p>Menampilkan <strong id="service-visible-count">{serviceCards.length}</strong> dari {serviceCards.length} layanan</p>
+          <span>CONSOLE LAYANAN K3 · KEMNAKER</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="service-results" id="service-results" aria-live="polite">
+      {groups.map((group) => (
+        <section
+          class:list={['service-band', `service-band--${group.theme}`, `service-group--${group.id}`]}
+          data-group={group.id}
+          data-theme={group.theme}
+          aria-labelledby={'group-' + group.id}
+        >
+          <div class="container">
+            <header class="service-group__heading">
+              <div>
+                <span class="service-group__eyebrow">{group.number} / {group.label.toUpperCase()}</span>
+                <h3 id={'group-' + group.id}>{group.title}</h3>
+                <p>{group.description}</p>
+              </div>
+              <span class="service-group__count">{String(group.cards.length).padStart(2, '0')} LAYANAN</span>
+            </header>
+
+            <div class="service-datum" aria-hidden="true">
+              <span>SECTOR {group.number} · {group.label.toUpperCase()}</span>
+              <span>{String(group.cards.length).padStart(2, '0')} DOKUMEN</span>
+            </div>
+
+            <div class="service-card-grid">
+              {group.cards.map(({ service, manifest, tariff, imageSrc, imageAlt, facts }, itemIndex) => {
+                const meta = getServiceBentoMeta(group.id, itemIndex);
+                const isLead = meta.layout === 'lead';
+                const factsToShow = isLead
+                  ? facts.slice(0, 2)
+                  : meta.layout === 'compact'
+                    ? []
+                    : facts.slice(0, 1);
+                const searchBlob = `${service.title} ${service.description} ${manifest.category} ${group.label} ${facts.map((f) => `${f.label} ${f.value}`).join(' ')}`.toLocaleLowerCase('id-ID');
+                const itemCode = `${group.number}.${String(itemIndex + 1).padStart(2, '0')}`;
+
+                return (
+                  <article
+                    class:list={[
+                      'service-card',
+                      `service-card--${meta.layout}`,
+                      `service-card--state-${manifest.activation}`,
+                      { 'service-card--has-tariff': Boolean(tariff) },
+                    ]}
+                    data-service-card
+                    data-category={group.id}
+                    data-layout={meta.layout}
+                    data-state={manifest.activation}
+                    data-parallax-frame={isLead ? 'lead' : undefined}
+                    data-search={searchBlob}
+                  >
+                    {isLead && (
+                      <div class="service-card__scrim" aria-hidden="true"></div>
+                    )}
                     <div class="service-card__meta">
-                      <span>{manifest.category}</span>
-                      <span class:list={['service-state', 'service-state--' + manifest.activation]}>{manifest.activation === 'active' ? 'Aktif' : manifest.activation === 'consultation' ? 'Konsultasi' : 'Panduan'}</span>
+                      <span class="service-card__code">{itemCode} <b>· {manifest.category}</b></span>
+                      <span class:list={['service-state', 'service-state--' + manifest.activation]}>
+                        <i></i>{activationLabel(manifest.activation)}
+                      </span>
                     </div>
-                    <h4><a href={'/layanan/' + service.slug + '/'}>{service.title}</a></h4>
-                    <p>{service.description}</p>
+
+                    <figure class:list={['service-card__media', isLead && 'service-card__backdrop']}>
+                      <img
+                        src={imageSrc}
+                        alt={imageAlt}
+                        width="1672"
+                        height="941"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                      <figcaption aria-hidden="true">{itemCode}</figcaption>
+                    </figure>
+
+                    <div class="service-card__body">
+                      <span class="service-card__eyebrow">{group.label}</span>
+                      <h4>{service.title}</h4>
+                      <p class="service-card__desc">{service.description}</p>
+                      {factsToShow.length > 0 && (
+                        <dl class="service-facts">
+                          {factsToShow.map((fact) => (
+                            <div class="service-facts__item">
+                              <dt>{fact.label}</dt>
+                              <dd>{fact.value}</dd>
+                            </div>
+                          ))}
+                        </dl>
+                      )}
+                    </div>
+
                     <div class="service-card__footer">
-                      {tariff ? <strong>{formatRupiah(tariff.amount)} <small>/ {tariff.unit}</small></strong> : <span class="service-card__price-note">Rincian melalui konsultasi</span>}
-                      <a href={'/layanan/' + service.slug + '/'} aria-label={'Pelajari ' + service.title}>Detail <span aria-hidden="true">↗</span></a>
+                      {tariff ? (
+                        <div class="service-card__price">
+                          <strong>{formatRupiah(tariff.amount)}</strong>
+                          <small>{tariff.unit}</small>
+                        </div>
+                      ) : (
+                        <span class="service-card__price-note">
+                          {manifest.activation === 'guide' ? 'Panduan jalur dokumen' : 'Rincian via konsultasi'}
+                        </span>
+                      )}
+                      <a class="service-card__link" href={'/layanan/' + service.slug + '/'} aria-label={'Pelajari ' + service.title}>
+                        <span>Lihat detail</span>
+                        <span class="service-card__arrow" aria-hidden="true">↗</span>
+                      </a>
                     </div>
                   </article>
-                ))}
-              </div>
-            </section>
-          );
-        })}
-        <p class="service-no-results" id="service-no-results" hidden>Tidak ada layanan yang cocok. Coba kata kunci atau kategori lain.</p>
+                );
+              })}
+            </div>
+          </div>
+        </section>
+      ))}
+      <section class="service-empty-band" id="service-no-results" hidden>
+        <div class="container">
+          <div class="service-no-results">
+            <span>✳</span>
+            <h3>Tidak ada layanan yang cocok</h3>
+            <p>Coba kata kunci alat lain atau reset filter untuk melihat seluruh 27 layanan.</p>
+            <button type="button" id="reset-services">Reset pencarian</button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section class="service-process" aria-labelledby="service-process-title">
+      <div class="container">
+        <div class="service-process__heading">
+          <div><span class="eyebrow">How to · Jalur konsultasi</span><h2 id="service-process-title">Mulai dari informasi yang paling mudah Anda siapkan.</h2></div>
+          <p>Anda tidak perlu langsung mengirim seluruh dokumen. Konsultasi awal membantu mengidentifikasi kategori, kelengkapan, dan batas pendampingan yang relevan.</p>
+        </div>
+        <ol class="service-process__steps">
+          {serviceHowTo.map((item, index) => <li><span>{String(index + 1).padStart(2, '0')}</span><div><h3>{item.name}</h3><p>{item.text}</p></div></li>)}
+        </ol>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="service-process" aria-labelledby="service-process-title">
-    <div class="container">
-      <div class="service-process__heading">
-        <div><span class="eyebrow">How to · Jalur konsultasi</span><h2 id="service-process-title">Mulai dari informasi yang paling mudah Anda siapkan.</h2></div>
-        <p>Anda tidak perlu langsung mengirim seluruh dokumen. Konsultasi awal membantu mengidentifikasi kategori, kelengkapan, dan batas pendampingan yang relevan.</p>
+    <section class="service-faq" aria-labelledby="service-faq-title">
+      <div class="container">
+        <div class="service-faq__heading"><div><span class="eyebrow">FAQ · Batas layanan</span><h2 id="service-faq-title">Sebelum menghubungi kami.</h2></div><p>Jawaban singkat untuk membantu Anda menentukan informasi awal yang aman dan relevan untuk dibawa ke konsultasi.</p></div>
+        <div class="service-faq__grid">
+          {serviceFaq.map((item, index) => <article class:list={['service-faq-card', index === 0 && 'service-faq-card--featured']}><span>{String(index + 1).padStart(2, '0')}</span><h3>{item.question}</h3><p>{item.answer}</p></article>)}
+        </div>
       </div>
-      <ol class="service-process__steps">
-        {serviceHowTo.map((item, index) => <li><span>{String(index + 1).padStart(2, '0')}</span><div><h3>{item.name}</h3><p>{item.text}</p></div></li>)}
-      </ol>
-    </div>
-  </section>
+    </section>
 
-  <section class="service-faq" aria-labelledby="service-faq-title">
-    <div class="container">
-      <div class="service-faq__heading"><div><span class="eyebrow">FAQ · Batas layanan</span><h2 id="service-faq-title">Sebelum menghubungi kami.</h2></div><p>Jawaban singkat untuk membantu Anda menentukan informasi awal yang aman dan relevan untuk dibawa ke konsultasi.</p></div>
-      <div class="service-faq__grid">
-        {serviceFaq.map((item, index) => <article class:list={['service-faq-card', index === 0 && 'service-faq-card--featured']}><span>{String(index + 1).padStart(2, '0')}</span><h3>{item.question}</h3><p>{item.answer}</p></article>)}
+    <section class="service-assurance">
+      <div class="container service-assurance__inner">
+        <div><span class="eyebrow">Langkah pertama tanpa biaya</span><h2>Belum yakin dokumen Anda masuk kategori yang mana?</h2><p>Kirimkan nama dokumen, jenis alat atau bidang, kelas, dan tanggal berlakunya. Rita membantu konsultasi awal gratis setiap hari kerja pukul 09.00–17.00 WIB.</p></div>
+        <a href="https://wa.me/6285883583090?text=Halo%20Adyuta%20Academy%2C%20saya%20ingin%20konsultasi%20awal%20terkait%20layanan%20perpanjangan%20dokumen%20K3." target="_blank" rel="noopener noreferrer">Konsultasi gratis <span aria-hidden="true">↗</span></a>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="service-assurance">
-    <div class="container service-assurance__inner">
-      <div><span class="eyebrow">Langkah pertama tanpa biaya</span><h2>Belum yakin dokumen Anda masuk kategori yang mana?</h2><p>Kirimkan nama dokumen, jenis alat atau bidang, kelas, dan tanggal berlakunya. Rita membantu konsultasi awal gratis setiap hari kerja pukul 09.00–17.00 WIB.</p></div>
-      <a href="https://wa.me/6285883583090?text=Halo%20Adyuta%20Academy%2C%20saya%20ingin%20konsultasi%20awal%20terkait%20layanan%20perpanjangan%20dokumen%20K3." target="_blank" rel="noopener noreferrer">Konsultasi gratis <span aria-hidden="true">↗</span></a>
-    </div>
-  </section>
-
-  <section class="service-boundary">
-    <div class="container"><strong>Ruang lingkup dan kewenangan</strong><p>Adyuta Academy merupakan PJK3 Pembinaan dan menyediakan pendampingan proses administrasi/pengajuan sesuai cakupan, SOP, akses resmi, serta ketentuan yang berlaku. Adyuta Academy bukan instansi penerbit; verifikasi, persetujuan, dan penerbitan dokumen tetap menjadi kewenangan Kemnaker atau instansi terkait. Kelayakan setiap dokumen diperiksa sebelum penawaran dan proses dimulai.</p></div>
-  </section>
+    <section class="service-boundary">
+      <div class="container"><strong>Ruang lingkup dan kewenangan</strong><p>Adyuta Academy merupakan PJK3 Pembinaan dan menyediakan pendampingan proses administrasi/pengajuan sesuai cakupan, SOP, akses resmi, serta ketentuan yang berlaku. Adyuta Academy bukan instansi penerbit; verifikasi, persetujuan, dan penerbitan dokumen tetap menjadi kewenangan Kemnaker atau instansi terkait. Kelayakan setiap dokumen diperiksa sebelum penawaran dan proses dimulai.</p></div>
+    </section>
   </div>
 </SiteLayout>
 
 <script>
   const searchInput = document.querySelector<HTMLInputElement>('#service-search');
   const filterButtons = [...document.querySelectorAll<HTMLButtonElement>('[data-filter]')];
+  const resultsContainer = document.querySelector<HTMLElement>('#service-results');
+  const visibleCountEl = document.querySelector<HTMLElement>('#service-visible-count');
   const serviceCards = [...document.querySelectorAll<HTMLElement>('[data-service-card]')];
-  const serviceGroups = [...document.querySelectorAll<HTMLElement>('.service-group')];
+  const serviceGroups = [...document.querySelectorAll<HTMLElement>('[data-group]')];
   const emptyState = document.querySelector<HTMLElement>('#service-no-results');
+  const resetButton = document.querySelector<HTMLButtonElement>('#reset-services');
+  const parallaxFrames = [...document.querySelectorAll<HTMLElement>('[data-parallax-frame]')];
+  const reducedMotionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const visibleParallaxFrames = new Set<HTMLElement>();
+  let parallaxTicking = false;
   let activeFilter = 'all';
+
+  function updateParallax() {
+    parallaxTicking = false;
+    if (reducedMotionQuery.matches || window.innerWidth <= 700) {
+      for (const frame of parallaxFrames) {
+        frame.style.setProperty('--parallax-y', '0%');
+      }
+      return;
+    }
+    const vh = window.innerHeight || 1;
+    const isSearching = resultsContainer?.hasAttribute('data-searching') ?? false;
+    for (const frame of visibleParallaxFrames) {
+      if (frame.hidden || (frame.dataset.parallaxFrame === 'lead' && isSearching)) {
+        frame.style.setProperty('--parallax-y', '0%');
+        continue;
+      }
+      const rect = frame.getBoundingClientRect();
+      const progress = (rect.top + rect.height / 2 - vh / 2) / ((vh + rect.height) / 2);
+      const clamped = Math.max(-1, Math.min(1, progress));
+      frame.style.setProperty('--parallax-y', `${(clamped * -10).toFixed(2)}%`);
+    }
+  }
+
+  function requestParallaxUpdate() {
+    if (!parallaxTicking) {
+      parallaxTicking = true;
+      window.requestAnimationFrame(updateParallax);
+    }
+  }
+
+  if ('IntersectionObserver' in window && parallaxFrames.length) {
+    const parallaxObserver = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          const el = entry.target as HTMLElement;
+          if (entry.isIntersecting) visibleParallaxFrames.add(el);
+          else visibleParallaxFrames.delete(el);
+        }
+        requestParallaxUpdate();
+      },
+      { rootMargin: '120px 0px' },
+    );
+    for (const frame of parallaxFrames) parallaxObserver.observe(frame);
+  } else {
+    for (const frame of parallaxFrames) visibleParallaxFrames.add(frame);
+  }
+
+  window.addEventListener('scroll', requestParallaxUpdate, { passive: true });
+  window.addEventListener('resize', requestParallaxUpdate, { passive: true });
+  reducedMotionQuery.addEventListener?.('change', requestParallaxUpdate);
 
   function filterServices() {
     const query = searchInput?.value.trim().toLocaleLowerCase('id-ID') ?? '';
+    resultsContainer?.toggleAttribute('data-searching', query.length > 0);
     let visibleCount = 0;
     for (const card of serviceCards) {
       const matchesQuery = (card.dataset.search ?? '').includes(query);
@@ -232,8 +564,12 @@ const serviceHowTo = [
       const hasVisibleCard = group.querySelector<HTMLElement>('[data-service-card]:not([hidden])') !== null;
       group.hidden = !hasVisibleCard;
     }
+    if (visibleCountEl) visibleCountEl.textContent = String(visibleCount);
     if (emptyState) emptyState.hidden = visibleCount > 0;
+    requestParallaxUpdate();
   }
+
+  updateParallax();
 
   for (const button of filterButtons) {
     button.addEventListener('click', () => {
@@ -247,6 +583,11 @@ const serviceHowTo = [
     });
   }
   searchInput?.addEventListener('input', filterServices);
+  resetButton?.addEventListener('click', () => {
+    if (searchInput) searchInput.value = '';
+    filterButtons.find((item) => item.dataset.filter === 'all')?.click();
+    searchInput?.focus();
+  });
   document.addEventListener('keydown', (event) => {
     if (event.key === '/' && !event.ctrlKey && !event.metaKey && !event.altKey && !(event.target instanceof HTMLInputElement) && !(event.target instanceof HTMLTextAreaElement)) {
       event.preventDefault();
@@ -268,6 +609,9 @@ const serviceHowTo = [
   .service-hero-index span:first-child { color: var(--service-orange); font-size: 1.35rem; letter-spacing: -.04em; }
   .service-hero-index i { width: 68px; height: 1px; background: rgb(255 255 255 / 55%); }
   .eyebrow { display: inline-block; color: var(--color-orange); font-size: .68rem; font-weight: 850; letter-spacing: .13em; text-transform: uppercase; }
+  .eyebrow--mint { color: var(--color-green-light); }
+  .eyebrow--orange { color: #ff9b6a; }
+
   .service-intro { position: relative; padding-block: clamp(58px, 8vw, 104px); background: var(--color-paper, #f5f3ed); }
   .service-intro::before { position: absolute; top: 0; left: 0; width: clamp(80px, 14vw, 220px); height: 4px; content: ''; background: linear-gradient(90deg, var(--service-orange), var(--service-green)); }
   .service-intro__inner { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(280px, .8fr); gap: clamp(32px, 7vw, 100px); align-items: end; }
@@ -276,70 +620,936 @@ const serviceHowTo = [
   .service-stats { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--color-line); border-bottom: 1px solid var(--color-line); }
   .service-stats div { display: grid; gap: 5px; padding: 18px 12px 18px 0; }
   .service-stats div + div { padding-left: 16px; border-left: 1px solid var(--color-line); }
-  .service-stats strong { color: var(--color-ink); font-size: clamp(1.7rem, 3vw, 2.35rem); line-height: 1; letter-spacing: -.06em; }
+  .service-stats strong { color: var(--color-ink); font-size: clamp(1.7rem, 3vw, 2.35rem); line-height: 1; letter-spacing: -.06em; font-variant-numeric: tabular-nums; }
   .service-stats span { color: var(--color-muted); font-size: .68rem; line-height: 1.3; }
-  .service-priorities { padding-block: clamp(62px, 8vw, 106px); color: white; background: var(--color-deep, #203743); }
-  .service-priorities .eyebrow, .service-priorities .section-heading > p { color: #b9cbc5; }
-  .service-priorities .section-heading h2 { color: white; }
-  .section-heading { display: flex; justify-content: space-between; gap: 34px; align-items: end; margin-bottom: 30px; }
+
+  /* Dark Photo-Forward Command Deck — Priority Services */
+  .service-priorities {
+    padding-block: clamp(64px, 8vw, 104px);
+    color: var(--color-paper);
+    background: #0e1b24;
+    border-top: 1px solid rgb(245 243 237 / 12%);
+    border-bottom: 1px solid rgb(245 243 237 / 12%);
+  }
+  .section-heading { display: flex; justify-content: space-between; gap: 34px; align-items: end; margin-bottom: 34px; }
   .section-heading h2 { margin-bottom: 0; }
-  .section-heading > p { max-width: 390px; font-size: .86rem; }
-  .priority-grid { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(280px, .65fr); gap: 16px; align-items: stretch; }
-  .priority-card { display: flex; flex-direction: column; min-height: 370px; padding: clamp(22px, 3vw, 36px); border: 1px solid rgb(255 255 255 / 18%); background: rgb(255 255 255 / 8%); box-shadow: inset 0 1px rgb(255 255 255 / 10%); }
-  .priority-card--featured { min-height: 450px; color: #fff; border-color: var(--service-orange); background: linear-gradient(145deg, rgb(230 106 50 / 95%), rgb(152 67 38 / 92%)); }
-  .priority-card--supporting { margin-top: 58px; }
-  .priority-card__top, .priority-card__bottom { display: flex; justify-content: space-between; align-items: center; gap: 14px; }
-  .priority-card__top { color: #b9cbc5; font-size: .65rem; font-weight: 850; letter-spacing: .1em; }
-  .priority-card--featured .priority-card__top { color: #fff0e6; }
-  .priority-card__status { padding: 6px 9px; color: #236b4b; background: #e2f1e8; font-size: .65rem; letter-spacing: 0; }
-  .priority-card__main { margin-block: auto; padding-block: 32px; }
-  .priority-card__main h3 { max-width: 520px; margin: 12px 0; font-size: clamp(1.55rem, 2.7vw, 2.3rem); line-height: 1.06; letter-spacing: -.05em; }
-  .priority-card__main p { max-width: 58ch; margin: 0; color: #c9d8d2; font-size: .88rem; line-height: 1.65; }
-  .priority-card--featured .priority-card__main p { color: #c4d0d0; }
-  .priority-card__bottom { padding-top: 20px; border-top: 1px solid rgb(255 255 255 / 22%); }
-  .priority-card--featured .priority-card__bottom { border-color: rgb(255 255 255 / 30%); }
-  .priority-card__bottom > div { display: grid; gap: 4px; }
-  .priority-card__bottom > div > span, .priority-card__bottom small { color: var(--color-muted); font-size: .68rem; }
-  .priority-card--featured .priority-card__bottom > div > span, .priority-card--featured .priority-card__bottom small { color: #fff0e6; }
-  .priority-card__bottom strong { font-size: 1.3rem; letter-spacing: -.04em; }
-  .priority-card__bottom a { display: inline-flex; gap: 12px; align-items: center; color: var(--color-ink); font-size: .78rem; font-weight: 850; }
-  .priority-card--featured .priority-card__bottom a { color: #ffb17f; }
-  .priority-card__bottom a:hover { text-decoration: underline; text-underline-offset: 4px; }
-  .service-directory { padding-block: clamp(62px, 8vw, 108px); background: var(--color-paper, #f5f3ed); }
-  .section-heading--directory { margin-bottom: 26px; }
-  .directory-controls { display: grid; gap: 18px; margin-bottom: 42px; padding: 18px; border: 1px solid var(--color-line); background: #fff; }
-  .service-search { display: flex; align-items: center; gap: 12px; min-height: 50px; padding: 0 14px; border: 1px solid var(--color-line); background: var(--color-paper, #f5f3ed); }
-  .service-search svg { width: 19px; flex: 0 0 19px; fill: none; stroke: currentColor; stroke-width: 1.7; color: var(--color-muted); }
-  .service-search input { width: 100%; min-width: 0; border: 0; outline: 0; color: var(--color-ink); background: transparent; font: inherit; font-size: .88rem; }
-  .service-search kbd { padding: 3px 7px; border: 1px solid var(--color-line); color: var(--color-muted); font: inherit; font-size: .7rem; }
-  .service-filters { display: flex; flex-wrap: wrap; gap: 8px; }
-  .service-filters button { display: inline-flex; align-items: center; gap: 9px; padding: 9px 12px; border: 1px solid var(--color-line); color: var(--color-muted); background: white; font: inherit; font-size: .74rem; font-weight: 750; cursor: pointer; }
-  .service-filters button span { color: var(--color-orange); font-size: .68rem; }
-  .service-filters button:hover, .service-filters button.is-active { border-color: var(--color-ink); color: white; background: var(--color-ink); }
-  .service-group { position: relative; margin-top: 58px; padding-left: clamp(0px, 3vw, 44px); }
-  .service-group::before { position: absolute; top: 0; bottom: 0; left: 0; width: 3px; content: ''; background: linear-gradient(var(--service-orange), var(--service-green)); opacity: .65; }
-  .service-group__heading { display: flex; justify-content: space-between; align-items: end; gap: 24px; margin-bottom: 18px; padding-bottom: 16px; border-bottom: 1px solid var(--color-line); }
-  .service-group__heading h3 { margin: 8px 0 5px; color: var(--color-ink); font-size: clamp(1.45rem, 2.5vw, 2rem); letter-spacing: -.045em; }
-  .service-group__heading p { max-width: 65ch; margin: 0; color: var(--color-muted); font-size: .83rem; line-height: 1.6; }
-  .service-group__count { flex: 0 0 auto; color: var(--color-muted); font-size: .63rem; font-weight: 850; letter-spacing: .12em; }
-  .service-card-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
-  .service-card { display: flex; flex-direction: column; min-height: 270px; padding: 20px; border: 1px solid var(--color-line); background: #fff; transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; }
-  .service-card:hover { transform: translateY(-5px); border-color: var(--service-orange); box-shadow: 0 18px 34px rgb(20 35 45 / 10%); }
-  .service-card--lead { grid-column: span 2; min-height: 236px; background: linear-gradient(135deg, #fff, #f8efe8); }
-  .service-card__meta { display: flex; justify-content: space-between; align-items: start; gap: 8px; color: var(--color-muted); font-size: .62rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }
-  .service-state { flex: 0 0 auto; padding: 4px 6px; color: #59656b; background: #edf0ef; font-size: .58rem; letter-spacing: 0; }
-  .service-state--active { color: #236b4b; background: #e2f1e8; }
-  .service-state--consultation { color: #8a552d; background: #fff0e4; }
-  .service-card h4 { margin: 22px 0 9px; color: var(--color-ink); font-size: 1.12rem; line-height: 1.2; letter-spacing: -.035em; }
-  .service-card h4 a:hover { color: var(--color-orange); }
-  .service-card > p { margin: 0 0 20px; color: var(--color-muted); font-size: .78rem; line-height: 1.6; }
-  .service-card__footer { display: flex; justify-content: space-between; align-items: end; gap: 10px; margin-top: auto; padding-top: 14px; border-top: 1px solid var(--color-line); }
-  .service-card__footer strong { color: var(--color-ink); font-size: .83rem; }
-  .service-card__footer small { color: var(--color-muted); font-size: .65rem; font-weight: 500; }
-  .service-card__price-note { color: var(--color-muted); font-size: .68rem; }
-  .service-card__footer a { display: inline-flex; gap: 8px; color: var(--color-ink); font-size: .72rem; font-weight: 850; white-space: nowrap; }
-  .service-card__footer a span { color: var(--color-orange); }
-  .service-no-results { padding: 28px; border: 1px dashed var(--color-line); color: var(--color-muted); text-align: center; }
+  .section-heading > p { max-width: 410px; font-size: .9rem; line-height: 1.65; }
+  .section-heading--dark h2 { color: var(--color-paper); }
+  .section-heading--dark > p { color: #c3d3d9; }
+
+  .priority-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    align-items: stretch;
+  }
+  .priority-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-height: 440px;
+    overflow: hidden;
+    border: 1px solid rgb(245 243 237 / 18%);
+    border-bottom: 3px solid var(--color-orange);
+    background: #10202b;
+    color: var(--color-paper);
+    transition: border-color .22s ease;
+  }
+  .priority-card--secondary { border-bottom-color: var(--color-green-light); }
+  .priority-card:hover { border-color: var(--color-orange); }
+  .priority-card:has(.priority-card__cta:focus-visible) {
+    outline: 3px solid var(--color-green-light);
+    outline-offset: -3px;
+  }
+  .priority-card__backdrop {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    margin: 0;
+    overflow: hidden;
+  }
+  .priority-card__backdrop img {
+    position: relative;
+    top: -13%;
+    width: 100%;
+    height: 126%;
+    object-fit: cover;
+    object-position: 70% center;
+    translate: 0 var(--parallax-y, 0%);
+    scale: 1;
+    will-change: translate;
+    transition: scale .48s cubic-bezier(.2,.8,.2,1);
+  }
+  .priority-card:hover .priority-card__backdrop img { scale: 1.035; }
+  .priority-card__scrim {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background:
+      linear-gradient(96deg, rgb(14 27 36 / 84%) 0%, rgb(14 27 36 / 62%) 52%, rgb(14 27 36 / 12%) 100%),
+      linear-gradient(180deg, rgb(14 27 36 / 18%) 0%, transparent 22%, transparent 65%, rgb(14 27 36 / 74%) 100%);
+    pointer-events: none;
+  }
+  .priority-card__content {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: clamp(22px, 3vw, 32px);
+  }
+  .priority-card__top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid rgb(245 243 237 / 16%);
+  }
+  .priority-card__code {
+    color: #c3d3d9;
+    font-size: .7rem;
+    font-weight: 850;
+    letter-spacing: .14em;
+    font-variant-numeric: tabular-nums;
+  }
+  .priority-card__main { margin-block: auto; padding-block: 26px; }
+  .priority-card__eyebrow {
+    display: inline-block;
+    color: #ff9b6a;
+    font-size: .68rem;
+    font-weight: 850;
+    letter-spacing: .14em;
+  }
+  .priority-card--secondary .priority-card__eyebrow { color: var(--color-green-light); }
+  .priority-card__main h3 {
+    max-width: 18ch;
+    margin: 10px 0 12px;
+    color: var(--color-paper);
+    font-size: clamp(1.6rem, 2.5vw, 2.25rem);
+    line-height: 1.08;
+    letter-spacing: -.045em;
+  }
+  .priority-card__main p {
+    max-width: 48ch;
+    margin: 0;
+    color: #c3d3d9;
+    font-size: .9rem;
+    line-height: 1.62;
+  }
+  .priority-card__includes {
+    display: grid;
+    gap: 7px;
+    max-width: 46ch;
+    margin: 18px 0 0;
+    padding: 14px 0 0;
+    list-style: none;
+    border-top: 1px solid rgb(245 243 237 / 16%);
+  }
+  .priority-card__includes li {
+    position: relative;
+    padding-left: 16px;
+    color: #e5ecef;
+    font-size: .8rem;
+    line-height: 1.45;
+  }
+  .priority-card__includes li::before {
+    position: absolute;
+    top: .55em;
+    left: 0;
+    width: 6px;
+    height: 6px;
+    background: var(--color-green-light);
+    content: '';
+  }
+  .priority-card__bottom {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 16px;
+    padding-top: 20px;
+    border-top: 1px solid rgb(245 243 237 / 18%);
+  }
+  .priority-card__price { display: grid; gap: 3px; }
+  .priority-card__price > span { color: #c3d3d9; font-size: .7rem; font-weight: 700; letter-spacing: .04em; }
+  .priority-card__price strong {
+    color: var(--color-paper);
+    font-size: clamp(1.5rem, 2.4vw, 2rem);
+    line-height: 1.05;
+    letter-spacing: -.04em;
+    font-variant-numeric: tabular-nums;
+  }
+  .priority-card__price small { color: #c3d3d9; font-size: .72rem; }
+  .priority-card__cta {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    gap: 12px;
+    min-height: 46px;
+    padding: 0 18px;
+    background: var(--color-orange);
+    color: var(--color-ink);
+    font-size: .8rem;
+    font-weight: 850;
+    letter-spacing: .01em;
+    transition: background-color .18s ease;
+  }
+  .priority-card__cta:hover { background: #f2824b; }
+  .priority-card__cta:focus-visible { outline: none; }
+  .priority-card__cta::after { position: absolute; inset: 0; z-index: 1; content: ''; }
+  .priority-card__arrow { font-size: 1.05rem; transition: transform .2s ease; }
+  .priority-card:hover .priority-card__arrow { transform: translate(3px, -3px); }
+
+  /* Light Directory Toolbar Header + 6 Alternating Dark/Light Full-Bleed Bands */
+  .eyebrow--orange-dark { color: #b84718; }
+  .service-directory-header {
+    padding-block: clamp(56px, 7vw, 84px) clamp(32px, 4vw, 44px);
+    background: var(--color-paper);
+    color: var(--color-ink);
+    border-top: 1px solid rgb(20 35 45 / 12%);
+  }
+  .section-heading--directory { margin-bottom: 28px; }
+  .section-heading--directory h2 { color: var(--color-ink); }
+  .section-heading--directory > p { color: #4d5d65; }
+  .directory-controls {
+    display: grid;
+    gap: 0;
+    padding: 0;
+    border: 1px solid var(--color-ink);
+    border-radius: 2px;
+    background: var(--color-white);
+  }
+  .service-search {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 54px;
+    padding: 0 18px;
+    border-bottom: 1px solid rgb(20 35 45 / 16%);
+    background: var(--color-white);
+  }
+  .service-search svg { width: 19px; flex: 0 0 19px; fill: none; stroke: currentColor; stroke-width: 1.7; color: #b84718; }
+  .service-search input {
+    width: 100%;
+    min-width: 0;
+    border: 0;
+    outline: 0;
+    color: var(--color-ink);
+    background: transparent;
+    font: inherit;
+    font-size: .9rem;
+  }
+  .service-search input::placeholder { color: #52626a; }
+  .service-search kbd {
+    padding: 3px 8px;
+    border: 1px solid rgb(20 35 45 / 24%);
+    border-radius: 2px;
+    color: var(--color-ink);
+    background: var(--color-paper);
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: .72rem;
+    font-weight: 700;
+  }
+  .service-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 10px 12px;
+    background: #faf8f3;
+  }
+  .service-filters button {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    min-height: 44px;
+    padding: 0 11px;
+    border: 1px solid rgb(20 35 45 / 20%);
+    border-radius: 2px;
+    color: var(--color-ink);
+    background: var(--color-white);
+    font: inherit;
+    font-size: .74rem;
+    font-weight: 750;
+    cursor: pointer;
+    transition: background-color .18s ease, border-color .18s ease, color .18s ease;
+  }
+  .service-filters button span {
+    display: grid;
+    min-width: 22px;
+    height: 22px;
+    place-items: center;
+    padding-inline: 5px;
+    border-radius: 2px;
+    color: var(--color-ink);
+    background: #eae6dc;
+    font-size: .68rem;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+  }
+  .service-filters button:hover { border-color: var(--color-ink); color: #b84718; }
+  .service-filters button:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 2px; }
+  .service-filters button.is-active {
+    border-color: var(--color-ink);
+    color: var(--color-paper);
+    background: var(--color-ink);
+    box-shadow: inset 0 -3px 0 var(--color-orange);
+  }
+  .service-filters button.is-active span {
+    color: var(--color-ink);
+    background: var(--color-orange);
+  }
+
+  .service-results-meta {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    margin: 22px 0 0;
+    padding-bottom: 12px;
+    border-bottom: 1px solid rgb(20 35 45 / 16%);
+    color: #4d5d65;
+    font-size: .8rem;
+    font-variant-numeric: tabular-nums;
+  }
+  .service-results-meta p { margin: 0; }
+  .service-results-meta strong { color: var(--color-ink); }
+  .service-results-meta > span { color: var(--color-ink); font-size: .66rem; font-weight: 850; letter-spacing: .14em; }
+
+  .service-band {
+    position: relative;
+    padding-block: clamp(52px, 6.5vw, 86px);
+    border-top: 1px solid rgb(245 243 237 / 12%);
+  }
+  .service-band--dark {
+    background: var(--color-ink);
+    color: var(--color-paper);
+  }
+  .service-group--alat-berat-angkut.service-band--dark { background: #182d3a; }
+  .service-band--light {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    border-top: 1px solid rgb(20 35 45 / 14%);
+  }
+  .service-group--akses-vertikal.service-band--light { background: #faf9f5; }
+
+  .service-group__heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 24px;
+    margin-bottom: 18px;
+  }
+  .service-group__eyebrow {
+    display: inline-block;
+    color: #ff9b6a;
+    font-size: .68rem;
+    font-weight: 850;
+    letter-spacing: .14em;
+  }
+  .service-group__heading h3 {
+    margin: 8px 0 6px;
+    color: var(--color-paper);
+    font-size: clamp(1.5rem, 2.5vw, 2.15rem);
+    line-height: 1.08;
+    letter-spacing: -.04em;
+  }
+  .service-group__heading p {
+    max-width: 65ch;
+    margin: 0;
+    color: #c3d3d9;
+    font-size: .88rem;
+    line-height: 1.6;
+  }
+  .service-group__count {
+    flex: 0 0 auto;
+    color: var(--color-green-light);
+    font-size: .68rem;
+    font-weight: 850;
+    letter-spacing: .14em;
+    font-variant-numeric: tabular-nums;
+  }
+  .service-band--light .service-group__eyebrow { color: #b84718; }
+  .service-band--light .service-group__heading h3 { color: var(--color-ink); }
+  .service-band--light .service-group__heading p { color: #4d5d65; }
+  .service-band--light .service-group__count { color: #1b6656; }
+
+  .service-datum {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 10px 16px;
+    border-top: 2px solid var(--color-orange);
+    border-right: 1px solid rgb(245 243 237 / 18%);
+    border-left: 1px solid rgb(245 243 237 / 18%);
+    background: #1b3140;
+    color: var(--color-paper);
+    font-size: .7rem;
+    font-weight: 800;
+    letter-spacing: .12em;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .service-card-grid {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    grid-auto-flow: dense;
+    gap: 0;
+    padding: 1px 0 0 1px;
+  }
+
+  .service-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    min-height: 0;
+    margin: -1px 0 0 -1px;
+    overflow: hidden;
+    border: 1px solid rgb(245 243 237 / 18%);
+    background: #1b3140;
+    color: var(--color-paper);
+    transition: border-color .2s ease, background-color .2s ease;
+  }
+  .service-card--compact:nth-child(even),
+  .service-card--spec:nth-child(even) { background: var(--color-deep); }
+  .service-card::before {
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    z-index: 4;
+    height: 3px;
+    background: var(--color-orange);
+    content: '';
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform .28s cubic-bezier(.2,.8,.2,1);
+    pointer-events: none;
+  }
+  .service-card:hover,
+  .service-card:focus-within {
+    z-index: 2;
+    border-color: var(--color-orange);
+  }
+  .service-card:hover::before,
+  .service-card:focus-within::before { transform: scaleX(1); }
+  .service-card:has(.service-card__link:focus-visible) {
+    outline: 3px solid var(--color-green-light);
+    outline-offset: -3px;
+    z-index: 5;
+  }
+  .service-card:has(.service-card__link:focus-visible) .service-card__link:focus-visible { outline: none; }
+
+  /* Desktop 12-column topology per sector (zero orphan cells) */
+  .service-group--skp .service-card--lead { grid-column: span 7; grid-row: span 2; }
+  .service-group--skp .service-card--split { grid-column: span 5; }
+  .service-group--crane-lifting .service-card--lead,
+  .service-group--alat-berat-angkut .service-card--lead,
+  .service-group--akses-vertikal .service-card--lead,
+  .service-group--uap-ptp-teknisi .service-card--lead,
+  .service-group--panduan .service-card--lead {
+    grid-column: span 6;
+    grid-row: span 2;
+  }
+  .service-group--crane-lifting .service-card--split,
+  .service-group--alat-berat-angkut .service-card--split,
+  .service-group--akses-vertikal .service-card--split,
+  .service-group--uap-ptp-teknisi .service-card--split,
+  .service-group--panduan .service-card--split {
+    grid-column: span 6;
+  }
+  .service-card--spec { grid-column: span 4; }
+  .service-card--compact { grid-column: span 3; }
+
+  /* Card metadata header */
+  .service-card__meta {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 11px 16px;
+    border-bottom: 1px solid rgb(245 243 237 / 14%);
+    font-variant-numeric: tabular-nums;
+  }
+  .service-card__code {
+    min-width: 0;
+    overflow: hidden;
+    color: #c3d3d9;
+    font-size: .68rem;
+    font-weight: 800;
+    letter-spacing: .06em;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .service-card__code b { font-weight: 500; opacity: .78; }
+
+  /* Status badges (WCAG 2.2 AA verified on dark slate) */
+  .service-state {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 8px;
+    border: 1px solid transparent;
+    border-radius: 2px;
+    font-size: .64rem;
+    font-weight: 850;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .service-state i { width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+  .service-state--active { color: var(--color-green-light); border-color: rgb(140 232 201 / 40%); background: #0c2822; }
+  .service-state--consultation { color: #ffb482; border-color: rgb(255 180 130 / 38%); background: #2c1d13; }
+  .service-state--guide { color: #9ed0ff; border-color: rgb(158 208 255 / 38%); background: #13273b; }
+
+  /* Card media framing */
+  .service-card__media {
+    position: relative;
+    margin: 0;
+    overflow: hidden;
+    background: #0c1922;
+    aspect-ratio: 16 / 9;
+    border-bottom: 1px solid rgb(245 243 237 / 14%);
+  }
+  .service-card__media img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform .48s cubic-bezier(.2,.8,.2,1);
+  }
+  .service-card:hover .service-card__media img { transform: scale(1.04); }
+  .service-card__media figcaption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    z-index: 2;
+    padding: 4px 9px;
+    background: rgb(9 20 27 / 88%);
+    color: var(--color-paper);
+    font-size: .66rem;
+    font-weight: 800;
+    letter-spacing: .12em;
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Lead card full-bleed photo-forward treatment */
+  .service-card--lead { min-height: 430px; }
+  .service-card--lead .service-card__meta {
+    background: rgb(14 27 36 / 58%);
+  }
+  .service-card--lead .service-card__code {
+    color: #e5ecef;
+  }
+  .service-card--lead .service-card__backdrop {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    aspect-ratio: auto;
+    height: 100%;
+    border-bottom: 0;
+  }
+  .service-card--lead .service-card__backdrop img {
+    position: relative;
+    top: -13%;
+    height: 126%;
+    object-position: 70% center;
+    translate: 0 var(--parallax-y, 0%);
+    scale: 1;
+    will-change: translate;
+    transition: scale .48s cubic-bezier(.2,.8,.2,1);
+  }
+  .service-card--lead:hover .service-card__backdrop img {
+    transform: none;
+    scale: 1.035;
+  }
+  .service-card--lead .service-card__backdrop figcaption { display: none; }
+  .service-card__scrim {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(
+      180deg,
+      rgb(14 27 36 / 26%) 0%,
+      rgb(14 27 36 / 0%) 18%,
+      rgb(14 27 36 / 0%) 46%,
+      rgb(14 27 36 / 76%) 74%,
+      rgb(14 27 36 / 92%) 100%
+    );
+    pointer-events: none;
+  }
+
+  /* Card body & typography */
+  .service-card__body {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 18px 18px 16px;
+    background: transparent;
+  }
+  .service-card--lead .service-card__body {
+    justify-content: flex-end;
+    padding: 26px 26px 22px;
+    background: transparent;
+  }
+  .service-card__eyebrow {
+    color: var(--color-green-light);
+    font-size: .64rem;
+    font-weight: 850;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+  }
+  .service-card--lead .service-card__eyebrow { color: #ffad82; }
+  .service-card h4 {
+    margin: 8px 0 9px;
+    color: var(--color-paper);
+    font-size: clamp(1.04rem, 1.25vw, 1.2rem);
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -.03em;
+    text-wrap: balance;
+  }
+  .service-card--lead h4 {
+    max-width: 18ch;
+    font-size: clamp(1.5rem, 2.2vw, 2.05rem);
+    line-height: 1.1;
+    letter-spacing: -.04em;
+    text-shadow: 0 1px 10px rgb(9 20 27 / 55%);
+  }
+  .service-card--compact h4 { font-size: 1rem; }
+  .service-card__desc {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    margin: 0 0 14px;
+    color: #d5e3e9;
+    font-size: .84rem;
+    line-height: 1.56;
+  }
+  .service-card--lead .service-card__desc {
+    -webkit-line-clamp: 3;
+    max-width: 50ch;
+    font-size: .9rem;
+    line-height: 1.62;
+    text-shadow: 0 1px 10px rgb(9 20 27 / 55%);
+  }
+
+  .service-facts {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+    width: 100%;
+    margin: auto 0 0;
+    padding-top: 12px;
+    border-top: 1px solid rgb(245 243 237 / 14%);
+  }
+  .service-card--lead .service-facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px 18px;
+    margin: 6px 0 0;
+    padding-top: 14px;
+    border-top-color: rgb(245 243 237 / 20%);
+  }
+  .service-facts__item { min-width: 0; }
+  .service-facts dt {
+    margin: 0 0 3px;
+    color: #b8cbd4;
+    font-size: .64rem;
+    font-weight: 850;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+  }
+  .service-facts dd {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    margin: 0;
+    color: var(--color-paper);
+    font-size: .78rem;
+    font-weight: 600;
+    line-height: 1.42;
+  }
+
+  /* Card footer & CTA */
+  .service-card__footer {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: auto;
+    padding: 12px 18px;
+    border-top: 1px solid rgb(245 243 237 / 16%);
+    background: rgb(18 35 46 / 68%);
+  }
+  .service-card--lead .service-card__footer { padding: 14px 26px; }
+  .service-card--lead.service-card--has-tariff .service-card__footer {
+    border-top-color: var(--color-orange);
+    background: var(--color-orange);
+    color: var(--color-ink);
+  }
+  .service-card__price {
+    display: flex;
+    align-items: baseline;
+    gap: 6px;
+    font-variant-numeric: tabular-nums;
+  }
+  .service-card__price strong { font-size: .95rem; font-weight: 850; letter-spacing: -.02em; }
+  .service-card--lead.service-card--has-tariff .service-card__price strong { font-size: 1.15rem; }
+  .service-card__price small { font-size: .72rem; opacity: .88; }
+  .service-card__price-note { color: #c3d3d9; font-size: .74rem; }
+  .service-card__link {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    gap: 8px;
+    color: var(--color-paper);
+    font-size: .76rem;
+    font-weight: 850;
+    white-space: nowrap;
+  }
+  .service-card--lead.service-card--has-tariff .service-card__link { color: var(--color-ink); }
+  .service-card__link::after { position: absolute; inset: 0; z-index: 1; content: ''; }
+  .service-card__arrow { color: var(--color-orange); font-size: 1rem; transition: transform .2s ease; }
+  .service-card--lead.service-card--has-tariff .service-card__arrow { color: var(--color-ink); }
+  .service-card:hover .service-card__arrow { transform: translate(3px, -3px); }
+  .service-card:not(.service-card--has-tariff):hover .service-card__link { color: var(--color-green-light); }
+
+  /* Horizontal split layout on desktop (copy left, right-composed photo right) */
+  @media (min-width: 1025px) {
+    #service-results:not([data-searching]) .service-card--split {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(150px, 42%);
+      grid-template-rows: auto 1fr auto;
+    }
+    #service-results:not([data-searching]) .service-card--split .service-card__meta {
+      grid-column: 1 / -1;
+      grid-row: 1;
+    }
+    #service-results:not([data-searching]) .service-card--split .service-card__media {
+      grid-column: 2;
+      grid-row: 2 / 4;
+      aspect-ratio: auto;
+      height: 100%;
+      min-height: 190px;
+      border-bottom: 0;
+      border-left: 1px solid rgb(245 243 237 / 14%);
+    }
+    #service-results:not([data-searching]) .service-card--split .service-card__media img {
+      object-position: 68% center;
+    }
+    #service-results:not([data-searching]) .service-card--split .service-card__body {
+      grid-column: 1;
+      grid-row: 2;
+    }
+    #service-results:not([data-searching]) .service-card--split .service-card__footer {
+      grid-column: 1;
+      grid-row: 3;
+      margin-top: 0;
+    }
+  }
+
+  /* Search mode: uniform 3-up photo cards so partial matches align horizontally */
+  #service-results[data-searching] .service-card,
+  #service-results[data-searching] .service-card--lead {
+    display: flex;
+    flex-direction: column;
+    grid-column: span 4;
+    grid-row: auto;
+    min-height: 0;
+  }
+  #service-results[data-searching] .service-card--lead .service-card__scrim { display: none; }
+  #service-results[data-searching] .service-card--lead .service-card__backdrop {
+    position: relative;
+    inset: auto;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    border-bottom: 1px solid rgb(245 243 237 / 14%);
+  }
+  #service-results[data-searching] .service-card--lead .service-card__backdrop img {
+    position: static;
+    top: auto;
+    height: 100%;
+    object-position: center;
+    translate: none;
+    will-change: auto;
+  }
+  #service-results[data-searching] .service-card--lead .service-card__backdrop figcaption { display: block; }
+  #service-results[data-searching] .service-card--lead .service-card__body {
+    justify-content: flex-start;
+    padding: 18px 18px 16px;
+    background: transparent;
+  }
+  #service-results[data-searching] .service-card--lead .service-card__eyebrow { color: var(--color-green-light); }
+  #service-results[data-searching] .service-card--lead h4 {
+    max-width: none;
+    font-size: clamp(1.04rem, 1.25vw, 1.2rem);
+    line-height: 1.2;
+    letter-spacing: -.03em;
+    text-shadow: none;
+  }
+  #service-results[data-searching] .service-card--lead .service-card__desc {
+    -webkit-line-clamp: 2;
+    font-size: .84rem;
+    line-height: 1.56;
+    text-shadow: none;
+  }
+  #service-results[data-searching] .service-card--lead .service-facts {
+    grid-template-columns: minmax(0, 1fr);
+    margin: auto 0 0;
+    padding-top: 12px;
+  }
+  #service-results[data-searching] .service-card--lead .service-card__footer {
+    padding: 12px 18px;
+  }
+  #service-results[data-searching] .service-card--lead.service-card--has-tariff .service-card__price strong {
+    font-size: .95rem;
+  }
+
+  .service-empty-band {
+    padding-block: 56px;
+    background: var(--color-paper);
+    border-top: 1px solid rgb(20 35 45 / 14%);
+  }
+  .service-no-results {
+    padding: 56px 20px;
+    border: 1px dashed rgb(20 35 45 / 30%);
+    background: var(--color-white);
+    color: #4d5d65;
+    text-align: center;
+  }
+  .service-no-results > span { color: #b84718; font-size: 2rem; }
+  .service-no-results h3 { margin: 10px 0 6px; color: var(--color-ink); }
+  .service-no-results p { margin: 0 0 18px; font-size: .9rem; }
+  .service-no-results button {
+    min-height: 44px;
+    padding: 10px 18px;
+    border: 1px solid var(--color-ink);
+    background: var(--color-ink);
+    color: var(--color-paper);
+    font: inherit;
+    font-size: .82rem;
+    font-weight: 850;
+    cursor: pointer;
+  }
+  .service-no-results button:hover { background: var(--color-deep); }
+
+  /* Light band theme overrides — lead card stays dark photo-forward anchor */
+  .service-band--light .service-datum {
+    border-top: 2px solid var(--color-ink);
+    border-right-color: rgb(20 35 45 / 22%);
+    border-left-color: rgb(20 35 45 / 22%);
+    background: #eae6dc;
+    color: var(--color-ink);
+  }
+  .service-band--light .service-card:not(.service-card--lead) {
+    border-color: rgb(20 35 45 / 22%);
+    background: var(--color-white);
+    color: var(--color-ink);
+  }
+  .service-band--light .service-card--compact:not(.service-card--lead):nth-child(even),
+  .service-band--light .service-card--spec:not(.service-card--lead):nth-child(even) {
+    background: #f9f7f2;
+  }
+  .service-band--light .service-card:not(.service-card--lead):hover,
+  .service-band--light .service-card:not(.service-card--lead):focus-within {
+    border-color: var(--color-orange);
+  }
+  .service-band--light .service-card:not(.service-card--lead):has(.service-card__link:focus-visible) {
+    outline-color: var(--color-focus);
+  }
+  .service-band--light .service-card:not(.service-card--lead) .service-card__meta {
+    border-bottom-color: rgb(20 35 45 / 14%);
+  }
+  .service-band--light .service-card:not(.service-card--lead) .service-card__code {
+    color: #4d5d65;
+  }
+  .service-band--light .service-card:not(.service-card--lead) .service-state--active {
+    color: #145c44;
+    border-color: #9fd7be;
+    background: #e6f5ee;
+  }
+  .service-band--light .service-card:not(.service-card--lead) .service-state--consultation {
+    color: #9a4112;
+    border-color: #ecc4a5;
+    background: #fdf0e5;
+  }
+  .service-band--light .service-card:not(.service-card--lead) .service-state--guide {
+    color: #1a4f7a;
+    border-color: #b7d2ec;
+    background: #eaf2fb;
+  }
+  .service-band--light .service-card:not(.service-card--lead) .service-card__media {
+    border-color: rgb(20 35 45 / 14%);
+  }
+  .service-band--light .service-card:not(.service-card--lead) .service-card__body {
+    background: transparent;
+  }
+  .service-band--light .service-card:not(.service-card--lead) .service-card__eyebrow {
+    color: #1b6656;
+  }
+  .service-band--light .service-card:not(.service-card--lead) h4 {
+    color: var(--color-ink);
+  }
+  .service-band--light .service-card:not(.service-card--lead) .service-card__desc {
+    color: #4d5d65;
+  }
+  .service-band--light .service-card:not(.service-card--lead) .service-facts {
+    border-top-color: rgb(20 35 45 / 14%);
+  }
+  .service-band--light .service-card:not(.service-card--lead) .service-facts dt {
+    color: #52626a;
+  }
+  .service-band--light .service-card:not(.service-card--lead) .service-facts dd {
+    color: var(--color-ink);
+  }
+  .service-band--light .service-card:not(.service-card--lead) .service-card__footer {
+    border-top-color: rgb(20 35 45 / 14%);
+    background: transparent;
+    color: var(--color-ink);
+  }
+  .service-band--light .service-card:not(.service-card--lead) .service-card__price-note {
+    color: #52626a;
+  }
+  .service-band--light .service-card:not(.service-card--lead) .service-card__link {
+    color: var(--color-ink);
+  }
+  .service-band--light .service-card:not(.service-card--lead) .service-card__arrow {
+    color: #b84718;
+  }
+  .service-band--light .service-card:not(.service-card--lead):hover .service-card__link {
+    color: #b84718;
+  }
+  .service-band--light .service-card--lead {
+    border-color: var(--color-ink);
+    background: var(--color-ink);
+    color: var(--color-paper);
+  }
+  #service-results[data-searching] .service-band--light .service-card--lead {
+    background: #1b3140;
+  }
+  @media (min-width: 1025px) {
+    #service-results:not([data-searching]) .service-band--light .service-card--split .service-card__media {
+      border-left-color: rgb(20 35 45 / 14%);
+    }
+  }
+  @media (max-width: 1024px) {
+    #service-results:not([data-searching]) .service-band--light .service-card:last-child .service-card__media {
+      border-left-color: rgb(20 35 45 / 14%);
+    }
+  }
+
+  /* Lower sections preserved */
   .service-process { position: relative; padding-block: clamp(62px, 8vw, 104px); color: white; background: #162c35; }
   .service-process::before { position: absolute; top: 0; right: 0; width: 33%; height: 100%; content: ''; opacity: .3; background: radial-gradient(circle at 70% 30%, rgb(63 141 104 / 45%), transparent 65%); pointer-events: none; }
   .service-process__heading { position: relative; z-index: 1; display: flex; justify-content: space-between; gap: 34px; align-items: end; margin-bottom: 52px; }
@@ -374,7 +1584,190 @@ const serviceHowTo = [
   .service-boundary p { max-width: 110ch; margin: 6px 0 0; color: var(--color-muted); font-size: .75rem; line-height: 1.65; }
   .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
   [hidden] { display: none !important; }
-  @media(max-width:900px) { .service-intro__inner { grid-template-columns: 1fr; gap: 28px; } .service-card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .service-process__steps { grid-template-columns: repeat(2, 1fr); row-gap: 36px; } .service-process__steps::before { display: none; } .service-faq__grid { grid-template-columns: 1fr 1fr; } .service-faq-card--featured { grid-column: span 2; } }
-  @media(max-width:650px) { .service-hero-index, .service-hero-frame::after { display: none; } .section-heading, .service-group__heading, .service-assurance__inner, .service-process__heading, .service-faq__heading { align-items: start; flex-direction: column; } .section-heading { gap: 12px; } .priority-grid, .service-card-grid, .service-process__steps, .service-faq__grid { grid-template-columns: 1fr; } .priority-card, .priority-card--featured { min-height: 300px; } .priority-card--supporting { margin-top: 0; } .service-group { padding-left: 18px; } .service-group__count { margin-top: 8px; } .service-card--lead { grid-column: auto; min-height: 270px; } .service-faq-card, .service-faq-card--featured { grid-column: auto; min-height: 0; } .service-faq-card h3 { margin-top: 34px; } .service-assurance a { width: 100%; justify-content: space-between; } .service-stats span { max-width: 90px; } }
-  @media(prefers-reduced-motion:reduce) { .service-card { transition: none; } .service-card:hover { transform: none; } }
+
+  /* Tablet */
+  @media (max-width: 1024px) {
+    .service-intro__inner { grid-template-columns: 1fr; gap: 28px; }
+    .priority-grid { grid-template-columns: 1fr; }
+    .priority-card { min-height: 360px; }
+    .service-card-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+    .service-card,
+    .service-group .service-card--split,
+    .service-group .service-card--spec,
+    .service-group .service-card--compact {
+      display: flex;
+      flex-direction: column;
+      grid-column: span 3;
+      grid-row: auto;
+    }
+    .service-group .service-card--lead {
+      grid-column: span 6;
+      grid-row: auto;
+      min-height: 340px;
+    }
+    /* Balance odd-remaining groups on tablet with zero orphan cells */
+    #service-results:not([data-searching]) .service-group--crane-lifting .service-card:last-child,
+    #service-results:not([data-searching]) .service-group--alat-berat-angkut .service-card:last-child,
+    #service-results:not([data-searching]) .service-group--akses-vertikal .service-card:last-child,
+    #service-results:not([data-searching]) .service-group--uap-ptp-teknisi .service-card:last-child,
+    #service-results:not([data-searching]) .service-group--panduan .service-card:last-child {
+      display: grid;
+      grid-column: span 6;
+      grid-template-columns: minmax(0, 1fr) minmax(180px, 44%);
+      grid-template-rows: auto 1fr auto;
+    }
+    #service-results:not([data-searching]) .service-group--crane-lifting .service-card:last-child .service-card__meta,
+    #service-results:not([data-searching]) .service-group--alat-berat-angkut .service-card:last-child .service-card__meta,
+    #service-results:not([data-searching]) .service-group--akses-vertikal .service-card:last-child .service-card__meta,
+    #service-results:not([data-searching]) .service-group--uap-ptp-teknisi .service-card:last-child .service-card__meta,
+    #service-results:not([data-searching]) .service-group--panduan .service-card:last-child .service-card__meta {
+      grid-column: 1 / -1;
+      grid-row: 1;
+    }
+    #service-results:not([data-searching]) .service-group--crane-lifting .service-card:last-child .service-card__media,
+    #service-results:not([data-searching]) .service-group--alat-berat-angkut .service-card:last-child .service-card__media,
+    #service-results:not([data-searching]) .service-group--akses-vertikal .service-card:last-child .service-card__media,
+    #service-results:not([data-searching]) .service-group--uap-ptp-teknisi .service-card:last-child .service-card__media,
+    #service-results:not([data-searching]) .service-group--panduan .service-card:last-child .service-card__media {
+      grid-column: 2;
+      grid-row: 2 / 4;
+      aspect-ratio: auto;
+      height: 100%;
+      min-height: 190px;
+      border-bottom: 0;
+      border-left: 1px solid rgb(245 243 237 / 14%);
+    }
+    #service-results:not([data-searching]) .service-group--crane-lifting .service-card:last-child .service-card__body,
+    #service-results:not([data-searching]) .service-group--alat-berat-angkut .service-card:last-child .service-card__body,
+    #service-results:not([data-searching]) .service-group--akses-vertikal .service-card:last-child .service-card__body,
+    #service-results:not([data-searching]) .service-group--uap-ptp-teknisi .service-card:last-child .service-card__body,
+    #service-results:not([data-searching]) .service-group--panduan .service-card:last-child .service-card__body {
+      grid-column: 1;
+      grid-row: 2;
+    }
+    #service-results:not([data-searching]) .service-group--crane-lifting .service-card:last-child .service-card__footer,
+    #service-results:not([data-searching]) .service-group--alat-berat-angkut .service-card:last-child .service-card__footer,
+    #service-results:not([data-searching]) .service-group--akses-vertikal .service-card:last-child .service-card__footer,
+    #service-results:not([data-searching]) .service-group--uap-ptp-teknisi .service-card:last-child .service-card__footer,
+    #service-results:not([data-searching]) .service-group--panduan .service-card:last-child .service-card__footer {
+      grid-column: 1;
+      grid-row: 3;
+      margin-top: 0;
+    }
+    #service-results[data-searching] .service-card,
+    #service-results[data-searching] .service-group .service-card--lead {
+      grid-column: span 3;
+      min-height: 0;
+    }
+    .service-process__steps { grid-template-columns: repeat(2, 1fr); row-gap: 36px; }
+    .service-process__steps::before { display: none; }
+    .service-faq__grid { grid-template-columns: 1fr 1fr; }
+    .service-faq-card--featured { grid-column: span 2; }
+  }
+
+  /* Mobile */
+  @media (max-width: 700px) {
+    .service-hero-index, .service-hero-frame::after { display: none; }
+    .section-heading, .service-group__heading, .service-assurance__inner, .service-process__heading, .service-faq__heading {
+      align-items: start;
+      flex-direction: column;
+    }
+    .section-heading { gap: 12px; }
+    .priority-card__bottom { flex-direction: column; align-items: stretch; }
+    .priority-card__cta { justify-content: space-between; width: 100%; }
+    .service-search kbd { display: none; }
+    .service-filters { flex-wrap: nowrap; overflow-x: auto; padding: 10px 12px 12px; scrollbar-width: thin; }
+    .service-filters button { flex-shrink: 0; }
+    .service-results-meta > span { display: none; }
+    .service-datum { flex-direction: column; align-items: flex-start; gap: 4px; padding: 10px 14px; }
+    .service-card-grid { grid-template-columns: 1fr; }
+    .service-card,
+    .service-group .service-card--lead,
+    .service-group .service-card--split,
+    .service-group .service-card--spec,
+    .service-group .service-card--compact,
+    #service-results:not([data-searching]) .service-group--crane-lifting .service-card:last-child,
+    #service-results:not([data-searching]) .service-group--alat-berat-angkut .service-card:last-child,
+    #service-results:not([data-searching]) .service-group--akses-vertikal .service-card:last-child,
+    #service-results:not([data-searching]) .service-group--uap-ptp-teknisi .service-card:last-child,
+    #service-results:not([data-searching]) .service-group--panduan .service-card:last-child,
+    #service-results[data-searching] .service-card,
+    #service-results[data-searching] .service-group .service-card--lead {
+      display: flex;
+      flex-direction: column;
+      grid-column: auto;
+      grid-row: auto;
+      min-height: 0;
+    }
+    .service-card--lead .service-card__scrim { display: none; }
+    .service-card--lead .service-card__backdrop,
+    #service-results:not([data-searching]) .service-group--crane-lifting .service-card:last-child .service-card__media,
+    #service-results:not([data-searching]) .service-group--alat-berat-angkut .service-card:last-child .service-card__media,
+    #service-results:not([data-searching]) .service-group--akses-vertikal .service-card:last-child .service-card__media,
+    #service-results:not([data-searching]) .service-group--uap-ptp-teknisi .service-card:last-child .service-card__media,
+    #service-results:not([data-searching]) .service-group--panduan .service-card:last-child .service-card__media {
+      position: relative;
+      inset: auto;
+      aspect-ratio: 16 / 9;
+      height: auto;
+      min-height: 0;
+      border-left: 0;
+      border-bottom: 1px solid rgb(245 243 237 / 14%);
+    }
+    .priority-card__backdrop img,
+    .service-card--lead .service-card__backdrop img {
+      position: static;
+      top: auto;
+      height: 100%;
+      translate: none;
+      will-change: auto;
+    }
+    .service-card--lead .service-card__backdrop img { object-position: center; }
+    .service-card--lead .service-card__backdrop figcaption { display: block; }
+    .service-card--lead .service-card__body { justify-content: flex-start; padding: 18px 18px 16px; background: transparent; }
+    .service-band--light .service-card--lead { background: #1b3140; }
+    .service-band--light .service-card:last-child .service-card__media { border-left: 0; border-bottom-color: rgb(20 35 45 / 14%); }
+    .service-card--lead .service-facts { grid-template-columns: minmax(0, 1fr); }
+    .service-card--lead .service-card__footer { padding: 12px 18px; }
+    .service-card--lead h4 { max-width: none; font-size: 1.32rem; text-shadow: none; }
+    .service-card--lead .service-card__desc { text-shadow: none; }
+    .service-process__steps, .service-faq__grid { grid-template-columns: 1fr; }
+    .service-faq-card, .service-faq-card--featured { grid-column: auto; min-height: 0; }
+    .service-faq-card h3 { margin-top: 34px; }
+    .service-assurance a { width: 100%; justify-content: space-between; }
+    .service-stats span { max-width: 90px; }
+  }
+
+  @media (hover: none) {
+    .service-card:hover { z-index: auto; border-color: rgb(245 243 237 / 18%); }
+    .service-band--light .service-card:not(.service-card--lead):hover { border-color: rgb(20 35 45 / 22%); }
+    .service-band--light .service-card--lead:hover { border-color: var(--color-ink); }
+    .service-card:hover::before { transform: scaleX(0); }
+    .service-card:hover .service-card__media img { transform: none; }
+    .priority-card:hover .priority-card__backdrop img,
+    .service-card--lead:hover .service-card__backdrop img { scale: 1; }
+    .service-card:hover .service-card__arrow,
+    .priority-card:hover .priority-card__arrow { transform: none; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .priority-card,
+    .priority-card__cta,
+    .priority-card__arrow,
+    .service-card,
+    .service-card::before,
+    .service-card__media img,
+    .service-card__arrow,
+    .service-filters button { transition: none; }
+    .priority-card__backdrop img,
+    .service-card--lead .service-card__backdrop img {
+      position: static;
+      top: auto;
+      height: 100%;
+      translate: none;
+      scale: 1;
+      transition: none;
+      will-change: auto;
+    }
+  }
 </style>

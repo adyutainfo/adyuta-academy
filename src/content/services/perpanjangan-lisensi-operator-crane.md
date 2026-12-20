@@ -6,8 +6,11 @@ serviceSlug: "perpanjangan-lisensi-operator-crane"
 slug: "perpanjangan-lisensi-operator-crane"
 title: "Perpanjangan Lisensi K3 Operator Keran Angkat (Crane)"
 description: "Perpanjangan Lisensi K3 Operator Keran Angkat (Crane) adalah layanan informasi dan konsultasi awal untuk memeriksa kategori dokumen, persyaratan, masa berlaku, dan kelayakan pendampingan perpanjangan sesuai ketentuan yang berlaku."
+featuredImage:
+  src: "/images/hero/layanan-perpanjangan-lisensi-operator-crane.webp"
+  alt: "Layanan Perpanjangan Lisensi K3 Operator Keran Angkat (Crane) Kemnaker bersama Adyuta Academy."
 pubDate: "2026-12-13T10:00:01Z"
-updatedDate: "2026-12-13T10:00:02Z"
+updatedDate: "2026-12-20T17:35:02Z"
 draft: false
 hero:
   eyebrow: "Layanan konsultasi perpanjangan Lisensi K3"

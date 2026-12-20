@@ -6,8 +6,11 @@ serviceSlug: "perpanjangan-skp-ahli-k3"
 slug: "perpanjangan-skp-ahli-k3"
 title: "Perpanjangan SKP Ahli K3 Umum"
 description: "Perpanjangan SKP Ahli K3 Umum adalah layanan informasi, konsultasi awal, dan pendampingan proses pengajuan melalui Adyuta Academy sebagai PJK3 Pembinaan. Kebutuhan Ahli K3 spesialis diperiksa terpisah."
+featuredImage:
+  src: "/images/hero/layanan-perpanjangan-skp-ahli-k3.webp"
+  alt: "Layanan Perpanjangan SKP Ahli K3 Umum Kemnaker bersama Adyuta Academy."
 pubDate: "2026-12-13T11:00:35Z"
-updatedDate: "2026-12-13T11:00:36Z"
+updatedDate: "2026-12-20T17:35:27Z"
 draft: false
 hero:
   eyebrow: "Konsultasi gratis · Pendampingan PJK3"

@@ -6,8 +6,11 @@ serviceSlug: "perpanjangan-sio-operator"
 slug: "perpanjangan-sio-operator"
 title: "Perpanjangan Lisensi K3 / SIO Operator"
 description: "Perpanjangan Lisensi K3 / SIO Operator adalah layanan informasi, konsultasi awal, dan pendampingan proses pengajuan sesuai klasifikasi jenis alat, kelas, aturan bidang, serta cakupan akses resmi Adyuta Academy sebagai PJK3 Pembinaan."
+featuredImage:
+  src: "/images/hero/layanan-perpanjangan-sio-operator.webp"
+  alt: "Layanan Perpanjangan Lisensi K3 / SIO Operator Kemnaker bersama Adyuta Academy."
 pubDate: "2026-12-13T11:00:25Z"
-updatedDate: "2026-12-13T11:00:26Z"
+updatedDate: "2026-12-20T17:35:22Z"
 draft: false
 hero:
   eyebrow: "Konsultasi gratis · Pendampingan PJK3"

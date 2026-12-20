@@ -6,8 +6,11 @@ serviceSlug: "perpanjangan-sio-operator-kereta"
 slug: "perpanjangan-sio-operator-kereta"
 title: "Perpanjangan Lisensi K3 Operator Kereta dan Wahana"
 description: "Perpanjangan Lisensi K3 Operator Kereta dan Wahana adalah layanan informasi dan konsultasi awal untuk memeriksa kategori dokumen, persyaratan, masa berlaku, dan kelayakan pendampingan perpanjangan sesuai ketentuan yang berlaku."
+featuredImage:
+  src: "/images/hero/layanan-perpanjangan-sio-operator-kereta.webp"
+  alt: "Layanan Perpanjangan Lisensi K3 Operator Kereta dan Wahana Kemnaker bersama Adyuta Academy."
 pubDate: "2026-12-13T11:00:11Z"
-updatedDate: "2026-12-13T11:00:12Z"
+updatedDate: "2026-12-20T17:35:15Z"
 draft: false
 hero:
   eyebrow: "Informasi layanan · Konsultasi awal gratis"
