@@ -668,6 +668,15 @@ const initialQuery = Astro.url.searchParams.get('q') ?? '';
 .program-link:hover { color: white; background: var(--card-accent); transform: translate(2px,-2px); }
 .program-pending { color: #aa987b; }
 .program-card[hidden] { display: none !important; }
+@media (max-width: 700px) {
+  .program-grid { grid-template-columns: 1fr; gap: 0; }
+  .program-card { grid-template-columns: 40px minmax(0, 1fr) 34px; gap: 11px; min-height: 0; padding: 21px 7px 21px 0; }
+  .program-card:hover { padding-left: 6px; }
+  .program-card__number { font-size: 1.45rem; }
+  .program-card__action { padding-top: 34px; }
+  .program-card h4 { font-size: 1.12rem; }
+  .program-card__body > p { font-size: .8rem; }
+}
 .no-results { padding: 60px 20px; border: 1px dashed #b9cec1; border-radius: 20px; text-align: center; }
 .no-results > span { color: #48a98a; font-size: 2rem; }
 .no-results h3 { margin: 10px 0 5px; color: #1c3831; }
