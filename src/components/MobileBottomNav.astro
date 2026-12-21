@@ -1,0 +1,214 @@
+---
+const navItems = [
+  {
+    label: 'Pelatihan',
+    href: '/pelatihan/',
+    icon: 'training',
+  },
+  {
+    label: 'Jadwal',
+    href: '/jadwal/',
+    icon: 'calendar',
+  },
+  {
+    label: 'Artikel',
+    href: '/artikel/',
+    icon: 'article',
+  },
+  {
+    label: 'Layanan',
+    href: '/layanan/',
+    icon: 'service',
+  },
+  {
+    label: 'Tentang',
+    href: '/tentang-kami/',
+    icon: 'about',
+  },
+];
+
+const currentPath = Astro.url.pathname;
+---
+
+<nav class="mobile-bottom-nav" aria-label="Navigasi utama mobile">
+  {navItems.map((item) => {
+    const isActive = currentPath.startsWith(item.href);
+    return (
+      <a
+        class:list={['mobile-bottom-nav__item', { 'is-active': isActive }]}
+        href={item.href}
+        aria-current={isActive ? 'page' : undefined}
+      >
+        <span class="mobile-bottom-nav__icon" aria-hidden="true">
+          {item.icon === 'training' && (
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="m2.5 9 9.5-5 9.5 5-9.5 5-9.5-5Z" />
+              <path d="M6.5 11.2v5.1c3.4 2.6 7.6 2.6 11 0v-5.1M21.5 9v6" />
+            </svg>
+          )}
+          {item.icon === 'calendar' && (
+            <svg viewBox="0 0 24 24" fill="none">
+              <rect x="3.5" y="5" width="17" height="16" rx="2" />
+              <path d="M7.5 3v4M16.5 3v4M3.5 9.5h17M8 13h.01M12 13h.01M16 13h.01M8 17h.01M12 17h.01" />
+            </svg>
+          )}
+          {item.icon === 'article' && (
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M5 3.5h11l3 3V20a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1Z" />
+              <path d="M15.5 3.5V7H19M8 11h8M8 14.5h8M8 18h5" />
+            </svg>
+          )}
+          {item.icon === 'service' && (
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M12 2.8 20 6v5.4c0 5-3.4 8.2-8 9.8-4.6-1.6-8-4.8-8-9.8V6l8-3.2Z" />
+              <path d="m8.5 12 2.2 2.2 4.8-4.8" />
+            </svg>
+          )}
+          {item.icon === 'about' && (
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M3 20.5h18M5 20V8l7-4 7 4v12M9 20v-5h6v5M8 10h.01M12 10h.01M16 10h.01" />
+            </svg>
+          )}
+        </span>
+        <span class="mobile-bottom-nav__label">{item.label}</span>
+      </a>
+    );
+  })}
+</nav>
+
+<style>
+  .mobile-bottom-nav {
+    display: none;
+  }
+
+  @media (max-width: 760px) {
+    :global(body) {
+      padding-bottom: calc(82px + env(safe-area-inset-bottom, 0px));
+    }
+
+    .mobile-bottom-nav {
+      position: fixed;
+      z-index: 50;
+      right: 12px;
+      bottom: calc(10px + env(safe-area-inset-bottom, 0px));
+      left: 12px;
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      align-items: stretch;
+      min-height: 66px;
+      padding: 7px;
+      overflow: hidden;
+      color: #f5f3ed;
+      background: #14232d;
+      border: 1px solid rgb(140 232 201 / 16%);
+      border-radius: 18px;
+      box-shadow: 0 12px 34px rgb(10 22 29 / 28%), 0 2px 8px rgb(10 22 29 / 16%);
+      isolation: isolate;
+    }
+
+    .mobile-bottom-nav::before {
+      position: absolute;
+      z-index: -1;
+      top: 0;
+      right: 18px;
+      left: 18px;
+      height: 2px;
+      content: "";
+      background: linear-gradient(90deg, transparent, #e66a32 18%, #8ce8c9 50%, #e66a32 82%, transparent);
+      opacity: .9;
+    }
+
+    .mobile-bottom-nav__item {
+      position: relative;
+      display: flex;
+      min-width: 0;
+      min-height: 50px;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 3px;
+      padding: 5px 1px 4px;
+      color: rgb(245 243 237 / 66%);
+      border-radius: 12px;
+      transition: color .2s ease, background-color .2s ease, transform .2s ease;
+    }
+
+    .mobile-bottom-nav__icon {
+      display: grid;
+      width: 25px;
+      height: 23px;
+      place-items: center;
+      transition: transform .2s ease;
+    }
+
+    .mobile-bottom-nav__icon svg {
+      width: 22px;
+      height: 22px;
+      stroke: currentColor;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-width: 1.7;
+    }
+
+    .mobile-bottom-nav__label {
+      max-width: 100%;
+      overflow: hidden;
+      font-size: 10px;
+      font-weight: 650;
+      line-height: 1.2;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      letter-spacing: -.01em;
+    }
+
+    .mobile-bottom-nav__item.is-active {
+      color: #8ce8c9;
+      background: #237a68;
+      box-shadow: inset 0 0 0 1px rgb(140 232 201 / 18%);
+    }
+
+    .mobile-bottom-nav__item.is-active::after {
+      position: absolute;
+      top: 3px;
+      left: 50%;
+      width: 18px;
+      height: 2px;
+      content: "";
+      background: #ff9b6d;
+      border-radius: 99px;
+      transform: translateX(-50%);
+    }
+
+    .mobile-bottom-nav__item.is-active .mobile-bottom-nav__icon {
+      transform: translateY(-1px) scale(1.06);
+    }
+
+    .mobile-bottom-nav__item:active {
+      transform: scale(.96);
+    }
+
+    .mobile-bottom-nav__item:focus-visible {
+      outline: 2px solid #ffad83;
+      outline-offset: -2px;
+    }
+  }
+
+  @media (max-width: 360px) {
+    .mobile-bottom-nav {
+      right: 8px;
+      left: 8px;
+      padding-inline: 5px;
+    }
+
+    .mobile-bottom-nav__label {
+      font-size: 9px;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .mobile-bottom-nav__item,
+    .mobile-bottom-nav__icon {
+      transition: none;
+    }
+  }
+</style>
