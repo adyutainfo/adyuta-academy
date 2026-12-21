@@ -2,6 +2,7 @@
 import SiteHeader from '@/components/SiteHeader.astro';
 import SiteFooter from '@/components/SiteFooter.astro';
 import BackToTop from '@/components/BackToTop.astro';
+import MobileBottomNav from '@/components/MobileBottomNav.astro';
 import '@/styles/global.css';
 
 interface Props {
@@ -46,5 +47,6 @@ const socialImage = image && Astro.site ? new URL(image, Astro.site) : undefined
     <main id="main-content"><slot /></main>
     <SiteFooter serviceTitle={serviceTitle} serviceType={serviceType} />
     <BackToTop />
+    <MobileBottomNav />
   </body>
 </html>
