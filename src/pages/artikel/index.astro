@@ -13,10 +13,14 @@ const publishedArticles = articles
 const totalPages = Math.ceil(publishedArticles.length / PAGE_SIZE);
 const pageArticles = publishedArticles.slice(0, PAGE_SIZE);
 const pageNumbers = Array.from({ length: totalPages }, (_, index) => index + 1);
+const listingImage = {
+  src: '/images/hero/artikel-k3-adyuta-academy.webp',
+  alt: 'Artikel dan wawasan pelatihan K3 Adyuta Academy',
+};
 ---
-<SiteLayout title="Artikel dan Wawasan | Adyuta Academy" description="Artikel dan wawasan seputar pelatihan dan pengembangan kompetensi.">
+<SiteLayout title="Artikel dan Wawasan | Adyuta Academy" description="Artikel dan wawasan seputar pelatihan dan pengembangan kompetensi." image={listingImage.src} imageAlt={listingImage.alt}>
   <Breadcrumb items={[{ label: 'Beranda', href: '/' }, { label: 'Artikel' }]} />
-  <PageHero eyebrow="Knowledge & insight" title="Artikel & wawasan" description="Pengetahuan untuk membantu memahami bidang, standar, dan pengembangan kompetensi profesional." fullBleed featuredImage={{ src: '/images/hero/artikel-k3-adyuta-academy.webp', alt: 'Artikel dan wawasan pelatihan K3 Adyuta Academy' }} />
+  <PageHero eyebrow="Knowledge & insight" title="Artikel & wawasan" description="Pengetahuan untuk membantu memahami bidang, standar, dan pengembangan kompetensi profesional." fullBleed featuredImage={listingImage} />
   <section class="container page-content" aria-label="Daftar artikel">
     {pageArticles.length > 0 ? (
       <>

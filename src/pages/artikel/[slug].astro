@@ -94,6 +94,10 @@ const listingTitle = currentPage > 1 ? `Artikel & wawasan — halaman ${currentP
 const listingDescription = currentPage > 1
   ? `Artikel dan wawasan Adyuta Academy, halaman ${currentPage} dari ${totalPages}.`
   : 'Artikel dan wawasan seputar pelatihan dan pengembangan kompetensi.';
+const listingImage = {
+  src: '/images/hero/artikel-k3-adyuta-academy.webp',
+  alt: 'Artikel dan wawasan pelatihan K3 Adyuta Academy',
+};
 const pageNumbers = Array.from({ length: totalPages }, (_, index) => index + 1);
 ---
 {isArticlePage ? (
@@ -123,7 +127,7 @@ const pageNumbers = Array.from({ length: totalPages }, (_, index) => index + 1);
     </div>
   </SiteLayout>
 ) : (
-  <SiteLayout title={listingTitle} description={listingDescription}>
+  <SiteLayout title={listingTitle} description={listingDescription} image={listingImage.src} imageAlt={listingImage.alt}>
     <Breadcrumb items={[
       { label: 'Beranda', href: '/' },
       { label: 'Artikel', href: '/artikel/' },
@@ -134,7 +138,7 @@ const pageNumbers = Array.from({ length: totalPages }, (_, index) => index + 1);
       title="Artikel & wawasan"
       description="Pengetahuan untuk membantu memahami bidang, standar, dan pengembangan kompetensi profesional."
       fullBleed
-      featuredImage={{ src: '/images/hero/artikel-k3-adyuta-academy.webp', alt: 'Artikel dan wawasan pelatihan K3 Adyuta Academy' }}
+      featuredImage={listingImage}
     />
     <section class="container page-content" aria-label="Daftar artikel">
       <ArticleListingGrid articles={pageArticles} currentPage={currentPage} />
