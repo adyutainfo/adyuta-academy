@@ -3,6 +3,7 @@ import SiteLayout from '@/layouts/SiteLayout.astro';
 import Breadcrumb from '@/components/Breadcrumb.astro';
 import PageHero from '@/components/PageHero.astro';
 import ArticleBlockRenderer from '@/components/article/ArticleBlockRenderer.astro';
+import ArticleListingGrid from '@/components/ArticleListingGrid.astro';
 import { getValidatedContent } from '@/lib/content';
 import { createArticleGraph } from '@/lib/structured-data';
 
@@ -136,19 +137,7 @@ const pageNumbers = Array.from({ length: totalPages }, (_, index) => index + 1);
       featuredImage={{ src: '/images/hero/artikel-k3-adyuta-academy.webp', alt: 'Artikel dan wawasan pelatihan K3 Adyuta Academy' }}
     />
     <section class="container page-content" aria-label="Daftar artikel">
-      <div class="article-grid">
-        {pageArticles.map((article) => (
-          <article class="article-card">
-            <div class="article-card__meta">
-              <span>Artikel</span>
-              <time datetime={article.updatedDate}>{new Intl.DateTimeFormat('id-ID', { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(article.updatedDate))}</time>
-            </div>
-            <h2><a href={`/artikel/${article.slug}/`}>{article.title}</a></h2>
-            <p>{article.description}</p>
-            <a class="article-card__link" href={`/artikel/${article.slug}/`}>Baca artikel <span aria-hidden="true">↗</span></a>
-          </article>
-        ))}
-      </div>
+      <ArticleListingGrid articles={pageArticles} currentPage={currentPage} />
       <nav class="pagination" aria-label="Navigasi halaman artikel">
         {currentPage > 1 ? (
           <a class="pagination__direction" href={currentPage === 2 ? '/artikel/' : `/artikel/${currentPage - 1}/`} rel="prev">← Sebelumnya</a>
@@ -172,15 +161,6 @@ const pageNumbers = Array.from({ length: totalPages }, (_, index) => index + 1);
 
 <style>
   .page-content { padding-block: 60px 110px; }
-  .article-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
-  .article-card { display: flex; flex-direction: column; min-height: 285px; padding: 26px; border: 1px solid var(--color-line); border-top: 3px solid var(--color-orange); background: var(--color-white); transition: transform .2s ease, box-shadow .2s ease; }
-  .article-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-card); }
-  .article-card__meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; color: var(--color-muted); font-size: .7rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }
-  .article-card__meta span { color: var(--color-orange); }
-  .article-card h2 { margin: 22px 0 10px; font-size: 1.3rem; line-height: 1.18; letter-spacing: -.035em; }
-  .article-card h2 a:hover, .article-card__link:hover { color: var(--color-orange); }
-  .article-card p { margin: 0; color: var(--color-muted); }
-  .article-card__link { display: flex; justify-content: space-between; gap: 12px; margin-top: auto; padding-top: 26px; font-size: .84rem; font-weight: 800; }
   .pagination { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 16px; margin-top: 42px; }
   .pagination ol { display: flex; align-items: center; gap: 8px; margin: 0; padding: 0; list-style: none; }
   .pagination__number { display: grid; width: 42px; height: 42px; place-items: center; border: 1px solid var(--color-line); font-size: .88rem; font-weight: 800; transition: color .2s ease, background .2s ease, border-color .2s ease; }
@@ -199,6 +179,6 @@ const pageNumbers = Array.from({ length: totalPages }, (_, index) => index + 1);
   .article-aside__item strong { font-size: .98rem; line-height: 1.25; }
   .article-aside__item small { color: var(--color-muted); font-size: .75rem; font-weight: 750; }
   .article-aside__item:hover strong, .article-aside__item:hover small { color: var(--color-orange); }
-  @media(max-width: 640px) { .article-grid { grid-template-columns: 1fr; } .article-card { min-height: 230px; } .pagination { gap: 10px; } .pagination__direction { font-size: .75rem; } .article-layout { grid-template-columns: 1fr; } .article-aside { position: static; } }
+  @media(max-width: 640px) { .pagination { gap: 10px; } .pagination__direction { font-size: .75rem; } .article-layout { grid-template-columns: 1fr; } .article-aside { position: static; } }
   @media(max-width: 420px) { .pagination { gap: 8px; } .pagination__number { width: 36px; height: 36px; } }
 </style>

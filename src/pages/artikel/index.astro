@@ -2,6 +2,7 @@
 import SiteLayout from '@/layouts/SiteLayout.astro';
 import PageHero from '@/components/PageHero.astro';
 import Breadcrumb from '@/components/Breadcrumb.astro';
+import ArticleListingGrid from '@/components/ArticleListingGrid.astro';
 import { getValidatedContent } from '@/lib/content';
 
 const PAGE_SIZE = 9;
@@ -19,16 +20,7 @@ const pageNumbers = Array.from({ length: totalPages }, (_, index) => index + 1);
   <section class="container page-content" aria-label="Daftar artikel">
     {pageArticles.length > 0 ? (
       <>
-        <div class="article-grid">
-          {pageArticles.map(({ data: article }) => (
-            <article class="article-card">
-              <div class="article-card__meta"><span>Artikel</span><time datetime={article.updatedDate}>{new Intl.DateTimeFormat('id-ID', { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(article.updatedDate))}</time></div>
-              <h2><a href={`/artikel/${article.slug}/`}>{article.title}</a></h2>
-              <p>{article.description}</p>
-              <a class="article-card__link" href={`/artikel/${article.slug}/`}>Baca artikel <span aria-hidden="true">↗</span></a>
-            </article>
-          ))}
-        </div>
+        <ArticleListingGrid articles={pageArticles.map(({ data }) => data)} currentPage={1} />
         <nav class="pagination" aria-label="Navigasi halaman artikel">
             <span class="pagination__direction is-disabled" aria-disabled="true">← Sebelumnya</span>
             <ol>
@@ -54,15 +46,6 @@ const pageNumbers = Array.from({ length: totalPages }, (_, index) => index + 1);
 </SiteLayout>
 <style>
   .page-content { padding-block: 60px 110px; }
-  .article-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
-  .article-card { display: flex; flex-direction: column; min-height: 285px; padding: 26px; border: 1px solid var(--color-line); border-top: 3px solid var(--color-orange); background: var(--color-white); transition: transform .2s ease, box-shadow .2s ease; }
-  .article-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-card); }
-  .article-card__meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; color: var(--color-muted); font-size: .7rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }
-  .article-card__meta span { color: var(--color-orange); }
-  .article-card h2 { margin: 22px 0 10px; font-size: 1.3rem; line-height: 1.18; letter-spacing: -.035em; }
-  .article-card h2 a:hover, .article-card__link:hover { color: var(--color-orange); }
-  .article-card p { margin: 0; color: var(--color-muted); }
-  .article-card__link { display: flex; justify-content: space-between; gap: 12px; margin-top: auto; padding-top: 26px; font-size: .84rem; font-weight: 800; }
   .article-empty { padding: 30px; border: 1px dashed var(--color-line); color: var(--color-muted); }
   .pagination { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 16px; margin-top: 42px; }
   .pagination ol { display: flex; align-items: center; gap: 8px; margin: 0; padding: 0; list-style: none; }
@@ -71,6 +54,6 @@ const pageNumbers = Array.from({ length: totalPages }, (_, index) => index + 1);
   .pagination__direction { padding: 10px 2px; color: var(--color-ink); font-size: .82rem; font-weight: 800; }
   .pagination__direction:hover { color: var(--color-orange); }
   .pagination__direction.is-disabled { color: var(--color-muted); opacity: .45; }
-  @media(max-width: 640px) { .article-grid { grid-template-columns: 1fr; } .article-card { min-height: 230px; } .pagination { gap: 10px; } .pagination__direction { font-size: .75rem; } }
+  @media(max-width: 640px) { .pagination { gap: 10px; } .pagination__direction { font-size: .75rem; } }
   @media(max-width: 420px) { .pagination { gap: 8px; } .pagination__number { width: 36px; height: 36px; } }
 </style>
