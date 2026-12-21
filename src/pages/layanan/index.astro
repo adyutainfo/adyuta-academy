@@ -1012,8 +1012,9 @@ const activationLabel = (activation: 'active' | 'consultation' | 'guide') =>
     color: var(--color-paper);
     transition: border-color .2s ease, background-color .2s ease;
   }
-  .service-card--compact:nth-child(even),
-  .service-card--spec:nth-child(even) { background: var(--color-deep); }
+  /* Checkerboard rhythm: alternating service tiles use the inverse surface. */
+  .service-card:nth-child(even):not(.service-card--lead) { background: #243d4b; }
+  .service-card:nth-child(odd):not(.service-card--lead) { background: #1b3140; }
   .service-card::before {
     position: absolute;
     top: 0;
@@ -1032,6 +1033,15 @@ const activationLabel = (activation: 'active' | 'consultation' | 'guide') =>
   .service-card:focus-within {
     z-index: 2;
     border-color: var(--color-orange);
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .service-card:not(.service-card--lead) {
+      transition: transform .24s cubic-bezier(.2,.8,.2,1), box-shadow .24s ease, border-color .2s ease, background-color .2s ease;
+    }
+    .service-card:not(.service-card--lead):hover {
+      transform: translateY(-5px);
+      box-shadow: 0 18px 34px rgb(7 18 25 / 18%);
+    }
   }
   .service-card:hover::before,
   .service-card:focus-within::before { transform: scaleX(1); }
@@ -1459,10 +1469,9 @@ const activationLabel = (activation: 'active' | 'consultation' | 'guide') =>
     background: var(--color-white);
     color: var(--color-ink);
   }
-  .service-band--light .service-card--compact:not(.service-card--lead):nth-child(even),
-  .service-band--light .service-card--spec:not(.service-card--lead):nth-child(even) {
-    background: #f9f7f2;
-  }
+  /* Invert the checkerboard surfaces on light bands. */
+  .service-band--light .service-card:nth-child(odd):not(.service-card--lead) { background: #fff; }
+  .service-band--light .service-card:nth-child(even):not(.service-card--lead) { background: #eeeae1; }
   .service-band--light .service-card:not(.service-card--lead):hover,
   .service-band--light .service-card:not(.service-card--lead):focus-within {
     border-color: var(--color-orange);
@@ -1741,7 +1750,7 @@ const activationLabel = (activation: 'active' | 'consultation' | 'guide') =>
   }
 
   @media (hover: none) {
-    .service-card:hover { z-index: auto; border-color: rgb(245 243 237 / 18%); }
+    .service-card:hover { z-index: auto; transform: none; box-shadow: none; border-color: rgb(245 243 237 / 18%); }
     .service-band--light .service-card:not(.service-card--lead):hover { border-color: rgb(20 35 45 / 22%); }
     .service-band--light .service-card--lead:hover { border-color: var(--color-ink); }
     .service-card:hover::before { transform: scaleX(0); }
