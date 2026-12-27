@@ -5,6 +5,7 @@ export const organization = {
   email: 'adyutainfo@gmail.com',
   whatsappDisplay: '+62 858-8358-3090',
   whatsappNumber: '6285883583090',
+  googleSiteVerification: 'ntEZPNPnCyIUFSMPxOD1JIGRjtcJF9u4X7N2xOQCi54',
   address: 'Griya Sambirata Permai 2 No. 3, Cibeber, Cilegon, Banten 42423',
   postalCode: '42423',
   operatingDays: 'Senin–Jumat',

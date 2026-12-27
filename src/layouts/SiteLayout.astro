@@ -42,6 +42,7 @@ for (const node of (pageJsonLd['@graph'] as Record<string, unknown>[] | undefine
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="google-site-verification" content={organization.googleSiteVerification} />
     <meta name="description" content={seoDescription} />
     <meta property="og:type" content={ogType} />
     <meta property="og:site_name" content={organization.academyName} />
