@@ -3,18 +3,22 @@ import SiteHeader from '@/components/SiteHeader.astro';
 import SiteFooter from '@/components/SiteFooter.astro';
 import BackToTop from '@/components/BackToTop.astro';
 import MobileBottomNav from '@/components/MobileBottomNav.astro';
+import { organization } from '@/lib/organization';
 import '@/styles/global.css';
 
 interface Props {
   title: string;
   description: string;
+  metaDescription?: string;
+  ogType?: 'website' | 'article';
   serviceTitle?: string;
   serviceType?: 'training' | 'service';
   image?: string;
   imageAlt?: string;
   jsonLd?: Record<string, unknown>;
 }
-const { title, description, serviceTitle, serviceType, image, imageAlt, jsonLd } = Astro.props;
+const { title, description, metaDescription, ogType = 'website', serviceTitle, serviceType, image, imageAlt, jsonLd } = Astro.props;
+const seoDescription = metaDescription ?? description;
 const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site) : undefined;
 const socialImage = image && Astro.site ? new URL(image, Astro.site) : undefined;
 ---
@@ -23,14 +27,18 @@ const socialImage = image && Astro.site ? new URL(image, Astro.site) : undefined
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content={description} />
+    <meta name="description" content={seoDescription} />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:site_name" content={organization.academyName} />
+    <meta property="og:locale" content="id_ID" />
     <meta property="og:title" content={title} />
-    <meta property="og:description" content={description} />
+    <meta property="og:description" content={seoDescription} />
+    {canonical && <meta property="og:url" content={canonical} />}
     {socialImage && <meta property="og:image" content={socialImage} />}
     {socialImage && imageAlt && <meta property="og:image:alt" content={imageAlt} />}
     <meta name="twitter:card" content={socialImage ? 'summary_large_image' : 'summary'} />
     <meta name="twitter:title" content={title} />
-    <meta name="twitter:description" content={description} />
+    <meta name="twitter:description" content={seoDescription} />
     {socialImage && <meta name="twitter:image" content={socialImage} />}
     {socialImage && imageAlt && <meta name="twitter:image:alt" content={imageAlt} />}
     <meta name="theme-color" content="#14232d" />

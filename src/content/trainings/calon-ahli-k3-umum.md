@@ -6,6 +6,7 @@ trainingSlug: calon-ahli-k3-umum
 slug: calon-ahli-k3-umum
 title: "Calon Ahli K3 Umum"
 description: "Calon Ahli K3 Umum adalah pelatihan yang membahas dasar hukum K3, identifikasi bahaya, penilaian dan pengendalian risiko, serta pengelolaan program keselamatan dan kesehatan kerja. Peserta diperkenalkan pada peran pendukung penerapan K3 di tempat kerja; keikutsertaan pelatihan tidak otomatis menjadi penunjukan formal sebagai Ahli K3."
+metaDescription: "Calon Ahli K3 Umum adalah pelatihan dasar K3 yang membahas regulasi, identifikasi bahaya, penilaian risiko, dan pengendaliannya di tempat kerja."
 featuredImage:
   src: "/images/hero/02-calon-ahli-k3-umum-staff.webp"
   alt: "Pelatihan Calon Ahli K3 Umum adalah pembelajaran dasar hukum K3, identifikasi bahaya, penilaian risiko, dan pengendalian risiko di tempat kerja"
@@ -176,6 +177,8 @@ blocks:
     items:
       - question: "Apa perbedaan pelatihan dan penunjukan Ahli K3?"
         answer: "Pelatihan merupakan proses pembinaan. Penunjukan formal mengikuti persyaratan dan keputusan pejabat berwenang; kelulusan pelatihan saja tidak otomatis memberikan penunjukan."
+      - question: "Apakah pelatihan K3 umum sama dengan sertifikasi K3 umum Kemnaker?"
+        answer: "Kedua istilah tersebut umumnya digunakan untuk merujuk pada pembinaan calon Ahli K3 Umum. Di Adyuta Academy program ini disebut Calon Ahli K3 Umum, sementara penunjukan formal Ahli K3 tetap mengikuti persyaratan serta keputusan pejabat berwenang."
       - question: "Materi apa yang dipelajari?"
         answer: "Materi mencakup dasar hukum dan prinsip K3, identifikasi bahaya, penilaian serta pengendalian risiko, inspeksi, penanganan kejadian, organisasi K3, dan pengenalan SMK3."
       - question: "Apakah durasi program Adyuta 120 jam pelajaran?"

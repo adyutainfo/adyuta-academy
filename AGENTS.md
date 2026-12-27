@@ -101,3 +101,10 @@ Follow this workflow whenever creating, importing, or substantially editing a co
 ## Antislop guidance
 
 For UI, copy, people, mobile layout, code comments, or a pixel clone from a reference, read the relevant installed antislop skill files under `.codex/skills/` before starting work. For tasks with no UI, copy, interface, or comment surface, do not load or apply antislop.
+
+## Tool optimasi gambar di server ini
+
+- CLI `imagemin` dan `sharp` tersedia untuk user `aapanel` di `/home/aapanel/.local/bin/` dan dapat dipakai dari repo ini. Periksa dengan `command -v imagemin` dan `command -v sharp`; gunakan path absolut bila `PATH` sesi tidak memuat direktori tersebut.
+- Ikuti skrip, pipeline, dan aturan aset gambar repo ini jika sudah ada. Gunakan CLI bersama untuk pekerjaan optimasi atau konversi gambar yang belum dicakup alur repo.
+- Tulis hasil ke path terpisah, periksa ukuran dan tampilan gambar, lalu pilih aset yang akan dipakai. Jangan menimpa gambar sumber tanpa kebutuhan yang jelas.
+- Instalasi ini hanya tersedia di server ini. Jika optimasi menjadi bagian dari build atau CI, catat dependensinya di repo agar proses dapat dijalankan di lingkungan lain.

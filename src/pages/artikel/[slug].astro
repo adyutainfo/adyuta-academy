@@ -101,7 +101,7 @@ const listingImage = {
 const pageNumbers = Array.from({ length: totalPages }, (_, index) => index + 1);
 ---
 {isArticlePage ? (
-  <SiteLayout title={`${article.title} | Adyuta Academy`} description={article.description} serviceTitle={serviceTitle} image={heroImage?.src} imageAlt={articleImageAlt} jsonLd={jsonLd}>
+  <SiteLayout title={`${article.title} | Adyuta Academy`} description={article.description} ogType="article" serviceTitle={serviceTitle} image={heroImage?.src} imageAlt={articleImageAlt} jsonLd={jsonLd}>
     <Breadcrumb items={[{ label: 'Beranda', href: '/' }, { label: 'Artikel', href: '/artikel/' }, { label: article.title }]} />
     <PageHero eyebrow={article.category} title={article.title} description={article.description} fullBleed featuredImage={heroImage} />
     <div class="container article-layout">

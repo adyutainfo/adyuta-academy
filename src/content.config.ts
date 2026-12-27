@@ -174,6 +174,7 @@ const trainings = defineCollection({
     slug: z.string().min(1),
     title: z.string().min(1),
     description: z.string().min(1),
+    metaDescription: z.string().trim().min(1).optional(),
     categoryIds: z.array(z.number().int().positive()).default([]),
     ...editorial,
     featuredImage,
