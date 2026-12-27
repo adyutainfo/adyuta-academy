@@ -161,3 +161,23 @@ test('WebPage primaryImageOfPage matches og:image when the page has one', () => 
   }
   assert.deepEqual(offenders, [], `primaryImageOfPage mismatches: ${offenders.length}`);
 });
+
+test('article graphs contain the DefinedTermSet node referenced by DefinedTerm.inDefinedTermSet', () => {
+  const offenders = [];
+  for (const file of files.filter((file) => file.includes('/artikel/'))) {
+    const html = readFileSync(file, 'utf8');
+    const [block] = jsonLdBlocks(html);
+    const graph = block?.['@graph'] ?? [];
+    const setNode = graph.find((node) => typeof node['@id'] === 'string' && node['@id'].endsWith('#article-defined-terms'));
+    const termNode = graph.find((node) => node['@type'] === 'DefinedTerm');
+    if (!termNode) continue;
+    if (!setNode) {
+      offenders.push(`${file}: missing DefinedTermSet node`);
+      continue;
+    }
+    if (!termNode || !termNode.inDefinedTermSet || termNode.inDefinedTermSet['@id'] !== setNode['@id']) {
+      offenders.push(`${file}: DefinedTerm.inDefinedTermSet does not resolve to the DefinedTermSet`);
+    }
+  }
+  assert.deepEqual(offenders, [], `article DefinedTermSet dangling refs: ${offenders.length}`);
+});

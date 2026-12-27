@@ -337,6 +337,11 @@ export function createArticleGraph({
     description: definedTerm.description,
     inDefinedTermSet: { '@id': `${siteUrl}#article-defined-terms` },
   });
+  (graph['@graph'] as Record<string, unknown>[]).push({
+    '@type': 'DefinedTermSet',
+    '@id': `${siteUrl}#article-defined-terms`,
+    hasPart: [{ '@id': termId }],
+  });
   return graph;
 }
 
