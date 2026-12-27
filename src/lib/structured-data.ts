@@ -73,6 +73,7 @@ export interface CreateCourseGraphOptions extends CreatePageGraphOptions {
     url: string;
     image?: string;
     instances?: StructuredDataCourseInstance[];
+    participantRequirements?: Array<{ title: string; description?: string }>;
     faqs?: { question: string; answer: string }[];
   };
 }
@@ -123,6 +124,28 @@ function organizationNode(url: string): Record<string, unknown> {
       postalCode: organization.postalCode,
       addressCountry: 'ID',
     },
+  };
+}
+
+/** ItemList persyaratan peserta untuk sebuah program (pola adyutainfo createRequirementListNode). */
+export function createRequirementListNode(
+  items: Array<{ title: string; description?: string }>,
+  pageUrl: string,
+  programName: string,
+): Record<string, unknown> {
+  return {
+    '@type': 'ItemList',
+    '@id': `${pageUrl}#participant-requirements`,
+    name: `Persyaratan peserta ${programName}`,
+    description: `Persyaratan peserta untuk ${programName}.`,
+    numberOfItems: items.length,
+    itemListOrder: 'https://schema.org/ItemListOrderAscending',
+    itemListElement: items.map((item, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      name: item.title,
+      ...(item.description ? { description: item.description } : {}),
+    })),
   };
 }
 
@@ -310,6 +333,12 @@ export function createCourseGraph({
           : {}),
       });
     }
+  }
+
+  if (course.participantRequirements?.length) {
+    (graph['@graph'] as Record<string, unknown>[]).push(
+      createRequirementListNode(course.participantRequirements, url, course.name),
+    );
   }
 
   return graph;

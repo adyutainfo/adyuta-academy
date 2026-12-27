@@ -276,3 +276,24 @@ test('CourseInstance nodes declare name, url and about the course', () => {
   }
   assert.deepEqual(offenders, [], `CourseInstance name/url/about mismatches: ${offenders.length}`);
 });
+
+test('pages rendering participant requirements include a well-formed requirement ItemList', () => {
+  const offenders = [];
+  for (const file of files) {
+    const html = readFileSync(file, 'utf8');
+    if (!html.includes('id="persyaratan-peserta"')) continue;
+    const [block] = jsonLdBlocks(html);
+    const graph = block?.['@graph'] ?? [];
+    const list = graph.find((node) => node['@type'] === 'ItemList' && typeof node['@id'] === 'string' && node['@id'].endsWith('#participant-requirements'));
+    if (!list) {
+      offenders.push(`${file}: missing #participant-requirements ItemList`);
+      continue;
+    }
+    if (typeof list.name !== 'string' || !list.name.startsWith('Persyaratan peserta')) offenders.push(`${file}: list name`);
+    if (list.numberOfItems !== list.itemListElement?.length) offenders.push(`${file}: numberOfItems mismatch`);
+    list.itemListElement?.forEach((item, index) => {
+      if (item.position !== index + 1 || typeof item.name !== 'string') offenders.push(`${file}: bad ListItem at ${index}`);
+    });
+  }
+  assert.deepEqual(offenders, [], `participant-requirements ItemList mismatches: ${offenders.length}`);
+});

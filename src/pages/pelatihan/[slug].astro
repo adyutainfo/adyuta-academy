@@ -118,6 +118,14 @@ const registrationSteps = registrationBlock
       )
       .map((item) => ({ name: item.title, text: item.description }))
   : [];
+const requirementsBlock = blocks.find((block) => block.id === 'persyaratan-peserta' && Array.isArray(block.items));
+const participantRequirements = requirementsBlock
+  ? requirementsBlock.items
+      .filter((item): item is { title: string; description?: string } =>
+        typeof item === 'object' && item !== null && typeof item.title === 'string',
+      )
+      .map((item) => ({ title: item.title, ...(item.description ? { description: item.description } : {}) }))
+  : [];
 const jsonLd = kind === 'training'
   ? createCourseGraph({
       url: canonical,
@@ -135,6 +143,7 @@ const jsonLd = kind === 'training'
           endDate: schedule.endDate,
           venue: schedule.venue,
         })),
+        ...(participantRequirements.length ? { participantRequirements } : {}),
         faqs: faqItems,
       },
       scheduleItems: upcomingSchedules.map((schedule) => ({
