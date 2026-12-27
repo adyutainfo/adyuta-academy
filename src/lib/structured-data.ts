@@ -24,6 +24,7 @@ export interface CreateServiceGraphOptions extends CreatePageGraphOptions {
     name: string;
     description: string;
     url: string;
+    areaServed?: string;
   };
 }
 
@@ -310,12 +311,15 @@ export function createServiceGraph({
   service,
 }: CreateServiceGraphOptions): Record<string, unknown> {
   const serviceId = service.id ?? `${url}#service`;
+  const siteUrl = new URL('/', url).href;
   const serviceNode: Record<string, unknown> = {
     '@type': 'Service',
     '@id': serviceId,
     name: service.name,
     description: service.description,
     url: service.url,
+    provider: { '@id': `${siteUrl}#organization` },
+    areaServed: { '@type': 'Country', name: service.areaServed ?? 'Indonesia' },
   };
   return createPageGraph({
     url,

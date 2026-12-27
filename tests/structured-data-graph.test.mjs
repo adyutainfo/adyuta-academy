@@ -214,3 +214,24 @@ test('every @id reference in a graph resolves to a node in the same graph', () =
   }
   assert.deepEqual(offenders, [], `dangling @id references: ${offenders.length}`);
 });
+
+test('Service nodes declare provider and areaServed Indonesia', () => {
+  const offenders = [];
+  for (const file of files.filter((file) => file.includes('/layanan/') && !file.endsWith('/layanan/index.html'))) {
+    const html = readFileSync(file, 'utf8');
+    const [block] = jsonLdBlocks(html);
+    const graph = block?.['@graph'] ?? [];
+    const service = graph.find((node) => node['@type'] === 'Service');
+    if (!service) {
+      offenders.push(`${file}: no Service node`);
+      continue;
+    }
+    if (!service.provider || typeof service.provider['@id'] !== 'string' || !service.provider['@id'].endsWith('#organization')) {
+      offenders.push(`${file}: missing provider`);
+    }
+    if (!service.areaServed || service.areaServed['@type'] !== 'Country' || service.areaServed.name !== 'Indonesia') {
+      offenders.push(`${file}: missing areaServed Indonesia`);
+    }
+  }
+  assert.deepEqual(offenders, [], `Service provider/areaServed mismatches: ${offenders.length}`);
+});
