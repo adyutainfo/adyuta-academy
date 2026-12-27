@@ -254,3 +254,25 @@ test('Event nodes declare performer, offers url and validFrom', () => {
   }
   assert.deepEqual(offenders, [], `Event performer/offers mismatches: ${offenders.length}`);
 });
+
+test('CourseInstance nodes declare name, url and about the course', () => {
+  const offenders = [];
+  for (const file of files.filter((file) => file.includes('/pelatihan/'))) {
+    const html = readFileSync(file, 'utf8');
+    const [block] = jsonLdBlocks(html);
+    const graph = block?.['@graph'] ?? [];
+    const course = graph.find((node) => node['@type'] === 'Course');
+    const instances = graph.filter((node) => node['@type'] === 'CourseInstance');
+    if (!course) continue;
+    if (!instances.length) {
+      offenders.push(`${file}: no CourseInstance nodes`);
+      continue;
+    }
+    for (const instance of instances) {
+      if (typeof instance.name !== 'string' || !instance.name) offenders.push(`${file}: instance missing name`);
+      if (typeof instance.url !== 'string' || !instance.url) offenders.push(`${file}: instance missing url`);
+      if (!instance.about || instance.about['@id'] !== course['@id']) offenders.push(`${file}: instance about mismatch`);
+    }
+  }
+  assert.deepEqual(offenders, [], `CourseInstance name/url/about mismatches: ${offenders.length}`);
+});

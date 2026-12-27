@@ -29,6 +29,8 @@ export interface CreateServiceGraphOptions extends CreatePageGraphOptions {
 }
 
 export interface StructuredDataCourseInstance {
+  name?: string;
+  url?: string;
   startDate: string;
   endDate: string;
   mode?: string;
@@ -287,6 +289,8 @@ export function createCourseGraph({
       graphNodes.push({
         '@type': 'CourseInstance',
         '@id': courseInstanceId(course.url, instance.startDate),
+        ...(instance.name ? { name: instance.name } : {}),
+        ...(instance.url ? { url: instance.url } : {}),
         about: { '@id': courseId },
         startDate: instance.startDate,
         endDate: instance.endDate,

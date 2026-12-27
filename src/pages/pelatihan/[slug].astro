@@ -129,6 +129,8 @@ const jsonLd = kind === 'training'
         url: canonical,
         ...(featuredImage?.src ? { image: new URL(featuredImage.src, canonical).href } : {}),
         instances: upcomingSchedules.map((schedule) => ({
+          name: schedule.title,
+          url: new URL(schedulePath(schedule), siteUrl).href,
           startDate: schedule.startDate,
           endDate: schedule.endDate,
           venue: schedule.venue,
