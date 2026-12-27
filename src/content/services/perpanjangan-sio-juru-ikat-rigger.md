@@ -6,6 +6,7 @@ serviceSlug: "perpanjangan-sio-juru-ikat-rigger"
 slug: "perpanjangan-sio-juru-ikat-rigger"
 title: "Perpanjangan Lisensi K3 Juru Ikat (Rigger)"
 description: "Perpanjangan Lisensi K3 Juru Ikat (Rigger) adalah layanan informasi dan konsultasi awal untuk memeriksa kategori dokumen, persyaratan, masa berlaku, dan kelayakan pendampingan perpanjangan sesuai ketentuan yang berlaku."
+metaDescription: "Perpanjangan Lisensi K3 Juru Ikat (Rigger) adalah layanan informasi dan konsultasi awal untuk perpanjangan lisensi K3."
 featuredImage:
   src: "/images/hero/layanan-perpanjangan-sio-juru-ikat-rigger.webp"
   alt: "Layanan Perpanjangan Lisensi K3 Juru Ikat (Rigger) Kemnaker bersama Adyuta Academy."

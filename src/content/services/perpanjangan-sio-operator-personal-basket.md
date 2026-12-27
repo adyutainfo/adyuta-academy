@@ -6,6 +6,7 @@ serviceSlug: "perpanjangan-sio-operator-personal-basket"
 slug: "perpanjangan-sio-operator-personal-basket"
 title: "Perpanjangan Lisensi K3 Operator Personal Basket"
 description: "Perpanjangan Lisensi K3 Operator Personal Basket adalah layanan informasi dan konsultasi awal untuk memeriksa kategori dokumen, persyaratan, masa berlaku, dan kelayakan pendampingan perpanjangan sesuai ketentuan yang berlaku."
+metaDescription: "Perpanjangan Lisensi K3 Operator Personal Basket adalah layanan informasi dan konsultasi awal untuk perpanjangan lisensi K3."
 featuredImage:
   src: "/images/hero/layanan-perpanjangan-sio-operator-personal-basket.webp"
   alt: "Layanan Perpanjangan Lisensi K3 Operator Personal Basket Kemnaker bersama Adyuta Academy."

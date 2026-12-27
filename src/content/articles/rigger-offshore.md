@@ -5,6 +5,7 @@ ulid: "01MAA2SDZ6M8PJW1P37TT6RKFR"
 slug: "rigger-offshore"
 title: "rigger offshore"
 description: "Pelajari tugas rigger offshore, perbedaan pelatihan awal dan asesmen OPITO, serta dokumen rigger yang perlu diperiksa sebelum mobilisasi."
+metaDescription: "Pelajari tugas rigger offshore, perbedaan pelatihan awal dan asesmen OPITO, serta dokumen rigger yang perlu diperiksa sebelum mobilisasi."
 image: "/images/articles/rigger-offshore-01.webp"
 images:
   - src: "/images/articles/rigger-offshore-01.webp"

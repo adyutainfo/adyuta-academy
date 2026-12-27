@@ -5,6 +5,7 @@ ulid: "01KCVZJQ7M0000000000000388"
 slug: "calon-ahli-k3-listrik"
 title: "Calon Ahli K3 Listrik"
 description: "Mengenal posisi calon Ahli K3 Listrik, persyaratan umum peserta, fokus pembinaan, serta ruang lingkup peran setelah memperoleh kualifikasi dan penunjukan sesuai ketentuan yang berlaku."
+metaDescription: "Mengenal posisi calon Ahli K3 Listrik, persyaratan umum peserta, fokus pembinaan, serta ruang lingkup peran setelah kualifikasi dan penunjukan."
 image: "/images/articles/artikel-calon-ahli-k3-listrik-01.webp"
 images:
   - src: "/images/articles/artikel-calon-ahli-k3-listrik-01.webp"

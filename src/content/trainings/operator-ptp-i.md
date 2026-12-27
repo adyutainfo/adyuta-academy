@@ -6,6 +6,7 @@ trainingSlug: operator-ptp-i
 slug: operator-ptp-i
 title: "Operator PTP I"
 description: "Operator PTP I adalah pelatihan yang berfokus pada pengoperasian mesin perkakas dan produksi berbasis komputer kontrol numerik (CNC) secara aman. Materi membahas prinsip kerja mesin, sistem kendali, alat pengaman, pemeriksaan, serta pengendalian risiko. Program mengacu pada ketentuan K3 Pesawat Tenaga dan Produksi dalam Permenaker Nomor 38 Tahun 2016, khususnya kewenangan operator mesin perkakas dan produksi kelas I."
+metaDescription: "Operator PTP I adalah pelatihan pengoperasian mesin perkakas dan produksi berbasis CNC secara aman, mencakup kendali, pengaman, dan risiko."
 featuredImage:
   src: "/images/hero/13-operator-ptp-i-staff.webp"
   alt: "Pelatihan Operator PTP I adalah pembelajaran pengoperasian mesin perkakas dan produksi berbasis CNC secara aman"

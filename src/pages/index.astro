@@ -9,7 +9,8 @@ import { resolveScheduleVenue } from '@/lib/schedule';
 import { schedulePath } from '@/lib/schedule-path';
 import { createPageGraph } from '@/lib/structured-data';
 
-const { schedules, trainings, articles } = await getValidatedContent();
+const { pages, schedules, trainings, articles } = await getValidatedContent();
+const metaDescription = pages.find(({ data }) => data.slug === 'beranda')?.data.metaDescription;
 const siteUrl = Astro.site ?? Astro.url;
 const latestArticles = articles
   .filter(({ data }) => !data.draft && data.type === 'article')
@@ -80,6 +81,7 @@ const jsonLd = createPageGraph({
 <SiteLayout
   title={pageTitle}
   description={pageDescription}
+  metaDescription={metaDescription}
   image="/images/hero/adyuta-academy-home-hero.webp"
   imageAlt="Adyuta Academy adalah PJK3 Kemnaker penyelenggara pelatihan dan sertifikasi k3"
   jsonLd={jsonLd}

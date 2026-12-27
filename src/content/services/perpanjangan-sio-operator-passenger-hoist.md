@@ -6,6 +6,7 @@ serviceSlug: "perpanjangan-sio-operator-passenger-hoist"
 slug: "perpanjangan-sio-operator-passenger-hoist"
 title: "Perpanjangan Lisensi K3 Operator Passenger Hoist"
 description: "Perpanjangan Lisensi K3 Operator Passenger Hoist adalah layanan informasi dan konsultasi awal untuk memeriksa kategori dokumen, persyaratan, masa berlaku, dan kelayakan pendampingan perpanjangan sesuai ketentuan yang berlaku."
+metaDescription: "Perpanjangan Lisensi K3 Operator Passenger Hoist adalah layanan informasi dan konsultasi awal untuk perpanjangan lisensi K3."
 featuredImage:
   src: "/images/hero/layanan-perpanjangan-sio-operator-passenger-hoist.webp"
   alt: "Layanan Perpanjangan Lisensi K3 Operator Passenger Hoist Kemnaker bersama Adyuta Academy."

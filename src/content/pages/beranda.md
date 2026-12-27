@@ -6,6 +6,7 @@ pageType: "standard"
 slug: "beranda"
 title: "Beranda"
 description: "Halaman utama Adyuta Academy yang merangkum program pelatihan, layanan, jadwal, dan kontak."
+metaDescription: "Beranda Adyuta Academy: program pelatihan K3, layanan perpanjangan lisensi, jadwal, dan kanal kontak resmi."
 pubDate: "2026-12-15T00:00:00Z"
 updatedDate: "2026-12-15T00:00:01Z"
 draft: false

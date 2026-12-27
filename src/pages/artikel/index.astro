@@ -6,7 +6,8 @@ import ArticleListingGrid from '@/components/ArticleListingGrid.astro';
 import { getValidatedContent } from '@/lib/content';
 
 const PAGE_SIZE = 9;
-const { articles } = await getValidatedContent();
+const { pages, articles } = await getValidatedContent();
+const metaDescription = pages.find(({ data }) => data.slug === 'artikel')?.data.metaDescription;
 const publishedArticles = articles
   .filter(({ data }) => !data.draft && data.type === 'article')
   .sort((a, b) => b.data.updatedDate.localeCompare(a.data.updatedDate));
@@ -18,7 +19,7 @@ const listingImage = {
   alt: 'Artikel dan wawasan pelatihan K3 Adyuta Academy',
 };
 ---
-<SiteLayout title="Artikel dan Wawasan | Adyuta Academy" description="Artikel dan wawasan seputar pelatihan dan pengembangan kompetensi." image={listingImage.src} imageAlt={listingImage.alt}>
+<SiteLayout title="Artikel dan Wawasan | Adyuta Academy" description="Artikel dan wawasan seputar pelatihan dan pengembangan kompetensi." metaDescription={metaDescription} image={listingImage.src} imageAlt={listingImage.alt}>
   <Breadcrumb items={[{ label: 'Beranda', href: '/' }, { label: 'Artikel' }]} />
   <PageHero eyebrow="Knowledge & insight" title="Artikel & wawasan" description="Pengetahuan untuk membantu memahami bidang, standar, dan pengembangan kompetensi profesional." fullBleed featuredImage={listingImage} />
   <section class="container page-content" aria-label="Daftar artikel">

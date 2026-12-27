@@ -5,6 +5,7 @@ ulid: "01KCVZJQ7M0000000000000400"
 slug: "tugas-teknisi-k3-elevator-eskalator-kompetensi"
 title: "Tugas Teknisi K3 Elevator dan Eskalator serta Persyaratan Kompetensinya"
 description: "Mengenali ruang lingkup pekerjaan Teknisi K3 Elevator dan Eskalator, batas kewenangan teknis, serta hal yang perlu diperiksa pada lisensi dan administrasi personel."
+metaDescription: "Mengenali ruang lingkup pekerjaan Teknisi K3 Elevator dan Eskalator, batas kewenangan teknis, serta hal yang diperiksa pada lisensi dan administrasi."
 image: "/images/articles/artikel-tugas-teknisi-k3-elevator-dan-eskalator-serta-persyaratan-kompetensinya-01.webp"
 images:
   - src: "/images/articles/artikel-tugas-teknisi-k3-elevator-dan-eskalator-serta-persyaratan-kompetensinya-01.webp"

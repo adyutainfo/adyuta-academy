@@ -5,6 +5,7 @@ ulid: "01KCVZJQ7M0000000000000397"
 slug: "pemeriksaan-pengawasan-k3-elevator-eskalator"
 title: "Pemeriksaan dan Pengawasan K3 pada Instalasi Elevator dan Eskalator"
 description: "Membahas prinsip pemeriksaan kondisi kerja, pengawasan aktivitas, pencatatan ketidaksesuaian, dan tindak lanjut K3 pada instalasi elevator serta eskalator."
+metaDescription: "Membahas prinsip pemeriksaan kondisi kerja, pengawasan aktivitas, pencatatan ketidaksesuaian, dan tindak lanjut K3 pada elevator serta eskalator."
 image: "/images/articles/artikel-pemeriksaan-dan-pengawasan-k3-pada-instalasi-elevator-dan-eskalator-01.webp"
 images:
   - src: "/images/articles/artikel-pemeriksaan-dan-pengawasan-k3-pada-instalasi-elevator-dan-eskalator-01.webp"

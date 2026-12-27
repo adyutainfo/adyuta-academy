@@ -5,6 +5,7 @@ ulid: "01KCVZJQ7M0000000000000393"
 slug: "identifikasi-bahaya-dan-penilaian-risiko-k3"
 title: "Identifikasi Bahaya dan Penilaian Risiko K3 di Tempat Kerja"
 description: "Memahami cara mengenali bahaya, menilai risiko, dan menentukan pengendalian sebagai dasar penerapan K3 serta kompetensi Calon Ahli K3 Umum."
+metaDescription: "Memahami cara mengenali bahaya, menilai risiko, dan menentukan pengendalian sebagai dasar penerapan K3 serta kompetensi Calon Ahli K3 Umum."
 image: "/images/articles/artikel-identifikasi-bahaya-dan-penilaian-risiko-k3-di-tempat-kerja-01.webp"
 images:
   - src: "/images/articles/artikel-identifikasi-bahaya-dan-penilaian-risiko-k3-di-tempat-kerja-01.webp"

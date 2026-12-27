@@ -5,6 +5,7 @@ ulid: "01KCVZJQ7M0000000000000398"
 slug: "peran-ahli-k3-pengawasan-elevator-eskalator"
 title: "Peran Ahli K3 dalam Pengawasan Keselamatan Elevator dan Eskalator"
 description: "Menguraikan peran pengawasan, koordinasi, evaluasi risiko, dokumentasi, dan batas kewenangan Ahli K3 bidang Elevator dan Eskalator."
+metaDescription: "Menguraikan peran pengawasan, koordinasi, evaluasi risiko, dokumentasi, dan batas kewenangan Ahli K3 bidang Elevator dan Eskalator."
 image: "/images/articles/artikel-peran-ahli-k3-dalam-pengawasan-keselamatan-elevator-dan-eskalator-01.webp"
 images:
   - src: "/images/articles/artikel-peran-ahli-k3-dalam-pengawasan-keselamatan-elevator-dan-eskalator-01.webp"

@@ -7,6 +7,7 @@ parentSlug: "perpanjangan-lisensi-elevator-eskalator"
 slug: "perpanjangan-lisensi-teknisi-k3-elevator-eskalator"
 title: "Perpanjangan Lisensi Teknisi K3 Elevator dan Eskalator"
 description: "Perpanjangan Lisensi Teknisi K3 Elevator dan Eskalator adalah layanan informasi dan konsultasi awal untuk memeriksa kategori dokumen, persyaratan, masa berlaku, dan kelayakan pendampingan perpanjangan sesuai ketentuan yang berlaku."
+metaDescription: "Perpanjangan Lisensi Teknisi K3 Elevator dan Eskalator adalah layanan informasi dan konsultasi awal untuk perpanjangan lisensi K3."
 featuredImage:
   src: "/images/hero/layanan-perpanjangan-lisensi-teknisi-k3-elevator-eskalator.webp"
   alt: "Layanan Perpanjangan Lisensi Teknisi K3 Elevator dan Eskalator Kemnaker bersama Adyuta Academy."

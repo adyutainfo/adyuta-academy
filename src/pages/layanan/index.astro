@@ -5,7 +5,8 @@ import Breadcrumb from '@/components/Breadcrumb.astro';
 import { getValidatedContent } from '@/lib/content';
 import { getServiceManifestEntry, getPublicServiceTariff } from '@/data/service-manifest';
 
-const { services } = await getValidatedContent();
+const { pages, services } = await getValidatedContent();
+const metaDescription = pages.find(({ data }) => data.slug === 'layanan')?.data.metaDescription;
 const publishedServices = services
   .filter(({ data }) => !data.draft)
   .sort((a, b) => a.data.title.localeCompare(b.data.title, 'id'));
@@ -197,6 +198,7 @@ const activationLabel = (activation: 'active' | 'consultation' | 'guide') =>
 <SiteLayout
   title="Layanan Perpanjangan SKP dan Lisensi K3 | Adyuta Academy"
   description="Jelajahi layanan perpanjangan SKP Ahli K3 dan Lisensi K3/SIO operator. Konsultasi awal gratis bersama Rita pukul 09.00–17.00 WIB."
+  metaDescription={metaDescription}
   image="/images/hero/katalog-layanan-pelatihan-k3-adyuta-academy-v2.webp"
   imageAlt="Pendampingan layanan administrasi K3 Adyuta Academy"
 >

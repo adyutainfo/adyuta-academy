@@ -5,6 +5,7 @@ ulid: "01MAA2SDZ4TEN0QXHWA2XX4NX1"
 slug: "harga-sertifikat-bosiet"
 title: "Harga Sertifikat Bosiet"
 description: "Ketahui cara memastikan varian pelatihan BOSIET yang dibutuhkan dan informasi biaya yang perlu ditanyakan kepada admin."
+metaDescription: "Cara memastikan varian pelatihan BOSIET yang dibutuhkan dan informasi biaya yang perlu ditanyakan kepada admin."
 image: "/images/articles/harga-sertifikat-bosiet-01.webp"
 images:
   - src: "/images/articles/harga-sertifikat-bosiet-01.webp"

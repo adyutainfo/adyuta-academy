@@ -6,6 +6,7 @@ trainingSlug: tkpk-i
 slug: tkpk-i
 title: "TKPK I"
 description: "TKPK I adalah pembinaan K3 bagi tenaga kerja yang bekerja pada ketinggian menggunakan metode akses tali (rope access), dengan fokus identifikasi bahaya, peralatan, simpul dan angkur dasar, manuver pada tali, pemanjatan struktur, serta pertolongan diri sendiri sesuai Permenaker Nomor 9 Tahun 2016."
+metaDescription: "TKPK I adalah pembinaan K3 bagi tenaga kerja di ketinggian dengan akses tali, mencakup bahaya, angkur dasar, manuver tali, dan pertolongan diri."
 featuredImage:
   src: "/images/hero/27-tkpk-i-staff.webp"
   alt: "Pelatihan TKPK I adalah pembelajaran pemeriksaan APD, peralatan rope access, dan prosedur akses tali yang aman"

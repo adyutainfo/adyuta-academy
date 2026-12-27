@@ -12,6 +12,8 @@ const editorial = {
   draft: z.boolean().default(false),
 };
 
+const metaDescription = z.string().trim().min(1).optional();
+
 
 function isValidScheduleDate(value: string): boolean {
   const match = /^(\d{4})-(\d{2})-(\d{2})(?:T(\d{2}):(\d{2})(?::(\d{2})(?:\.(\d{1,3}))?)?(Z|[+-]\d{2}:\d{2}))?$/.exec(value);
@@ -158,6 +160,7 @@ const pages = defineCollection({
     slug: z.string().min(1),
     title: z.string().min(1),
     description: z.string().min(1),
+    metaDescription,
     image: z.string().optional(),
     ...editorial,
     trainingId: z.number().int().positive().optional(),
@@ -174,7 +177,7 @@ const trainings = defineCollection({
     slug: z.string().min(1),
     title: z.string().min(1),
     description: z.string().min(1),
-    metaDescription: z.string().trim().min(1).optional(),
+    metaDescription,
     categoryIds: z.array(z.number().int().positive()).default([]),
     ...editorial,
     featuredImage,
@@ -238,6 +241,7 @@ const articles = defineCollection({
     pubDate: z.string().datetime({ precision: 0 }),
     updatedDate: z.string().datetime({ precision: 0 }),
     author: z.string().min(1),
+    metaDescription,
     category: z.string().min(1),
     tags: z.array(z.string()).default([]),
     definedTerm: z.object({
@@ -267,6 +271,7 @@ const services = defineCollection({
     slug: z.string().min(1),
     title: z.string().min(1),
     description: z.string().min(1),
+    metaDescription,
     ...editorial,
     featuredImage,
     image: z.string().optional(),

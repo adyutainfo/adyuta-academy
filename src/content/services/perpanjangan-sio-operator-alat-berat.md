@@ -6,6 +6,7 @@ serviceSlug: "perpanjangan-sio-operator-alat-berat"
 slug: "perpanjangan-sio-operator-alat-berat"
 title: "Perpanjangan Lisensi K3 Operator Alat Berat"
 description: "Perpanjangan Lisensi K3 Operator Alat Berat adalah layanan informasi dan konsultasi awal untuk memeriksa kategori dokumen, persyaratan, masa berlaku, dan kelayakan pendampingan perpanjangan sesuai ketentuan yang berlaku."
+metaDescription: "Perpanjangan Lisensi K3 Operator Alat Berat adalah layanan informasi dan konsultasi awal untuk perpanjangan lisensi K3."
 featuredImage:
   src: "/images/hero/layanan-perpanjangan-sio-operator-alat-berat.webp"
   alt: "Layanan Perpanjangan Lisensi K3 Operator Alat Berat Kemnaker bersama Adyuta Academy."

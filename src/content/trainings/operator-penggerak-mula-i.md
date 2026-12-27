@@ -6,6 +6,7 @@ trainingSlug: operator-penggerak-mula-i
 slug: operator-penggerak-mula-i
 title: "Operator Penggerak Mula I"
 description: "Operator Penggerak Mula I adalah pelatihan yang membahas prinsip kerja mesin penggerak, pemeriksaan perlengkapan keselamatan, pengoperasian, dan pengendalian risiko pada pesawat tenaga dan produksi. Materi disusun dengan mengacu pada Permenaker Nomor 38 Tahun 2016, khususnya ketentuan operator penggerak mula. Kualifikasi, kewenangan, dan Lisensi K3 harus dipenuhi sesuai persyaratan yang berlaku."
+metaDescription: "Operator Penggerak Mula I adalah pelatihan tentang prinsip kerja mesin penggerak, pemeriksaan keselamatan, pengoperasian, dan pengendalian risiko."
 featuredImage:
   src: "/images/hero/11-operator-penggerak-mula-i-staff.webp"
   alt: "Pelatihan Operator Penggerak Mula I adalah pembelajaran prinsip kerja mesin penggerak, pemeriksaan keselamatan, pengoperasian, dan pengendalian risiko"

@@ -6,6 +6,7 @@ trainingSlug: calon-ahli-k3-listrik
 slug: calon-ahli-k3-listrik
 title: "Calon Ahli K3 Listrik"
 description: "Calon Ahli K3 Listrik adalah program pembelajaran keselamatan dan kesehatan kerja bidang kelistrikan yang membahas pengenalan bahaya listrik, pengendalian risiko, persyaratan instalasi, pengawasan pekerjaan, serta pemeriksaan dan pemeliharaan sesuai ruang lingkup dan ketentuan yang berlaku."
+metaDescription: "Calon Ahli K3 Listrik adalah program K3 bidang kelistrikan yang membahas bahaya listrik, pengendalian risiko, dan pengawasan pekerjaan."
 featuredImage:
   src: "/images/hero/01-calon-ahli-k3-listrik-staff.webp"
   alt: "Pelatihan Calon Ahli K3 Listrik adalah pembelajaran keselamatan dan kesehatan kerja bidang kelistrikan"

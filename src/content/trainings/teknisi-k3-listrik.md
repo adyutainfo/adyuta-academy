@@ -6,6 +6,7 @@ trainingSlug: teknisi-k3-listrik
 slug: teknisi-k3-listrik
 title: "Teknisi K3 Listrik"
 description: "Teknisi K3 Listrik adalah tenaga teknis yang memiliki keterampilan K3 listrik untuk mendukung pemasangan dan pemeliharaan instalasi, perlengkapan, serta peralatan listrik secara aman. Pembelajaran mencakup identifikasi bahaya, pengendalian energi, prosedur kerja aman, penggunaan APD dan alat kerja, pemahaman instalasi, pembumian, ruang khusus, serta respons awal kecelakaan listrik."
+metaDescription: "Teknisi K3 Listrik adalah tenaga teknis dengan keterampilan K3 listrik untuk pemasangan dan pemeliharaan instalasi secara aman serta pengendalian energi."
 featuredImage:
   src: "/images/hero/22-teknisi-k3-listrik-staff.webp"
   alt: "Pelatihan Teknisi K3 Listrik adalah pembelajaran pemeriksaan rangkaian terisolasi menggunakan multimeter, insulation tester, dan perangkat proteksi"

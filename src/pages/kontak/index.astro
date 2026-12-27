@@ -23,7 +23,7 @@ const jsonLd = createPageGraph({
   pageType: 'ContactPage',
 });
 ---
-<SiteLayout title={title + ' | Adyuta Academy'} description={description} jsonLd={jsonLd}>
+<SiteLayout title={title + ' | Adyuta Academy'} description={description} metaDescription={page.data.metaDescription} jsonLd={jsonLd}>
   <Breadcrumb items={[{ label: 'Beranda', href: '/' }, { label: page.data.title }]} />
   <PageHero eyebrow="Get in touch" title={page.data.title} description={page.data.description} fullBleed featuredImage={{ src: '/images/hero/katalog-layanan-pelatihan-k3-adyuta-academy.webp', alt: 'Katalog layanan pelatihan K3 dan kontak Adyuta Academy' }} />
   <section class="container page-content">

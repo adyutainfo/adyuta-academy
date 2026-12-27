@@ -6,6 +6,7 @@ trainingSlug: juru-ikat-rigger
 slug: juru-ikat-rigger
 title: "Juru Ikat (Rigger)"
 description: "Juru Ikat (Rigger) adalah tenaga kerja yang membantu operasi pesawat angkat dan pesawat angkut melalui identifikasi bahaya, pemilihan serta pemeriksaan alat bantu angkat, pengikatan muatan berdasarkan perhitungan, dan pemberian aba-aba sesuai prosedur K3."
+metaDescription: "Juru Ikat (Rigger) adalah tenaga kerja yang membantu operasi angkat dan angkut melalui identifikasi bahaya, pemeriksaan alat bantu, dan pengikatan muatan."
 featuredImage:
   src: "/images/hero/03-juru-ikat-rigger-staff.webp"
   alt: "Pelatihan Juru Ikat (Rigger) adalah pembelajaran pemeriksaan sling, pengikatan muatan, dan komunikasi isyarat dalam operasi pengangkatan"

@@ -5,6 +5,7 @@ ulid: "01KCVZJQ7M0000000000000389"
 slug: "calon-ahli-k3-umum"
 title: "Calon Ahli K3 Umum"
 description: "Mengenal posisi calon Ahli K3 Umum, fokus pembinaan, persyaratan yang perlu diverifikasi, serta perbedaan antara sertifikat calon Ahli K3 dan penunjukan resmi di tempat kerja."
+metaDescription: "Mengenal posisi calon Ahli K3 Umum, fokus pembinaan, persyaratan yang diverifikasi, serta perbedaan sertifikat calon Ahli K3 dan penunjukan resmi."
 image: "/images/articles/artikel-calon-ahli-k3-umum-01.webp"
 images:
   - src: "/images/articles/artikel-calon-ahli-k3-umum-01.webp"

@@ -6,6 +6,7 @@ serviceSlug: "perpanjangan-skp-ahli-k3-paa"
 slug: "perpanjangan-skp-ahli-k3-paa"
 title: "Perpanjangan SKP Ahli K3 Bidang Pesawat Angkat dan Pesawat Angkut"
 description: "Perpanjangan SKP Ahli K3 Bidang Pesawat Angkat dan Pesawat Angkut adalah layanan informasi, konsultasi, dan pendampingan administrasi untuk pengajuan SKP serta Kartu Tanda Kewenangan sesuai ketentuan yang berlaku."
+metaDescription: "Perpanjangan SKP Ahli K3 Bidang Pesawat Angkat dan Pesawat Angkut adalah layanan informasi, konsultasi, dan pendampingan administrasi SKP."
 featuredImage:
   src: "/images/hero/layanan-perpanjangan-skp-ahli-k3-paa.webp"
   alt: "Layanan Perpanjangan SKP Ahli K3 Bidang Pesawat Angkat dan Pesawat Angkut Kemnaker bersama Adyuta Academy."

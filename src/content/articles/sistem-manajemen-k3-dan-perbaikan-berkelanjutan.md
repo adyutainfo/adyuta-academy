@@ -5,6 +5,7 @@ ulid: "01KCVZJQ7M0000000000000395"
 slug: "sistem-manajemen-k3-dan-perbaikan-berkelanjutan"
 title: "Sistem Manajemen K3: Membangun Pengendalian yang Berkelanjutan"
 description: "Memahami unsur sistem manajemen K3, peran organisasi, evaluasi kinerja, dan hubungan penerapannya dengan pelatihan Calon Ahli K3 Umum."
+metaDescription: "Memahami unsur sistem manajemen K3, peran organisasi, evaluasi kinerja, dan hubungan penerapannya dengan pelatihan Calon Ahli K3 Umum."
 image: "/images/articles/artikel-sistem-manajemen-k3-membangun-pengendalian-yang-berkelanjutan-01.webp"
 images:
   - src: "/images/articles/artikel-sistem-manajemen-k3-membangun-pengendalian-yang-berkelanjutan-01.webp"

@@ -5,6 +5,7 @@ ulid: "01KCVZJQ7M0000000000000391"
 slug: "pemeliharaan-instalasi-listrik-aman"
 title: "Pemeliharaan Instalasi Listrik: Tahapan Kerja dan Pengendalian Risikonya"
 description: "Mengenal ruang lingkup pemeliharaan instalasi listrik, persiapan pekerjaan, isolasi energi, pemeriksaan, dokumentasi, dan kaitannya dengan kompetensi K3 listrik."
+metaDescription: "Mengenal ruang lingkup pemeliharaan instalasi listrik, persiapan kerja, isolasi energi, pemeriksaan, dokumentasi, dan kompetensi K3 listrik."
 image: "/images/articles/artikel-pemeliharaan-instalasi-listrik-tahapan-kerja-dan-pengendalian-risikonya-01.webp"
 images:
   - src: "/images/articles/artikel-pemeliharaan-instalasi-listrik-tahapan-kerja-dan-pengendalian-risikonya-01.webp"

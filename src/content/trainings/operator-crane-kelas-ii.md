@@ -6,6 +6,7 @@ trainingSlug: operator-crane-kelas-ii
 slug: operator-crane-kelas-ii
 title: "Operator Crane Kelas II"
 description: "Operator Crane Kelas II adalah program pembinaan untuk menyiapkan tenaga kerja mengoperasikan crane dalam batas kewenangan Kelas II dengan memahami kapasitas, konfigurasi, pemeriksaan unit, komunikasi rigger, dan pengendalian risiko."
+metaDescription: "Operator Crane Kelas II adalah program pembinaan mengoperasikan crane dalam batas kewenangan Kelas II, kapasitas, konfigurasi, dan komunikasi rigger."
 featuredImage:
   src: "/images/hero/08-operator-crane-kelas-ii-staff.webp"
   alt: "Pelatihan Operator Crane Kelas II adalah pembelajaran kapasitas, pemeriksaan unit, komunikasi rigger, dan pengendalian risiko pengoperasian crane"

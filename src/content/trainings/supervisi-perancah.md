@@ -6,6 +6,7 @@ trainingSlug: supervisi-perancah
 slug: supervisi-perancah
 title: "Supervisi Perancah"
 description: "Supervisi Perancah adalah program pembinaan bagi personel yang menjalankan fungsi pengawasan pekerjaan perancah. Pembelajaran berfokus pada pengendalian risiko, pemahaman rancangan, pengawasan pemasangan dan pembongkaran, pemeriksaan kelayakan, perlindungan jatuh, serta dokumentasi agar operasi perancah berlangsung sesuai prosedur dan persyaratan K3."
+metaDescription: "Supervisi Perancah adalah program pembinaan pengawas pekerjaan perancah, mencakup pengendalian risiko, pemeriksaan kelayakan, dan perlindungan jatuh."
 featuredImage:
   src: "/images/hero/20-supervisi-perancah-staff.webp"
   alt: "Pelatihan Supervisi Perancah adalah pembelajaran inspeksi base plate, bracing, guardrail, akses tangga, dan tagging scaffold"

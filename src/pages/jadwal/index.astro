@@ -6,7 +6,8 @@ import { getValidatedContent } from '@/lib/content';
 import { resolveScheduleVenue } from '@/lib/schedule';
 import { organization } from '@/lib/organization';
 
-const { schedules } = await getValidatedContent();
+const { pages, schedules } = await getValidatedContent();
+const metaDescription = pages.find(({ data }) => data.slug === 'jadwal')?.data.metaDescription;
 const publishedSchedules = schedules
   .filter(({ data }) => !data.draft)
   .sort((a, b) => a.data.startDate.localeCompare(b.data.startDate) || a.data.id - b.data.id)
@@ -31,7 +32,7 @@ const publishedSchedules = schedules
 const venue = resolveScheduleVenue({ name: organization.academyName, address: organization.address });
 ---
 
-<SiteLayout title="Jadwal Pelatihan K3 2027 | Adyuta Academy" description="Jelajahi jadwal 28 program pelatihan K3 Adyuta Academy dalam lima kelompok kompetensi. Cari tanggal, bidang, dan batch pelatihan yang sesuai." image="/images/hero/jadwal-pelatihan-2027-adyuta-academy.webp" imageAlt="Kalender jadwal pelatihan K3 Adyuta Academy untuk berbagai bidang kompetensi.">
+<SiteLayout title="Jadwal Pelatihan K3 2027 | Adyuta Academy" description="Jelajahi jadwal 28 program pelatihan K3 Adyuta Academy dalam lima kelompok kompetensi. Cari tanggal, bidang, dan batch pelatihan yang sesuai." metaDescription={metaDescription} image="/images/hero/jadwal-pelatihan-2027-adyuta-academy.webp" imageAlt="Kalender jadwal pelatihan K3 Adyuta Academy untuk berbagai bidang kompetensi.">
   <Breadcrumb items={[{ label: 'Beranda', href: '/' }, { label: 'Jadwal' }]} />
   <section class="container page-content">
     <ScheduleDirectory schedules={publishedSchedules} venue={venue} />

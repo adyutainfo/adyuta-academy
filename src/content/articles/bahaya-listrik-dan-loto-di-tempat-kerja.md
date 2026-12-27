@@ -5,6 +5,7 @@ ulid: "01KCVZJQ7M0000000000000392"
 slug: "bahaya-listrik-dan-loto-di-tempat-kerja"
 title: "Bahaya Listrik di Tempat Kerja: Mengenali Risiko dan Memahami LOTO"
 description: "Mengenali bahaya listrik di tempat kerja, memahami pengendalian energi berbahaya melalui LOTO, serta mengetahui kompetensi dan pelatihan yang mendukung pekerjaan aman."
+metaDescription: "Mengenali bahaya listrik di tempat kerja, memahami pengendalian energi berbahaya melalui LOTO, serta kompetensi dan pelatihan pendukungnya."
 image: "/images/articles/artikel-bahaya-listrik-di-tempat-kerja-mengenali-risiko-dan-memahami-loto-01.webp"
 images:
   - src: "/images/articles/artikel-bahaya-listrik-di-tempat-kerja-mengenali-risiko-dan-memahami-loto-01.webp"

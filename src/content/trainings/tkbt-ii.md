@@ -6,6 +6,7 @@ trainingSlug: tkbt-ii
 slug: tkbt-ii
 title: "TKBT II"
 description: "TKBT II adalah pembinaan K3 bagi tenaga kerja bangunan tinggi yang bekerja pada lantai kerja tetap atau sementara, bergerak horizontal dan vertikal pada struktur bangunan, bekerja pada posisi miring, serta menangani pemindahan barang dan pertolongan darurat sesuai Permenaker Nomor 9 Tahun 2016."
+metaDescription: "TKBT II adalah pembinaan K3 bagi tenaga kerja bangunan tinggi yang bergerak pada struktur, memindahkan barang, dan melakukan pertolongan darurat."
 featuredImage:
   src: "/images/hero/26-tkbt-ii-staff.webp"
   alt: "Pelatihan TKBT II adalah pembelajaran pergerakan pada struktur bangunan tinggi dengan sistem perlindungan jatuh dan pengawasan aman"

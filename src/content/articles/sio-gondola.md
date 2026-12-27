@@ -5,6 +5,7 @@ ulid: "01MAA2SDZ75NNMJ9WJETPZ64AW"
 slug: "sio-gondola"
 title: "sio gondola"
 description: "Kenali Lisensi K3 Operator Gondola, bedakan lisensi dari sertifikat kompetensi, dan pahami dokumen untuk pengajuan awal atau perpanjangan."
+metaDescription: "Kenali Lisensi K3 Operator Gondola, bedakan lisensi dari sertifikat kompetensi, dan pahami dokumen untuk pengajuan awal atau perpanjangan."
 image: "/images/articles/sio-gondola-01.webp"
 images:
   - src: "/images/articles/sio-gondola-01.webp"

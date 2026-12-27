@@ -6,6 +6,7 @@ serviceSlug: "perpanjangan-lisensi-elevator-eskalator"
 slug: "perpanjangan-lisensi-elevator-eskalator"
 title: "Perpanjangan SIO dan SKP K3 Elevator dan Eskalator"
 description: "Perpanjangan SIO dan SKP K3 Elevator dan Eskalator adalah layanan informasi untuk memilih perpanjangan SKP Ahli K3, Lisensi Teknisi K3, atau Lisensi Operator K3 sesuai dokumen personel yang dibutuhkan."
+metaDescription: "Perpanjangan SIO dan SKP K3 Elevator dan Eskalator adalah layanan informasi untuk memilih perpanjangan SKP Ahli K3 atau Lisensi K3."
 featuredImage:
   src: "/images/hero/layanan-perpanjangan-lisensi-elevator-eskalator.webp"
   alt: "Layanan Perpanjangan SIO dan SKP K3 Elevator dan Eskalator Kemnaker bersama Adyuta Academy."

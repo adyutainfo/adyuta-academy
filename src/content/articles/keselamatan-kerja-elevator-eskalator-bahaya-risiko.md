@@ -5,6 +5,7 @@ ulid: "01KCVZJQ7M0000000000000396"
 slug: "keselamatan-kerja-elevator-eskalator-bahaya-risiko"
 title: "Keselamatan Kerja Elevator dan Eskalator: Mengenali Bahaya dan Risiko Operasional"
 description: "Mengenali bahaya mekanis, listrik, dan operasional pada elevator serta eskalator sebagai dasar pengendalian risiko dan pengawasan K3."
+metaDescription: "Mengenali bahaya mekanis, listrik, dan operasional pada elevator serta eskalator sebagai dasar pengendalian risiko dan pengawasan K3."
 image: "/images/articles/artikel-keselamatan-kerja-elevator-dan-eskalator-mengenali-bahaya-dan-risiko-operasional-01.webp"
 images:
   - src: "/images/articles/artikel-keselamatan-kerja-elevator-dan-eskalator-mengenali-bahaya-dan-risiko-operasional-01.webp"

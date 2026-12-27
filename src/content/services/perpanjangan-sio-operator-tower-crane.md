@@ -6,6 +6,7 @@ serviceSlug: "perpanjangan-sio-operator-tower-crane"
 slug: "perpanjangan-sio-operator-tower-crane"
 title: "Perpanjangan Lisensi K3 Operator Tower Crane"
 description: "Perpanjangan Lisensi K3 Operator Tower Crane adalah layanan informasi dan konsultasi awal untuk memeriksa kategori dokumen, persyaratan, masa berlaku, dan kelayakan pendampingan perpanjangan sesuai ketentuan yang berlaku."
+metaDescription: "Perpanjangan Lisensi K3 Operator Tower Crane adalah layanan informasi dan konsultasi awal untuk perpanjangan lisensi K3."
 featuredImage:
   src: "/images/hero/layanan-perpanjangan-sio-operator-tower-crane.webp"
   alt: "Layanan Perpanjangan Lisensi K3 Operator Tower Crane Kemnaker bersama Adyuta Academy."

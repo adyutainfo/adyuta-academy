@@ -6,6 +6,7 @@ serviceSlug: "perpanjangan-sio-operator-gondola"
 slug: "perpanjangan-sio-operator-gondola"
 title: "Perpanjangan Lisensi K3 Operator Gondola"
 description: "Perpanjangan Lisensi K3 Operator Gondola adalah layanan informasi dan konsultasi awal untuk memeriksa kategori dokumen, persyaratan, masa berlaku, dan kelayakan pendampingan perpanjangan sesuai ketentuan yang berlaku."
+metaDescription: "Perpanjangan Lisensi K3 Operator Gondola adalah layanan informasi dan konsultasi awal untuk perpanjangan lisensi K3."
 featuredImage:
   src: "/images/hero/layanan-perpanjangan-sio-operator-gondola.webp"
   alt: "Layanan Perpanjangan Lisensi K3 Operator Gondola Kemnaker bersama Adyuta Academy."

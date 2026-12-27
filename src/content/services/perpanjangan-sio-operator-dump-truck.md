@@ -6,6 +6,7 @@ serviceSlug: "perpanjangan-sio-operator-dump-truck"
 slug: "perpanjangan-sio-operator-dump-truck"
 title: "Perpanjangan Lisensi K3 Operator Dump Truck"
 description: "Perpanjangan Lisensi K3 Operator Dump Truck adalah layanan informasi dan konsultasi awal untuk memeriksa kategori dokumen, persyaratan, masa berlaku, dan kelayakan pendampingan perpanjangan sesuai ketentuan yang berlaku."
+metaDescription: "Perpanjangan Lisensi K3 Operator Dump Truck adalah layanan informasi dan konsultasi awal untuk perpanjangan lisensi K3."
 featuredImage:
   src: "/images/hero/layanan-perpanjangan-sio-operator-dump-truck.webp"
   alt: "Layanan Perpanjangan Lisensi K3 Operator Dump Truck Kemnaker bersama Adyuta Academy."

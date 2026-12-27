@@ -5,6 +5,7 @@ ulid: "01KCVZJQ7M0000000000000401"
 slug: "tanggung-jawab-operator-k3-elevator-eskalator-lisensi"
 title: "Tanggung Jawab Operator K3 Elevator dan Eskalator dan Ketentuan Lisensinya"
 description: "Membahas tanggung jawab pengoperasian elevator dan eskalator, koordinasi keselamatan, batas kewenangan Operator, serta persiapan administrasi perpanjangan lisensi."
+metaDescription: "Membahas tanggung jawab pengoperasian elevator dan eskalator, koordinasi keselamatan, batas kewenangan Operator, dan administrasi perpanjangan lisensi."
 image: "/images/articles/artikel-tanggung-jawab-operator-k3-elevator-dan-eskalator-dan-ketentuan-lisensinya-01.webp"
 images:
   - src: "/images/articles/artikel-tanggung-jawab-operator-k3-elevator-dan-eskalator-dan-ketentuan-lisensinya-01.webp"

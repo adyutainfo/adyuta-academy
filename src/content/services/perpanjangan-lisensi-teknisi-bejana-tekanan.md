@@ -6,6 +6,7 @@ serviceSlug: "perpanjangan-lisensi-teknisi-bejana-tekanan"
 slug: "perpanjangan-lisensi-teknisi-bejana-tekanan"
 title: "Perpanjangan Lisensi K3 Teknisi Bejana Tekanan dan Tangki Timbun"
 description: "Perpanjangan Lisensi K3 Teknisi Bejana Tekanan dan Tangki Timbun adalah layanan informasi dan konsultasi awal untuk memeriksa kategori dokumen, persyaratan, masa berlaku, dan kelayakan pendampingan perpanjangan sesuai ketentuan yang berlaku."
+metaDescription: "Perpanjangan Lisensi K3 Teknisi Bejana Tekanan dan Tangki Timbun adalah layanan informasi dan konsultasi awal untuk perpanjangan lisensi K3."
 featuredImage:
   src: "/images/hero/layanan-perpanjangan-lisensi-teknisi-bejana-tekanan.webp"
   alt: "Layanan Perpanjangan Lisensi K3 Teknisi Bejana Tekanan dan Tangki Timbun Kemnaker bersama Adyuta Academy."

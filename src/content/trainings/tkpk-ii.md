@@ -6,6 +6,7 @@ trainingSlug: tkpk-ii
 slug: tkpk-ii
 title: "TKPK II"
 description: "TKPK II adalah pembinaan lanjutan bagi tenaga kerja akses tali yang telah memenuhi kualifikasi TKPK I, dengan fokus penyelamatan korban pada tali, sistem jalur penambat tingkat lanjut, pemanjatan struktur tingkat lanjut, dan perlindungan pihak ketiga sesuai Permenaker Nomor 9 Tahun 2016."
+metaDescription: "TKPK II adalah pembinaan lanjutan akses tali berkualifikasi TKPK I, dengan fokus penyelamatan korban pada tali dan jalur penambat tingkat lanjut."
 featuredImage:
   src: "/images/hero/28-tkpk-ii-staff.webp"
   alt: "Pelatihan TKPK II adalah pembelajaran akses tali tingkat lanjut, positioning, dan penyelamatan pada struktur ketinggian"

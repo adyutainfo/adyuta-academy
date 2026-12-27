@@ -5,6 +5,7 @@ ulid: "01MAA2SDZ539AC0XPV7DF89Y5T"
 slug: "sertifikat-ketinggian"
 title: "sertifikat ketinggian"
 description: "Pahami dokumen untuk bekerja di ketinggian dan cara memilih jalur TKBT atau TKPK berdasarkan metode kerja, kewenangan, dan kebutuhan proyek."
+metaDescription: "Pahami dokumen untuk bekerja di ketinggian dan cara memilih jalur TKBT atau TKPK berdasarkan metode kerja, kewenangan, dan kebutuhan proyek."
 image: "/images/articles/sertifikat-ketinggian-01.webp"
 images:
   - src: "/images/articles/sertifikat-ketinggian-01.webp"

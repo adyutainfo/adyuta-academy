@@ -6,6 +6,7 @@ serviceSlug: "perpanjangan-lisensi-operator-forklift"
 slug: "perpanjangan-lisensi-operator-forklift"
 title: "Perpanjangan Lisensi K3 Operator Forklift"
 description: "Perpanjangan Lisensi K3 Operator Forklift adalah layanan informasi dan konsultasi awal untuk memeriksa kategori dokumen, persyaratan, masa berlaku, dan kelayakan pendampingan perpanjangan sesuai ketentuan yang berlaku."
+metaDescription: "Perpanjangan Lisensi K3 Operator Forklift adalah layanan informasi dan konsultasi awal untuk perpanjangan lisensi K3."
 featuredImage:
   src: "/images/hero/layanan-perpanjangan-lisensi-operator-forklift.webp"
   alt: "Layanan Perpanjangan Lisensi K3 Operator Forklift Kemnaker bersama Adyuta Academy."

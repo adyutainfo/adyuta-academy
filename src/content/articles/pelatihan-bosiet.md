@@ -5,6 +5,7 @@ ulid: "01MAA2SDZ6BQK73VS8SEWG8FF8"
 slug: "pelatihan-bosiet"
 title: "pelatihan bosiet"
 description: "Kenali empat materi BOSIET, perannya untuk personel offshore, perbedaan dengan HUET dan FOET, serta cara memilih varian OPITO yang sesuai."
+metaDescription: "Kenali empat materi BOSIET, perannya untuk personel offshore, perbedaan dengan HUET dan FOET, serta cara memilih varian OPITO yang sesuai."
 image: "/images/articles/pelatihan-bosiet-01.webp"
 images:
   - src: "/images/articles/pelatihan-bosiet-01.webp"

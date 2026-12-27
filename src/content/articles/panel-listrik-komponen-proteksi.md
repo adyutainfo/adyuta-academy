@@ -5,6 +5,7 @@ ulid: "01KCVZJQ7M0000000000000390"
 slug: "panel-listrik-komponen-proteksi"
 title: "Panel Listrik: Komponen, Fungsi Proteksi, dan Aspek Keselamatannya"
 description: "Mengenal panel listrik, komponen proteksi, tanda gangguan, serta prinsip keselamatan saat pengoperasian dan pemeliharaan panel di tempat kerja."
+metaDescription: "Mengenal panel listrik, komponen proteksi, tanda gangguan, serta prinsip keselamatan saat pengoperasian dan pemeliharaan panel."
 image: "/images/articles/artikel-panel-listrik-komponen-fungsi-proteksi-dan-aspek-keselamatannya-01.webp"
 images:
   - src: "/images/articles/artikel-panel-listrik-komponen-fungsi-proteksi-dan-aspek-keselamatannya-01.webp"

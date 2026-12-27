@@ -6,6 +6,7 @@ trainingSlug: operator-forklift-kelas-ii
 slug: operator-forklift-kelas-ii
 title: "Operator Forklift Kelas II"
 description: "Operator Forklift Kelas II adalah program pembinaan untuk menyiapkan peserta mengoperasikan forklift dan pesawat angkut sekelasnya sesuai kapasitas, memeriksa unit, menangani beban, menggunakan perangkat keselamatan, dan mengendalikan risiko di area kerja."
+metaDescription: "Operator Forklift Kelas II adalah program pembinaan mengoperasikan forklift sesuai kapasitas, memeriksa unit, menangani beban, dan mengendalikan risiko."
 featuredImage:
   src: "/images/hero/10-operator-forklift-kelas-ii-staff.webp"
   alt: "Pelatihan Operator Forklift Kelas II adalah pembelajaran pemeriksaan unit, penanganan beban, penggunaan perangkat keselamatan, dan pengendalian risiko"

@@ -5,6 +5,7 @@ ulid: "01KCVZJQ7M0000000000000394"
 slug: "inspeksi-k3-dan-pengawasan-tempat-kerja"
 title: "Inspeksi K3: Cara Menemukan Ketidaksesuaian dan Mendorong Perbaikan"
 description: "Mengenal tujuan inspeksi K3, tahapan pemeriksaan tempat kerja, tindak lanjut temuan, serta kaitannya dengan pembinaan Calon Ahli K3 Umum."
+metaDescription: "Mengenal tujuan inspeksi K3, tahapan pemeriksaan tempat kerja, tindak lanjut temuan, serta kaitannya dengan pembinaan Calon Ahli K3 Umum."
 image: "/images/articles/artikel-inspeksi-k3-cara-menemukan-ketidaksesuaian-dan-mendorong-perbaikan-01.webp"
 images:
   - src: "/images/articles/artikel-inspeksi-k3-cara-menemukan-ketidaksesuaian-dan-mendorong-perbaikan-01.webp"

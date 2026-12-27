@@ -6,6 +6,7 @@ trainingSlug: operator-crane-kelas-iii
 slug: operator-crane-kelas-iii
 title: "Operator Crane Kelas III"
 description: "Operator Crane Kelas III adalah program pembinaan dasar untuk menyiapkan tenaga kerja mengenali unit, memeriksa perangkat keselamatan, memahami beban, mengoperasikan crane sesuai batas kualifikasi, berkomunikasi dengan rigger, dan mengendalikan bahaya."
+metaDescription: "Operator Crane Kelas III adalah program pembinaan dasar mengenali unit, memeriksa perangkat keselamatan, memahami beban, dan mengoperasikan crane."
 featuredImage:
   src: "/images/hero/09-operator-crane-kelas-iii-staff.webp"
   alt: "Pelatihan Operator Crane Kelas III adalah pembelajaran pengenalan unit, pemeriksaan keselamatan, beban, komunikasi rigger, dan pengendalian bahaya"
