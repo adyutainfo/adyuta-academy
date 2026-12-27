@@ -87,6 +87,17 @@ export interface CreateArticleGraphOptions {
   };
 }
 
+function websiteNode(baseUrl: string): Record<string, unknown> {
+  return {
+    '@type': 'WebSite',
+    '@id': `${baseUrl}#website`,
+    name: organization.legalName,
+    url: baseUrl,
+    inLanguage: 'id-ID',
+    publisher: { '@id': `${baseUrl}#organization` },
+  };
+}
+
 function organizationNode(url: string): Record<string, unknown> {
   const siteUrl = new URL('/', url).href;
   return {
@@ -123,6 +134,8 @@ export function createPageGraph({
   faq,
 }: CreatePageGraphOptions): Record<string, unknown> {
   const graph: Record<string, unknown>[] = [organizationNode(url)];
+  const baseUrl = new URL('/', url).href;
+  if (url === baseUrl) graph.push(websiteNode(baseUrl));
 
   const webPageType = pageType === 'WebPage' ? 'WebPage' : [pageType, 'WebPage'];
   graph.push({
@@ -131,7 +144,10 @@ export function createPageGraph({
     url,
     name: title,
     description,
-    publisher: { '@id': `${new URL('/', url).href}#organization` },
+    inLanguage: 'id-ID',
+    about: { '@id': `${baseUrl}#organization` },
+    publisher: { '@id': `${baseUrl}#organization` },
+    ...(url === baseUrl ? { isPartOf: { '@id': `${baseUrl}#website` } } : {}),
     ...(primaryEntity ? { mainEntity: { '@id': primaryEntity['@id'] } } : {}),
   });
 

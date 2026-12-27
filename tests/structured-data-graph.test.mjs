@@ -76,3 +76,88 @@ test('pages with a visual breadcrumb include a BreadcrumbList node in the same @
   assert.deepEqual(offenders, [], `pages with bad BreadcrumbList: ${offenders.length}`);
 });
 
+
+function documentMeta(html) {
+  const titleMatch = /<title>([\s\S]*?)<\/title>/.exec(html);
+  const descriptionMatch = /<meta name="description" content="([^"]*)"/.exec(html);
+  return {
+    title: titleMatch ? titleMatch[1].replace(/&amp;/g, '&') : null,
+    description: descriptionMatch ? descriptionMatch[1] : null,
+  };
+}
+
+function findGraphNode(block, type) {
+  const graph = block?.['@graph'] ?? [];
+  return graph.find((node) => {
+    const types = Array.isArray(node['@type']) ? node['@type'] : [node['@type']];
+    return types.includes(type);
+  });
+}
+
+test('WebPage node name and description match the document title and meta description', () => {
+  const offenders = [];
+  for (const file of files) {
+    const html = readFileSync(file, 'utf8');
+    const meta = documentMeta(html);
+    if (!meta.title || !meta.description) continue;
+    const [block] = jsonLdBlocks(html);
+    const webPage = findGraphNode(block, 'WebPage');
+    if (!webPage) {
+      offenders.push(`${file}: no WebPage node`);
+      continue;
+    }
+    if (webPage.name !== meta.title) offenders.push(`${file}: name ${JSON.stringify(webPage.name)} != ${JSON.stringify(meta.title)}`);
+    if (webPage.description !== meta.description) offenders.push(`${file}: description mismatch`);
+  }
+  assert.deepEqual(offenders, [], `WebPage metadata mismatches: ${offenders.length}`);
+});
+
+test('WebPage node declares inLanguage id-ID and about the Organization', () => {
+  const offenders = [];
+  for (const file of files) {
+    const html = readFileSync(file, 'utf8');
+    const [block] = jsonLdBlocks(html);
+    const webPage = findGraphNode(block, 'WebPage');
+    if (!webPage) {
+      offenders.push(`${file}: no WebPage node`);
+      continue;
+    }
+    if (webPage.inLanguage !== 'id-ID') offenders.push(`${file}: missing inLanguage`);
+    if (!webPage.about || typeof webPage.about['@id'] !== 'string' || !webPage.about['@id'].endsWith('#organization')) {
+      offenders.push(`${file}: missing about`);
+    }
+  }
+  assert.deepEqual(offenders, [], `WebPage language/about mismatches: ${offenders.length}`);
+});
+
+test('homepage graph contains WebSite node and the home WebPage isPartOf it', () => {
+  const root = files.find((file) => file.endsWith('dist/index.html'));
+  if (!root) throw new Error('homepage not found');
+  const html = readFileSync(root, 'utf8');
+  const [block] = jsonLdBlocks(html);
+  const graph = block?.['@graph'] ?? [];
+  const website = graph.find((node) => node['@type'] === 'WebSite');
+  if (!website) throw new Error('no WebSite node on homepage');
+  if (!graph.some((node) => node['@id'] === website['@id'])) throw new Error('WebSite @id not in graph');
+  const webPage = findGraphNode(block, 'WebPage');
+  if (!webPage.isPartOf || webPage.isPartOf['@id'] !== website['@id']) throw new Error('home WebPage isPartOf mismatch');
+});
+
+test('WebPage primaryImageOfPage matches og:image when the page has one', () => {
+  const offenders = [];
+  for (const file of files) {
+    const html = readFileSync(file, 'utf8');
+    const ogImage = /<meta property="og:image" content="([^"]*)"/.exec(html);
+    if (!ogImage) continue;
+    const [block] = jsonLdBlocks(html);
+    const webPage = findGraphNode(block, 'WebPage');
+    if (!webPage) {
+      offenders.push(`${file}: no WebPage node`);
+      continue;
+    }
+    if (!webPage.primaryImageOfPage || webPage.primaryImageOfPage.url !== ogImage[1]) {
+      offenders.push(`${file}: primaryImageOfPage missing or mismatch`);
+    }
+  }
+  assert.deepEqual(offenders, [], `primaryImageOfPage mismatches: ${offenders.length}`);
+});
