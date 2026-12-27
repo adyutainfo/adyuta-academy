@@ -92,7 +92,13 @@ const jsonLd = createPageGraph({
       address: { '@type': 'PostalAddress', streetAddress: venue.address, addressCountry: 'ID' },
     },
     organizer: { '@id': new URL('/', siteUrl).href + '#organization' },
+    performer: { '@id': new URL('/', siteUrl).href + '#organization' },
     about: trainingUrl ? { '@id': trainingUrl + '#course' } : undefined,
+    offers: {
+      '@type': 'Offer',
+      url: canonical,
+      validFrom: schedule.startDate,
+    },
   },
   howTo: howToSteps.length
     ? { name: 'Cara mendaftar ' + (training?.title ?? schedule.program ?? schedule.title), description: 'Tahapan pendaftaran untuk mengikuti jadwal pelatihan ini.', steps: howToSteps }

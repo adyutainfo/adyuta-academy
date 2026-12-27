@@ -45,6 +45,7 @@ export interface StructuredDataScheduleItem {
   startDate: string;
   endDate: string;
   image?: string;
+  aboutUrl?: string;
   venue: {
     name: string;
     address: string;
@@ -141,6 +142,8 @@ function scheduleEventNode(schedule: StructuredDataScheduleItem, pageUrl: string
     endDate: schedule.endDate,
     eventStatus: 'https://schema.org.EventScheduled',
     organizer: { '@id': `${new URL('/', pageUrl).href}#organization` },
+    performer: { '@id': `${new URL('/', pageUrl).href}#organization` },
+    ...(schedule.aboutUrl ? { about: { '@id': `${schedule.aboutUrl}#course` } } : {}),
     ...(schedule.image ? { image: schedule.image } : {}),
     location: {
       '@type': 'Place',
@@ -150,6 +153,11 @@ function scheduleEventNode(schedule: StructuredDataScheduleItem, pageUrl: string
         streetAddress: schedule.venue.address,
         addressCountry: 'ID',
       },
+    },
+    offers: {
+      '@type': 'Offer',
+      url: schedule.url,
+      validFrom: schedule.startDate,
     },
   };
 }

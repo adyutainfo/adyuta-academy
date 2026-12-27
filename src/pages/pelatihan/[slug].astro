@@ -142,6 +142,7 @@ const jsonLd = kind === 'training'
         startDate: schedule.startDate,
         endDate: schedule.endDate,
         image: featuredImage?.src ? new URL(featuredImage.src, canonical).href : undefined,
+        aboutUrl: canonical,
         venue: schedule.venue,
       })),
       howTo: registrationSteps.length

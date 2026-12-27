@@ -235,3 +235,22 @@ test('Service nodes declare provider and areaServed Indonesia', () => {
   }
   assert.deepEqual(offenders, [], `Service provider/areaServed mismatches: ${offenders.length}`);
 });
+
+test('Event nodes declare performer, offers url and validFrom', () => {
+  const offenders = [];
+  for (const file of files) {
+    const html = readFileSync(file, 'utf8');
+    const [block] = jsonLdBlocks(html);
+    const graph = block?.['@graph'] ?? [];
+    for (const node of graph) {
+      if (node['@type'] !== 'Event') continue;
+      if (!node.performer || typeof node.performer['@id'] !== 'string' || !node.performer['@id'].endsWith('#organization')) {
+        offenders.push(`${file}: event missing performer`);
+      }
+      if (!node.offers || node.offers['@type'] !== 'Offer' || !node.offers.url || !node.offers.validFrom) {
+        offenders.push(`${file}: event missing offers`);
+      }
+    }
+  }
+  assert.deepEqual(offenders, [], `Event performer/offers mismatches: ${offenders.length}`);
+});
