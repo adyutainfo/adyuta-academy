@@ -67,6 +67,12 @@ const jsonLd = createPageGraph({
   url: new URL('/', siteUrl).href,
   title: pageTitle,
   description: pageDescription,
+  faq: homepageFaq,
+  howTo: {
+    name: 'Cara memilih pelatihan K3 di Adyuta Academy',
+    id: '#howto',
+    steps: homepageHowTo,
+  },
   scheduleItems: homepageSchedules.map((schedule) => ({
     name: schedule.program,
     description: schedule.description,
@@ -90,17 +96,6 @@ const jsonLd = createPageGraph({
     <meta property="og:image:type" content="image/webp" />
     <meta property="og:image:width" content="1752" />
     <meta property="og:image:height" content="897" />
-    <script type="application/ld+json" set:html={JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: homepageFaq.map((item) => ({ '@type': 'Question', name: item.question, acceptedAnswer: { '@type': 'Answer', text: item.answer } })),
-    })} />
-    <script type="application/ld+json" set:html={JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'HowTo',
-      name: 'Cara memilih pelatihan K3 di Adyuta Academy',
-      step: homepageHowTo.map((item, index) => ({ '@type': 'HowToStep', position: index + 1, name: item.name, text: item.text })),
-    })} />
   </Fragment>
   <section class="hero">
     <img class="hero-background-image" src="/images/hero/adyuta-academy-home-hero.webp" alt="Adyuta Academy adalah PJK3 Kemnaker penyelenggara pelatihan dan sertifikasi k3" width="1752" height="897" fetchpriority="high" />

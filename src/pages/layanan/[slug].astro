@@ -44,19 +44,18 @@ const references = Array.isArray(service.references)
   : [];
 const siteUrl = Astro.site ?? Astro.url;
 const canonical = new URL('/layanan/' + service.slug + '/', siteUrl).href;
-const breadcrumbs = [
-  { name: 'Beranda', item: new URL('/', siteUrl).href },
-  { name: 'Layanan', item: new URL('/layanan/', siteUrl).href },
+const breadcrumbItems = [
+  { label: 'Beranda', href: '/' },
+  { label: 'Layanan', href: '/layanan/' },
   ...(parentService
-    ? [{ name: parentService.title, item: new URL('/layanan/' + parentService.slug + '/', siteUrl).href }]
+    ? [{ label: parentService.title, href: '/layanan/' + parentService.slug + '/' }]
     : []),
-  { name: service.title, item: canonical },
+  { label: service.title },
 ];
 const jsonLd = createServiceGraph({
   url: canonical,
   title: service.title,
   description: service.description,
-  breadcrumbs,
   service: {
     name: service.title,
     description: service.description,
@@ -64,17 +63,8 @@ const jsonLd = createServiceGraph({
   },
 });
 ---
-<SiteLayout title={service.title + ' | Layanan Adyuta Academy'} description={service.description} metaDescription={service.metaDescription} serviceTitle={service.title} serviceType="service" image={heroImage} imageAlt={heroAlt} jsonLd={jsonLd}>
-  <Breadcrumb
-    items={[
-      { label: 'Beranda', href: '/' },
-      { label: 'Layanan', href: '/layanan/' },
-      ...(parentService
-        ? [{ label: parentService.title, href: '/layanan/' + parentService.slug + '/' }]
-        : []),
-      { label: service.title },
-    ]}
-  />
+<SiteLayout title={service.title + ' | Layanan Adyuta Academy'} description={service.description} metaDescription={service.metaDescription} serviceTitle={service.title} serviceType="service" image={heroImage} imageAlt={heroAlt} jsonLd={jsonLd} breadcrumbItems={breadcrumbItems}>
+  <Breadcrumb items={breadcrumbItems} />
   <PageHero
     eyebrow={heroEyebrow}
     title={heroTitle}

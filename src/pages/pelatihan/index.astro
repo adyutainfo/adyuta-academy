@@ -4,6 +4,7 @@ import Breadcrumb from '@/components/Breadcrumb.astro';
 import RelatedArticlesSection from '@/components/training/RelatedArticlesSection.astro';
 import { getValidatedContent } from '@/lib/content';
 import { approvedTrainingPrograms } from '@/lib/approved-training-programs';
+import { createPageGraph } from '@/lib/structured-data';
 
 const { pages, trainings, articles } = await getValidatedContent();
 const metaDescription = pages.find(({ data }) => data.slug === 'pelatihan')?.data.metaDescription;
@@ -125,26 +126,27 @@ const catalogHowTo = [
   { name: 'Buka detail program', text: 'Pelajari ruang lingkup program, lalu lanjutkan ke jadwal yang tersedia bila sudah sesuai.' },
 ];
 const initialQuery = Astro.url.searchParams.get('q') ?? '';
+const siteUrl = Astro.site ?? Astro.url;
+const graphUrl = new URL(Astro.url.pathname, siteUrl).href;
+const jsonLd = createPageGraph({
+  url: graphUrl,
+  title: 'Program Pelatihan K3 | Adyuta Academy',
+  description: 'Jelajahi 28 program pelatihan K3 Adyuta Academy untuk pengembangan kompetensi tenaga kerja di berbagai bidang industri.',
+  faq: catalogFaq,
+  howTo: {
+    name: 'Cara menggunakan katalog pelatihan K3 Adyuta Academy',
+    id: '#howto',
+    steps: catalogHowTo,
+  },
+});
+const breadcrumbItems = [{ label: 'Beranda', href: '/' }, { label: 'Pelatihan' }];
 ---
 
 <script is:inline>document.documentElement.classList.add('js');</script>
 
-<SiteLayout title="Program Pelatihan K3 | Adyuta Academy" description="Jelajahi 28 program pelatihan K3 Adyuta Academy untuk pengembangan kompetensi tenaga kerja di berbagai bidang industri." metaDescription={metaDescription} image="/images/hero/katalog-layanan-pelatihan-k3-adyuta-academy.webp" imageAlt="Pelatihan K3 Adyuta Academy adalah pembelajaran kompetensi keselamatan kerja bagi peserta dari berbagai bidang industri.">
-  <Fragment slot="head">
-    <script type="application/ld+json" set:html={JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: catalogFaq.map((item) => ({ '@type': 'Question', name: item.question, acceptedAnswer: { '@type': 'Answer', text: item.answer } })),
-    })} />
-    <script type="application/ld+json" set:html={JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'HowTo',
-      name: 'Cara menggunakan katalog pelatihan K3 Adyuta Academy',
-      step: catalogHowTo.map((item, index) => ({ '@type': 'HowToStep', position: index + 1, name: item.name, text: item.text })),
-    })} />
-  </Fragment>
+<SiteLayout title="Program Pelatihan K3 | Adyuta Academy" description="Jelajahi 28 program pelatihan K3 Adyuta Academy untuk pengembangan kompetensi tenaga kerja di berbagai bidang industri." metaDescription={metaDescription} jsonLd={jsonLd} breadcrumbItems={breadcrumbItems} image="/images/hero/katalog-layanan-pelatihan-k3-adyuta-academy.webp" imageAlt="Pelatihan K3 Adyuta Academy adalah pembelajaran kompetensi keselamatan kerja bagi peserta dari berbagai bidang industri.">
   <div class="training-page">
-    <Breadcrumb items={[{ label: 'Beranda', href: '/' }, { label: 'Pelatihan' }]} />
+    <Breadcrumb items={breadcrumbItems} />
 
     <section class="aurora-hero" aria-labelledby="catalog-title">
       <div class="aurora-hero__mesh" aria-hidden="true"></div>

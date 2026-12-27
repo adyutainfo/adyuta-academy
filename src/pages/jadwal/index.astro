@@ -30,10 +30,11 @@ const publishedSchedules = schedules
     venue: resolveScheduleVenue(data.venue),
   }));
 const venue = resolveScheduleVenue({ name: organization.academyName, address: organization.address });
+const breadcrumbItems = [{ label: 'Beranda', href: '/' }, { label: 'Jadwal' }];
 ---
 
-<SiteLayout title="Jadwal Pelatihan K3 2027 | Adyuta Academy" description="Jelajahi jadwal 28 program pelatihan K3 Adyuta Academy dalam lima kelompok kompetensi. Cari tanggal, bidang, dan batch pelatihan yang sesuai." metaDescription={metaDescription} image="/images/hero/jadwal-pelatihan-2027-adyuta-academy.webp" imageAlt="Kalender jadwal pelatihan K3 Adyuta Academy untuk berbagai bidang kompetensi.">
-  <Breadcrumb items={[{ label: 'Beranda', href: '/' }, { label: 'Jadwal' }]} />
+<SiteLayout title="Jadwal Pelatihan K3 2027 | Adyuta Academy" description="Jelajahi jadwal 28 program pelatihan K3 Adyuta Academy dalam lima kelompok kompetensi. Cari tanggal, bidang, dan batch pelatihan yang sesuai." metaDescription={metaDescription} breadcrumbItems={breadcrumbItems} image="/images/hero/jadwal-pelatihan-2027-adyuta-academy.webp" imageAlt="Kalender jadwal pelatihan K3 Adyuta Academy untuk berbagai bidang kompetensi.">
+  <Breadcrumb items={breadcrumbItems} />
   <section class="container page-content">
     <ScheduleDirectory schedules={publishedSchedules} venue={venue} />
   </section>

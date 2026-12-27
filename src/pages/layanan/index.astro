@@ -4,6 +4,7 @@ import PageHero from '@/components/PageHero.astro';
 import Breadcrumb from '@/components/Breadcrumb.astro';
 import { getValidatedContent } from '@/lib/content';
 import { getServiceManifestEntry, getPublicServiceTariff } from '@/data/service-manifest';
+import { createPageGraph } from '@/lib/structured-data';
 
 const { pages, services } = await getValidatedContent();
 const metaDescription = pages.find(({ data }) => data.slug === 'layanan')?.data.metaDescription;
@@ -193,29 +194,32 @@ const serviceHowTo = [
 
 const activationLabel = (activation: 'active' | 'consultation' | 'guide') =>
   activation === 'active' ? 'Aktif' : activation === 'consultation' ? 'Konsultasi' : 'Panduan';
+const siteUrl = Astro.site ?? Astro.url;
+const graphUrl = new URL(Astro.url.pathname, siteUrl).href;
+const jsonLd = createPageGraph({
+  url: graphUrl,
+  title: 'Layanan Perpanjangan SKP dan Lisensi K3 | Adyuta Academy',
+  description: 'Jelajahi layanan perpanjangan SKP Ahli K3 dan Lisensi K3/SIO operator. Konsultasi awal gratis bersama Rita pukul 09.00–17.00 WIB.',
+  faq: serviceFaq,
+  howTo: {
+    name: 'Cara memulai konsultasi layanan K3 Adyuta Academy',
+    id: '#howto',
+    steps: serviceHowTo,
+  },
+});
+const breadcrumbItems = [{ label: 'Beranda', href: '/' }, { label: 'Layanan' }];
 ---
 
 <SiteLayout
   title="Layanan Perpanjangan SKP dan Lisensi K3 | Adyuta Academy"
   description="Jelajahi layanan perpanjangan SKP Ahli K3 dan Lisensi K3/SIO operator. Konsultasi awal gratis bersama Rita pukul 09.00–17.00 WIB."
   metaDescription={metaDescription}
+  jsonLd={jsonLd}
+  breadcrumbItems={breadcrumbItems}
   image="/images/hero/katalog-layanan-pelatihan-k3-adyuta-academy-v2.webp"
   imageAlt="Pendampingan layanan administrasi K3 Adyuta Academy"
 >
-  <Fragment slot="head">
-    <script type="application/ld+json" set:html={JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: serviceFaq.map((item) => ({ '@type': 'Question', name: item.question, acceptedAnswer: { '@type': 'Answer', text: item.answer } })),
-    })} />
-    <script type="application/ld+json" set:html={JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'HowTo',
-      name: 'Cara memulai konsultasi layanan K3 Adyuta Academy',
-      step: serviceHowTo.map((item, index) => ({ '@type': 'HowToStep', position: index + 1, name: item.name, text: item.text })),
-    })} />
-  </Fragment>
-  <Breadcrumb items={[{ label: 'Beranda', href: '/' }, { label: 'Layanan' }]} />
+  <Breadcrumb items={breadcrumbItems} />
 
   <div class="service-page">
     <div class="service-hero-frame">

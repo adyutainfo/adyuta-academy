@@ -1,8 +1,8 @@
 import { organization } from './organization.ts';
 
-export interface StructuredDataBreadcrumb {
-  name: string;
-  item: string;
+export interface StructuredDataBreadcrumbItem {
+  label: string;
+  href?: string;
 }
 
 export type StructuredDataPageType = 'WebPage' | 'CollectionPage' | 'AboutPage' | 'ContactPage';
@@ -11,11 +11,11 @@ export interface CreatePageGraphOptions {
   url: string;
   title: string;
   description: string;
-  breadcrumbs?: StructuredDataBreadcrumb[];
   pageType?: StructuredDataPageType;
   primaryEntity?: Record<string, unknown>;
   scheduleItems?: StructuredDataScheduleItem[];
   howTo?: StructuredDataHowTo;
+  faq?: StructuredDataFaq[];
 }
 
 export interface CreateServiceGraphOptions extends CreatePageGraphOptions {
@@ -52,8 +52,14 @@ export interface StructuredDataScheduleItem {
 
 export interface StructuredDataHowTo {
   name: string;
-  description: string;
+  description?: string;
+  id?: string;
   steps: { name: string; text: string }[];
+}
+
+export interface StructuredDataFaq {
+  question: string;
+  answer: string;
 }
 
 export interface CreateCourseGraphOptions extends CreatePageGraphOptions {
@@ -110,11 +116,11 @@ export function createPageGraph({
   url,
   title,
   description,
-  breadcrumbs = [],
   pageType = 'WebPage',
   primaryEntity,
   scheduleItems = [],
   howTo,
+  faq,
 }: CreatePageGraphOptions): Record<string, unknown> {
   const graph: Record<string, unknown>[] = [organizationNode(url)];
 
@@ -166,9 +172,13 @@ export function createPageGraph({
   }
 
   if (howTo?.steps.length) {
+    const base = new URL(url);
+    const howToId = howTo.id
+      ? new URL(howTo.id, base).href
+      : `${url}#howto-registration`;
     graph.push({
       '@type': 'HowTo',
-      '@id': `${url}#howto-registration`,
+      '@id': howToId,
       name: howTo.name,
       description: howTo.description,
       step: howTo.steps.map((step, index) => ({
@@ -176,6 +186,18 @@ export function createPageGraph({
         position: index + 1,
         name: step.name,
         text: step.text,
+      })),
+    });
+  }
+
+  if (faq?.length) {
+    graph.push({
+      '@type': 'FAQPage',
+      '@id': `${url}#faq`,
+      mainEntity: faq.map((item) => ({
+        '@type': 'Question',
+        name: item.question,
+        acceptedAnswer: { '@type': 'Answer', text: item.answer },
       })),
     });
   }
@@ -188,7 +210,6 @@ export function createCourseGraph({
   url,
   title,
   description,
-  breadcrumbs = [],
   scheduleItems = [],
   howTo,
   course,
@@ -198,9 +219,9 @@ export function createCourseGraph({
     url,
     title,
     description,
-    breadcrumbs,
     scheduleItems,
     howTo,
+    faq: course.faqs,
     primaryEntity: {
       '@type': 'Course',
       '@id': courseId,
@@ -236,18 +257,6 @@ export function createCourseGraph({
     },
   });
 
-  if (course.faqs?.length) {
-    (graph['@graph'] as Record<string, unknown>[]).push({
-      '@type': 'FAQPage',
-      '@id': `${url}#faq`,
-      mainEntity: course.faqs.map((faq) => ({
-        '@type': 'Question',
-        name: faq.question,
-        acceptedAnswer: { '@type': 'Answer', text: faq.answer },
-      })),
-    });
-  }
-
   return graph;
 }
 
@@ -256,7 +265,6 @@ export function createServiceGraph({
   url,
   title,
   description,
-  breadcrumbs = [],
   service,
 }: CreateServiceGraphOptions): Record<string, unknown> {
   const serviceId = service.id ?? `${url}#service`;
@@ -271,7 +279,6 @@ export function createServiceGraph({
     url,
     title,
     description,
-    breadcrumbs,
     primaryEntity: serviceNode,
   });
 }
@@ -315,4 +322,49 @@ export function createArticleGraph({
     inDefinedTermSet: { '@id': `${siteUrl}#article-defined-terms` },
   });
   return graph;
+}
+
+/** Membuat node BreadcrumbList dari daftar label/href (digabung ke satu @graph). */
+export function createBreadcrumbList(url: string, items: StructuredDataBreadcrumbItem[]): Record<string, unknown> {
+  const base = new URL(url);
+  const resolve = (href?: string): string => {
+    if (!href) return base.href;
+    if (/^https?:\/\//.test(href)) return href;
+    return new URL(href, base).href;
+  };
+  return {
+    '@type': 'BreadcrumbList',
+    '@id': `${url}#breadcrumb`,
+    itemListElement: items.map((item, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      name: item.label,
+      item: resolve(item.href),
+    })),
+  };
+}
+
+/** Menggabungkan node tambahan ke dalam satu @graph (ganti bila @id sama). */
+export function withGraphNodes(
+  graph: Record<string, unknown>,
+  nodes: Record<string, unknown>[],
+): Record<string, unknown> {
+  const merged: Record<string, unknown>[] = Array.isArray(graph['@graph'])
+    ? [...(graph['@graph'] as Record<string, unknown>[])]
+    : [];
+  const indexById = new Map<string, number>();
+  merged.forEach((node, index) => {
+    if (typeof node['@id'] === 'string') indexById.set(node['@id'], index);
+  });
+  for (const node of nodes) {
+    if (typeof node['@id'] !== 'string') continue;
+    const index = indexById.get(node['@id']);
+    if (index === undefined) {
+      indexById.set(node['@id'], merged.length);
+      merged.push(node);
+    } else {
+      merged[index] = node;
+    }
+  }
+  return { '@context': 'https://schema.org', '@graph': merged };
 }

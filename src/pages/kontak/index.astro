@@ -12,19 +12,16 @@ const title = page.data.title;
 const description = page.data.description;
 const siteUrl = Astro.site ?? Astro.url;
 const canonical = new URL('/kontak/', siteUrl).href;
+const breadcrumbItems = [{ label: 'Beranda', href: '/' }, { label: title }];
 const jsonLd = createPageGraph({
   url: canonical,
   title: title + ' | Adyuta Academy',
   description,
-  breadcrumbs: [
-    { name: 'Beranda', item: new URL('/', siteUrl).href },
-    { name: title, item: canonical },
-  ],
   pageType: 'ContactPage',
 });
 ---
-<SiteLayout title={title + ' | Adyuta Academy'} description={description} metaDescription={page.data.metaDescription} jsonLd={jsonLd}>
-  <Breadcrumb items={[{ label: 'Beranda', href: '/' }, { label: page.data.title }]} />
+<SiteLayout title={title + ' | Adyuta Academy'} description={description} metaDescription={page.data.metaDescription} jsonLd={jsonLd} breadcrumbItems={breadcrumbItems}>
+  <Breadcrumb items={breadcrumbItems} />
   <PageHero eyebrow="Get in touch" title={page.data.title} description={page.data.description} fullBleed featuredImage={{ src: '/images/hero/katalog-layanan-pelatihan-k3-adyuta-academy.webp', alt: 'Katalog layanan pelatihan K3 dan kontak Adyuta Academy' }} />
   <section class="container page-content">
     <div class="contact-heading"><span class="eyebrow">PT. Adyuta Buana Mandiri</span><h2>Kami siap membantu Anda.</h2><p>Gunakan kanal komunikasi resmi berikut untuk menghubungi tim Adyuta Academy.</p></div>

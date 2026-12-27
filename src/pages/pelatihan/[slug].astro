@@ -99,10 +99,10 @@ const remainingBlocks = profileIndex >= 0 ? blocks.slice(profileIndex + 1) : blo
 const trainingPdfAvailable = kind === 'training' && ['calon-ahli-k3-listrik', 'calon-ahli-k3-umum', 'juru-ikat-rigger', 'operator-alat-berat', 'operator-boiler-kelas-i', 'operator-boiler-kelas-ii', 'operator-crane-kelas-i', 'operator-crane-kelas-ii', 'operator-crane-kelas-iii', 'operator-forklift-kelas-ii', 'operator-penggerak-mula-i', 'operator-penggerak-mula-ii', 'operator-ptp-i', 'operator-ptp-ii', 'petugas-damkar-kelas-a', 'petugas-damkar-kelas-b', 'petugas-damkar-kelas-c', 'petugas-damkar-kelas-d', 'petugas-k3-penyelamat-ruang-terbatas', 'supervisi-perancah', 'teknisi-k3-deteksi-gas-ruang-terbatas', 'teknisi-k3-listrik', 'teknisi-k3-ruang-terbatas-cse', 'teknisi-perancah', 'tkbt-i', 'tkbt-ii', 'tkpk-i', 'tkpk-ii'].includes(slug);
 const siteUrl = Astro.site ?? Astro.url;
 const canonical = new URL('/pelatihan/' + slug + '/', siteUrl).href;
-const breadcrumbs = [
-  { name: 'Beranda', item: new URL('/', siteUrl).href },
-  { name: 'Pelatihan', item: new URL('/pelatihan/', siteUrl).href },
-  { name: title, item: canonical },
+const breadcrumbItems = [
+  { label: 'Beranda', href: '/' },
+  { label: 'Pelatihan', href: '/pelatihan/' },
+  { label: title },
 ];
 const faqItems = blocks
   .filter((block) => block.type === 'training-faq' && Array.isArray(block.items))
@@ -123,7 +123,6 @@ const jsonLd = kind === 'training'
       url: canonical,
       title: title + ' | Adyuta Academy',
       description,
-      breadcrumbs,
       course: {
         name: title,
         description,
@@ -157,11 +156,10 @@ const jsonLd = kind === 'training'
       url: canonical,
       title: title + ' | Adyuta Academy',
       description,
-      breadcrumbs,
     });
 ---
-<SiteLayout title={title + ' | Adyuta Academy'} description={description} metaDescription={metaDescription} image={kind === 'training' ? featuredImage?.src : undefined} imageAlt={kind === 'training' ? featuredImage?.alt : undefined} serviceTitle={kind === 'training' ? title : undefined} jsonLd={jsonLd}>
-  <Breadcrumb items={[{ label: 'Beranda', href: '/' }, { label: 'Pelatihan', href: '/pelatihan/' }, { label: title }]} />
+<SiteLayout title={title + ' | Adyuta Academy'} description={description} metaDescription={metaDescription} image={kind === 'training' ? featuredImage?.src : undefined} imageAlt={kind === 'training' ? featuredImage?.alt : undefined} serviceTitle={kind === 'training' ? title : undefined} jsonLd={jsonLd} breadcrumbItems={breadcrumbItems}>
+  <Breadcrumb items={breadcrumbItems} />
   <PageHero eyebrow={kind === 'category' ? 'Training category' : 'Training program'} title={title} description={description} definedTerm={kind === 'training'} featuredImage={kind === 'training' ? featuredImage : undefined} />
 
   {kind === 'category' ? (

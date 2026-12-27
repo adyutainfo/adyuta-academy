@@ -4,6 +4,8 @@ import SiteFooter from '@/components/SiteFooter.astro';
 import BackToTop from '@/components/BackToTop.astro';
 import MobileBottomNav from '@/components/MobileBottomNav.astro';
 import { organization } from '@/lib/organization';
+import { createBreadcrumbList, createPageGraph, withGraphNodes } from '@/lib/structured-data';
+import type { StructuredDataBreadcrumbItem } from '@/lib/structured-data';
 import '@/styles/global.css';
 
 interface Props {
@@ -16,11 +18,16 @@ interface Props {
   image?: string;
   imageAlt?: string;
   jsonLd?: Record<string, unknown>;
+  breadcrumbItems?: StructuredDataBreadcrumbItem[];
 }
-const { title, description, metaDescription, ogType = 'website', serviceTitle, serviceType, image, imageAlt, jsonLd } = Astro.props;
+const { title, description, metaDescription, ogType = 'website', serviceTitle, serviceType, image, imageAlt, jsonLd, breadcrumbItems = [] } = Astro.props;
 const seoDescription = metaDescription ?? description;
 const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site) : undefined;
 const socialImage = image && Astro.site ? new URL(image, Astro.site) : undefined;
+const graphUrl = (canonical ?? Astro.url).href;
+const baseGraph = jsonLd ?? createPageGraph({ url: graphUrl, title, description });
+const extraNodes = breadcrumbItems.length ? [createBreadcrumbList(graphUrl, breadcrumbItems)] : [];
+const pageJsonLd = withGraphNodes(baseGraph, extraNodes);
 ---
 <!doctype html>
 <html lang="id">
@@ -45,7 +52,7 @@ const socialImage = image && Astro.site ? new URL(image, Astro.site) : undefined
     <link rel="icon" type="image/png" sizes="180x180" href="/images/adyuta-buana-mandiri-logo-mark-180.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/images/adyuta-buana-mandiri-logo-mark-180.png" />
     <title>{title}</title>
-    {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
+    {pageJsonLd && <script type="application/ld+json" set:html={JSON.stringify(pageJsonLd)} />}
     {canonical && <link rel="canonical" href={canonical} />}
     <slot name="head" />
   </head>

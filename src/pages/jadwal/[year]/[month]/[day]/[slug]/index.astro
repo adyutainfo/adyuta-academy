@@ -63,16 +63,15 @@ const siteUrl = Astro.site ?? Astro.url;
 const canonical = new URL(Astro.url.pathname, siteUrl).href;
 const trainingUrl = training ? new URL('/pelatihan/' + training.trainingSlug + '/', siteUrl).href : undefined;
 const eventImage = training?.featuredImage?.src ? new URL(training.featuredImage.src, siteUrl).href : undefined;
-const breadcrumbs = [
-  { name: 'Beranda', item: new URL('/', siteUrl).href },
-  { name: 'Jadwal', item: new URL('/jadwal/', siteUrl).href },
-  { name: schedule.title, item: canonical },
+const breadcrumbItems = [
+  { label: 'Beranda', href: '/' },
+  { label: 'Jadwal', href: '/jadwal/' },
+  { label: schedule.title },
 ];
 const jsonLd = createPageGraph({
   url: canonical,
   title: schedule.title + ' | Adyuta Academy',
   description: schedule.description,
-  breadcrumbs,
   primaryEntity: {
     '@type': 'Event',
     '@id': canonical + '#event',
@@ -123,8 +122,8 @@ if (faqItems.length) {
 }
 ---
 
-<SiteLayout title={schedule.title + ' | Adyuta Academy'} description={schedule.description} serviceTitle={training?.title} jsonLd={jsonLd}>
-  <Breadcrumb items={[{ label: 'Beranda', href: '/' }, { label: 'Jadwal', href: '/jadwal/' }, { label: schedule.title }]} />
+<SiteLayout title={schedule.title + ' | Adyuta Academy'} description={schedule.description} serviceTitle={training?.title} jsonLd={jsonLd} breadcrumbItems={breadcrumbItems}>
+  <Breadcrumb items={breadcrumbItems} />
   <PageHero eyebrow="Detail jadwal pelatihan" title={schedule.title} description={schedule.description} />
   <section class="container schedule-detail">
     <div class="schedule-detail__main">

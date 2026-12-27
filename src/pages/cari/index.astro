@@ -42,10 +42,11 @@ const searchEntries = [
     text: JSON.stringify(data),
   })),
 ].map(({ text, ...entry }) => ({ ...entry, searchText: text.toLocaleLowerCase('id-ID') }));
+const breadcrumbItems = [{ label: 'Beranda', href: '/' }, { label: 'Cari' }];
 ---
 
-<SiteLayout title="Cari | Adyuta Academy" description="Cari informasi program pelatihan dan seluruh konten Adyuta Academy.">
-  <Breadcrumb items={[{ label: 'Beranda', href: '/' }, { label: 'Cari' }]} />
+<SiteLayout title="Cari | Adyuta Academy" description="Cari informasi program pelatihan dan seluruh konten Adyuta Academy." breadcrumbItems={breadcrumbItems}>
+  <Breadcrumb items={breadcrumbItems} />
   <section class="search-hero">
     <div class="container">
       <span class="eyebrow">Search the academy</span>
