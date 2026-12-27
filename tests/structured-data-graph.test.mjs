@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
+import { isVerificationHtml } from '../scripts/is-verification-html.mjs';
 
 const distDir = new URL('../dist/', import.meta.url).pathname;
 
@@ -12,7 +13,7 @@ function htmlFiles(dir) {
     const path = join(dir, entry.name);
     if (entry.isDirectory()) {
       if (entry.name !== 'cetak') files.push(...htmlFiles(path));
-    } else if (entry.name.endsWith('.html')) {
+    } else if (entry.name.endsWith('.html') && !isVerificationHtml(path, distDir)) {
       files.push(path);
     }
   }
