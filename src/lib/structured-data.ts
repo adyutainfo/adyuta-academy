@@ -123,6 +123,36 @@ function organizationNode(url: string): Record<string, unknown> {
 }
 
 /** Membuat grafik JSON-LD (Organization, WebPage, BreadcrumbList) tanpa Event/CourseInstance. */
+/** ID stabil untuk node CourseInstance pada halaman kursus. */
+function courseInstanceId(courseUrl: string, startDate: string): string {
+  return `${courseUrl}#course-instance-${startDate}`;
+}
+
+/** Membuat node Event untuk jadwal yang direferensikan oleh ItemList. */
+function scheduleEventNode(schedule: StructuredDataScheduleItem, pageUrl: string): Record<string, unknown> {
+  return {
+    '@type': 'Event',
+    '@id': `${schedule.url}#event`,
+    name: schedule.name,
+    description: schedule.description,
+    url: schedule.url,
+    startDate: schedule.startDate,
+    endDate: schedule.endDate,
+    eventStatus: 'https://schema.org.EventScheduled',
+    organizer: { '@id': `${new URL('/', pageUrl).href}#organization` },
+    ...(schedule.image ? { image: schedule.image } : {}),
+    location: {
+      '@type': 'Place',
+      name: schedule.venue.name,
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: schedule.venue.address,
+        addressCountry: 'ID',
+      },
+    },
+  };
+}
+
 export function createPageGraph({
   url,
   title,
@@ -154,6 +184,13 @@ export function createPageGraph({
   if (primaryEntity) graph.push(primaryEntity);
 
   if (scheduleItems.length) {
+    const seenEventIds = new Set<string>();
+    for (const schedule of scheduleItems) {
+      const eventId = `${schedule.url}#event`;
+      if (seenEventIds.has(eventId)) continue;
+      seenEventIds.add(eventId);
+      graph.push(scheduleEventNode(schedule, url));
+    }
     graph.push({
       '@type': 'ItemList',
       '@id': `${url}#schedule-list`,
@@ -162,27 +199,7 @@ export function createPageGraph({
       itemListElement: scheduleItems.map((schedule, index) => ({
         '@type': 'ListItem',
         position: index + 1,
-        item: {
-          '@type': 'Event',
-          '@id': `${schedule.url}#event`,
-          name: schedule.name,
-          description: schedule.description,
-          url: schedule.url,
-          startDate: schedule.startDate,
-          endDate: schedule.endDate,
-          eventStatus: 'https://schema.org/EventScheduled',
-          organizer: { '@id': `${new URL('/', url).href}#organization` },
-          ...(schedule.image ? { image: schedule.image } : {}),
-          location: {
-            '@type': 'Place',
-            name: schedule.venue.name,
-            address: {
-              '@type': 'PostalAddress',
-              streetAddress: schedule.venue.address,
-              addressCountry: 'ID',
-            },
-          },
-        },
+        item: { '@id': `${schedule.url}#event` },
       })),
     });
   }
@@ -249,29 +266,38 @@ export function createCourseGraph({
       inLanguage: 'id-ID',
       ...(course.instances?.length
         ? {
-            hasCourseInstance: course.instances.map((instance) => ({
-              '@type': 'CourseInstance',
-              ...(instance.mode ? { courseMode: instance.mode } : {}),
-              startDate: instance.startDate,
-              endDate: instance.endDate,
-              ...(instance.venue
-                ? {
-                    location: {
-                      '@type': 'Place',
-                      name: instance.venue.name,
-                      address: {
-                        '@type': 'PostalAddress',
-                        streetAddress: instance.venue.address,
-                        addressCountry: 'ID',
-                      },
-                    },
-                  }
-                : {}),
-            })),
+            hasCourseInstance: course.instances.map((instance) => ({ '@id': courseInstanceId(url, instance.startDate) })),
           }
         : {}),
     },
   });
+
+  if (course.instances?.length) {
+    const graphNodes = graph['@graph'] as Record<string, unknown>[];
+    for (const instance of course.instances) {
+      graphNodes.push({
+        '@type': 'CourseInstance',
+        '@id': courseInstanceId(course.url, instance.startDate),
+        about: { '@id': courseId },
+        startDate: instance.startDate,
+        endDate: instance.endDate,
+        ...(instance.mode ? { courseMode: instance.mode } : {}),
+        ...(instance.venue
+          ? {
+              location: {
+                '@type': 'Place',
+                name: instance.venue.name,
+                address: {
+                  '@type': 'PostalAddress',
+                  streetAddress: instance.venue.address,
+                  addressCountry: 'ID',
+                },
+              },
+            }
+          : {}),
+      });
+    }
+  }
 
   return graph;
 }

@@ -181,3 +181,36 @@ test('article graphs contain the DefinedTermSet node referenced by DefinedTerm.i
   }
   assert.deepEqual(offenders, [], `article DefinedTermSet dangling refs: ${offenders.length}`);
 });
+
+function collectIdRefs(value, refs) {
+  if (Array.isArray(value)) {
+    for (const item of value) collectIdRefs(item, refs);
+    return;
+  }
+  if (value && typeof value === 'object') {
+    for (const [key, item] of Object.entries(value)) {
+      if (key === '@id' && typeof item === 'string') refs.add(item);
+      else collectIdRefs(item, refs);
+    }
+  }
+}
+
+test('every @id reference in a graph resolves to a node in the same graph', () => {
+  const offenders = [];
+  for (const file of files) {
+    const html = readFileSync(file, 'utf8');
+    for (const block of jsonLdBlocks(html)) {
+      const graph = block['@graph'] ?? [];
+      const ids = new Set();
+      for (const node of graph) {
+        if (typeof node['@id'] === 'string') ids.add(node['@id']);
+      }
+      const refs = new Set();
+      collectIdRefs(block, refs);
+      for (const ref of refs) {
+        if (!ids.has(ref)) offenders.push(`${file}: dangling @id ${ref}`);
+      }
+    }
+  }
+  assert.deepEqual(offenders, [], `dangling @id references: ${offenders.length}`);
+});
