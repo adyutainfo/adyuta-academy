@@ -6,6 +6,7 @@ scheduleId: "adyuta-296"
 scheduleSlug: "teknisi-k3-listrik"
 publisherId: "adyuta-academy"
 trainingSlug: "teknisi-k3-listrik"
+trainingId: 16
 batchNo: "296"
 slug: "teknisi-k3-listrik-2027-12-20"
 title: "Jadwal Teknisi K3 Listrik — 20–29 Desember 2027"

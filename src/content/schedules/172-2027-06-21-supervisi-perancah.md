@@ -6,6 +6,7 @@ scheduleId: "adyuta-172"
 scheduleSlug: "supervisi-perancah"
 publisherId: "adyuta-academy"
 trainingSlug: "supervisi-perancah"
+trainingId: 14
 batchNo: "172"
 slug: "supervisi-perancah-2027-06-21"
 title: "Jadwal Supervisi Perancah — 21–28 Juni 2027"

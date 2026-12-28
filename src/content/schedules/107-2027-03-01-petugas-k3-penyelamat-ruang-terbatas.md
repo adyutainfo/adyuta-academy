@@ -6,6 +6,7 @@ scheduleId: "adyuta-107"
 scheduleSlug: "petugas-k3-penyelamat-ruang-terbatas-rescuer"
 publisherId: "adyuta-academy"
 trainingSlug: "petugas-k3-penyelamat-ruang-terbatas"
+trainingId: 13
 batchNo: "107"
 slug: "petugas-k3-penyelamat-ruang-terbatas-rescuer-2027-03-01"
 title: "Jadwal Petugas K3 Penyelamat Ruang Terbatas (Rescuer) — 1–5 Maret 2027"

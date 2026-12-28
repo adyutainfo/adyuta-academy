@@ -6,6 +6,7 @@ scheduleId: "adyuta-243"
 scheduleSlug: "operator-penggerak-mula-i"
 publisherId: "adyuta-academy"
 trainingSlug: "operator-penggerak-mula-i"
+trainingId: 5
 batchNo: "243"
 slug: "operator-penggerak-mula-i-2027-09-13"
 title: "Jadwal Operator Penggerak Mula I — 13–17 September 2027"

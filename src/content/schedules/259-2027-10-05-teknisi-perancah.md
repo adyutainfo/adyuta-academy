@@ -6,6 +6,7 @@ scheduleId: "adyuta-259"
 scheduleSlug: "teknisi-perancah"
 publisherId: "adyuta-academy"
 trainingSlug: "teknisi-perancah"
+trainingId: 18
 batchNo: "259"
 slug: "teknisi-perancah-2027-10-05"
 title: "Jadwal Teknisi Perancah — 5–8 Oktober 2027"

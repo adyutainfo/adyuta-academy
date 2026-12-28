@@ -6,6 +6,7 @@ scheduleId: "adyuta-230"
 scheduleSlug: "teknisi-k3-listrik"
 publisherId: "adyuta-academy"
 trainingSlug: "teknisi-k3-listrik"
+trainingId: 16
 batchNo: "230"
 slug: "teknisi-k3-listrik-2027-09-20"
 title: "Jadwal Teknisi K3 Listrik — 20–28 September 2027"

@@ -6,6 +6,7 @@ scheduleId: "adyuta-156"
 scheduleSlug: "operator-ptp-ii"
 publisherId: "adyuta-academy"
 trainingSlug: "operator-ptp-ii"
+trainingId: 8
 batchNo: "156"
 slug: "operator-ptp-ii-2027-05-24"
 title: "Jadwal Operator PTP II — 24–27 Mei 2027"

@@ -6,6 +6,7 @@ scheduleId: "adyuta-149"
 scheduleSlug: "teknisi-perancah"
 publisherId: "adyuta-academy"
 trainingSlug: "teknisi-perancah"
+trainingId: 18
 batchNo: "149"
 slug: "teknisi-perancah-2027-05-11"
 title: "Jadwal Teknisi Perancah — 11–14 Mei 2027"

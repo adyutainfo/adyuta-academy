@@ -6,6 +6,7 @@ scheduleId: "adyuta-262"
 scheduleSlug: "teknisi-k3-ruang-terbatas-cse"
 publisherId: "adyuta-academy"
 trainingSlug: "teknisi-k3-ruang-terbatas-cse"
+trainingId: 17
 batchNo: "262"
 slug: "teknisi-k3-ruang-terbatas-cse-2027-10-19"
 title: "Jadwal Teknisi K3 Ruang Terbatas (CSE) — 19–21 Oktober 2027"

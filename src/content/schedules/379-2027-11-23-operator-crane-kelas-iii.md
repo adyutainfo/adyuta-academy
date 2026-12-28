@@ -6,6 +6,7 @@ scheduleId: "adyuta-379"
 scheduleSlug: "operator-crane-kelas-iii"
 publisherId: "adyuta-academy"
 trainingSlug: "operator-crane-kelas-iii"
+trainingId: 27
 batchNo: "379"
 slug: "operator-crane-kelas-iii-2027-11-23"
 title: "Jadwal Operator Crane Kelas III — 23–25 November 2027"

@@ -6,6 +6,7 @@ scheduleId: "adyuta-163"
 scheduleSlug: "calon-ahli-k3-listrik"
 publisherId: "adyuta-academy"
 trainingSlug: "calon-ahli-k3-listrik"
+trainingId: 1
 batchNo: "163"
 slug: "calon-ahli-k3-listrik-2027-06-14"
 title: "Jadwal Calon Ahli K3 Listrik — 14–29 Juni 2027"

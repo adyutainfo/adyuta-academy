@@ -6,6 +6,7 @@ scheduleId: "adyuta-154"
 scheduleSlug: "operator-penggerak-mula-ii"
 publisherId: "adyuta-academy"
 trainingSlug: "operator-penggerak-mula-ii"
+trainingId: 6
 batchNo: "154"
 slug: "operator-penggerak-mula-ii-2027-05-10"
 title: "Jadwal Operator Penggerak Mula II — 10–13 Mei 2027"

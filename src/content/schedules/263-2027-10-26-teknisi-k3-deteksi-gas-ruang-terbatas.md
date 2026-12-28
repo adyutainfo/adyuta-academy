@@ -6,6 +6,7 @@ scheduleId: "adyuta-263"
 scheduleSlug: "teknisi-k3-deteksi-gas-ruang-terbatas"
 publisherId: "adyuta-academy"
 trainingSlug: "teknisi-k3-deteksi-gas-ruang-terbatas"
+trainingId: 15
 batchNo: "263"
 slug: "teknisi-k3-deteksi-gas-ruang-terbatas-2027-10-26"
 title: "Jadwal Teknisi K3 Deteksi Gas Ruang Terbatas — 26–28 Oktober 2027"

@@ -6,6 +6,7 @@ scheduleId: "adyuta-209"
 scheduleSlug: "operator-boiler-kelas-ii"
 publisherId: "adyuta-academy"
 trainingSlug: "operator-boiler-kelas-ii"
+trainingId: 4
 batchNo: "209"
 slug: "operator-boiler-kelas-ii-2027-08-09"
 title: "Jadwal Operator Boiler Kelas II — 9–12 Agustus 2027"

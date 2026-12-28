@@ -6,6 +6,7 @@ scheduleId: "adyuta-55"
 scheduleSlug: "operator-boiler-kelas-ii"
 publisherId: "adyuta-academy"
 trainingSlug: "operator-boiler-kelas-ii"
+trainingId: 4
 batchNo: "55"
 slug: "operator-boiler-kelas-ii-2027-01-11"
 title: "Jadwal Operator Boiler Kelas II — 11–14 Januari 2027"

@@ -6,6 +6,7 @@ scheduleId: "adyuta-349"
 scheduleSlug: "operator-crane-kelas-iii"
 publisherId: "adyuta-academy"
 trainingSlug: "operator-crane-kelas-iii"
+trainingId: 27
 batchNo: "349"
 slug: "operator-crane-kelas-iii-2027-06-22"
 title: "Jadwal Operator Crane Kelas III — 22–24 Juni 2027"

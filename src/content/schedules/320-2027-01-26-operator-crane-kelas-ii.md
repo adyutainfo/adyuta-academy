@@ -6,6 +6,7 @@ scheduleId: "adyuta-320"
 scheduleSlug: "operator-crane-kelas-ii"
 publisherId: "adyuta-academy"
 trainingSlug: "operator-crane-kelas-ii"
+trainingId: 26
 batchNo: "320"
 slug: "operator-crane-kelas-ii-2027-01-26"
 title: "Jadwal Operator Crane Kelas II — 26–29 Januari 2027"

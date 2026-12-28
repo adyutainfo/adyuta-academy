@@ -6,6 +6,7 @@ scheduleId: "adyuta-112"
 scheduleSlug: "operator-ptp-ii"
 publisherId: "adyuta-academy"
 trainingSlug: "operator-ptp-ii"
+trainingId: 8
 batchNo: "112"
 slug: "operator-ptp-ii-2027-03-01"
 title: "Jadwal Operator PTP II — 1–4 Maret 2027"

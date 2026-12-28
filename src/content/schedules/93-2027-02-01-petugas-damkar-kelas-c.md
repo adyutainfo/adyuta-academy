@@ -6,6 +6,7 @@ scheduleId: "adyuta-93"
 scheduleSlug: "petugas-damkar-kelas-c"
 publisherId: "adyuta-academy"
 trainingSlug: "petugas-damkar-kelas-c"
+trainingId: 11
 batchNo: "93"
 slug: "petugas-damkar-kelas-c-2027-02-01"
 title: "Jadwal Petugas Damkar Kelas C — 1–9 Februari 2027"

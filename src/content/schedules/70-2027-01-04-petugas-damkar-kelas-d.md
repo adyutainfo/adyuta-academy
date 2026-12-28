@@ -6,6 +6,7 @@ scheduleId: "adyuta-70"
 scheduleSlug: "petugas-damkar-kelas-d"
 publisherId: "adyuta-academy"
 trainingSlug: "petugas-damkar-kelas-d"
+trainingId: 12
 batchNo: "70"
 slug: "petugas-damkar-kelas-d-2027-01-04"
 title: "Jadwal Petugas Damkar Kelas D — 4–7 Januari 2027"

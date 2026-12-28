@@ -6,6 +6,7 @@ scheduleId: "adyuta-215"
 scheduleSlug: "teknisi-perancah"
 publisherId: "adyuta-academy"
 trainingSlug: "teknisi-perancah"
+trainingId: 18
 batchNo: "215"
 slug: "teknisi-perancah-2027-08-10"
 title: "Jadwal Teknisi Perancah — 10–13 Agustus 2027"

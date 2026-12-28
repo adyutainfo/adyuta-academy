@@ -6,6 +6,7 @@ scheduleId: "adyuta-281"
 scheduleSlug: "teknisi-perancah"
 publisherId: "adyuta-academy"
 trainingSlug: "teknisi-perancah"
+trainingId: 18
 batchNo: "281"
 slug: "teknisi-perancah-2027-11-23"
 title: "Jadwal Teknisi Perancah — 23–26 November 2027"

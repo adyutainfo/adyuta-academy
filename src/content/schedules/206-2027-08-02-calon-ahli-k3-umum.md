@@ -6,6 +6,7 @@ scheduleId: "adyuta-206"
 scheduleSlug: "calon-ahli-k3-umum"
 publisherId: "adyuta-academy"
 trainingSlug: "calon-ahli-k3-umum"
+trainingId: 2
 batchNo: "206"
 slug: "calon-ahli-k3-umum-2027-08-02"
 title: "Jadwal Calon Ahli K3 Umum — 2–18 Agustus 2027"

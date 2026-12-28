@@ -6,6 +6,7 @@ scheduleId: "adyuta-334"
 scheduleSlug: "operator-forklift-kelas-ii"
 publisherId: "adyuta-academy"
 trainingSlug: "operator-forklift-kelas-ii"
+trainingId: 28
 batchNo: "334"
 slug: "operator-forklift-kelas-ii-2027-04-27"
 title: "Jadwal Operator Forklift Kelas II — 27–29 April 2027"

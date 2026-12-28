@@ -6,6 +6,7 @@ scheduleId: "adyuta-291"
 scheduleSlug: "petugas-damkar-kelas-c"
 publisherId: "adyuta-academy"
 trainingSlug: "petugas-damkar-kelas-c"
+trainingId: 11
 batchNo: "291"
 slug: "petugas-damkar-kelas-c-2027-11-01"
 title: "Jadwal Petugas Damkar Kelas C — 1–8 November 2027"

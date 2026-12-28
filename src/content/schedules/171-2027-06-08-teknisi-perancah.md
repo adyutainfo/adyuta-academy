@@ -6,6 +6,7 @@ scheduleId: "adyuta-171"
 scheduleSlug: "teknisi-perancah"
 publisherId: "adyuta-academy"
 trainingSlug: "teknisi-perancah"
+trainingId: 18
 batchNo: "171"
 slug: "teknisi-perancah-2027-06-08"
 title: "Jadwal Teknisi Perancah — 8–11 Juni 2027"

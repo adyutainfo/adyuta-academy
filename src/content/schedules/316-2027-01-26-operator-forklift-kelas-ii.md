@@ -6,6 +6,7 @@ scheduleId: "adyuta-316"
 scheduleSlug: "operator-forklift-kelas-ii"
 publisherId: "adyuta-academy"
 trainingSlug: "operator-forklift-kelas-ii"
+trainingId: 28
 batchNo: "316"
 slug: "operator-forklift-kelas-ii-2027-01-26"
 title: "Jadwal Operator Forklift Kelas II — 26–28 Januari 2027"

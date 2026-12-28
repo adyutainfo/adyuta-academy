@@ -6,6 +6,7 @@ scheduleId: "adyuta-118"
 scheduleSlug: "calon-ahli-k3-umum"
 publisherId: "adyuta-academy"
 trainingSlug: "calon-ahli-k3-umum"
+trainingId: 2
 batchNo: "118"
 slug: "calon-ahli-k3-umum-2027-04-05"
 title: "Jadwal Calon Ahli K3 Umum — 5–20 April 2027"

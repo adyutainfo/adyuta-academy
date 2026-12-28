@@ -6,6 +6,7 @@ scheduleId: "adyuta-353"
 scheduleSlug: "operator-alat-berat"
 publisherId: "adyuta-academy"
 trainingSlug: "operator-alat-berat"
+trainingId: 24
 batchNo: "353"
 slug: "operator-alat-berat-2027-07-27"
 title: "Jadwal Operator Alat Berat — 27–30 Juli 2027"

@@ -6,6 +6,7 @@ scheduleId: "adyuta-142"
 scheduleSlug: "teknisi-k3-listrik"
 publisherId: "adyuta-academy"
 trainingSlug: "teknisi-k3-listrik"
+trainingId: 16
 batchNo: "142"
 slug: "teknisi-k3-listrik-2027-05-03"
 title: "Jadwal Teknisi K3 Listrik — 3–12 Mei 2027"

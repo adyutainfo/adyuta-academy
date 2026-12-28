@@ -6,6 +6,7 @@ scheduleId: "adyuta-308"
 scheduleSlug: "operator-penggerak-mula-ii"
 publisherId: "adyuta-academy"
 trainingSlug: "operator-penggerak-mula-ii"
+trainingId: 6
 batchNo: "308"
 slug: "operator-penggerak-mula-ii-2027-12-27"
 title: "Jadwal Operator Penggerak Mula II — 27–30 Desember 2027"

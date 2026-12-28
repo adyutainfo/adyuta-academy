@@ -6,6 +6,7 @@ scheduleId: "adyuta-303"
 scheduleSlug: "teknisi-perancah"
 publisherId: "adyuta-academy"
 trainingSlug: "teknisi-perancah"
+trainingId: 18
 batchNo: "303"
 slug: "teknisi-perancah-2027-12-14"
 title: "Jadwal Teknisi Perancah — 14–17 Desember 2027"

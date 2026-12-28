@@ -6,6 +6,7 @@ scheduleId: "adyuta-372"
 scheduleSlug: "juru-ikat-rigger"
 publisherId: "adyuta-academy"
 trainingSlug: "juru-ikat-rigger"
+trainingId: 23
 batchNo: "372"
 slug: "juru-ikat-rigger-2027-10-26"
 title: "Jadwal Juru Ikat (Rigger) — 26–28 Oktober 2027"

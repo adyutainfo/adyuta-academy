@@ -6,6 +6,7 @@ scheduleId: "adyuta-249"
 scheduleSlug: "petugas-damkar-kelas-a"
 publisherId: "adyuta-academy"
 trainingSlug: "petugas-damkar-kelas-a"
+trainingId: 9
 batchNo: "249"
 slug: "petugas-damkar-kelas-a-2027-09-06"
 title: "Jadwal Petugas Damkar Kelas A — 6–15 September 2027"

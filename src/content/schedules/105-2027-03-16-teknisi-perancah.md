@@ -6,6 +6,7 @@ scheduleId: "adyuta-105"
 scheduleSlug: "teknisi-perancah"
 publisherId: "adyuta-academy"
 trainingSlug: "teknisi-perancah"
+trainingId: 18
 batchNo: "105"
 slug: "teknisi-perancah-2027-03-16"
 title: "Jadwal Teknisi Perancah — 16–19 Maret 2027"

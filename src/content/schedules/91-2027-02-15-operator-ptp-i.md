@@ -6,6 +6,7 @@ scheduleId: "adyuta-91"
 scheduleSlug: "operator-ptp-i"
 publisherId: "adyuta-academy"
 trainingSlug: "operator-ptp-i"
+trainingId: 7
 batchNo: "91"
 slug: "operator-ptp-i-2027-02-15"
 title: "Jadwal Operator PTP I — 15–19 Februari 2027"

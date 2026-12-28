@@ -6,6 +6,7 @@ scheduleId: "adyuta-128"
 scheduleSlug: "supervisi-perancah"
 publisherId: "adyuta-academy"
 trainingSlug: "supervisi-perancah"
+trainingId: 14
 batchNo: "128"
 slug: "supervisi-perancah-2027-04-19"
 title: "Jadwal Supervisi Perancah — 19–26 April 2027"

@@ -6,6 +6,7 @@ scheduleId: "adyuta-369"
 scheduleSlug: "operator-crane-kelas-i"
 publisherId: "adyuta-academy"
 trainingSlug: "operator-crane-kelas-i"
+trainingId: 25
 batchNo: "369"
 slug: "operator-crane-kelas-i-2027-09-20"
 title: "Jadwal Operator Crane Kelas I — 20–24 September 2027"

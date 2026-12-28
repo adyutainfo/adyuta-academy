@@ -6,6 +6,7 @@ scheduleId: "adyuta-311"
 scheduleSlug: "operator-ptp-i"
 publisherId: "adyuta-academy"
 trainingSlug: "operator-ptp-i"
+trainingId: 7
 batchNo: "311"
 slug: "operator-ptp-i-2027-12-13"
 title: "Jadwal Operator PTP I — 13–17 Desember 2027"
