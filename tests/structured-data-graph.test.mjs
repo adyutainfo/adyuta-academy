@@ -325,3 +325,41 @@ test('home page data title matches the rendered document title', () => {
   const renderedTitle = /<title>([\s\S]*?)<\/title>/.exec(readFileSync(homeFile, 'utf8'))?.[1];
   assert.equal(dataTitle, renderedTitle);
 });
+
+test('homepage hero, faq, and how-to copy is authored in the beranda frontmatter, not the page source', () => {
+  const homeSrc = readFileSync(new URL('../src/pages/index.astro', import.meta.url), 'utf8');
+  const beranda = readFileSync(new URL('../src/content/pages/beranda.md', import.meta.url), 'utf8');
+  const homeFile = files.find((file) => file.endsWith('dist/index.html'));
+  assert.ok(homeFile, 'homepage not found');
+  const homeHtml = readFileSync(homeFile, 'utf8');
+  // Astro adds scoped-style attributes (data-astro-cid-*) to elements; strip them
+  // so the assertion checks real content and emphasis structure, not scoping detail.
+  const normalizedHomeHtml = homeHtml.replace(/ data-astro-cid-[a-z0-9]+/g, '');
+
+  // Canonical editorial copy. Each must live in the frontmatter (data),
+  // survive into the rendered homepage (output), and never be hardcoded
+  // in the page component (theme).
+  const copy = [
+    { label: 'hero eyebrow', data: 'PJK3 Kemnaker / Adyuta Academy' },
+    {
+      label: 'hero title',
+      data: 'Pelatihan dan Sertifikasi ',
+      rendered: 'Pelatihan dan Sertifikasi <em>K3</em> <em>Kemnaker.</em>',
+    },
+    { label: 'hero lead', data: 'Adyuta Academy adalah PJK3 Kemnaker penyelenggara pelatihan dan sertifikasi K3 untuk membantu Anda memahami kompetensi kerja dengan lebih jelas.' },
+    { label: 'hero imageAlt', data: 'Adyuta Academy adalah PJK3 Kemnaker penyelenggara pelatihan dan sertifikasi k3' },
+    { label: 'first faq question', data: 'Apa yang disediakan Adyuta Academy?' },
+    { label: 'first faq answer', data: 'Adyuta Academy adalah PJK3 Kemnaker yang menyelenggarakan pelatihan dan sertifikasi K3.' },
+    { label: 'how-to name', data: 'Cara memilih pelatihan K3 di Adyuta Academy' },
+    { label: 'first how-to step', data: 'Tentukan kebutuhan' },
+  ];
+
+  const offenders = [];
+  for (const { label, data, rendered } of copy) {
+    const output = rendered ?? data;
+    if (!beranda.includes(data)) offenders.push(`beranda.md must author: ${label}`);
+    if (!normalizedHomeHtml.includes(output)) offenders.push(`rendered homepage must include ${label}`);
+    if (homeSrc.includes(data)) offenders.push(`index.astro must not hardcode: ${label}`);
+  }
+  assert.deepEqual(offenders, [], `homepage copy source violations: ${offenders.length}`);
+});

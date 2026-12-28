@@ -52,16 +52,8 @@ const homepageSchedules = schedules
         : undefined;
     })(),
   }));
-const homepageFaq = [
-  { question: 'Apa yang disediakan Adyuta Academy?', answer: 'Adyuta Academy adalah PJK3 Kemnaker yang menyelenggarakan pelatihan dan sertifikasi K3.' },
-  { question: 'Bagaimana memilih program pelatihan?', answer: 'Mulailah dari kebutuhan Anda, lalu bandingkan tujuan, ruang lingkup, dan informasi pada setiap program.' },
-  { question: 'Di mana saya dapat melihat jadwal pelatihan?', answer: 'Jadwal pelatihan tersedia di halaman jadwal dan akan menampilkan pelaksanaan yang masih relevan.' },
-];
-const homepageHowTo = [
-  { name: 'Tentukan kebutuhan', text: 'Kenali kompetensi atau bidang K3 yang ingin Anda pelajari.' },
-  { name: 'Bandingkan program', text: 'Buka katalog dan pahami tujuan serta ruang lingkup program yang tersedia.' },
-  { name: 'Periksa jadwal', text: 'Pilih pelaksanaan yang sesuai, lalu lanjutkan ke informasi detail program.' },
-];
+const homepageFaq = homeSeo?.faq ?? [];
+const homepageHowTo = homeSeo?.howTo?.steps ?? [];
 const pageTitle = homeSeo?.title ?? '';
 const pageDescription = homeSeo?.description ?? '';
 const jsonLd = createPageGraph({
@@ -70,7 +62,7 @@ const jsonLd = createPageGraph({
   description: pageDescription,
   faq: homepageFaq,
   howTo: {
-    name: 'Cara memilih pelatihan K3 di Adyuta Academy',
+    name: homeSeo?.howTo?.name ?? '',
     id: '#howto',
     steps: homepageHowTo,
   },
@@ -90,7 +82,7 @@ const jsonLd = createPageGraph({
   description={pageDescription}
   metaDescription={metaDescription}
   image="/images/hero/adyuta-academy-home-hero.webp"
-  imageAlt="Adyuta Academy adalah PJK3 Kemnaker penyelenggara pelatihan dan sertifikasi k3"
+  imageAlt={homeSeo?.hero?.imageAlt ?? ''}
   jsonLd={jsonLd}
 >
   <Fragment slot="head">
@@ -99,13 +91,13 @@ const jsonLd = createPageGraph({
     <meta property="og:image:height" content="897" />
   </Fragment>
   <section class="hero">
-    <img class="hero-background-image" src="/images/hero/adyuta-academy-home-hero.webp" alt="Adyuta Academy adalah PJK3 Kemnaker penyelenggara pelatihan dan sertifikasi k3" width="1752" height="897" fetchpriority="high" />
+    <img class="hero-background-image" src="/images/hero/adyuta-academy-home-hero.webp" alt={homeSeo?.hero?.imageAlt ?? ''} width="1752" height="897" fetchpriority="high" />
     <div class="hero-main">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <span class="eyebrow">PJK3 Kemnaker / Adyuta Academy</span>
-          <h1 class="display-title">Pelatihan dan Sertifikasi <em>K3</em> <em>Kemnaker.</em></h1>
-          <p class="hero-lead">Adyuta Academy adalah PJK3 Kemnaker penyelenggara pelatihan dan sertifikasi K3 untuk membantu Anda memahami kompetensi kerja dengan lebih jelas.</p>
+          <span class="eyebrow">{homeSeo?.hero?.eyebrow}</span>
+          <h1 class="display-title">{(homeSeo?.hero?.titleSegments ?? []).map((segment) => segment.emphasis ? <em>{segment.text}</em> : segment.text)}</h1>
+          <p class="hero-lead">{homeSeo?.hero?.lead}</p>
           <div class="hero-actions">
             <a class="button button-primary" href="/pelatihan/">Jelajahi program <span aria-hidden="true">↗</span></a>
             <a class="text-link" href="/jadwal/">Lihat jadwal <span aria-hidden="true">→</span></a>

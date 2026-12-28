@@ -91,6 +91,16 @@ const faqItem = z.object({
   answer: nonEmptyBlockText,
 }).passthrough();
 
+const heroSegment = z.object({
+  text: z.string().min(1),
+  emphasis: z.boolean().default(false),
+}).passthrough();
+
+const howToStep = z.object({
+  name: nonEmptyBlockText,
+  text: nonEmptyBlockText,
+}).passthrough();
+
 const trainingBlocks = z.array(z.discriminatedUnion('type', [
   z.object({
     type: z.literal('training-detail-intro'),
@@ -162,6 +172,17 @@ const pages = defineCollection({
     description: z.string().min(1),
     metaDescription,
     image: z.string().optional(),
+    hero: z.object({
+      eyebrow: nonEmptyBlockText,
+      titleSegments: z.array(heroSegment).min(1),
+      lead: nonEmptyBlockText,
+      imageAlt: nonEmptyBlockText,
+    }).optional(),
+    faq: z.array(faqItem).default([]),
+    howTo: z.object({
+      name: nonEmptyBlockText,
+      steps: z.array(howToStep).min(1),
+    }).optional(),
     ...editorial,
     trainingId: z.number().int().positive().optional(),
     blocks: contentBlocks,
