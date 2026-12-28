@@ -15,7 +15,7 @@ export async function getStaticPaths() {
   const publishedSchedules = schedules.filter(({ data }) => !data.draft);
   const publishedArticles = articles.filter(({ data }) => !data.draft && data.type === 'article');
   const presentSchedule = (data: typeof publishedSchedules[number]['data']) => {
-    const programTitle = data.program ?? data.title.replace(/^Jadwal(?: Pelatihan)?\\s+/i, '').split(' — ')[0];
+    const programTitle = data.program ?? data.title.replace(/^Jadwal(?: Pelatihan)?\s+/i, '').split(' — ')[0];
     const title = `Jadwal Pelatihan ${programTitle} — ${data.dateLabel}`;
     const description = data.description.includes('Jadwal Pelatihan')
       ? data.description
