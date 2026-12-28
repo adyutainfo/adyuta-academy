@@ -14,6 +14,11 @@ export async function getStaticPaths() {
   const trainingBySlug = new Map(trainings.map(({ data }) => [data.trainingSlug, data]));
   const publishedSchedules = schedules.filter(({ data }) => !data.draft);
   const publishedArticles = articles.filter(({ data }) => !data.draft && data.type === 'article');
+  const presentSchedule = (data: typeof publishedSchedules[number]['data']) => ({
+    ...data,
+    title: `Jadwal ${data.program} — ${data.dateLabel}`,
+    description: `Jadwal ${data.program} — ${data.dateLabel}.`,
+  });
 
   return publishedSchedules.map(({ data }) => ({
     params: {
@@ -38,7 +43,13 @@ export async function getStaticPaths() {
         .slice(0, 3)
         .map(({ data: item }) => item);
 
-      return { schedule: data, training, nextSchedule: nextSchedule?.data, relatedSchedules, relatedArticles };
+      return {
+        schedule: presentSchedule(data),
+        training,
+        nextSchedule: nextSchedule ? presentSchedule(nextSchedule.data) : undefined,
+        relatedSchedules: relatedSchedules.map(({ data: item }) => presentSchedule(item)),
+        relatedArticles,
+      };
     })(),
   }));
 }
