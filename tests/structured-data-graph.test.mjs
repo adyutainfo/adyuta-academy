@@ -298,3 +298,21 @@ test('pages rendering participant requirements include a well-formed requirement
   }
   assert.deepEqual(offenders, [], `participant-requirements ItemList mismatches: ${offenders.length}`);
 });
+
+test('every page title follows "<content> | Adyuta Academy" except the brand-first homepage', () => {
+  const offenders = [];
+  for (const file of files) {
+    const html = readFileSync(file, 'utf8');
+    const title = /<title>([\s\S]*?)<\/title>/.exec(html)?.[1];
+    if (!title) continue;
+    if (file.endsWith('dist/index.html')) {
+      if (!/^Adyuta Academy - /.test(title)) offenders.push(`${file}: homepage must stay brand-first`);
+      continue;
+    }
+    const parts = title.split(' | ');
+    if (parts.length !== 2 || parts[1] !== 'Adyuta Academy') {
+      offenders.push(`${file}: ${JSON.stringify(title)}`);
+    }
+  }
+  assert.deepEqual(offenders, [], `title pattern mismatches: ${offenders.length}`);
+});
