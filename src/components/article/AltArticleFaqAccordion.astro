@@ -2,7 +2,7 @@
 import type { ArticleBlock } from './article-types';
 const { block } = Astro.props as { block: ArticleBlock };
 ---
-<section class="alt-faq">
+<section id={block.id} class="alt-faq">
   {block.title && <h2>{block.title}</h2>}
   {block.description && <p class="description">{block.description}</p>}
   <div class="faq-grid">
