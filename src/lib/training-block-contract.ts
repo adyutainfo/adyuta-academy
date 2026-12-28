@@ -21,11 +21,17 @@ type TrainingBlock = Record<string, unknown>;
 type TrainingMaster = { trainingSlug: string; title?: string; description?: string; blocks?: TrainingBlock[] };
 const sectionIdPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 
+export function trainingDisplayTitle(title: unknown): string {
+  if (typeof title !== 'string') return '';
+  const trimmed = title.trim();
+  return /^pelatihan\\b/i.test(trimmed) ? trimmed : `Pelatihan ${trimmed}`;
+}
+
 export function isValidTrainingDefinition(title: unknown, description: unknown): boolean {
-  return typeof title === 'string'
-    && title.trim().length > 0
-    && typeof description === 'string'
-    && description.startsWith(`${title} adalah `);
+  if (typeof title !== 'string' || title.trim().length === 0 || typeof description !== 'string') return false;
+  const displayTitle = trainingDisplayTitle(title);
+  const legacyTitle = title.trim();
+  return description.startsWith(`${displayTitle} adalah `) || description.startsWith(`${legacyTitle} adalah `);
 }
 
 export function isValidTrainingSectionId(value: unknown): value is string {
@@ -52,7 +58,7 @@ export function collectTrainingBlockIssues(trainings: TrainingMaster[]): string[
   const issues: string[] = [];
   for (const training of trainings) {
     if (!isValidTrainingDefinition(training.title, training.description)) {
-      issues.push(`Training ${training.trainingSlug}: description wajib diawali tepat dengan "${String(training.title ?? '').trim()} adalah ...".`);
+      issues.push(`Training ${training.trainingSlug}: description wajib diawali dengan "${trainingDisplayTitle(training.title)} adalah ...".`);
     }
     const blocks = training.blocks ?? [];
     const present = new Set<string>();
