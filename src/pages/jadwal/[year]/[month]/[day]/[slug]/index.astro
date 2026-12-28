@@ -168,11 +168,18 @@ if (faqItems.length) {
 }
 const requirementsBlock = blocks.find(isRequirementsBlock);
 if (requirementsBlock) {
-  const requirementItems = requirementsBlock.items
-    .filter((item): item is { title: string; description?: string } =>
-      typeof item === 'object' && item !== null && typeof item.title === 'string',
-    )
-    .map((item) => ({ title: item.title, ...(item.description ? { description: item.description } : {}) }));
+  const requirementItems = blockItems(requirementsBlock)
+    .filter((item): item is { title?: string; label?: string; description?: string; value?: string } =>
+      typeof item === 'object' && item !== null &&
+      (typeof item.title === 'string' || typeof item.label === 'string'))
+    .map((item) => ({
+      title: typeof item.title === 'string' ? item.title : String(item.label),
+      ...(typeof item.description === 'string'
+        ? { description: item.description }
+        : typeof item.value === 'string'
+          ? { description: item.value }
+          : {}),
+    }));
   if (requirementItems.length) {
     (jsonLd['@graph'] as Record<string, unknown>[]).push(
       createRequirementListNode(requirementItems, canonical, training?.title ?? schedule.program ?? 'program ini'),
