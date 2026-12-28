@@ -5,6 +5,7 @@ ulid: 01KCV280000000000000000028
 trainingSlug: operator-forklift-kelas-ii
 slug: operator-forklift-kelas-ii
 title: "Operator Forklift Kelas II"
+pageTitle: "Pelatihan Operator Forklift Kelas II"
 description: "Pelatihan Operator Forklift Kelas II adalah program pembinaan untuk menyiapkan peserta mengoperasikan forklift dan pesawat angkut sekelasnya sesuai kapasitas, memeriksa unit, menangani beban, menggunakan perangkat keselamatan, dan mengendalikan risiko di area kerja."
 metaDescription: "Pelatihan Operator Forklift Kelas II membekali peserta dengan kompetensi mengoperasikan forklift, memeriksa unit, menangani beban, dan menerapkan keselamatan kerja sesuai ketentuan Kemnaker."
 featuredImage:
