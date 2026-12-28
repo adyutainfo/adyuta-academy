@@ -179,7 +179,7 @@ const jsonLd = createPageGraph({
     </div>
   </section>
 
-  <HomeSchedulePreview schedules={homepageSchedules} />
+  <HomeSchedulePreview schedules={homepageSchedules} copy={home?.schedule} />
 
   {latestArticles.length > 0 && (
     <section class="section latest-articles-section" aria-label="Artikel terbaru">

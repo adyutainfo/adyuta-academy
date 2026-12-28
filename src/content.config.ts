@@ -240,6 +240,14 @@ const pages = defineCollection({
         title: nonEmptyBlockText,
         description: nonEmptyBlockText,
       }),
+      schedule: z.object({
+        eyebrow: nonEmptyBlockText,
+        title: nonEmptyBlockText,
+        intro: nonEmptyBlockText,
+        link: homeLink,
+        emptyTitle: nonEmptyBlockText,
+        emptyLink: homeLink,
+      }),
       faqHowto: z.object({
         faqEyebrow: nonEmptyBlockText,
         faqTitle: nonEmptyBlockText,

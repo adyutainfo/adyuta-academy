@@ -17,11 +17,21 @@ export interface HomeScheduleItem {
   scheduleSlug: string;
 }
 
-interface Props {
-  schedules: HomeScheduleItem[];
+export interface HomeScheduleCopy {
+  eyebrow: string;
+  title: string;
+  intro: string;
+  link: { label: string; href: string };
+  emptyTitle: string;
+  emptyLink: { label: string; href: string };
 }
 
-const { schedules } = Astro.props;
+interface Props {
+  schedules: HomeScheduleItem[];
+  copy?: HomeScheduleCopy;
+}
+
+const { schedules, copy } = Astro.props;
 const today = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Jakarta' });
 const visibleSchedules = schedules
   .filter((schedule) => schedule.endDate.slice(0, 10) >= today && ['scheduled', 'ongoing'].includes(schedule.status))
@@ -34,12 +44,12 @@ const statusOf = (schedule: HomeScheduleItem) => schedule.endDate.slice(0, 10) <
   <div class="container">
     <div class="home-schedule__heading">
       <div>
-        <span class="eyebrow">Kalender pelaksanaan</span>
-        <h2 id="home-schedule-title">Jadwal terdekat, langkah berikutnya.</h2>
+        <span class="eyebrow">{copy?.eyebrow}</span>
+        <h2 id="home-schedule-title">{copy?.title}</h2>
       </div>
       <div class="home-schedule__intro">
-        <p>Temukan beberapa pelaksanaan terdekat berdasarkan kalender terbaru. Jadwal yang sudah selesai akan bergeser otomatis.</p>
-        <a class="arrow-link" href="/jadwal/">Lihat semua jadwal <span>↗</span></a>
+        <p>{copy?.intro}</p>
+        <a class="arrow-link" href={copy?.link?.href}>{copy?.link?.label} <span>↗</span></a>
       </div>
     </div>
 
@@ -78,7 +88,7 @@ const statusOf = (schedule: HomeScheduleItem) => schedule.endDate.slice(0, 10) <
       })}
     </div>
 
-    <p class="home-schedule__empty" hidden>Belum ada jadwal mendatang yang ditampilkan. <a href="/jadwal/">Buka kalender lengkap</a>.</p>
+    <p class="home-schedule__empty" hidden>{copy?.emptyTitle} <a href={copy?.emptyLink?.href}>{copy?.emptyLink?.label}</a>.</p>
   </div>
 </section>
 

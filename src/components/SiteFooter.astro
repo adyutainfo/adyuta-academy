@@ -6,7 +6,7 @@ interface Props {
   serviceType?: 'training' | 'service';
 }
 
-const { serviceTitle = 'pelatihan dan pengembangan kompetensi profesional', serviceType = 'training' } = Astro.props;
+const { serviceTitle = organization.serviceTagline, serviceType = 'training' } = Astro.props;
 const serviceLabel = serviceType === 'service'
   ? serviceTitle
   : /\bpelatihan\b/i.test(serviceTitle)

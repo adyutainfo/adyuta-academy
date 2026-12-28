@@ -104,7 +104,7 @@ home:
         description: "Periksa pelaksanaan yang tersedia dan rencanakan waktu Anda."
         action: "Lihat jadwal"
         href: "/jadwal/"
-      - title: "Artikel & wawasan"
+      - title: "Artikel dan wawasan"
         description: "Baca penjelasan seputar kompetensi kerja dan K3."
         action: "Baca artikel"
         href: "/artikel/"
@@ -112,6 +112,17 @@ home:
     eyebrow: "ARTIKEL TERBARU"
     title: "Baca wawasan terbaru"
     description: "Penjelasan ringkas untuk membantu Anda memahami kompetensi dan keselamatan kerja."
+  schedule:
+    eyebrow: "Kalender pelaksanaan"
+    title: "Jadwal terdekat, langkah berikutnya."
+    intro: "Temukan beberapa pelaksanaan terdekat berdasarkan kalender terbaru. Jadwal yang sudah selesai akan bergeser otomatis."
+    link:
+      label: "Lihat semua jadwal"
+      href: "/jadwal/"
+    emptyTitle: "Belum ada jadwal mendatang yang ditampilkan."
+    emptyLink:
+      label: "Buka kalender lengkap"
+      href: "/jadwal/"
   faqHowto:
     faqEyebrow: "Pertanyaan umum"
     faqTitle: "Mulai dengan jawaban yang jelas."

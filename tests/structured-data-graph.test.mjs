@@ -378,6 +378,7 @@ test('homepage hero, faq, and how-to copy is authored in the beranda frontmatter
     { label: 'explore description', data: 'Telusuri program, jadwal, dan wawasan' },
     { label: 'explore card 1 title', data: 'Program pelatihan' },
     { label: 'explore card 1 action', data: 'Buka katalog' },
+    { label: 'explore card 3 title', data: 'Artikel dan wawasan' },
     { label: 'articles section title', data: 'Baca wawasan terbaru' },
     { label: 'faq section title', data: 'Mulai dengan jawaban yang jelas.' },
     { label: 'how-to section title', data: 'Tiga langkah menuju program yang tepat.' },
@@ -393,4 +394,43 @@ test('homepage hero, faq, and how-to copy is authored in the beranda frontmatter
     if (homeSrc.includes(data)) offenders.push(`index.astro must not hardcode: ${label}`);
   }
   assert.deepEqual(offenders, [], `homepage copy source violations: ${offenders.length}`);
+});
+
+test('homepage schedule section copy is authored in the beranda frontmatter, not the schedule component', () => {
+  const componentSrc = readFileSync(new URL('../src/components/home/HomeSchedulePreview.astro', import.meta.url), 'utf8');
+  const beranda = readFileSync(new URL('../src/content/pages/beranda.md', import.meta.url), 'utf8');
+  const homeFile = files.find((file) => file.endsWith('dist/index.html'));
+  assert.ok(homeFile, 'homepage not found');
+  const homeHtml = readFileSync(homeFile, 'utf8');
+  const copy = [
+    'Kalender pelaksanaan',
+    'Jadwal terdekat, langkah berikutnya.',
+    'Temukan beberapa pelaksanaan terdekat',
+    'Lihat semua jadwal',
+    'Belum ada jadwal mendatang yang ditampilkan.',
+    'Buka kalender lengkap',
+  ];
+  const offenders = [];
+  for (const text of copy) {
+    if (!beranda.includes(text)) offenders.push(`beranda.md must author: ${text}`);
+    if (!homeHtml.includes(text)) offenders.push(`rendered homepage must include: ${text}`);
+    if (componentSrc.includes(text)) offenders.push(`HomeSchedulePreview must not hardcode: ${text}`);
+  }
+  assert.deepEqual(offenders, [], `schedule copy violations: ${offenders.length}`);
+});
+
+test('site footer tagline comes from organization data and renders the K3 service label', () => {
+  const footerSrc = readFileSync(new URL('../src/components/SiteFooter.astro', import.meta.url), 'utf8');
+  const orgLib = readFileSync(new URL('../src/lib/organization.ts', import.meta.url), 'utf8');
+  const homeFile = files.find((file) => file.endsWith('dist/index.html'));
+  assert.ok(homeFile, 'homepage not found');
+  const homeHtml = readFileSync(homeFile, 'utf8');
+  const tagline = 'Pelatihan dan Sertifikasi K3 Kemnaker';
+  const outdated = 'pelatihan dan pengembangan kompetensi profesional';
+  const offenders = [];
+  if (!orgLib.includes(tagline)) offenders.push(`organization.ts must author the service tagline: ${tagline}`);
+  if (footerSrc.includes(outdated)) offenders.push(`SiteFooter must not hardcode the outdated tagline: ${outdated}`);
+  if (!homeHtml.includes(`melayani jasa ${tagline}.`)) offenders.push(`rendered homepage footer must include: melayani jasa ${tagline}.`);
+  if (homeHtml.includes(`melayani jasa ${outdated}.`)) offenders.push(`rendered homepage footer must not include the outdated tagline`);
+  assert.deepEqual(offenders, [], `footer tagline violations: ${offenders.length}`);
 });
