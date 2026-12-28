@@ -12,6 +12,7 @@ import { createCourseGraph, createPageGraph } from '@/lib/structured-data';
 import { resolveScheduleVenue } from '@/lib/schedule';
 import { schedulePath } from '@/lib/schedule-path';
 import { trainingPdfFileName, trainingPdfUrl } from '@/lib/training-pdf';
+import { trainingDisplayTitle } from '@/lib/training-block-contract';
 
 type ProgramCard = { title: string; slug: string; description: string };
 type ScheduleCard = { startDate: string; endDate: string; scheduleSlug: string; title: string; dateLabel: string; status: string; venue: { name: string; address: string }; isPast: boolean };
@@ -57,7 +58,7 @@ export async function getStaticPaths() {
     params: { slug: data.slug },
     props: {
       kind: 'training' as const,
-      title: data.title,
+      title: trainingDisplayTitle(data.title),
       description: data.description,
       metaDescription: data.metaDescription,
       featuredImage: resolveTrainingFeaturedImage(data.title, data.featuredImage, data.image),
