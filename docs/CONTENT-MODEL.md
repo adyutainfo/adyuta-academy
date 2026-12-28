@@ -333,3 +333,37 @@ blocks:
 9. Komponen dapat memakai pola visual kartu yang sama, tetapi label/struktur semantik dan aksesibilitas harus mengikuti jenis konten. FAQ tetap menyampaikan pertanyaan dan jawaban; HowTo tetap menunjukkan urutan langkah.
 
 **Status:** keputusan content-model dan pola frontmatter didokumentasikan. Ini belum menyatakan komponen, registry, validator, generator JSON-LD, atau test implementasinya sudah dibuat/terverifikasi.
+
+## 18. Standar SEO metadata halaman detail jadwal
+
+Aturan ini berlaku untuk **seluruh halaman detail** pada route `/jadwal/<tahun>/<bulan>/<tanggal>/<slug>/`.
+
+### Keyword utama
+
+Gunakan frasa **`Jadwal Pelatihan [Nama Program]`** secara konsisten dan alami pada seluruh elemen metadata yang relevan. Jangan menghilangkan kata `Pelatihan` dari judul hanya untuk memendekkan judul.
+
+### Kontrak frontmatter
+
+Setiap record schedule sebaiknya menetapkan:
+
+- `title`: `Jadwal Pelatihan [Nama Program] — [Tanggal]`; dipakai sebagai H1, judul breadcrumb, dan nama Event.
+- `pageTitle`: judul halaman untuk elemen HTML `<title>` dan judul Open Graph/Twitter; pertahankan frasa keyword utama, boleh ditambah suffix brand `| Adyuta Academy`.
+- `description`: deskripsi informatif yang lebih lengkap, memuat frasa keyword secara alami, menjelaskan tanggal dan konteks jadwal. Jangan sekadar menyalin H1.
+- `metaDescription`: deskripsi ringkas untuk hasil pencarian; wajib memuat frasa keyword utama, nama program, dan tanggal secara alami.
+
+### Pemetaan metadata hasil render
+
+- `<title>`, `og:title`, dan `twitter:title` menggunakan `pageTitle`.
+- `meta description`, `og:description`, dan `twitter:description` menggunakan `metaDescription`.
+- Deskripsi panjang tetap digunakan untuk pengantar/hero dan deskripsi entitas Event pada JSON-LD.
+- Renderer tidak boleh menimpa nilai frontmatter yang telah ditetapkan. Jika record lama belum memiliki `pageTitle` atau `metaDescription`, renderer menyediakan fallback dengan pola keyword yang sama sampai record tersebut diperbarui.
+- Relasi nama program dan tanggal harus berasal dari data schedule yang tervalidasi; jangan menambahkan tanggal, lokasi, durasi, atau klaim yang tidak tersedia.
+
+Contoh:
+
+```yaml
+title: "Jadwal Pelatihan Operator Forklift Kelas II — 26–28 Januari 2027"
+pageTitle: "Jadwal Pelatihan Operator Forklift Kelas II — 26–28 Januari 2027 | Adyuta Academy"
+description: "Jadwal Pelatihan Operator Forklift Kelas II dilaksanakan pada 26–28 Januari 2027. Program berlangsung selama tiga hari di Adyuta Academy, Cilegon, dengan alokasi pembelajaran 30 JP."
+metaDescription: "Jadwal Pelatihan Operator Forklift Kelas II, 26–28 Januari 2027. Lihat informasi tanggal, durasi, lokasi, dan pendaftaran."
+```
