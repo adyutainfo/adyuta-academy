@@ -24,7 +24,7 @@ const sectionIdPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 export function trainingDisplayTitle(title: unknown): string {
   if (typeof title !== 'string') return '';
   const trimmed = title.trim();
-  return /^pelatihan\\b/i.test(trimmed) ? trimmed : `Pelatihan ${trimmed}`;
+  return /^pelatihan(?:\s|$)/i.test(trimmed) ? trimmed : `Pelatihan ${trimmed}`;
 }
 
 export function isValidTrainingDefinition(title: unknown, description: unknown): boolean {
