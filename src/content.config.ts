@@ -65,10 +65,21 @@ const scheduleDate = z.string().refine(
 
 const contentBlocks = z.array(z.record(z.string(), z.unknown())).default([]);
 const openRecord = z.record(z.string(), z.unknown());
-const featuredImage = z.object({
+const blockImage = z.object({
   src: z.string().trim().min(1),
   alt: z.string().trim().min(1),
-}).optional();
+});
+const processImage = blockImage.extend({
+  width: z.number().int().positive(),
+  height: z.number().int().positive(),
+});
+const featuredImage = blockImage.optional();
+const serviceBlocks = z.array(z.record(z.string(), z.unknown()).superRefine((block, ctx) => {
+  if (block.type !== 'article-process' || block.image === undefined) return;
+  if (!processImage.safeParse(block.image).success) {
+    ctx.addIssue({ code: 'custom', message: 'Gambar article-process wajib memiliki src, alt, width, dan height.' });
+  }
+})).default([]);
 
 const nonEmptyBlockText = z.string().trim().min(1, 'Teks block tidak boleh kosong.');
 const sectionId = z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
@@ -376,7 +387,7 @@ const services = defineCollection({
     image: z.string().optional(),
     hero: openRecord.optional(),
     sections: z.array(openRecord).default([]),
-    blocks: contentBlocks,
+    blocks: serviceBlocks,
   }).passthrough(),
 });
 

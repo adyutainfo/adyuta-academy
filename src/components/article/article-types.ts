@@ -40,6 +40,7 @@ export interface ArticleBlock {
   eyebrow?: string;
   title?: string;
   description?: string;
+  image?: { src: string; alt: string; width: number; height: number };
   text?: string;
   quote?: string;
   attribution?: string;

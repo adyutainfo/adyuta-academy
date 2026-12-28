@@ -61,6 +61,15 @@ function validateBlock(type: string, block: UnknownBlock, where: string, issues:
     validateItems(block.items, where, issues, ['label', 'title'], ['value', 'description']);
   } else if (type === 'article-checklist' || type === 'article-process') {
     validateItems(block.items, where, issues, ['title'], ['description']);
+    if (type === 'article-process' && block.image !== undefined) {
+      const image = block.image;
+      if (!image || typeof image !== 'object' || Array.isArray(image) ||
+          !isText((image as UnknownBlock).src) || !isText((image as UnknownBlock).alt) ||
+          !Number.isInteger((image as UnknownBlock).width) || Number((image as UnknownBlock).width) <= 0 ||
+          !Number.isInteger((image as UnknownBlock).height) || Number((image as UnknownBlock).height) <= 0) {
+        issues.push(`${where}: image wajib memiliki src, alt, width, dan height yang valid.`);
+      }
+    }
   } else if (type === 'article-faq') {
     validateItems(block.items, where, issues, ['question', 'title'], ['answer', 'description']);
   } else if (type === 'article-notice' && !hasText(block, ['text', 'description'])) {

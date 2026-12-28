@@ -156,6 +156,8 @@ vite.config.ts.timestamp-*
 .nx/workspace-data
 .nx/migrate-runs
 discuss/
+image-sources/
 
 # Locally generated oversized combined catalog; keep individual PDFs and cover assets tracked.
 /public/downloads/pelatihan/2027/katalog-pelatihan-2027.pdf
+

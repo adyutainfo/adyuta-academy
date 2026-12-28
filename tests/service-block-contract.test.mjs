@@ -50,6 +50,13 @@ test('accepts quote callouts without an H2 title', () => {
   ])), []);
 });
 
+test('requires a source, alt text, and dimensions when a process image is present', () => {
+  const process = { type: 'article-process', id: 'alur', title: 'Alur layanan', items: [{ title: 'Konsultasi', description: 'Hubungi tim.' }] };
+  assert.deepEqual(collectServiceBlockIssues(service([{ ...process, image: { src: '/images/sections/alur.webp', alt: 'Ilustrasi alur layanan.', width: 1671, height: 941 } }])), []);
+  assert.ok(collectServiceBlockIssues(service([{ ...process, image: { src: '/images/sections/alur.webp' } }]))
+    .some((issue) => issue.includes('image wajib memiliki src, alt, width, dan height')));
+});
+
 test('assertion reports invalid service blocks', () => {
   assert.throws(() => assertServiceBlockContract(service([{ type: 'unknown' }])), /Kontrak block layanan gagal/);
 });
