@@ -54,6 +54,7 @@ const homepageSchedules = schedules
   }));
 const homepageFaq = homeSeo?.faq ?? [];
 const homepageHowTo = homeSeo?.howTo?.steps ?? [];
+const home = homeSeo?.home;
 const pageTitle = homeSeo?.title ?? '';
 const pageDescription = homeSeo?.description ?? '';
 const jsonLd = createPageGraph({
@@ -99,15 +100,15 @@ const jsonLd = createPageGraph({
           <h1 class="display-title">{(homeSeo?.hero?.titleSegments ?? []).map((segment) => segment.emphasis ? <em>{segment.text}</em> : segment.text)}</h1>
           <p class="hero-lead">{homeSeo?.hero?.lead}</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="/pelatihan/">Jelajahi program <span aria-hidden="true">↗</span></a>
-            <a class="text-link" href="/jadwal/">Lihat jadwal <span aria-hidden="true">→</span></a>
+            <a class="button button-primary" href={homeSeo?.hero?.ctas?.[0]?.href ?? ''}>{homeSeo?.hero?.ctas?.[0]?.label} <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href={homeSeo?.hero?.ctas?.[1]?.href ?? ''}>{homeSeo?.hero?.ctas?.[1]?.label} <span aria-hidden="true">→</span></a>
           </div>
         </div>
       </div>
       <div class="container hero-search-row">
         <form class="hero-search" action="/pelatihan/" method="get" role="search">
-          <label for="program-search">Apa yang ingin Anda pelajari?</label>
-          <div><span aria-hidden="true">⌕</span><input id="program-search" name="q" type="search" placeholder="Cari nama atau bidang pelatihan" /><button type="submit" aria-label="Cari program">Cari <span aria-hidden="true">→</span></button></div>
+          <label for="program-search">{homeSeo?.hero?.searchLabel}</label>
+          <div><span aria-hidden="true">⌕</span><input id="program-search" name="q" type="search" placeholder={homeSeo?.hero?.searchPlaceholder} /><button type="submit" aria-label={homeSeo?.hero?.searchButtonAria}>{homeSeo?.hero?.searchButton} <span aria-hidden="true">→</span></button></div>
         </form>
       </div>
     </div>
@@ -122,58 +123,58 @@ const jsonLd = createPageGraph({
         <span class="definition-caption">KESELAMATAN<br />DAN KESEHATAN KERJA</span>
       </div>
       <div class="definition-card">
-        <span class="eyebrow">Istilah inti</span>
-        <h2 id="definition-title" itemprop="name">Pelatihan dan sertifikasi <em>K3 Kemnaker.</em></h2>
-        <p itemprop="description">Pelatihan dan sertifikasi K3 Kemnaker adalah program pembinaan dan pengesahan kompetensi Keselamatan dan Kesehatan Kerja (K3) yang mengacu pada regulasi Kementerian Ketenagakerjaan RI, seperti UU No. 1 Tahun 1970 dan Permenaker terkait, yang umumnya ditempuh melalui Perusahaan Jasa K3 (PJK3) atau UPT Kemnaker.</p>
-        <div class="definition-footer"><span>UU No. 1 Tahun 1970</span><span>PJK3 / UPT Kemnaker</span></div>
+        <span class="eyebrow">{home?.definition?.eyebrow}</span>
+        <h2 id="definition-title" itemprop="name">{(home?.definition?.titleSegments ?? []).map((segment) => segment.emphasis ? <em>{segment.text}</em> : segment.text)}</h2>
+        <p itemprop="description">{home?.definition?.description}</p>
+        <div class="definition-footer">{(home?.definition?.footer ?? []).map((item) => <span>{item}</span>)}</div>
       </div>
     </div>
   </section>
 
   <section class="section intro-section">
     <div class="container intro-grid">
-      <div><span class="eyebrow">A clearer way to learn</span><h2 class="section-title">Informasi yang tepat membantu keputusan yang lebih baik.</h2></div>
-      <div><p class="lead">Setiap program memiliki tujuan, ruang lingkup, dan kebutuhan yang berbeda. Mulailah dengan memahami informasi dasarnya sebelum menentukan langkah berikutnya.</p><a class="arrow-link" href="/tentang-kami/">Kenali Adyuta Academy <span>↗</span></a></div>
+      <div><span class="eyebrow">{home?.intro?.eyebrow}</span><h2 class="section-title">{home?.intro?.title}</h2></div>
+      <div><p class="lead">{home?.intro?.lead}</p><a class="arrow-link" href={home?.intro?.link?.href ?? ''}>{home?.intro?.link?.label} <span>↗</span></a></div>
     </div>
   </section>
 
   <section class="knowledge-section" aria-labelledby="knowledge-title" data-parallax-section>
     <div class="knowledge-media">
-      <img src="/images/hero/pelatihan-sertifikasi-k3-kemnaker-01.webp" alt="Pelatihan K3 Adyuta Academy dengan peserta mempraktikkan keselamatan kerja di area training" width="1942" height="809" loading="lazy" data-parallax-image />
+      <img src="/images/hero/pelatihan-sertifikasi-k3-kemnaker-01.webp" alt={home?.knowledge?.imageAlt} width="1942" height="809" loading="lazy" data-parallax-image />
       <div class="knowledge-media__stamp" aria-hidden="true"><span>FIELD NOTE</span><strong>03</strong><small>LEARN / APPLY / GROW</small></div>
     </div>
     <div class="container knowledge-layout">
       <div class="knowledge-panel">
-        <span class="eyebrow">Prinsip belajar</span>
-        <h2 id="knowledge-title">Kompetensi kerja dimulai <em>dari</em> <em>pengetahuan.</em></h2>
-        <p>Pelatihan yang baik memberi konteks sebelum praktik: memahami risiko, membaca ruang lingkup, dan mengetahui langkah yang harus dilakukan di lapangan.</p>
-        <a class="arrow-link" href="/tentang-kami/">Kenali cara kami bekerja <span>↗</span></a>
+        <span class="eyebrow">{home?.knowledge?.eyebrow}</span>
+        <h2 id="knowledge-title">{(home?.knowledge?.titleSegments ?? []).map((segment) => segment.emphasis ? <em>{segment.text}</em> : segment.text)}</h2>
+        <p>{home?.knowledge?.description}</p>
+        <a class="arrow-link" href={home?.knowledge?.link?.href ?? ''}>{home?.knowledge?.link?.label} <span>↗</span></a>
       </div>
     </div>
   </section>
 
   <section class="section catalogue-section">
     <div class="container catalogue-grid">
-      <a class="catalogue-cover" href="/pelatihan/" aria-label="Buka katalog program pelatihan Adyuta Academy">
-        <img src="/images/hero/adyuta-academy-catalog-cover.webp" alt="Katalog program pelatihan Adyuta Academy dengan empat staff di lingkungan pelatihan keselamatan kerja" width="2480" height="3508" loading="lazy" />
-        <span class="catalogue-cover__label">28 PROGRAM / ADYUTA ACADEMY <span aria-hidden="true">↗</span></span>
+      <a class="catalogue-cover" href={home?.catalogue?.button?.href ?? ''} aria-label={home?.catalogue?.coverAriaLabel}>
+        <img src="/images/hero/adyuta-academy-catalog-cover.webp" alt={home?.catalogue?.coverAlt} width="2480" height="3508" loading="lazy" />
+        <span class="catalogue-cover__label">{home?.catalogue?.coverLabel} <span aria-hidden="true">↗</span></span>
       </a>
       <div class="catalogue-copy">
-        <span class="eyebrow">Katalog pelatihan</span>
-        <h2 class="section-title">Satu panduan untuk seluruh <em>program.</em></h2>
-        <p class="lead">Kenali rangkaian program pelatihan Adyuta Academy dalam satu katalog yang disusun untuk membantu Anda membandingkan kebutuhan, ruang lingkup, dan langkah berikutnya.</p>
-        <a class="button button-primary" href="/pelatihan/">Jelajahi katalog <span aria-hidden="true">↗</span></a>
+        <span class="eyebrow">{home?.catalogue?.eyebrow}</span>
+        <h2 class="section-title">{(home?.catalogue?.titleSegments ?? []).map((segment) => segment.emphasis ? <em>{segment.text}</em> : segment.text)}</h2>
+        <p class="lead">{home?.catalogue?.lead}</p>
+        <a class="button button-primary" href={home?.catalogue?.button?.href ?? ''}>{home?.catalogue?.button?.label} <span aria-hidden="true">↗</span></a>
       </div>
     </div>
   </section>
 
   <section class="section explore-section">
     <div class="container">
-      <SectionHeading eyebrow="Jelajahi Adyuta Academy" title="Mulai dari kebutuhan Anda." description="Telusuri program, jadwal, dan wawasan yang membantu Anda menentukan langkah berikutnya." />
+      <SectionHeading eyebrow={home?.explore?.eyebrow} title={home?.explore?.title} description={home?.explore?.description} />
       <div class="explore-grid">
-        <a class="explore-card explore-card--program" href="/pelatihan/"><span class="card-index">01 / PROGRAM</span><span class="card-icon">↗</span><div class="explore-card__content"><h3>Program pelatihan</h3><p>Kenali cakupan, tujuan, dan informasi setiap program sebelum menentukan langkah berikutnya.</p></div><span class="card-action">Buka katalog <b>→</b></span><span class="explore-card__mark" aria-hidden="true">K3</span></a>
-        <a class="explore-card explore-card--schedule" href="/jadwal/"><span class="card-index">02 / SCHEDULE</span><span class="card-icon">◷</span><div class="explore-card__content"><h3>Jadwal pelatihan</h3><p>Periksa pelaksanaan yang tersedia dan rencanakan waktu Anda.</p></div><span class="card-action">Lihat jadwal <b>→</b></span></a>
-        <a class="explore-card explore-card--insight" href="/artikel/"><span class="card-index">03 / INSIGHT</span><span class="card-icon">↗</span><div class="explore-card__content"><h3>Artikel & wawasan</h3><p>Baca penjelasan seputar kompetensi kerja dan K3.</p></div><span class="card-action">Baca artikel <b>→</b></span></a>
+        <a class="explore-card explore-card--program" href={home?.explore?.cards?.[0]?.href ?? ''}><span class="card-index">01 / PROGRAM</span><span class="card-icon">↗</span><div class="explore-card__content"><h3>{home?.explore?.cards?.[0]?.title}</h3><p>{home?.explore?.cards?.[0]?.description}</p></div><span class="card-action">{home?.explore?.cards?.[0]?.action} <b>→</b></span><span class="explore-card__mark" aria-hidden="true">K3</span></a>
+        <a class="explore-card explore-card--schedule" href={home?.explore?.cards?.[1]?.href ?? ''}><span class="card-index">02 / SCHEDULE</span><span class="card-icon">◷</span><div class="explore-card__content"><h3>{home?.explore?.cards?.[1]?.title}</h3><p>{home?.explore?.cards?.[1]?.description}</p></div><span class="card-action">{home?.explore?.cards?.[1]?.action} <b>→</b></span></a>
+        <a class="explore-card explore-card--insight" href={home?.explore?.cards?.[2]?.href ?? ''}><span class="card-index">03 / INSIGHT</span><span class="card-icon">↗</span><div class="explore-card__content"><h3>{home?.explore?.cards?.[2]?.title}</h3><p>{home?.explore?.cards?.[2]?.description}</p></div><span class="card-action">{home?.explore?.cards?.[2]?.action} <b>→</b></span></a>
       </div>
     </div>
   </section>
@@ -185,9 +186,9 @@ const jsonLd = createPageGraph({
       <div class="container">
         <RelatedArticlesSection
           articles={latestArticles.slice(0, 3)}
-          eyebrow="ARTIKEL TERBARU"
-          title="Baca wawasan terbaru"
-          description="Penjelasan ringkas untuk membantu Anda memahami kompetensi dan keselamatan kerja."
+          eyebrow={home?.articles?.eyebrow}
+          title={home?.articles?.title}
+          description={home?.articles?.description}
         />
       </div>
     </section>
@@ -196,15 +197,15 @@ const jsonLd = createPageGraph({
   <section class="faq-howto-section section" aria-labelledby="faq-howto-title">
     <div class="container faq-howto-grid">
       <div class="faq-column">
-        <span class="eyebrow">Pertanyaan umum</span>
-        <h2 id="faq-howto-title" class="section-title">Mulai dengan jawaban yang jelas.</h2>
+        <span class="eyebrow">{home?.faqHowto?.faqEyebrow}</span>
+        <h2 id="faq-howto-title" class="section-title">{home?.faqHowto?.faqTitle}</h2>
         <div class="faq-list">
           {homepageFaq.map((item) => <details><summary>{item.question}</summary><p>{item.answer}</p></details>)}
         </div>
       </div>
       <div class="howto-column">
-        <span class="eyebrow">Cara memulai</span>
-        <h2 class="section-title">Tiga langkah menuju program yang tepat.</h2>
+        <span class="eyebrow">{home?.faqHowto?.howtoEyebrow}</span>
+        <h2 class="section-title">{home?.faqHowto?.howtoTitle}</h2>
         <ol class="howto-list">
           {homepageHowTo.map((item, index) => <li><span class="howto-index">{String(index + 1).padStart(2, '0')}</span><div><h3>{item.name}</h3><p>{item.text}</p></div></li>)}
         </ol>
@@ -213,7 +214,7 @@ const jsonLd = createPageGraph({
   </section>
 
   <section class="closing">
-    <div class="container closing-inner"><div><span class="eyebrow">Your next step</span><h2>Mulai dengan informasi yang jelas.</h2><p>Jelajahi katalog untuk menemukan program yang sesuai dengan kebutuhan Anda.</p></div><a class="button button-primary" href="/pelatihan/">Lihat katalog pelatihan <span>↗</span></a></div>
+    <div class="container closing-inner"><div><span class="eyebrow">{home?.closing?.eyebrow}</span><h2>{home?.closing?.title}</h2><p>{home?.closing?.description}</p></div><a class="button button-primary" href={home?.closing?.button?.href ?? ''}>{home?.closing?.button?.label} <span>↗</span></a></div>
   </section>
 </SiteLayout>
 

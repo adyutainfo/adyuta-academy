@@ -101,6 +101,18 @@ const howToStep = z.object({
   text: nonEmptyBlockText,
 }).passthrough();
 
+const homeLink = z.object({
+  label: nonEmptyBlockText,
+  href: z.string().min(1),
+}).passthrough();
+
+const homeExploreCard = z.object({
+  title: nonEmptyBlockText,
+  description: nonEmptyBlockText,
+  action: nonEmptyBlockText,
+  href: z.string().min(1),
+}).passthrough();
+
 const trainingBlocks = z.array(z.discriminatedUnion('type', [
   z.object({
     type: z.literal('training-detail-intro'),
@@ -177,11 +189,69 @@ const pages = defineCollection({
       titleSegments: z.array(heroSegment).min(1),
       lead: nonEmptyBlockText,
       imageAlt: nonEmptyBlockText,
+      ctas: z.array(homeLink).min(2),
+      searchLabel: nonEmptyBlockText,
+      searchPlaceholder: nonEmptyBlockText,
+      searchButton: nonEmptyBlockText,
+      searchButtonAria: nonEmptyBlockText,
     }).optional(),
     faq: z.array(faqItem).default([]),
     howTo: z.object({
       name: nonEmptyBlockText,
       steps: z.array(howToStep).min(1),
+    }).optional(),
+    home: z.object({
+      definition: z.object({
+        eyebrow: nonEmptyBlockText,
+        titleSegments: z.array(heroSegment).min(1),
+        description: nonEmptyBlockText,
+        footer: z.array(nonEmptyBlockText).min(1),
+      }),
+      intro: z.object({
+        eyebrow: nonEmptyBlockText,
+        title: nonEmptyBlockText,
+        lead: nonEmptyBlockText,
+        link: homeLink,
+      }),
+      knowledge: z.object({
+        imageAlt: nonEmptyBlockText,
+        eyebrow: nonEmptyBlockText,
+        titleSegments: z.array(heroSegment).min(1),
+        description: nonEmptyBlockText,
+        link: homeLink,
+      }),
+      catalogue: z.object({
+        coverAlt: nonEmptyBlockText,
+        coverAriaLabel: nonEmptyBlockText,
+        coverLabel: nonEmptyBlockText,
+        eyebrow: nonEmptyBlockText,
+        titleSegments: z.array(heroSegment).min(1),
+        lead: nonEmptyBlockText,
+        button: homeLink,
+      }),
+      explore: z.object({
+        eyebrow: nonEmptyBlockText,
+        title: nonEmptyBlockText,
+        description: nonEmptyBlockText,
+        cards: z.array(homeExploreCard).min(3),
+      }),
+      articles: z.object({
+        eyebrow: nonEmptyBlockText,
+        title: nonEmptyBlockText,
+        description: nonEmptyBlockText,
+      }),
+      faqHowto: z.object({
+        faqEyebrow: nonEmptyBlockText,
+        faqTitle: nonEmptyBlockText,
+        howtoEyebrow: nonEmptyBlockText,
+        howtoTitle: nonEmptyBlockText,
+      }),
+      closing: z.object({
+        eyebrow: nonEmptyBlockText,
+        title: nonEmptyBlockText,
+        description: nonEmptyBlockText,
+        button: homeLink,
+      }),
     }).optional(),
     ...editorial,
     trainingId: z.number().int().positive().optional(),
