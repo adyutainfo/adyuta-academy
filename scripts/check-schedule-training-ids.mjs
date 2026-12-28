@@ -7,7 +7,7 @@ const scheduleDir = join(root, 'src/content/schedules');
 
 function readFrontmatter(filePath) {
   const content = readFileSync(filePath, 'utf8');
-  const match = /^---\\r?\\n([\\s\\S]*?)\\r?\\n---(?:\\r?\\n|$)/.exec(content);
+  const match = /^---\r?\n([\s\S]*?)\r?\n---(?:\r?\n|$)/.exec(content);
   if (!match) throw new Error(`Frontmatter tidak ditemukan: ${filePath}`);
   return match[1];
 }
@@ -26,7 +26,7 @@ for (const name of readdirSync(trainingDir).filter((item) => item.endsWith('.md'
   const frontmatter = readFrontmatter(filePath);
   const trainingSlug = scalar(frontmatter, 'trainingSlug', filePath);
   const idText = scalar(frontmatter, 'id', filePath);
-  if (!/^\\d+$/.test(idText)) throw new Error(`id training bukan bilangan bulat positif: ${filePath}`);
+  if (!/^\d+$/.test(idText)) throw new Error(`id training bukan bilangan bulat positif: ${filePath}`);
   if (trainingBySlug.has(trainingSlug)) throw new Error(`trainingSlug duplikat: ${trainingSlug}`);
   trainingBySlug.set(trainingSlug, Number(idText));
 }
@@ -42,7 +42,7 @@ for (const name of scheduleFiles) {
     const trainingId = Number(trainingIdText);
     const expectedTrainingId = trainingBySlug.get(trainingSlug);
 
-    if (!/^\\d+$/.test(trainingIdText) || !Number.isSafeInteger(trainingId) || trainingId <= 0) {
+    if (!/^\d+$/.test(trainingIdText) || !Number.isSafeInteger(trainingId) || trainingId <= 0) {
       throw new Error(`trainingId tidak valid: ${trainingIdText}`);
     }
     if (!expectedTrainingId) {
@@ -57,6 +57,6 @@ for (const name of scheduleFiles) {
 }
 
 if (errors.length) {
-  throw new Error(`Validasi relasi trainingId gagal pada ${errors.length} dari ${scheduleFiles.length} jadwal:\\n${errors.join('\\n')}`);
+  throw new Error(`Validasi relasi trainingId gagal pada ${errors.length} dari ${scheduleFiles.length} jadwal:\\n${errors.join('\n')}`);
 }
 console.log(`Relasi schedule.trainingId === training.id valid untuk seluruh ${scheduleFiles.length} jadwal.`);
