@@ -254,3 +254,82 @@ Prioritas presentasi meliputi:
 - konsistensi desain, aksesibilitas, performa, dan keterbacaan di mobile maupun desktop.
 
 Visualisasi tidak boleh menjadi dekorasi kosong: setiap elemen harus menyampaikan informasi, memperjelas struktur, atau membantu tindakan pengguna. Jangan membuat grafik/angka ilustratif seolah-olah data nyata, jangan memakai foto stok seolah dokumentasi Adyuta, dan jangan menambahkan interaksi hanya demi efek. Visual QA responsif merupakan kriteria wajib sebelum design system/frontend dinyatakan selesai.
+
+## 17. Komponen lintas-koleksi: AltComparisonCards
+
+`AltComparisonCards.astro` adalah komponen presentasi yang dapat digunakan lintas-koleksi (artikel, layanan, pelatihan, maupun halaman lain yang mendukung block). Komponen ini tidak menentukan schema terstruktur sendiri. Jenis konten dan JSON-LD ditentukan oleh nilai `type`, sedangkan `component` menentukan komponen visual yang digunakan.
+
+### Pemetaan type dan struktur data
+
+| `type` | `component` | Struktur setiap item | JSON-LD |
+|---|---|---|---|
+| `ItemList` | `alt-comparison-cards` | `title`, `description` | `ItemList` |
+| `faq` | `alt-comparison-cards` | `q`, `a` | `FAQPage` |
+| `howTo` | `alt-comparison-cards` | `title`, `description` | `HowTo` |
+
+### Contoh frontmatter
+
+**ItemList — kartu perbandingan**
+
+```yaml
+blocks:
+  - type: "ItemList"
+    component: "alt-comparison-cards"
+    id: "perbedaan-personel-k3"
+    title: "Perbedaan peran personel K3"
+    items:
+      - title: "Ahli K3"
+        description: "..."
+      - title: "Teknisi K3"
+        description: "..."
+      - title: "Operator K3"
+        description: "..."
+```
+
+**FAQ — kartu pertanyaan dan jawaban**
+
+```yaml
+blocks:
+  - type: "faq"
+    component: "alt-comparison-cards"
+    id: "faq-personel-k3"
+    title: "Pertanyaan seputar personel K3"
+    items:
+      - q: "Apa perbedaan Ahli K3 dan Teknisi K3?"
+        a: "..."
+      - q: "Apa tugas Operator K3?"
+        a: "..."
+```
+
+**HowTo — kartu tahapan**
+
+```yaml
+blocks:
+  - type: "howTo"
+    component: "alt-comparison-cards"
+    id: "tahapan-penerbitan-skp"
+    title: "Tahapan penerbitan SKP"
+    items:
+      - title: "Persiapan dokumen"
+        description: "..."
+      - title: "Pengajuan permohonan"
+        description: "..."
+      - title: "Verifikasi dokumen"
+        description: "..."
+      - title: "Penerbitan SKP"
+        description: "..."
+```
+
+### Aturan implementasi
+
+1. Gunakan satu file komponen bersama, `AltComparisonCards.astro`. Jangan membuat komponen terpisah seperti `AltArticleComparisonCards.astro` atau `AltFaqComparisonCards.astro` hanya karena konteks koleksi atau schema berbeda.
+2. Registry memetakan nama komponen `alt-comparison-cards` ke `AltComparisonCards`. Nama registry tidak diberi awalan `faq-`; pembeda jenis konten tetap berada pada field `type`.
+3. `type` menentukan kontrak data dan jenis JSON-LD; `component` menentukan presentasi; `items` menyediakan data yang dirender.
+4. Untuk `ItemList`, setiap item menggunakan `title` dan `description`. Untuk `faq`, setiap item menggunakan `q` dan `a`. Untuk `howTo`, setiap langkah menggunakan `title` dan `description`.
+5. Generator JSON-LD harus membaca `type`, bukan menebak schema dari nama komponen atau bentuk visual. ItemList dipetakan ke elemen `ListItem`; FAQ dipetakan ke `Question` dan `acceptedAnswer`; HowTo dipetakan ke `HowToStep` dengan `name` dan `text`.
+6. `id` adalah string non-kosong yang stabil dan unik pada halaman, serta diteruskan ke atribut HTML `id` sesuai kontrak block/section yang berlaku.
+7. Judul block dan item harus bermakna. Untuk HowTo, urutan `items` adalah urutan langkah yang benar-benar prosedural; jangan gunakan `howTo` untuk daftar perbandingan atau kumpulan informasi yang tidak menjelaskan cara melakukan sesuatu.
+8. Validasi harus bersifat diskriminatif berdasarkan `type`: tolak item yang memakai properti salah, properti wajib yang kosong/hilang, atau `type` yang tidak didukung. Jangan mengubah bentuk data diam-diam.
+9. Komponen dapat memakai pola visual kartu yang sama, tetapi label/struktur semantik dan aksesibilitas harus mengikuti jenis konten. FAQ tetap menyampaikan pertanyaan dan jawaban; HowTo tetap menunjukkan urutan langkah.
+
+**Status:** keputusan content-model dan pola frontmatter didokumentasikan. Ini belum menyatakan komponen, registry, validator, generator JSON-LD, atau test implementasinya sudah dibuat/terverifikasi.
