@@ -7,7 +7,7 @@ on:
     branches: [main]
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   build:
@@ -21,6 +21,20 @@ jobs:
           node-version: 22.22.0
       - name: Install dependencies
         run: npm install
+      - name: Synchronize schedule training IDs
+        run: node scripts/sync-schedule-training-ids.mjs
+      - name: Commit schedule frontmatter corrections
+        if: github.event_name == 'push'
+        run: |
+          if git diff --quiet -- src/content/schedules; then
+            echo "Semua jadwal sudah memiliki trainingId yang valid."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/content/schedules
+          git commit -m "Add trainingId to all schedule frontmatter"
+          git push
       - name: Unit tests
         run: npm test
       - name: Check and build
