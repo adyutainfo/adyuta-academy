@@ -109,20 +109,20 @@ blocks:
       "description": "Ketentuan rinci, APD, dan perlengkapan praktik mengikuti arahan penyelenggara.",
       "items": [
         {
-          "label": "Administrasi",
-          "value": "Siapkan identitas dan dokumen sesuai daftar dari penyelenggara."
+          "title": "Administrasi",
+          "description": "Siapkan identitas dan dokumen sesuai daftar dari penyelenggara."
         },
         {
-          "label": "Kesiapan peserta",
-          "value": "Konfirmasikan persyaratan dan ketentuan keikutsertaan sebelum mendaftar."
+          "title": "Kesiapan peserta",
+          "description": "Konfirmasikan persyaratan dan ketentuan keikutsertaan sebelum mendaftar."
         },
         {
-          "label": "Kehadiran",
-          "value": "Atur waktu untuk mengikuti rangkaian 26–28 Januari 2027."
+          "title": "Kehadiran",
+          "description": "Atur waktu untuk mengikuti rangkaian 26–28 Januari 2027."
         },
         {
-          "label": "Perlengkapan",
-          "value": "Tanyakan pakaian kerja, APD, dan perlengkapan praktik yang perlu disiapkan."
+          "title": "Perlengkapan",
+          "description": "Tanyakan pakaian kerja, APD, dan perlengkapan praktik yang perlu disiapkan."
         }
       ]
     },
