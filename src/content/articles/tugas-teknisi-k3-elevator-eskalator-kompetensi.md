@@ -75,7 +75,7 @@ blocks:
     paragraphs:
       - "Sebelum berkonsultasi, siapkan lisensi lama, identitas personel, informasi perusahaan pengaju, serta dokumen kompetensi dan pengalaman yang tersedia. Periksa tanggal berakhir dan pastikan kategori pada dokumen memang Teknisi K3 Elevator dan Eskalator."
       - "Persyaratan unggahan final harus dicocokkan dengan Pasal 59–60 dan instruksi portal TemanK3 yang berlaku saat pengajuan. Adyuta Academy dapat membantu pemeriksaan awal dan pendampingan administrasi; biaya serta PNBP yang berlaku dikonfirmasi secara tertulis setelah kategori dan kelayakan kasus diperiksa."
-  - type: "article-faq-section"
+  - type: "alt-article-faq"
     id: "faq-teknisi-k3-elevator"
     title: "Pertanyaan umum"
     items:
