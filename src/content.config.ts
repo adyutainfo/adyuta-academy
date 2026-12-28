@@ -308,6 +308,7 @@ const schedules = defineCollection({
     scheduleSlug: z.string().min(1),
     publisherId: z.string().min(1),
     trainingSlug: z.string().min(1),
+    trainingId: z.number().int().positive(),
     batchNo: z.string().min(1),
     slug: z.string().min(1),
     title: z.string().min(1),
