@@ -80,7 +80,7 @@ blocks:
   - type: "article-process"
     id: "alur-layanan-skp-paa"
     title: "Alur konsultasi dan pendampingan"
-    description: "Konsultasi awal gratis. Biaya layanan dan PNBP yang berlaku dijelaskan dalam penawaran tertulis setelah verifikasi kategori dan kasus. Pengajuan dilakukan setelah persyaratan dan ruang lingkup pekerjaan disepakati."
+    description: "Konsultasi awal untuk Perpanjangan SKP Ahli K3 Bidang Pesawat Angkat dan Pesawat Angkut tersedia secara gratis. Biaya layanan dan PNBP yang berlaku dijelaskan dalam penawaran tertulis setelah kategori dan kasus diverifikasi. Pengajuan perpanjangan dilakukan setelah persyaratan dan ruang lingkup pekerjaan disepakati."
     image:
       src: "/images/sections/perpanjangan-skp-ahli-k3-paa-process.webp"
       alt: "Ilustrasi alur lima tahap Perpanjangan SKP Ahli K3 Bidang Pesawat Angkat dan Pesawat Angkut, dari konsultasi dan pemeriksaan dokumen hingga pengajuan ke Kemnaker."
