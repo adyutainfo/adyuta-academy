@@ -14,11 +14,21 @@ export async function getStaticPaths() {
   const trainingBySlug = new Map(trainings.map(({ data }) => [data.trainingSlug, data]));
   const publishedSchedules = schedules.filter(({ data }) => !data.draft);
   const publishedArticles = articles.filter(({ data }) => !data.draft && data.type === 'article');
-  const presentSchedule = (data: typeof publishedSchedules[number]['data']) => ({
-    ...data,
-    title: `Jadwal ${data.program} — ${data.dateLabel}`,
-    description: `Jadwal ${data.program} — ${data.dateLabel}.`,
-  });
+  const presentSchedule = (data: typeof publishedSchedules[number]['data']) => {
+    const programTitle = data.program ?? data.title.replace(/^Jadwal(?: Pelatihan)?\\s+/i, '').split(' — ')[0];
+    const title = `Jadwal Pelatihan ${programTitle} — ${data.dateLabel}`;
+    const description = data.description.includes('Jadwal Pelatihan')
+      ? data.description
+      : `Jadwal Pelatihan ${programTitle} dilaksanakan pada ${data.dateLabel}. Periksa informasi durasi, lokasi, persiapan peserta, dan pendaftaran pada halaman ini.`;
+    const metaDescription = data.metaDescription ?? `Jadwal Pelatihan ${programTitle}, ${data.dateLabel}. Lihat informasi tanggal, durasi, lokasi, dan pendaftaran di Adyuta Academy.`;
+    return {
+      ...data,
+      title,
+      pageTitle: data.pageTitle ?? `${title} | Adyuta Academy`,
+      description,
+      metaDescription,
+    };
+  };
 
   return publishedSchedules.map(({ data }) => ({
     params: {
@@ -81,7 +91,7 @@ const breadcrumbItems = [
 ];
 const jsonLd = createPageGraph({
   url: canonical,
-  title: schedule.title + ' | Adyuta Academy',
+  title: schedule.pageTitle,
   description: schedule.description,
   primaryEntity: {
     '@type': 'Event',
@@ -152,7 +162,7 @@ if (requirementsBlock) {
 }
 ---
 
-<SiteLayout title={schedule.title + ' | Adyuta Academy'} description={schedule.description} serviceTitle={training?.title} jsonLd={jsonLd} breadcrumbItems={breadcrumbItems}>
+<SiteLayout title={schedule.pageTitle} description={schedule.description} metaDescription={schedule.metaDescription} serviceTitle={training?.title} jsonLd={jsonLd} breadcrumbItems={breadcrumbItems}>
   <Breadcrumb items={breadcrumbItems} />
   <PageHero eyebrow="Detail jadwal pelatihan" title={schedule.title} description={schedule.description} />
   <section class="container schedule-detail">
