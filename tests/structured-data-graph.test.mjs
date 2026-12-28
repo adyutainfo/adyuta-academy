@@ -316,3 +316,12 @@ test('every page title follows "<content> | Adyuta Academy" except the brand-fir
   }
   assert.deepEqual(offenders, [], `title pattern mismatches: ${offenders.length}`);
 });
+
+test('home page data title matches the rendered document title', () => {
+  const homeMarkdown = readFileSync(new URL('../src/content/pages/beranda.md', import.meta.url), 'utf8');
+  const dataTitle = (/^title:[" ]*(.*)$/m.exec(homeMarkdown)?.[1] ?? '').trim().replace(/^"|"$/g, '');
+  const homeFile = files.find((file) => file.endsWith('dist/index.html'));
+  assert.ok(homeFile, 'homepage not found');
+  const renderedTitle = /<title>([\s\S]*?)<\/title>/.exec(readFileSync(homeFile, 'utf8'))?.[1];
+  assert.equal(dataTitle, renderedTitle);
+});
