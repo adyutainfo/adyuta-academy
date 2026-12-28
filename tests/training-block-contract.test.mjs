@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { collectTrainingBlockIssues, isValidTrainingBlockComponent, isValidTrainingBlockVariant, isValidTrainingDefinition } from '../src/lib/training-block-contract.ts';
+import { collectTrainingBlockIssues, isValidTrainingBlockComponent, isValidTrainingBlockVariant, isValidTrainingDefinition, trainingDisplayTitle } from '../src/lib/training-block-contract.ts';
 
 const blocks = [
   { type: 'training-detail-intro', id: 'pengantar', variant: 'notice', noticeTitle: 'Pengantar program' },
@@ -14,7 +14,7 @@ const blocks = [
 const training = (overrides = {}) => ({
   trainingSlug: 'contoh-program',
   title: 'Contoh Program',
-  description: 'Contoh Program adalah program pelatihan untuk pengujian kontrak.',
+  description: 'Pelatihan Contoh Program adalah program pelatihan untuk pengujian kontrak.',
   blocks: blocks.map((block) => ({ ...block })),
   ...overrides,
 });
@@ -23,8 +23,11 @@ test('accepts six section blocks with unique IDs, effective H2 titles, and suppo
   assert.deepEqual(collectTrainingBlockIssues([training()]), []);
 });
 
-test('requires training description to begin with the exact title followed by adalah', () => {
-  assert.equal(isValidTrainingDefinition('Petugas Damkar Kelas A', 'Petugas Damkar Kelas A adalah program pembinaan.'), true);
+test('normalizes the H1 title with a single Pelatihan prefix and validates the lead', () => {
+  assert.equal(trainingDisplayTitle('Petugas Damkar Kelas A'), 'Pelatihan Petugas Damkar Kelas A');
+  assert.equal(trainingDisplayTitle('Pelatihan Petugas Damkar Kelas A'), 'Pelatihan Petugas Damkar Kelas A');
+  assert.equal(isValidTrainingDefinition('Petugas Damkar Kelas A', 'Pelatihan Petugas Damkar Kelas A adalah program pembinaan.'), true);
+  assert.equal(isValidTrainingDefinition('Pelatihan Petugas Damkar Kelas A', 'Pelatihan Petugas Damkar Kelas A adalah program pembinaan.'), true);
   assert.equal(isValidTrainingDefinition('Petugas Damkar Kelas A', 'Petugas Damkar Kelas A merupakan program pembinaan.'), false);
   const invalid = training({ description: 'Contoh Program merupakan program pelatihan.' });
   assert.ok(collectTrainingBlockIssues([invalid]).some((issue) => issue.includes('description wajib diawali')));
