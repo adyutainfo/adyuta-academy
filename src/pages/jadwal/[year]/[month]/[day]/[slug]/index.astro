@@ -47,7 +47,7 @@ export async function getStaticPaths() {
         schedule: presentSchedule(data),
         training,
         nextSchedule: nextSchedule ? presentSchedule(nextSchedule.data) : undefined,
-        relatedSchedules: relatedSchedules.map(({ data: item }) => presentSchedule(item)),
+        relatedSchedules: relatedSchedules.map((item) => presentSchedule(item)),
         relatedArticles,
       };
     })(),
