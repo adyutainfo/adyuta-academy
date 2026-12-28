@@ -69,14 +69,33 @@ const scheduleUrl = (item: typeof schedule) => `/jadwal/${item.startDate.slice(0
 const venue = resolveScheduleVenue(schedule.venue);
 const sourceLabel = schedule.source === 'paa' ? 'Pesawat Angkat dan Angkut' : 'Pelatihan K3';
 const blocks: ContentBlock[] = Array.isArray(schedule.blocks) ? schedule.blocks : [];
+const blockId = (block: ContentBlock) => (typeof block.id === 'string' ? block.id : '');
+const blockComponent = (block: ContentBlock) => (typeof block.component === 'string' ? block.component : '');
+const blockItems = (block: ContentBlock): ContentBlock[] => (Array.isArray(block.items) ? block.items as ContentBlock[] : []);
+const isFaqBlock = (block: ContentBlock) =>
+  blockItems(block).some((item) => typeof item.question === 'string' && typeof item.answer === 'string');
+const isHowToBlock = (block: ContentBlock) => {
+  const id = blockId(block);
+  return (
+    id === 'cara-mendaftar' || id === 'registration' || id === 'alur-pendaftaran' ||
+    /^registrasi-\d+$/.test(id) || blockComponent(block) === 'ocla-numbered-list'
+  );
+};
+const isRequirementsBlock = (block: ContentBlock) => {
+  const id = blockId(block);
+  return (
+    id === 'persyaratan-peserta' || id === 'readiness' || id === 'persiapan-peserta' ||
+    /^persiapan-\d+$/.test(id) || blockComponent(block) === 'ocla-requirements-checklist'
+  );
+};
 const faqItems = blocks
-  .filter((block) => block.type === 'training-faq' && Array.isArray(block.items))
-  .flatMap((block) => block.items as ContentBlock[])
+  .filter(isFaqBlock)
+  .flatMap(blockItems)
   .filter((item) => typeof item.question === 'string' && typeof item.answer === 'string')
   .map((item) => ({ question: String(item.question), answer: String(item.answer) }));
-const howToBlock = blocks.find((block) => block.id === 'cara-mendaftar' && Array.isArray(block.items));
+const howToBlock = blocks.find(isHowToBlock);
 const howToSteps = howToBlock
-  ? (howToBlock.items as ContentBlock[])
+  ? blockItems(howToBlock)
       .filter((item) => typeof item.title === 'string' && typeof item.description === 'string')
       .map((item) => ({ name: String(item.title), text: String(item.description) }))
   : [];
@@ -147,7 +166,7 @@ if (faqItems.length) {
     })),
   });
 }
-const requirementsBlock = blocks.find((block) => block.id === 'persyaratan-peserta' && Array.isArray(block.items));
+const requirementsBlock = blocks.find(isRequirementsBlock);
 if (requirementsBlock) {
   const requirementItems = requirementsBlock.items
     .filter((item): item is { title: string; description?: string } =>

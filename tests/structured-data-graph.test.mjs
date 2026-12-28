@@ -434,3 +434,31 @@ test('site footer tagline comes from organization data and renders the K3 servic
   if (homeHtml.includes(`melayani jasa ${outdated}.`)) offenders.push(`rendered homepage footer must not include the outdated tagline`);
   assert.deepEqual(offenders, [], `footer tagline violations: ${offenders.length}`);
 });
+
+test('schedule page JSON-LD reflects the live blocks (FAQ, HowTo, requirements)', () => {
+  const scheduleFile = files.find((file) => file.endsWith('jadwal/2027/01/26/operator-forklift-kelas-ii/index.html'));
+  assert.ok(scheduleFile, 'forklift schedule page not found');
+  const html = readFileSync(scheduleFile, 'utf8');
+  const [block] = jsonLdBlocks(html);
+  const graph = block?.['@graph'] ?? [];
+
+  const faq = graph.find((node) => node['@type'] === 'FAQPage');
+  assert.ok(faq, 'schedule page must emit a FAQPage node from its live FAQ block');
+  assert.ok(Array.isArray(faq?.mainEntity) && faq.mainEntity.length >= 3,
+    `FAQPage must include the live FAQ questions, got ${faq?.mainEntity?.length}`);
+  assert.ok(faq.mainEntity.some((item) => typeof item.name === 'string' && item.name.includes('Kapan program dilaksanakan')),
+    'FAQPage must include the actual live FAQ question');
+
+  const howTo = graph.find((node) => node['@type'] === 'HowTo');
+  assert.ok(howTo, 'schedule page must emit a HowTo node from its live registration block');
+  assert.ok(Array.isArray(howTo?.step) && howTo.step.length >= 3,
+    `HowTo must include the live registration steps, got ${howTo?.step?.length}`);
+  assert.ok(howTo.step.some((step) => typeof step.name === 'string' && step.name.includes('Hubungi') && step.name.includes('penyelenggara')),
+    'HowTo must include the actual live first step');
+
+  const requirements = graph.find((node) =>
+    node['@type'] === 'ItemList' && typeof node.name === 'string' && node.name.includes('Persyaratan peserta'));
+  assert.ok(requirements, 'schedule page must emit a participant-requirements ItemList from its live checklist');
+  assert.ok(Array.isArray(requirements?.itemListElement) && requirements.itemListElement.length >= 2,
+    `requirements ItemList must include the live checklist items, got ${requirements?.itemListElement?.length}`);
+});
