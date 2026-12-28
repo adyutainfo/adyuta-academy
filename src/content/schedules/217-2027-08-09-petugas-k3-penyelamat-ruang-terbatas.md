@@ -57,7 +57,7 @@ blocks:
     {
       "type": "training-content-section",
       "component": "ocla-numbered-list",
-      "id": "registrasi-217",
+      "id": "cara-mendaftar",
       "eyebrow": "ALUR PENDAFTARAN",
       "title": "Tahapan mengikuti pelatihan",
       "description": "Gunakan tahapan berikut untuk mempersiapkan keikutsertaan pada jadwal Petugas K3 Penyelamat Ruang Terbatas (Rescuer).",
@@ -83,7 +83,7 @@ blocks:
     {
       "type": "training-content-section",
       "component": "ocla-requirements-checklist",
-      "id": "persiapan-217",
+      "id": "persyaratan-peserta",
       "eyebrow": "PERSIAPAN PESERTA",
       "title": "Hal yang perlu dipersiapkan",
       "description": "Persyaratan administratif dan ketentuan khusus dapat dikonfirmasi kepada penyelenggara sebelum pendaftaran diselesaikan.",
@@ -109,7 +109,7 @@ blocks:
     {
       "type": "training-faq",
       "component": "cerry-accordion",
-      "id": "faq-217",
+      "id": "faq-jadwal",
       "eyebrow": "INFORMASI JADWAL",
       "title": "Pertanyaan yang sering diajukan",
       "description": "Informasi berikut membantu peserta memahami detail jadwal dan proses pendaftaran.",

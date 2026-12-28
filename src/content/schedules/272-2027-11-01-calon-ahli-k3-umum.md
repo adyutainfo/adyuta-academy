@@ -79,7 +79,7 @@ blocks:
     },
     {
       "component": "ocla-numbered-list",
-      "id": "registration",
+      "id": "cara-mendaftar",
       "eyebrow": "Alur pendaftaran",
       "title": "Cara mendaftar Calon Ahli K3 Umum",
       "items": [
@@ -103,7 +103,7 @@ blocks:
     },
     {
       "component": "ocla-requirements-checklist",
-      "id": "readiness",
+      "id": "persyaratan-peserta",
       "eyebrow": "Persiapan peserta",
       "title": "Periksa kesiapan sebelum hadir",
       "description": "Pastikan persyaratan peserta dan dokumen administrasi program Ahli K3 Umum telah dikonfirmasi.",
@@ -128,7 +128,7 @@ blocks:
     },
     {
       "component": "cerry-accordion",
-      "id": "faq",
+      "id": "faq-jadwal",
       "eyebrow": "FAQ",
       "title": "Pertanyaan umum Calon Ahli K3 Umum",
       "items": [

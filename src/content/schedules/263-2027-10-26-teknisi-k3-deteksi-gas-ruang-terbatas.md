@@ -79,7 +79,7 @@ blocks:
     },
     {
       "component": "ocla-numbered-list",
-      "id": "registration",
+      "id": "cara-mendaftar",
       "eyebrow": "Alur pendaftaran",
       "title": "Tahapan pendaftaran peserta",
       "items": [
@@ -103,7 +103,7 @@ blocks:
     },
     {
       "component": "ocla-requirements-checklist",
-      "id": "readiness",
+      "id": "persyaratan-peserta",
       "eyebrow": "Persiapan",
       "title": "Checklist sebelum mengikuti pelatihan",
       "items": [
@@ -127,7 +127,7 @@ blocks:
     },
     {
       "component": "cerry-accordion",
-      "id": "faq",
+      "id": "faq-jadwal",
       "eyebrow": "FAQ",
       "title": "Pertanyaan tentang program deteksi gas",
       "items": [

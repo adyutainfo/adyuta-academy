@@ -57,7 +57,7 @@ blocks:
     {
       "type": "training-content-section",
       "component": "ocla-numbered-list",
-      "id": "alur-pendaftaran",
+      "id": "cara-mendaftar",
       "eyebrow": "LANGKAH PENDAFTARAN",
       "title": "Cara mendaftar Operator Penggerak Mula II",
       "description": "Ikuti tahapan berikut agar kesesuaian peserta, dokumen, dan agenda pelaksanaan dapat dikonfirmasi sebelum pendaftaran diselesaikan.",
@@ -83,7 +83,7 @@ blocks:
     {
       "type": "training-content-section",
       "component": "ocla-requirements-checklist",
-      "id": "persiapan-peserta",
+      "id": "persyaratan-peserta",
       "eyebrow": "PERSIAPAN PESERTA",
       "title": "Dokumen dan kesiapan sebelum pelatihan",
       "description": "Daftar berikut merupakan panduan persiapan awal. Persyaratan formal final mengikuti ketentuan program dan konfirmasi penyelenggara.",

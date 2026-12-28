@@ -57,7 +57,7 @@ blocks:
     {
       "type": "training-content-section",
       "component": "ocla-numbered-list",
-      "id": "registrasi-254",
+      "id": "cara-mendaftar",
       "eyebrow": "ALUR PENDAFTARAN",
       "title": "Tahapan mengikuti program",
       "description": "Persiapkan keikutsertaan pada jadwal Operator Boiler Kelas I melalui tahapan berikut.",
@@ -83,7 +83,7 @@ blocks:
     {
       "type": "training-content-section",
       "component": "cerry-audience-grid",
-      "id": "persiapan-254",
+      "id": "persyaratan-peserta",
       "eyebrow": "PERSIAPAN PESERTA",
       "title": "Persiapan sebelum pelatihan",
       "description": "Daftar berikut merupakan panduan awal, bukan pengganti persyaratan resmi. Konfirmasikan ketentuan khusus kepada penyelenggara.",
@@ -109,7 +109,7 @@ blocks:
     {
       "type": "training-faq",
       "component": "cerry-accordion",
-      "id": "faq-254",
+      "id": "faq-jadwal",
       "eyebrow": "INFORMASI JADWAL",
       "title": "Pertanyaan yang sering diajukan",
       "description": "Informasi ringkas untuk membantu peserta memahami jadwal dan persiapannya.",

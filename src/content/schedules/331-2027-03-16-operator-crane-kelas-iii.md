@@ -80,7 +80,7 @@ blocks:
     },
     {
       "component": "ocla-numbered-list",
-      "id": "registration",
+      "id": "cara-mendaftar",
       "eyebrow": "Alur pendaftaran",
       "title": "Tahapan pendaftaran Operator Crane Kelas III",
       "items": [
@@ -104,7 +104,7 @@ blocks:
     },
     {
       "component": "cerry-audience-grid",
-      "id": "readiness",
+      "id": "persyaratan-peserta",
       "eyebrow": "Persiapan peserta",
       "title": "Persiapan sebelum mengikuti Operator Crane Kelas III",
       "description": "Ketentuan rinci peserta dan perlengkapan ditetapkan oleh penyelenggara sesuai program.",
@@ -129,7 +129,7 @@ blocks:
     },
     {
       "component": "cerry-accordion",
-      "id": "faq",
+      "id": "faq-jadwal",
       "eyebrow": "FAQ",
       "title": "Pertanyaan umum Operator Crane Kelas III",
       "items": [

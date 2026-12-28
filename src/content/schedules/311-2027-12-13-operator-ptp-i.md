@@ -80,7 +80,7 @@ blocks:
     },
     {
       "component": "ocla-editorial-list",
-      "id": "registration",
+      "id": "cara-mendaftar",
       "eyebrow": "Alur pendaftaran",
       "title": "Cara mendaftar Operator PTP I",
       "items": [
@@ -104,7 +104,7 @@ blocks:
     },
     {
       "component": "cerry-risk-grid",
-      "id": "readiness",
+      "id": "persyaratan-peserta",
       "eyebrow": "Persiapan peserta",
       "title": "Periksa kesiapan sebelum hadir",
       "description": "Persyaratan rinci, perlengkapan, dan APD ditetapkan sesuai ketentuan program; konfirmasikan daftar terbaru kepada penyelenggara.",
@@ -129,7 +129,7 @@ blocks:
     },
     {
       "component": "cerry-accordion",
-      "id": "faq",
+      "id": "faq-jadwal",
       "eyebrow": "FAQ",
       "title": "Pertanyaan umum Operator PTP I",
       "items": [

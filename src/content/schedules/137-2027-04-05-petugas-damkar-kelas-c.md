@@ -57,7 +57,7 @@ blocks:
     {
       "type": "training-content-section",
       "component": "ocla-numbered-list",
-      "id": "alur-pendaftaran",
+      "id": "cara-mendaftar",
       "eyebrow": "LANGKAH PENDAFTARAN",
       "title": "Cara mendaftar Petugas Damkar Kelas C",
       "description": "Lakukan pemeriksaan awal bersama penyelenggara agar kesesuaian peserta, dokumen, dan jadwal jelas sebelum pendaftaran dikonfirmasi.",
@@ -83,7 +83,7 @@ blocks:
     {
       "type": "training-content-section",
       "component": "ocla-requirements-checklist",
-      "id": "persiapan-peserta",
+      "id": "persyaratan-peserta",
       "eyebrow": "PERSIAPAN PESERTA",
       "title": "Dokumen dan persiapan sebelum pelatihan",
       "description": "Daftar ini merupakan persiapan awal. Persyaratan formal dan dokumen final mengikuti ketentuan program serta konfirmasi penyelenggara.",

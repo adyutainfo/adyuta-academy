@@ -57,7 +57,7 @@ blocks:
     {
       "type": "training-content-section",
       "component": "ocla-editorial-list",
-      "id": "registrasi-243",
+      "id": "cara-mendaftar",
       "eyebrow": "ALUR PENDAFTARAN",
       "title": "Tahapan mengikuti program",
       "description": "Gunakan tahapan berikut untuk menyiapkan keikutsertaan pada jadwal Operator Penggerak Mula I.",
@@ -83,7 +83,7 @@ blocks:
     {
       "type": "training-content-section",
       "component": "ocla-requirements-checklist",
-      "id": "persiapan-243",
+      "id": "persyaratan-peserta",
       "eyebrow": "PERSIAPAN PESERTA",
       "title": "Hal yang perlu dipersiapkan",
       "description": "Panduan awal berikut bukan pengganti persyaratan resmi. Konfirmasikan ketentuan khusus kepada penyelenggara.",
@@ -109,7 +109,7 @@ blocks:
     {
       "type": "training-faq",
       "component": "cerry-accordion",
-      "id": "faq-243",
+      "id": "faq-jadwal",
       "eyebrow": "INFORMASI JADWAL",
       "title": "Pertanyaan yang sering diajukan",
       "description": "Informasi ringkas terkait waktu, lokasi, dan persiapan mengikuti program.",

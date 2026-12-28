@@ -82,7 +82,7 @@ blocks:
     },
     {
       "component": "ocla-numbered-list",
-      "id": "registration",
+      "id": "cara-mendaftar",
       "eyebrow": "Alur pendaftaran",
       "title": "Tahapan pendaftaran Operator Forklift Kelas II",
       "items": [
@@ -106,7 +106,7 @@ blocks:
     },
     {
       "component": "ocla-requirements-checklist",
-      "id": "readiness",
+      "id": "persyaratan-peserta",
       "eyebrow": "Persiapan peserta",
       "title": "Persiapan sebelum mengikuti Operator Forklift Kelas II",
       "description": "Ketentuan rinci, APD, dan perlengkapan praktik mengikuti arahan penyelenggara.",
@@ -131,7 +131,7 @@ blocks:
     },
     {
       "component": "cerry-accordion",
-      "id": "faq",
+      "id": "faq-jadwal",
       "eyebrow": "FAQ",
       "title": "Pertanyaan umum Operator Forklift Kelas II",
       "items": [

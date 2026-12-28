@@ -79,7 +79,7 @@ blocks:
     },
     {
       "component": "ocla-objective-path",
-      "id": "registration",
+      "id": "cara-mendaftar",
       "eyebrow": "Alur pendaftaran",
       "title": "Cara mendaftar Operator Boiler Kelas II",
       "items": [
@@ -103,7 +103,7 @@ blocks:
     },
     {
       "component": "ocla-requirements-checklist",
-      "id": "readiness",
+      "id": "persyaratan-peserta",
       "eyebrow": "Persiapan peserta",
       "title": "Periksa kesiapan sebelum hadir",
       "description": "Persyaratan rinci dan perlengkapan dapat berbeda menurut program; pastikan daftar terbaru dari penyelenggara.",
@@ -128,7 +128,7 @@ blocks:
     },
     {
       "component": "cerry-accordion",
-      "id": "faq",
+      "id": "faq-jadwal",
       "eyebrow": "FAQ",
       "title": "Pertanyaan umum Operator Boiler Kelas II",
       "items": [

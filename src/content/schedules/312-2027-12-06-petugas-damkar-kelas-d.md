@@ -80,7 +80,7 @@ blocks:
     },
     {
       "component": "ocla-numbered-list",
-      "id": "registration",
+      "id": "cara-mendaftar",
       "eyebrow": "Alur pendaftaran",
       "title": "Tahapan pendaftaran Petugas Damkar Kelas D",
       "items": [
@@ -104,7 +104,7 @@ blocks:
     },
     {
       "component": "cerry-audience-grid",
-      "id": "readiness",
+      "id": "persyaratan-peserta",
       "eyebrow": "Persiapan peserta",
       "title": "Persiapan sebelum mengikuti Petugas Damkar Kelas D",
       "description": "Ketentuan rinci, APD, dan perlengkapan praktik mengikuti arahan penyelenggara.",
@@ -129,7 +129,7 @@ blocks:
     },
     {
       "component": "cerry-accordion",
-      "id": "faq",
+      "id": "faq-jadwal",
       "eyebrow": "FAQ",
       "title": "Pertanyaan umum Petugas Damkar Kelas D",
       "items": [

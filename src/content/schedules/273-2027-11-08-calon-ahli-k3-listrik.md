@@ -79,7 +79,7 @@ blocks:
     },
     {
       "component": "ocla-numbered-list",
-      "id": "registration",
+      "id": "cara-mendaftar",
       "eyebrow": "Alur pendaftaran",
       "title": "Cara mendaftar Calon Ahli K3 Listrik",
       "items": [
@@ -103,7 +103,7 @@ blocks:
     },
     {
       "component": "ocla-requirements-checklist",
-      "id": "readiness",
+      "id": "persyaratan-peserta",
       "eyebrow": "Persiapan peserta",
       "title": "Periksa kesiapan sebelum hadir",
       "description": "Konfirmasikan persyaratan peserta, dokumen pendukung, dan ketentuan teknis program K3 Listrik.",
@@ -128,7 +128,7 @@ blocks:
     },
     {
       "component": "cerry-accordion",
-      "id": "faq",
+      "id": "faq-jadwal",
       "eyebrow": "FAQ",
       "title": "Pertanyaan umum Calon Ahli K3 Listrik",
       "items": [

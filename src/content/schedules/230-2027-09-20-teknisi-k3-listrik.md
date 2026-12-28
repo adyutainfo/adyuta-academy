@@ -57,7 +57,7 @@ blocks:
     {
       "type": "training-content-section",
       "component": "cerry-card-grid",
-      "id": "registrasi-230",
+      "id": "cara-mendaftar",
       "eyebrow": "ALUR PENDAFTARAN",
       "title": "Tahapan mengikuti pelatihan",
       "description": "Persiapkan keikutsertaan pada jadwal Teknisi K3 Listrik melalui tahapan berikut.",
@@ -83,7 +83,7 @@ blocks:
     {
       "type": "training-content-section",
       "component": "cerry-audience-grid",
-      "id": "persiapan-230",
+      "id": "persyaratan-peserta",
       "eyebrow": "PERSIAPAN PESERTA",
       "title": "Persiapan sebelum pelatihan",
       "description": "Daftar berikut merupakan panduan awal. Persyaratan resmi dan dokumen khusus perlu dikonfirmasi kepada penyelenggara.",
@@ -109,7 +109,7 @@ blocks:
     {
       "type": "training-faq",
       "component": "cerry-accordion",
-      "id": "faq-230",
+      "id": "faq-jadwal",
       "eyebrow": "INFORMASI JADWAL",
       "title": "Pertanyaan yang sering diajukan",
       "description": "Ringkasan informasi untuk membantu peserta memahami jadwal.",

@@ -57,7 +57,7 @@ blocks:
     {
       "type": "training-content-section",
       "component": "cerry-risk-grid",
-      "id": "alur-pendaftaran",
+      "id": "cara-mendaftar",
       "eyebrow": "LANGKAH PENDAFTARAN",
       "title": "Cara mendaftar Operator PTP II",
       "description": "Ikuti tahapan berikut agar kesesuaian program, dokumen, dan jadwal dapat diperiksa sebelum pendaftaran dikonfirmasi.",
@@ -83,7 +83,7 @@ blocks:
     {
       "type": "training-content-section",
       "component": "ocla-requirements-checklist",
-      "id": "persiapan-peserta",
+      "id": "persyaratan-peserta",
       "eyebrow": "PERSIAPAN PESERTA",
       "title": "Dokumen dan persiapan sebelum pelatihan",
       "description": "Daftar berikut merupakan persiapan awal. Persyaratan formal dan dokumen final dikonfirmasi penyelenggara sesuai ketentuan program.",

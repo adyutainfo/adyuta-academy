@@ -78,7 +78,7 @@ blocks:
     },
     {
       "component": "ocla-numbered-list",
-      "id": "registration",
+      "id": "cara-mendaftar",
       "eyebrow": "Pendaftaran",
       "title": "Langkah mengikuti Operator PTP I",
       "items": [
@@ -102,7 +102,7 @@ blocks:
     },
     {
       "component": "ocla-requirements-checklist",
-      "id": "readiness",
+      "id": "persyaratan-peserta",
       "eyebrow": "Persiapan peserta",
       "title": "Checklist sebelum mengikuti kelas",
       "items": [
@@ -126,7 +126,7 @@ blocks:
     },
     {
       "component": "cerry-accordion",
-      "id": "faq",
+      "id": "faq-jadwal",
       "eyebrow": "FAQ",
       "title": "Pertanyaan umum Operator PTP I",
       "items": [

@@ -79,7 +79,7 @@ blocks:
     },
     {
       "component": "ocla-numbered-list",
-      "id": "registration",
+      "id": "cara-mendaftar",
       "eyebrow": "Alur pendaftaran",
       "title": "Cara mengikuti program",
       "description": "Konfirmasikan ketersediaan tempat dan kelengkapan administrasi sebelum jadwal dimulai.",
@@ -104,7 +104,7 @@ blocks:
     },
     {
       "component": "ocla-requirements-checklist",
-      "id": "readiness",
+      "id": "persyaratan-peserta",
       "eyebrow": "Persiapan peserta",
       "title": "Hal yang perlu disiapkan",
       "description": "Pastikan kebutuhan administrasi dan kesiapan mengikuti kegiatan telah dikonfirmasi.",
@@ -129,7 +129,7 @@ blocks:
     },
     {
       "component": "cerry-accordion",
-      "id": "faq",
+      "id": "faq-jadwal",
       "eyebrow": "Pertanyaan umum",
       "title": "FAQ Teknisi K3 Ruang Terbatas (CSE)",
       "items": [

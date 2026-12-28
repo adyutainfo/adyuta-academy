@@ -57,7 +57,7 @@ blocks:
     {
       "type": "training-content-section",
       "component": "ocla-objective-path",
-      "id": "alur-pendaftaran",
+      "id": "cara-mendaftar",
       "eyebrow": "LANGKAH PENDAFTARAN",
       "title": "Cara mendaftar Teknisi K3 Listrik",
       "description": "Sebelum mendaftar, konfirmasikan jadwal 19–27 Juli 2027 dan kesesuaian program dengan kebutuhan penugasan peserta.",
@@ -83,7 +83,7 @@ blocks:
     {
       "type": "training-content-section",
       "component": "cerry-audience-grid",
-      "id": "persiapan-peserta",
+      "id": "persyaratan-peserta",
       "eyebrow": "PERSIAPAN PESERTA",
       "title": "Dokumen dan kesiapan sebelum pelatihan",
       "description": "Daftar ini merupakan panduan persiapan awal. Persyaratan formal final mengikuti ketentuan program dan konfirmasi penyelenggara.",

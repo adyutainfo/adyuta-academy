@@ -80,7 +80,7 @@ blocks:
     },
     {
       "component": "ocla-objective-path",
-      "id": "registration",
+      "id": "cara-mendaftar",
       "eyebrow": "Alur pendaftaran",
       "title": "Cara mendaftar Teknisi K3 Ruang Terbatas (CSE)",
       "items": [
@@ -104,7 +104,7 @@ blocks:
     },
     {
       "component": "ocla-requirements-checklist",
-      "id": "readiness",
+      "id": "persyaratan-peserta",
       "eyebrow": "Persiapan peserta",
       "title": "Periksa kesiapan sebelum hadir",
       "description": "Persyaratan rinci, perlengkapan, dan APD ditetapkan sesuai ketentuan program; konfirmasikan daftar terbaru kepada penyelenggara.",
@@ -129,7 +129,7 @@ blocks:
     },
     {
       "component": "cerry-accordion",
-      "id": "faq",
+      "id": "faq-jadwal",
       "eyebrow": "FAQ",
       "title": "Pertanyaan umum Teknisi K3 Ruang Terbatas (CSE)",
       "items": [

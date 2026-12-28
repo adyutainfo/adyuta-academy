@@ -84,7 +84,7 @@ blocks:
     },
     {
       "component": "ocla-numbered-list",
-      "id": "registration",
+      "id": "cara-mendaftar",
       "eyebrow": "Alur pendaftaran",
       "title": "Tahapan mengikuti Operator Forklift Kelas II",
       "items": [
@@ -108,7 +108,7 @@ blocks:
     },
     {
       "component": "ocla-requirements-checklist",
-      "id": "readiness",
+      "id": "persyaratan-peserta",
       "eyebrow": "Persiapan peserta",
       "title": "Persiapan sebelum hari pelaksanaan",
       "description": "Persyaratan final, perlengkapan, dan ketentuan kehadiran perlu dikonfirmasi kepada penyelenggara.",
@@ -133,7 +133,7 @@ blocks:
     },
     {
       "component": "cerry-accordion",
-      "id": "faq",
+      "id": "faq-jadwal",
       "eyebrow": "Pertanyaan umum",
       "title": "FAQ Operator Forklift Kelas II",
       "items": [

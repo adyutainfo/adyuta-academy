@@ -80,7 +80,7 @@ blocks:
     },
     {
       "component": "ocla-editorial-list",
-      "id": "registration",
+      "id": "cara-mendaftar",
       "eyebrow": "Proses pendaftaran",
       "title": "Cara mendaftar Operator Crane Kelas I",
       "items": [
@@ -104,7 +104,7 @@ blocks:
     },
     {
       "component": "cerry-audience-grid",
-      "id": "readiness",
+      "id": "persyaratan-peserta",
       "eyebrow": "Kesiapan peserta",
       "title": "Hal yang perlu dipersiapkan",
       "description": "Rincian persyaratan dan perlengkapan akhir dikonfirmasi langsung kepada penyelenggara.",
@@ -129,7 +129,7 @@ blocks:
     },
     {
       "component": "cerry-accordion",
-      "id": "faq",
+      "id": "faq-jadwal",
       "eyebrow": "Tanya jawab",
       "title": "FAQ Operator Crane Kelas I",
       "items": [

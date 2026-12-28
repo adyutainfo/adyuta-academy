@@ -57,7 +57,7 @@ blocks:
     {
       "type": "training-content-section",
       "component": "ocla-objective-path",
-      "id": "alur-pendaftaran",
+      "id": "cara-mendaftar",
       "eyebrow": "LANGKAH PENDAFTARAN",
       "title": "Cara mendaftar Supervisi Perancah",
       "description": "Pastikan kesesuaian peserta, persyaratan, dan jadwal bersama penyelenggara sebelum menyelesaikan pendaftaran.",
@@ -83,7 +83,7 @@ blocks:
     {
       "type": "training-content-section",
       "component": "ocla-requirements-checklist",
-      "id": "persiapan-peserta",
+      "id": "persyaratan-peserta",
       "eyebrow": "PERSIAPAN PESERTA",
       "title": "Dokumen dan persiapan sebelum pelatihan",
       "description": "Daftar ini merupakan panduan persiapan awal. Persyaratan formal dan dokumen final mengikuti ketentuan program serta konfirmasi penyelenggara.",

@@ -57,7 +57,7 @@ blocks:
     {
       "type": "training-content-section",
       "component": "ocla-numbered-list",
-      "id": "alur-pendaftaran",
+      "id": "cara-mendaftar",
       "eyebrow": "LANGKAH PENDAFTARAN",
       "title": "Cara mendaftar Teknisi K3 Ruang Terbatas (CSE)",
       "description": "Konfirmasikan jadwal 22–24 Juni 2027 terlebih dahulu agar kesesuaian peserta, dokumen, dan agenda dapat diperiksa sebelum pendaftaran diselesaikan.",
@@ -83,7 +83,7 @@ blocks:
     {
       "type": "training-content-section",
       "component": "cerry-audience-grid",
-      "id": "persiapan-peserta",
+      "id": "persyaratan-peserta",
       "eyebrow": "PERSIAPAN PESERTA",
       "title": "Dokumen dan kesiapan sebelum pelatihan",
       "description": "Panduan berikut merupakan persiapan awal; persyaratan formal final mengikuti ketentuan program dan konfirmasi penyelenggara.",

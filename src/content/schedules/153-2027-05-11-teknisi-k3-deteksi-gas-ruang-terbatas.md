@@ -57,7 +57,7 @@ blocks:
     {
       "type": "training-content-section",
       "component": "cerry-risk-grid",
-      "id": "alur-pendaftaran",
+      "id": "cara-mendaftar",
       "eyebrow": "LANGKAH PENDAFTARAN",
       "title": "Cara mendaftar Teknisi K3 Deteksi Gas Ruang Terbatas",
       "description": "Ikuti tahapan berikut agar kesesuaian peserta, dokumen, dan agenda pelaksanaan dapat dikonfirmasi sebelum pendaftaran diselesaikan.",
@@ -83,7 +83,7 @@ blocks:
     {
       "type": "training-content-section",
       "component": "cerry-audience-grid",
-      "id": "persiapan-peserta",
+      "id": "persyaratan-peserta",
       "eyebrow": "PERSIAPAN PESERTA",
       "title": "Dokumen dan kesiapan sebelum pelatihan",
       "description": "Daftar berikut merupakan panduan persiapan awal. Persyaratan formal final mengikuti ketentuan program dan konfirmasi penyelenggara.",
