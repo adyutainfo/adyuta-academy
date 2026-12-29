@@ -148,7 +148,7 @@ if (training && trainingUrl) {
   (jsonLd['@graph'] as Record<string, unknown>[]).push({
     '@type': 'Course',
     '@id': trainingUrl + '#course',
-    name: training.title,
+    name: training.pageTitle,
     description: training.description,
     url: trainingUrl,
     provider: { '@id': new URL('/', siteUrl).href + '#organization' },
