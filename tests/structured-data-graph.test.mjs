@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync, readdirSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { isVerificationHtml } from '../scripts/is-verification-html.mjs';
 
@@ -205,6 +205,9 @@ test('every article hero image matches Article.image and social image metadata',
     if (!article.image || article.image !== og || article.image !== twitter || article.image !== webPage?.primaryImageOfPage?.url) {
       offenders.push(`${file}: hero image differs between Article, WebPage, Open Graph, and Twitter`);
     }
+    if (article.image && !existsSync(join(distDir, new URL(article.image).pathname.slice(1)))) {
+      offenders.push(`${file}: hero image is absent from the build output`);
+    }
     if (!ogAlt || ogAlt !== twitterAlt) offenders.push(`${file}: social image alt is missing or inconsistent`);
   }
   assert.deepEqual(offenders, [], `article hero metadata mismatches: ${offenders.length}`);
@@ -275,7 +278,12 @@ test('forklift location articles render their declared Service areas and the sam
     assert.deepEqual(service.areaServed, expectedArea, `${slug}: wrong areaServed`);
     assert.deepEqual(service.provider, { '@id': findGraphNode(graph, 'Organization')['@id'] });
     assert.deepEqual(service.subjectOf, { '@id': article['@id'] });
-    assert.deepEqual(article.author, { '@id': author['@id'] }, `${slug}: incorrect author identity`);
+    assert.deepEqual(article.author, {
+      '@id': author['@id'],
+      '@type': 'Organization',
+      name: 'PT. Adyuta Buana Mandiri',
+      url: 'https://www.adyuta-academy.id/',
+    }, `${slug}: incorrect author identity`);
     assert.equal(author.name, 'PT. Adyuta Buana Mandiri');
     assert.equal(author.alternateName, 'Adyuta Academy');
     assert.equal(author.url, 'https://www.adyuta-academy.id/');

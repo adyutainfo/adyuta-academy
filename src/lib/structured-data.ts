@@ -415,7 +415,12 @@ export function createArticleGraph({
     datePublished: pubDate,
     dateModified: updatedDate,
     author: author === organization.academyName
-      ? { '@id': `${siteUrl}#organization` }
+      ? {
+          '@id': `${siteUrl}#organization`,
+          '@type': 'Organization',
+          name: organization.legalName,
+          url: siteUrl,
+        }
       : { '@type': 'Person', name: author },
     publisher: { '@id': `${siteUrl}#organization` },
     inLanguage: 'id-ID',
