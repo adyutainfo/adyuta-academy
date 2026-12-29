@@ -94,17 +94,17 @@ const jsonLd = isArticlePage ? (() => {
   const faqBlock = article.blocks.find((block) => block.id === 'faq-pelatihan-forklift-terdekat');
   const processBlock = article.blocks.find((block) => block.id === 'cara-mencari-pelatihan');
   const requirementsBlock = article.blocks.find((block) => block.id === 'persyaratan-sebelum-mendaftar');
-  const faqItems = (faqBlock?.subsections ?? []).map((item) => ({
-    question: item.title,
-    answer: (item.paragraphs ?? []).join(' '),
+  const faqItems = (faqBlock?.items ?? []).map((item) => ({
+    question: item.question,
+    answer: item.answer,
   })).filter((item) => item.question && item.answer);
-  const processItems = (processBlock?.subsections ?? []).map((item) => ({
+  const processItems = (processBlock?.items ?? []).map((item) => ({
     title: item.title,
-    description: (item.paragraphs ?? []).join(' '),
+    description: item.description,
   })).filter((item) => item.title && item.description);
-  const requirementItems = (requirementsBlock?.subsections ?? []).map((item) => ({
+  const requirementItems = (requirementsBlock?.items ?? []).map((item) => ({
     title: item.title,
-    description: (item.paragraphs ?? []).join(' '),
+    description: item.description,
   })).filter((item) => item.title && item.description);
   const nodes: Record<string, unknown>[] = [];
 
