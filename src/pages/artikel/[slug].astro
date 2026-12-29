@@ -5,7 +5,7 @@ import PageHero from '@/components/PageHero.astro';
 import ArticleBlockRenderer from '@/components/article/ArticleBlockRenderer.astro';
 import ArticleListingGrid from '@/components/ArticleListingGrid.astro';
 import { getValidatedContent } from '@/lib/content';
-import { createArticleGraph } from '@/lib/structured-data';
+import { createArticleGraph, withGraphNodes } from '@/lib/structured-data';
 
 export async function getStaticPaths() {
   const pageSize = 9;
@@ -80,16 +80,70 @@ const heroImage = isArticlePage
   : undefined;
 const articleImageAlt = heroImage?.alt;
 const articleUrl = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : Astro.url.href;
-const jsonLd = isArticlePage ? createArticleGraph({
-  url: articleUrl,
-  title: article.title,
-  description: article.description,
-  pubDate: article.pubDate,
-  updatedDate: article.updatedDate,
-  author: article.author,
-  image: heroImage?.src,
-  definedTerm: article.definedTerm,
-}) : undefined;
+const jsonLd = isArticlePage ? (() => {
+  const baseGraph = createArticleGraph({
+    url: articleUrl,
+    title: article.title,
+    description: article.description,
+    pubDate: article.pubDate,
+    updatedDate: article.updatedDate,
+    author: article.author,
+    image: heroImage?.src,
+    definedTerm: article.definedTerm,
+  });
+  const faqBlock = article.blocks.find((block) => block.type === 'article-faq-section');
+  const processBlock = article.blocks.find((block) => block.type === 'article-process-section');
+  const requirementsBlock = article.blocks.find((block) => block.type === 'article-requirements-section');
+  const faqItems = (faqBlock?.items ?? []) as { question: string; answer: string }[];
+  const processItems = (processBlock?.items ?? []) as { title: string; description: string }[];
+  const requirementItems = (requirementsBlock?.items ?? []) as { title: string; description: string }[];
+  const nodes: Record<string, unknown>[] = [];
+
+  if (faqItems.length) {
+    nodes.push({
+      '@type': 'FAQPage',
+      '@id': `${articleUrl}#faq`,
+      mainEntity: faqItems.map((item) => ({
+        '@type': 'Question',
+        name: item.question,
+        acceptedAnswer: { '@type': 'Answer', text: item.answer },
+      })),
+    });
+  }
+
+  if (processItems.length) {
+    nodes.push({
+      '@type': 'HowTo',
+      '@id': `${articleUrl}#howto`,
+      name: 'Cara mencari pelatihan forklift terdekat',
+      description: 'Langkah memeriksa kebutuhan, lokasi, jadwal, fasilitas, dan persyaratan program pelatihan forklift.',
+      step: processItems.map((item, index) => ({
+        '@type': 'HowToStep',
+        position: index + 1,
+        name: item.title,
+        text: item.description,
+      })),
+    });
+  }
+
+  if (requirementItems.length) {
+    nodes.push({
+      '@type': 'ItemList',
+      '@id': `${articleUrl}#selection-checklist`,
+      name: 'Informasi yang perlu dikonfirmasi sebelum mendaftar pelatihan forklift',
+      numberOfItems: requirementItems.length,
+      itemListOrder: 'https://schema.org/ItemListOrderAscending',
+      itemListElement: requirementItems.map((item, index) => ({
+        '@type': 'ListItem',
+        position: index + 1,
+        name: item.title,
+        description: item.description,
+      })),
+    });
+  }
+
+  return withGraphNodes(baseGraph, nodes);
+})() : undefined;
 const listingTitle = currentPage > 1 ? `Artikel & wawasan — halaman ${currentPage} | Adyuta Academy` : 'Artikel & wawasan | Adyuta Academy';
 const listingDescription = currentPage > 1
   ? `Artikel dan wawasan Adyuta Academy, halaman ${currentPage} dari ${totalPages}.`
