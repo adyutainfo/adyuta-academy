@@ -139,6 +139,11 @@ test('Organization uses article areaServed when present and Indonesia otherwise'
       { '@type': 'City', name: 'Kota Serang' },
       { '@type': 'AdministrativeArea', name: 'Kabupaten Serang' },
     ]],
+    ['pelatihan-forklift-tangerang', [
+      { '@type': 'City', name: 'Kota Tangerang' },
+      { '@type': 'AdministrativeArea', name: 'Kabupaten Tangerang' },
+    ]],
+    ['pelatihan-forklift-tangerang-selatan', { '@type': 'City', name: 'Kota Tangerang Selatan' }],
   ]);
   const offenders = [];
   for (const file of files) {
@@ -230,6 +235,11 @@ test('forklift location articles render their declared Service areas and the sam
       { '@type': 'City', name: 'Kota Serang' },
       { '@type': 'AdministrativeArea', name: 'Kabupaten Serang' },
     ]],
+    ['pelatihan-forklift-tangerang', [
+      { '@type': 'City', name: 'Kota Tangerang' },
+      { '@type': 'AdministrativeArea', name: 'Kabupaten Tangerang' },
+    ]],
+    ['pelatihan-forklift-tangerang-selatan', { '@type': 'City', name: 'Kota Tangerang Selatan' }],
   ];
   const trainingHtml = readFileSync(join(distDir, 'pelatihan/operator-forklift-kelas-ii/index.html'), 'utf8');
   const [trainingGraph] = jsonLdBlocks(trainingHtml);

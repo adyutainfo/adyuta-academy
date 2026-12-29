@@ -7,7 +7,7 @@ title: "Pelatihan Forklift Banten"
 description: "Panduan memilih pelatihan forklift bagi peserta dan perusahaan di Banten: membandingkan lokasi, unit praktik, jadwal, kelas operator, dan pilihan pelaksanaan di perusahaan."
 metaDescription: "Cari Pelatihan Forklift Banten? Periksa pilihan lokasi, kelas operator, fasilitas praktik, jadwal, dan kemungkinan pelaksanaan inhouse untuk tim perusahaan."
 pubDate: "2026-12-29T03:38:10Z"
-updatedDate: "2026-12-29T03:38:11Z"
+updatedDate: "2026-12-29T04:08:44Z"
 author: "Adyuta Academy"
 category: "Panduan Pelatihan"
 tags:
@@ -26,6 +26,8 @@ relatedArticleIds:
   - 90028
   - 90030
   - 90031
+  - 90032
+  - 90033
 draft: false
 images:
   - src: "/images/articles/pelatihan-forklift-banten-01.webp"
