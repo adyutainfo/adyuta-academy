@@ -414,7 +414,9 @@ export function createArticleGraph({
     mainEntityOfPage: { '@id': `${url}#webpage` },
     datePublished: pubDate,
     dateModified: updatedDate,
-    author: { '@type': 'Person', name: author },
+    author: author === organization.academyName
+      ? { '@id': `${siteUrl}#organization` }
+      : { '@type': 'Person', name: author },
     publisher: { '@id': `${siteUrl}#organization` },
     inLanguage: 'id-ID',
     about: { '@id': termId },

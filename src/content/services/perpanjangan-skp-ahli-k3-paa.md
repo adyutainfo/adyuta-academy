@@ -11,7 +11,7 @@ featuredImage:
   src: "/images/hero/layanan-perpanjangan-skp-ahli-k3-paa.webp"
   alt: "Layanan Perpanjangan SKP Ahli K3 Bidang Pesawat Angkat dan Pesawat Angkut Kemnaker bersama Adyuta Academy."
 pubDate: "2026-12-13T11:00:33Z"
-updatedDate: "2026-12-28T12:50:00Z"
+updatedDate: "2026-12-29T04:21:27Z"
 draft: false
 hero:
   eyebrow: "Konsultasi awal gratis · SKP Ahli K3 PAA"
@@ -83,7 +83,7 @@ blocks:
     description: "Konsultasi awal untuk Perpanjangan SKP Ahli K3 Bidang Pesawat Angkat dan Pesawat Angkut tersedia secara gratis. Biaya layanan dan PNBP yang berlaku dijelaskan dalam penawaran tertulis setelah kategori dan kasus diverifikasi. Pengajuan perpanjangan dilakukan setelah persyaratan dan ruang lingkup pekerjaan disepakati."
     image:
       src: "/images/sections/perpanjangan-skp-ahli-k3-paa-process.webp"
-      alt: "Ilustrasi alur lima tahap Perpanjangan SKP Ahli K3 Bidang Pesawat Angkat dan Pesawat Angkut, dari konsultasi dan pemeriksaan dokumen hingga pengajuan ke Kemnaker."
+      alt: "Alur lima tahap Perpanjangan SKP Ahli K3 Bidang Pesawat Angkat dan Pesawat Angkut, dari konsultasi dan pemeriksaan dokumen hingga pengajuan ke Kemnaker."
       width: 1671
       height: 941
     items:

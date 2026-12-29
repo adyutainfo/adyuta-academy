@@ -190,6 +190,26 @@ test('WebPage primaryImageOfPage matches og:image when the page has one', () => 
   assert.deepEqual(offenders, [], `primaryImageOfPage mismatches: ${offenders.length}`);
 });
 
+test('every article hero image matches Article.image and social image metadata', () => {
+  const offenders = [];
+  for (const file of files.filter((path) => path.includes('/artikel/'))) {
+    const html = readFileSync(file, 'utf8');
+    const [block] = jsonLdBlocks(html);
+    const article = findGraphNode(block, 'Article');
+    if (!article) continue;
+    const webPage = findGraphNode(block, 'WebPage');
+    const og = /<meta property="og:image" content="([^"]*)"/.exec(html)?.[1];
+    const twitter = /<meta name="twitter:image" content="([^"]*)"/.exec(html)?.[1];
+    const ogAlt = /<meta property="og:image:alt" content="([^"]*)"/.exec(html)?.[1];
+    const twitterAlt = /<meta name="twitter:image:alt" content="([^"]*)"/.exec(html)?.[1];
+    if (!article.image || article.image !== og || article.image !== twitter || article.image !== webPage?.primaryImageOfPage?.url) {
+      offenders.push(`${file}: hero image differs between Article, WebPage, Open Graph, and Twitter`);
+    }
+    if (!ogAlt || ogAlt !== twitterAlt) offenders.push(`${file}: social image alt is missing or inconsistent`);
+  }
+  assert.deepEqual(offenders, [], `article hero metadata mismatches: ${offenders.length}`);
+});
+
 test('article graphs contain the DefinedTermSet node referenced by DefinedTerm.inDefinedTermSet', () => {
   const offenders = [];
   for (const file of files.filter((file) => file.includes('/artikel/'))) {
@@ -249,11 +269,16 @@ test('forklift location articles render their declared Service areas and the sam
     const [graph] = jsonLdBlocks(html);
     const service = findGraphNode(graph, 'Service');
     const article = findGraphNode(graph, 'Article');
+    const author = findGraphNode(graph, 'Organization');
     const course = findGraphNode(graph, 'Course');
     assert.ok(service, `${slug}: Service missing`);
     assert.deepEqual(service.areaServed, expectedArea, `${slug}: wrong areaServed`);
     assert.deepEqual(service.provider, { '@id': findGraphNode(graph, 'Organization')['@id'] });
     assert.deepEqual(service.subjectOf, { '@id': article['@id'] });
+    assert.deepEqual(article.author, { '@id': author['@id'] }, `${slug}: incorrect author identity`);
+    assert.equal(author.name, 'PT. Adyuta Buana Mandiri');
+    assert.equal(author.alternateName, 'Adyuta Academy');
+    assert.equal(author.url, 'https://www.adyuta-academy.id/');
     assert.equal(course['@id'], canonicalCourse['@id'], `${slug}: wrong Course`);
   }
 });
