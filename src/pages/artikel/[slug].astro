@@ -91,12 +91,21 @@ const jsonLd = isArticlePage ? (() => {
     image: heroImage?.src,
     definedTerm: article.definedTerm,
   });
-  const faqBlock = article.blocks.find((block) => block.type === 'article-faq-section');
-  const processBlock = article.blocks.find((block) => block.type === 'article-process-section');
-  const requirementsBlock = article.blocks.find((block) => block.type === 'article-requirements-section');
-  const faqItems = (faqBlock?.items ?? []) as { question: string; answer: string }[];
-  const processItems = (processBlock?.items ?? []) as { title: string; description: string }[];
-  const requirementItems = (requirementsBlock?.items ?? []) as { title: string; description: string }[];
+  const faqBlock = article.blocks.find((block) => block.id === 'faq-pelatihan-forklift-terdekat');
+  const processBlock = article.blocks.find((block) => block.id === 'cara-mencari-pelatihan');
+  const requirementsBlock = article.blocks.find((block) => block.id === 'persyaratan-sebelum-mendaftar');
+  const faqItems = (faqBlock?.subsections ?? []).map((item) => ({
+    question: item.title,
+    answer: (item.paragraphs ?? []).join(' '),
+  })).filter((item) => item.question && item.answer);
+  const processItems = (processBlock?.subsections ?? []).map((item) => ({
+    title: item.title,
+    description: (item.paragraphs ?? []).join(' '),
+  })).filter((item) => item.title && item.description);
+  const requirementItems = (requirementsBlock?.subsections ?? []).map((item) => ({
+    title: item.title,
+    description: (item.paragraphs ?? []).join(' '),
+  })).filter((item) => item.title && item.description);
   const nodes: Record<string, unknown>[] = [];
 
   if (faqItems.length) {
@@ -129,8 +138,8 @@ const jsonLd = isArticlePage ? (() => {
   if (requirementItems.length) {
     nodes.push({
       '@type': 'ItemList',
-      '@id': `${articleUrl}#selection-checklist`,
-      name: 'Informasi yang perlu dikonfirmasi sebelum mendaftar pelatihan forklift',
+      '@id': `${articleUrl}#participant-requirements`,
+      name: 'Persyaratan sebelum mendaftar pelatihan forklift',
       numberOfItems: requirementItems.length,
       itemListOrder: 'https://schema.org/ItemListOrderAscending',
       itemListElement: requirementItems.map((item, index) => ({
