@@ -6,6 +6,7 @@ export interface StructuredDataBreadcrumbItem {
 }
 
 export type StructuredDataPageType = 'WebPage' | 'CollectionPage' | 'AboutPage' | 'ContactPage';
+export type StructuredDataAreaServed = string | { type: 'AdministrativeArea' | 'City'; name: string } | Array<{ type: 'AdministrativeArea' | 'City'; name: string }>;
 
 export interface CreatePageGraphOptions {
   url: string;
@@ -16,6 +17,7 @@ export interface CreatePageGraphOptions {
   scheduleItems?: StructuredDataScheduleItem[];
   howTo?: StructuredDataHowTo;
   faq?: StructuredDataFaq[];
+  areaServed?: StructuredDataAreaServed;
 }
 
 export interface CreateServiceGraphOptions extends CreatePageGraphOptions {
@@ -94,7 +96,7 @@ export interface CreateArticleGraphOptions {
     description: string;
     url: string;
   };
-  areaServed?: string | { type: 'AdministrativeArea' | 'City'; name: string } | Array<{ type: 'AdministrativeArea' | 'City'; name: string }>;
+  areaServed?: StructuredDataAreaServed;
 }
 
 function websiteNode(baseUrl: string): Record<string, unknown> {
@@ -108,7 +110,16 @@ function websiteNode(baseUrl: string): Record<string, unknown> {
   };
 }
 
-function organizationNode(url: string): Record<string, unknown> {
+function schemaAreaServed(areaServed: StructuredDataAreaServed): Record<string, string> | Record<string, string>[] {
+  const places = (Array.isArray(areaServed) ? areaServed : [areaServed]).map((area) =>
+    typeof area === 'string'
+      ? { '@type': 'Country', name: area }
+      : { '@type': area.type, name: area.name },
+  );
+  return places.length === 1 ? places[0] : places;
+}
+
+function organizationNode(url: string, areaServed: StructuredDataAreaServed = organization.areaServed): Record<string, unknown> {
   const siteUrl = new URL('/', url).href;
   return {
     '@type': 'Organization',
@@ -121,7 +132,7 @@ function organizationNode(url: string): Record<string, unknown> {
     image: new URL(organization.logoMark, siteUrl).href,
     email: organization.email,
     telephone: organization.whatsappDisplay,
-    areaServed: { '@type': 'Country', name: organization.areaServed },
+    areaServed: schemaAreaServed(areaServed),
     address: {
       '@type': 'PostalAddress',
       streetAddress: organization.address,
@@ -202,8 +213,9 @@ export function createPageGraph({
   scheduleItems = [],
   howTo,
   faq,
+  areaServed,
 }: CreatePageGraphOptions): Record<string, unknown> {
-  const graph: Record<string, unknown>[] = [organizationNode(url)];
+  const graph: Record<string, unknown>[] = [organizationNode(url, areaServed)];
   const baseUrl = new URL('/', url).href;
   if (url === baseUrl) graph.push(websiteNode(baseUrl));
 
@@ -410,7 +422,7 @@ export function createArticleGraph({
     ...(image ? { image: new URL(image, siteUrl).href } : {}),
   };
 
-  const graph = createPageGraph({ url, title, description, primaryEntity: article });
+  const graph = createPageGraph({ url, title, description, primaryEntity: article, areaServed });
   (graph['@graph'] as Record<string, unknown>[]).push({
     '@type': 'DefinedTerm',
     '@id': termId,
@@ -435,11 +447,6 @@ export function createArticleGraph({
     });
   }
   if (areaServed) {
-    const places = (Array.isArray(areaServed) ? areaServed : [areaServed]).map((area) =>
-      typeof area === 'string'
-        ? { '@type': 'Country', name: area }
-        : { '@type': area.type, name: area.name },
-    );
     (graph['@graph'] as Record<string, unknown>[]).push({
       '@type': 'Service',
       '@id': `${url}#service`,
@@ -447,7 +454,7 @@ export function createArticleGraph({
       description,
       url,
       provider: { '@id': `${siteUrl}#organization` },
-      areaServed: places.length === 1 ? places[0] : places,
+      areaServed: schemaAreaServed(areaServed),
       subjectOf: { '@id': articleId },
     });
   }

@@ -131,13 +131,23 @@ test('WebPage node declares inLanguage id-ID and about the Organization', () => 
   assert.deepEqual(offenders, [], `WebPage language/about mismatches: ${offenders.length}`);
 });
 
-test('Organization declares Indonesia as its service area on every page', () => {
+test('Organization uses article areaServed when present and Indonesia otherwise', () => {
+  const articleAreas = new Map([
+    ['pelatihan-forklift-banten', { '@type': 'AdministrativeArea', name: 'Banten' }],
+    ['pelatihan-forklift-cilegon', { '@type': 'City', name: 'Kota Cilegon' }],
+    ['kursus-forklift-serang', [
+      { '@type': 'City', name: 'Kota Serang' },
+      { '@type': 'AdministrativeArea', name: 'Kabupaten Serang' },
+    ]],
+  ]);
   const offenders = [];
   for (const file of files) {
     const [block] = jsonLdBlocks(readFileSync(file, 'utf8'));
     const organization = findGraphNode(block, 'Organization');
-    if (organization?.areaServed?.['@type'] !== 'Country' || organization.areaServed.name !== 'Indonesia') {
-      offenders.push(`${file}: Organization areaServed must be Indonesia`);
+    const slug = file.match(/\/artikel\/([^/]+)\/index\.html$/)?.[1];
+    const expectedArea = articleAreas.get(slug) ?? { '@type': 'Country', name: 'Indonesia' };
+    if (JSON.stringify(organization?.areaServed) !== JSON.stringify(expectedArea)) {
+      offenders.push(`${file}: Organization areaServed differs from the page value`);
     }
   }
   assert.deepEqual(offenders, [], `Organization service area mismatches: ${offenders.length}`);

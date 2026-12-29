@@ -65,6 +65,26 @@ test('links an article to its related Course node', () => {
   assert.equal(courseNode['@id'], `${courseUrl}#course`);
   assert.equal(courseNode.url, courseUrl);
   assert.deepEqual(articleNode.mentions, { '@id': courseNode['@id'] });
+  assert.deepEqual(nodes.find((node) => node['@type'] === 'Organization').areaServed, {
+    '@type': 'Country', name: 'Indonesia',
+  });
+});
+
+test('frontmatter areaServed overrides the Organization fallback on an article page', () => {
+  const graph = createArticleGraph({
+    url: 'https://www.adyuta-academy.id/artikel/pelatihan-forklift-cilegon/',
+    title: 'Pelatihan Forklift Cilegon',
+    description: 'Panduan pelatihan forklift Cilegon.',
+    pubDate: '2026-12-29T03:38:12Z',
+    updatedDate: '2026-12-29T03:38:13Z',
+    author: 'Adyuta Academy',
+    definedTerm: { name: 'Pelatihan Forklift Cilegon', description: 'Panduan wilayah Cilegon.' },
+    areaServed: { type: 'City', name: 'Kota Cilegon' },
+  });
+  const nodes = graph['@graph'];
+  const expected = { '@type': 'City', name: 'Kota Cilegon' };
+  assert.deepEqual(nodes.find((node) => node['@type'] === 'Organization').areaServed, expected);
+  assert.deepEqual(nodes.find((node) => node['@type'] === 'Service').areaServed, expected);
 });
 
 test('validates article image filename, suffix, and title-aware alt text', () => {
