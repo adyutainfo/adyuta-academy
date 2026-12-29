@@ -90,6 +90,11 @@ export interface CreateArticleGraphOptions {
     name: string;
     description: string;
   };
+  relatedCourse?: {
+    name: string;
+    description: string;
+    url: string;
+  };
 }
 
 function websiteNode(baseUrl: string): Record<string, unknown> {
@@ -380,10 +385,12 @@ export function createArticleGraph({
   author,
   image,
   definedTerm,
+  relatedCourse,
 }: CreateArticleGraphOptions): Record<string, unknown> {
   const siteUrl = new URL('/', url).href;
   const articleId = `${url}#article`;
   const termId = `${url}#defined-term`;
+  const courseId = relatedCourse ? `${relatedCourse.url}#course` : undefined;
   const article: Record<string, unknown> = {
     '@type': 'Article',
     '@id': articleId,
@@ -397,6 +404,7 @@ export function createArticleGraph({
     publisher: { '@id': `${siteUrl}#organization` },
     inLanguage: 'id-ID',
     about: { '@id': termId },
+    ...(courseId ? { mentions: { '@id': courseId } } : {}),
     ...(image ? { image: new URL(image, siteUrl).href } : {}),
   };
 
@@ -413,6 +421,17 @@ export function createArticleGraph({
     '@id': `${siteUrl}#article-defined-terms`,
     hasPart: [{ '@id': termId }],
   });
+  if (relatedCourse && courseId) {
+    (graph['@graph'] as Record<string, unknown>[]).push({
+      '@type': 'Course',
+      '@id': courseId,
+      name: relatedCourse.name,
+      description: relatedCourse.description,
+      url: relatedCourse.url,
+      provider: { '@id': `${siteUrl}#organization` },
+      inLanguage: 'id-ID',
+    });
+  }
   return graph;
 }
 

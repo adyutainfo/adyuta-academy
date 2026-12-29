@@ -6,11 +6,12 @@ import ArticleBlockRenderer from '@/components/article/ArticleBlockRenderer.astr
 import ArticleListingGrid from '@/components/ArticleListingGrid.astro';
 import { getValidatedContent } from '@/lib/content';
 import { createArticleGraph, withGraphNodes } from '@/lib/structured-data';
+import { trainingDisplayTitle } from '@/lib/training-block-contract';
 
 export async function getStaticPaths() {
   const pageSize = 9;
   const { articles, trainings } = await getValidatedContent();
-  const trainingById = new Map(trainings.map(({ data }) => [data.id, { title: data.title, slug: data.slug }]));
+  const trainingById = new Map(trainings.map(({ data }) => [data.id, { title: data.title, slug: data.slug, description: data.description }]));
   const publishedArticles = articles
     .filter(({ data }) => !data.draft && data.type === 'article')
     .sort((a, b) => b.data.updatedDate.localeCompare(a.data.updatedDate));
@@ -90,6 +91,11 @@ const jsonLd = isArticlePage ? (() => {
     author: article.author,
     image: heroImage?.src,
     definedTerm: article.definedTerm,
+    relatedCourse: relatedTraining ? {
+      name: trainingDisplayTitle(relatedTraining.title),
+      description: relatedTraining.description,
+      url: new URL(`/pelatihan/${relatedTraining.slug}/`, articleUrl).href,
+    } : undefined,
   });
   const faqBlock = article.blocks.find((block) => block.id === 'faq-pelatihan-forklift-terdekat');
   const processBlock = article.blocks.find((block) => block.id === 'cara-mencari-pelatihan');

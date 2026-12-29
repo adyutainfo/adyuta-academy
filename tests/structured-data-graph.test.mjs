@@ -183,6 +183,22 @@ test('article graphs contain the DefinedTermSet node referenced by DefinedTerm.i
   assert.deepEqual(offenders, [], `article DefinedTermSet dangling refs: ${offenders.length}`);
 });
 
+test('forklift article includes the Course identified by trainingId', () => {
+  const articleHtml = readFileSync(join(distDir, 'artikel/pelatihan-forklift-terdekat/index.html'), 'utf8');
+  const trainingHtml = readFileSync(join(distDir, 'pelatihan/operator-forklift-kelas-ii/index.html'), 'utf8');
+  const [articleGraph] = jsonLdBlocks(articleHtml);
+  const [trainingGraph] = jsonLdBlocks(trainingHtml);
+  const article = findGraphNode(articleGraph, 'Article');
+  const relatedCourse = findGraphNode(articleGraph, 'Course');
+  const canonicalCourse = findGraphNode(trainingGraph, 'Course');
+  assert.ok(relatedCourse, 'Course is missing from the article graph');
+  assert.equal(relatedCourse['@id'], canonicalCourse['@id']);
+  assert.equal(relatedCourse.name, canonicalCourse.name);
+  assert.equal(relatedCourse.description, canonicalCourse.description);
+  assert.equal(relatedCourse.url, canonicalCourse.url);
+  assert.deepEqual(article.mentions, { '@id': relatedCourse['@id'] });
+});
+
 function collectIdRefs(value, refs) {
   if (Array.isArray(value)) {
     for (const item of value) collectIdRefs(item, refs);

@@ -47,6 +47,26 @@ test('builds Article JSON-LD with the frontmatter DefinedTerm', () => {
   assert.equal(nodes.find((node) => node['@type'] === 'DefinedTerm').name, 'Istilah utama');
 });
 
+test('links an article to its related Course node', () => {
+  const courseUrl = 'https://www.adyuta-academy.id/pelatihan/operator-forklift-kelas-ii/';
+  const graph = createArticleGraph({
+    url: 'https://www.adyuta-academy.id/artikel/pelatihan-forklift-terdekat/',
+    title: 'Pelatihan Forklift Terdekat',
+    description: 'Panduan memilih pelatihan forklift.',
+    pubDate: '2026-12-29T02:10:00Z',
+    updatedDate: '2026-12-29T02:10:01Z',
+    author: 'Adyuta Academy',
+    definedTerm: { name: 'Pelatihan forklift terdekat', description: 'Panduan lokasi pelatihan.' },
+    relatedCourse: { name: 'Pelatihan Operator Forklift Kelas II', description: 'Program pembinaan operator forklift.', url: courseUrl },
+  });
+  const nodes = graph['@graph'];
+  const articleNode = nodes.find((node) => node['@type'] === 'Article');
+  const courseNode = nodes.find((node) => node['@type'] === 'Course');
+  assert.equal(courseNode['@id'], `${courseUrl}#course`);
+  assert.equal(courseNode.url, courseUrl);
+  assert.deepEqual(articleNode.mentions, { '@id': courseNode['@id'] });
+});
+
 test('validates article image filename, suffix, and title-aware alt text', () => {
   assert.deepEqual(collectArticleImageIssues([{
     slug: 'contoh-artikel',
