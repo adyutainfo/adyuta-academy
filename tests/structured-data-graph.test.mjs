@@ -211,6 +211,33 @@ test('forklift article includes the Course identified by trainingId', () => {
   assert.deepEqual(article.mentions, { '@id': relatedCourse['@id'] });
 });
 
+test('forklift location articles render their declared Service areas and the same Course', () => {
+  const cases = [
+    ['pelatihan-forklift-terdekat', { '@type': 'Country', name: 'Indonesia' }],
+    ['pelatihan-forklift-banten', { '@type': 'AdministrativeArea', name: 'Banten' }],
+    ['pelatihan-forklift-cilegon', { '@type': 'City', name: 'Kota Cilegon' }],
+    ['kursus-forklift-serang', [
+      { '@type': 'City', name: 'Kota Serang' },
+      { '@type': 'AdministrativeArea', name: 'Kabupaten Serang' },
+    ]],
+  ];
+  const trainingHtml = readFileSync(join(distDir, 'pelatihan/operator-forklift-kelas-ii/index.html'), 'utf8');
+  const [trainingGraph] = jsonLdBlocks(trainingHtml);
+  const canonicalCourse = findGraphNode(trainingGraph, 'Course');
+  for (const [slug, expectedArea] of cases) {
+    const html = readFileSync(join(distDir, `artikel/${slug}/index.html`), 'utf8');
+    const [graph] = jsonLdBlocks(html);
+    const service = findGraphNode(graph, 'Service');
+    const article = findGraphNode(graph, 'Article');
+    const course = findGraphNode(graph, 'Course');
+    assert.ok(service, `${slug}: Service missing`);
+    assert.deepEqual(service.areaServed, expectedArea, `${slug}: wrong areaServed`);
+    assert.deepEqual(service.provider, { '@id': findGraphNode(graph, 'Organization')['@id'] });
+    assert.deepEqual(service.subjectOf, { '@id': article['@id'] });
+    assert.equal(course['@id'], canonicalCourse['@id'], `${slug}: wrong Course`);
+  }
+});
+
 function collectIdRefs(value, refs) {
   if (Array.isArray(value)) {
     for (const item of value) collectIdRefs(item, refs);

@@ -91,6 +91,7 @@ const jsonLd = isArticlePage ? (() => {
     author: article.author,
     image: heroImage?.src,
     definedTerm: article.definedTerm,
+    areaServed: article.areaServed,
     relatedCourse: relatedTraining ? {
       name: trainingDisplayTitle(relatedTraining.title),
       description: relatedTraining.description,

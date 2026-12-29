@@ -94,6 +94,7 @@ export interface CreateArticleGraphOptions {
     description: string;
     url: string;
   };
+  areaServed?: string | { type: 'AdministrativeArea' | 'City'; name: string } | Array<{ type: 'AdministrativeArea' | 'City'; name: string }>;
 }
 
 function websiteNode(baseUrl: string): Record<string, unknown> {
@@ -386,6 +387,7 @@ export function createArticleGraph({
   image,
   definedTerm,
   relatedCourse,
+  areaServed,
 }: CreateArticleGraphOptions): Record<string, unknown> {
   const siteUrl = new URL('/', url).href;
   const articleId = `${url}#article`;
@@ -430,6 +432,23 @@ export function createArticleGraph({
       url: relatedCourse.url,
       provider: { '@id': `${siteUrl}#organization` },
       inLanguage: 'id-ID',
+    });
+  }
+  if (areaServed) {
+    const places = (Array.isArray(areaServed) ? areaServed : [areaServed]).map((area) =>
+      typeof area === 'string'
+        ? { '@type': 'Country', name: area }
+        : { '@type': area.type, name: area.name },
+    );
+    (graph['@graph'] as Record<string, unknown>[]).push({
+      '@type': 'Service',
+      '@id': `${url}#service`,
+      name: title,
+      description,
+      url,
+      provider: { '@id': `${siteUrl}#organization` },
+      areaServed: places.length === 1 ? places[0] : places,
+      subjectOf: { '@id': articleId },
     });
   }
   return graph;

@@ -370,7 +370,11 @@ const articles = defineCollection({
     })).default([]),
     trainingId: z.number().int().positive().optional(),
     serviceId: z.number().int().positive().optional(),
-    areaServed: z.literal(organization.areaServed).optional(),
+    areaServed: z.union([
+      z.literal(organization.areaServed),
+      z.object({ type: z.enum(['AdministrativeArea', 'City']), name: z.string().trim().min(1) }),
+      z.array(z.object({ type: z.enum(['AdministrativeArea', 'City']), name: z.string().trim().min(1) })).min(1),
+    ]).optional(),
     relatedArticleIds: z.array(z.number().int().positive()).default([]),
     blocks: contentBlocks,
   }).passthrough(),
