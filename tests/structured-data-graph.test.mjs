@@ -144,6 +144,8 @@ test('Organization uses article areaServed when present and Indonesia otherwise'
       { '@type': 'AdministrativeArea', name: 'Kabupaten Tangerang' },
     ]],
     ['pelatihan-forklift-tangerang-selatan', { '@type': 'City', name: 'Kota Tangerang Selatan' }],
+    ['pelatihan-forklift-pandeglang', { '@type': 'AdministrativeArea', name: 'Kabupaten Pandeglang' }],
+    ['pelatihan-forklift-lebak', { '@type': 'AdministrativeArea', name: 'Kabupaten Lebak' }],
   ]);
   const offenders = [];
   for (const file of files) {
