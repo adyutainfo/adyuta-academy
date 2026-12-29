@@ -131,6 +131,18 @@ test('WebPage node declares inLanguage id-ID and about the Organization', () => 
   assert.deepEqual(offenders, [], `WebPage language/about mismatches: ${offenders.length}`);
 });
 
+test('Organization declares Indonesia as its service area on every page', () => {
+  const offenders = [];
+  for (const file of files) {
+    const [block] = jsonLdBlocks(readFileSync(file, 'utf8'));
+    const organization = findGraphNode(block, 'Organization');
+    if (organization?.areaServed?.['@type'] !== 'Country' || organization.areaServed.name !== 'Indonesia') {
+      offenders.push(`${file}: Organization areaServed must be Indonesia`);
+    }
+  }
+  assert.deepEqual(offenders, [], `Organization service area mismatches: ${offenders.length}`);
+});
+
 test('homepage graph contains WebSite node and the home WebPage isPartOf it', () => {
   const root = files.find((file) => file.endsWith('dist/index.html'));
   if (!root) throw new Error('homepage not found');

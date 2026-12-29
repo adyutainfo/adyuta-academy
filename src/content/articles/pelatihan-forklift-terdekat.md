@@ -7,7 +7,7 @@ title: "Pelatihan Forklift Terdekat"
 description: "Panduan menemukan pelatihan forklift terdekat dengan membandingkan lokasi, jadwal, fasilitas praktik, ruang lingkup kelas, persyaratan peserta, dan kesesuaian program Operator Forklift Kelas II."
 metaDescription: "Cari pelatihan forklift terdekat? Pelajari cara membandingkan lokasi, jadwal, fasilitas praktik, persyaratan, dan program Operator Forklift Kelas II."
 pubDate: "2026-12-29T02:10:00Z"
-updatedDate: "2026-12-29T03:04:51Z"
+updatedDate: "2026-12-29T03:26:13Z"
 author: "Adyuta Academy"
 category: "Panduan Pelatihan"
 tags:
@@ -19,6 +19,7 @@ definedTerm:
   name: "Pelatihan Forklift Terdekat"
   description: "Pencarian program pembinaan operator forklift berdasarkan jangkauan lokasi peserta, jadwal pelaksanaan, ketersediaan fasilitas praktik, dan kesesuaian ruang lingkup pelatihan."
 trainingId: 28
+areaServed: Indonesia
 relatedArticleIds: []
 draft: false
 images:

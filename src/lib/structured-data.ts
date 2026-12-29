@@ -24,7 +24,6 @@ export interface CreateServiceGraphOptions extends CreatePageGraphOptions {
     name: string;
     description: string;
     url: string;
-    areaServed?: string;
   };
 }
 
@@ -121,6 +120,7 @@ function organizationNode(url: string): Record<string, unknown> {
     image: new URL(organization.logoMark, siteUrl).href,
     email: organization.email,
     telephone: organization.whatsappDisplay,
+    areaServed: { '@type': 'Country', name: organization.areaServed },
     address: {
       '@type': 'PostalAddress',
       streetAddress: organization.address,
@@ -365,7 +365,7 @@ export function createServiceGraph({
     description: service.description,
     url: service.url,
     provider: { '@id': `${siteUrl}#organization` },
-    areaServed: { '@type': 'Country', name: service.areaServed ?? 'Indonesia' },
+    areaServed: { '@type': 'Country', name: organization.areaServed },
   };
   return createPageGraph({
     url,

@@ -1,5 +1,6 @@
 import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
+import { organization } from './lib/organization';
 
 const identity = {
   id: z.number().int().positive(),
@@ -369,6 +370,7 @@ const articles = defineCollection({
     })).default([]),
     trainingId: z.number().int().positive().optional(),
     serviceId: z.number().int().positive().optional(),
+    areaServed: z.literal(organization.areaServed).optional(),
     relatedArticleIds: z.array(z.number().int().positive()).default([]),
     blocks: contentBlocks,
   }).passthrough(),

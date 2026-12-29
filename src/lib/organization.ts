@@ -2,6 +2,7 @@ export const organization = {
   academyName: 'Adyuta Academy',
   legalName: 'PT. Adyuta Buana Mandiri',
   serviceTagline: 'Pelatihan dan Sertifikasi K3 Kemnaker',
+  areaServed: 'Indonesia',
   logoMark: '/images/adyuta-buana-mandiri-logo-mark-48.webp',
   email: 'adyutainfo@gmail.com',
   whatsappDisplay: '+62 858-8358-3090',
