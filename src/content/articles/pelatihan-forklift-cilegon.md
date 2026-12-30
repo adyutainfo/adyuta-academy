@@ -7,7 +7,7 @@ title: "Pelatihan Forklift Cilegon"
 description: "Panduan pelatihan forklift bagi pekerja dan perusahaan di Kota Cilegon, dengan perhatian pada praktik di lingkungan industri, lokasi pelaksanaan, unit, dan kesiapan peserta."
 metaDescription: "Cari Pelatihan Forklift Cilegon? Periksa kelas operator, unit praktik, lokasi teori dan praktik, jadwal, serta opsi inhouse untuk tim perusahaan."
 pubDate: "2026-12-29T03:38:12Z"
-updatedDate: "2026-12-29T03:38:13Z"
+updatedDate: "2026-12-30T10:37:49Z"
 author: "Adyuta Academy"
 category: "Panduan Pelatihan"
 tags:
@@ -17,7 +17,7 @@ tags:
   - Operator Forklift Kelas II
 definedTerm:
   name: "Pelatihan Forklift Cilegon"
-  description: "Pencarian program pembinaan operator forklift untuk peserta yang tinggal atau bekerja di Kota Cilegon."
+  description: "Program pelatihan operator forklift bagi peserta dan perusahaan di Kota Cilegon, dengan perhatian pada kelas operator, unit praktik, dan lokasi pelaksanaan."
 trainingId: 28
 areaServed:
   type: City
@@ -36,8 +36,8 @@ blocks:
     title: "Pelatihan forklift untuk pekerja dan perusahaan di Cilegon"
     eyebrow: "PANDUAN KOTA CILEGON"
     paragraphs:
-      - "Pelatihan Forklift Cilegon membantu pencari program dari Kota Cilegon memahami apa yang perlu diperiksa sebelum mendaftar. Di kota yang memiliki kegiatan industri, kecocokan kelas operator dengan unit, alur material, dan kondisi area kerja penting untuk dibahas sejak awal."
-      - "Alamat kantor Adyuta Academy berada di Cilegon, tetapi lokasi teori, praktik, dan jadwal suatu angkatan harus dikonfirmasi terpisah. Layanan Adyuta tidak terbatas pada Cilegon; artikel ini berfokus pada kebutuhan pembaca setempat."
+      - "Pelatihan Forklift Cilegon tersedia melalui program Operator Forklift Kelas II Adyuta Academy. Jika Anda mencari kelas untuk diri sendiri atau tim perusahaan, periksa jadwal, persyaratan peserta, dan kecocokan program dengan forklift yang digunakan di tempat kerja."
+      - "Adyuta Academy memiliki jadwal program forklift di Cilegon. Sebelum mendaftar, konfirmasikan tempat teori dan praktik untuk angkatan yang dipilih, jenis unit yang digunakan, serta kebutuhan pelatihan bagi tim perusahaan."
   - type: article-content-section
     id: konteks-pekerjaan-cilegon
     title: "Apa yang khas dari kebutuhan operator forklift di Cilegon?"

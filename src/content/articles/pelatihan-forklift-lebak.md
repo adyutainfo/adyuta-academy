@@ -7,7 +7,7 @@ title: "Pelatihan Forklift Lebak"
 description: "Panduan memilih pelatihan forklift bagi peserta dan perusahaan di Kabupaten Lebak: membandingkan lokasi, unit praktik, jadwal, kelas operator, dan pilihan pelaksanaan di perusahaan."
 metaDescription: "Cari Pelatihan Forklift Lebak? Periksa pilihan lokasi, kelas operator, fasilitas praktik, jadwal, dan kemungkinan pelaksanaan inhouse untuk tim perusahaan."
 pubDate: "2026-12-29T05:00:02Z"
-updatedDate: "2026-12-29T05:00:03Z"
+updatedDate: "2026-12-30T10:37:55Z"
 author: "Adyuta Academy"
 category: "Panduan Pelatihan"
 tags:
@@ -17,7 +17,7 @@ tags:
   - Operator Forklift Kelas II
 definedTerm:
   name: "Pelatihan Forklift Lebak"
-  description: "Pencarian dan pemilihan program pembinaan operator forklift bagi peserta yang berdomisili atau bekerja di Kabupaten Lebak."
+  description: "Panduan memilih pelatihan operator forklift bagi peserta dan perusahaan di Kabupaten Lebak berdasarkan lokasi, unit praktik, jadwal, dan pilihan pelaksanaan."
 trainingId: 28
 areaServed:
   type: AdministrativeArea
@@ -38,8 +38,8 @@ blocks:
     title: "Mencari pelatihan forklift dari berbagai wilayah Kabupaten Lebak"
     eyebrow: "PANDUAN WILAYAH BANTEN"
     paragraphs:
-      - "Pelatihan Forklift Lebak adalah pencarian program pembinaan operator forklift bagi pekerja dan perusahaan di Kabupaten Lebak. Lokasi peserta dapat berada di Cilegon, Kota atau Kabupaten Serang, wilayah Tangerang, Lebak; kebutuhan kelas dan tempat praktiknya tetap harus diperiksa per angkatan."
-      - "Artikel ini membantu membandingkan pilihan di tingkat provinsi. Alamat kantor penyelenggara tidak otomatis sama dengan lokasi teori atau praktik. Adyuta Academy juga melayani kebutuhan pelatihan dari wilayah lain di Indonesia; pelaksanaan di perusahaan dapat dibicarakan sesuai jumlah peserta dan kesiapan fasilitas."
+      - "Pelatihan Forklift Lebak dapat diikuti oleh calon operator dan dibahas untuk kebutuhan tim perusahaan melalui Adyuta Academy. Sebelum memilih angkatan Operator Forklift Kelas II, periksa lokasi pelaksanaan, jadwal, dan unit forklift yang digunakan saat praktik."
+      - "Bagi peserta dari Kabupaten Lebak, waktu tempuh perlu dihitung untuk seluruh hari pelatihan. Perusahaan dengan beberapa calon operator juga dapat menanyakan kemungkinan pelaksanaan di tempat kerja dengan menyampaikan jumlah peserta dan fasilitas praktik yang tersedia."
   - type: article-facts-section
     id: cakupan-pencarian-lebak
     title: "Apa yang perlu dipetakan sebelum mencari kelas di Kabupaten Lebak?"

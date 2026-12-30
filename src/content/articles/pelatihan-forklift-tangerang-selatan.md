@@ -7,7 +7,7 @@ title: "Pelatihan Forklift Tangerang Selatan"
 description: "Panduan memilih pelatihan forklift bagi peserta dari Kota Tangerang Selatan: periksa lokasi kerja, akses teori dan praktik, kelas operator, jadwal, serta kemungkinan pelaksanaan inhouse."
 metaDescription: "Cari Pelatihan Forklift Tangerang Selatan? Periksa kelas operator, lokasi teori dan praktik, jadwal, persyaratan, serta opsi inhouse untuk tim kerja."
 pubDate: "2026-12-29T04:08:42Z"
-updatedDate: "2026-12-29T04:08:43Z"
+updatedDate: "2026-12-30T10:37:53Z"
 author: "Adyuta Academy"
 category: "Panduan Pelatihan"
 tags:
@@ -17,7 +17,7 @@ tags:
   - Operator Forklift Kelas II
 definedTerm:
   name: "Pelatihan Forklift Tangerang Selatan"
-  description: "Pencarian program pembinaan operator forklift bagi peserta yang tinggal atau bekerja di Kota Tangerang Selatan."
+  description: "Panduan memilih pelatihan operator forklift bagi peserta dan perusahaan di Kota Tangerang Selatan dengan mempertimbangkan lokasi kerja, praktik, dan jadwal."
 trainingId: 28
 areaServed:
   type: City
@@ -36,8 +36,8 @@ blocks:
     title: "Mencari pelatihan forklift dari Tangerang Selatan"
     eyebrow: "PANDUAN TANGERANG SELATAN"
     paragraphs:
-      - "Pelatihan Forklift Tangerang Selatan membantu pekerja dan perusahaan dari Kota Tangerang Selatan menilai program operator forklift sebelum mendaftar. Domisili di Tangsel tidak selalu sama dengan lokasi kerja; jelaskan keduanya agar pilihan teori, praktik, dan waktu perjalanan dapat dinilai dengan tepat."
-      - "Adyuta Academy menerima kebutuhan pelatihan dari seluruh Indonesia. Artikel ini membahas kebutuhan pencari dari Tangsel tanpa menjanjikan kelas di setiap kecamatan atau menyamakan alamat kantor dengan tempat praktik."
+      - "Pelatihan Forklift Tangerang Selatan bagi pekerja dan tim perusahaan dapat direncanakan melalui program Operator Forklift Kelas II Adyuta Academy. Cocokkan kelas dengan jenis forklift di tempat kerja, kemudian periksa jadwal dan persyaratan pendaftarannya."
+      - "Bila Anda tinggal di Tangsel tetapi bekerja di kota lain, hitung perjalanan dari lokasi yang akan digunakan pada hari pelatihan. Untuk pendaftaran perusahaan, tanyakan pilihan pelaksanaan setelah menyiapkan jumlah peserta, unit forklift, dan area praktik yang tersedia."
   - type: article-facts-section
     id: peta-kebutuhan-tangsel
     title: "Empat informasi awal yang paling membantu"

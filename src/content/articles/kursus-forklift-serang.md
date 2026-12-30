@@ -7,7 +7,7 @@ title: "Kursus Forklift Serang"
 description: "Panduan mencari kursus forklift bagi peserta dari Kota Serang dan Kabupaten Serang, termasuk perbedaan wilayah, lokasi praktik, kelas operator, jadwal, serta pilihan inhouse."
 metaDescription: "Cari Kursus Forklift Serang? Panduan untuk Kota dan Kabupaten Serang: cek kelas operator, lokasi praktik, jadwal, persyaratan, dan pilihan inhouse."
 pubDate: "2026-12-29T03:38:14Z"
-updatedDate: "2026-12-29T03:38:15Z"
+updatedDate: "2026-12-30T10:37:51Z"
 author: "Adyuta Academy"
 category: "Panduan Pelatihan"
 tags:
@@ -17,7 +17,7 @@ tags:
   - Operator Forklift Kelas II
 definedTerm:
   name: "Kursus Forklift Serang"
-  description: "Pencarian program pembinaan operator forklift untuk peserta dari Kota Serang maupun Kabupaten Serang."
+  description: "Panduan memilih kursus atau pelatihan operator forklift bagi peserta dari Kota Serang dan Kabupaten Serang."
 trainingId: 28
 areaServed:
   - type: City
@@ -38,8 +38,8 @@ blocks:
     title: "Kursus forklift untuk Kota Serang dan Kabupaten Serang"
     eyebrow: "PANDUAN SERANG"
     paragraphs:
-      - "Kursus Forklift Serang merujuk pada pencarian pembinaan operator forklift oleh peserta dari Kota Serang dan Kabupaten Serang. Kedua wilayah ini berbeda secara administratif, sehingga alamat tempat tinggal atau kerja perlu disebutkan secara jelas saat meminta informasi program."
-      - "Istilah kursus digunakan di judul sesuai kebiasaan pencarian. Saat memilih penyelenggara, periksa nama dan ruang lingkup program yang sebenarnya, unit praktik, cara evaluasi, serta dokumen keluaran; jangan menyimpulkannya dari kata kursus saja."
+      - "Kursus Forklift Serang untuk peserta dari Kota maupun Kabupaten Serang dapat diawali dengan melihat program Operator Forklift Kelas II Adyuta Academy. Periksa materi, persyaratan, jadwal, dan jenis forklift yang dipakai dalam praktik sebelum menentukan angkatan."
+      - "Jika Anda mendaftar bersama tim perusahaan, siapkan jumlah calon operator dan informasi unit yang digunakan. Konfirmasikan juga tempat pelaksanaan; alamat peserta di Serang tidak berarti kelas berlangsung di Serang."
   - type: cerry-article-section
     id: dua-wilayah-serang
     title: "Mengapa Kota Serang dan Kabupaten Serang perlu dibedakan?"

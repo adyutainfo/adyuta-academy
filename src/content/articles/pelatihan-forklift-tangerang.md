@@ -7,7 +7,7 @@ title: "Pelatihan Forklift Tangerang"
 description: "Panduan memilih pelatihan forklift untuk peserta dari Kota Tangerang dan Kabupaten Tangerang: bedakan wilayah, periksa lokasi praktik, kelas operator, jadwal, dan kebutuhan tim perusahaan."
 metaDescription: "Cari Pelatihan Forklift Tangerang? Panduan untuk Kota dan Kabupaten Tangerang: cek kelas operator, unit praktik, lokasi, jadwal, dan opsi inhouse."
 pubDate: "2026-12-29T04:08:40Z"
-updatedDate: "2026-12-29T04:08:41Z"
+updatedDate: "2026-12-30T10:37:52Z"
 author: "Adyuta Academy"
 category: "Panduan Pelatihan"
 tags:
@@ -17,7 +17,7 @@ tags:
   - Operator Forklift Kelas II
 definedTerm:
   name: "Pelatihan Forklift Tangerang"
-  description: "Pencarian program pembinaan operator forklift untuk pekerja dari Kota Tangerang dan Kabupaten Tangerang dengan memperhatikan wilayah, unit, serta lokasi pelaksanaan."
+  description: "Panduan memilih pelatihan operator forklift bagi pekerja dari Kota Tangerang dan Kabupaten Tangerang berdasarkan unit, jadwal, dan lokasi pelaksanaan."
 trainingId: 28
 areaServed:
   - type: City
@@ -38,8 +38,8 @@ blocks:
     title: "Mencari pelatihan forklift dari Kota dan Kabupaten Tangerang"
     eyebrow: "PANDUAN WILAYAH TANGERANG"
     paragraphs:
-      - "Pelatihan Forklift Tangerang adalah pencarian program pembinaan operator forklift bagi pekerja yang tinggal atau bekerja di Kota Tangerang dan Kabupaten Tangerang. Nama Tangerang saja belum cukup untuk menentukan lokasi yang mudah dijangkau: sebutkan wilayah administrasi, titik kerja, dan kebutuhan unit saat meminta informasi."
-      - "Adyuta Academy melayani kebutuhan pelatihan dari berbagai wilayah Indonesia. Fokus Tangerang pada artikel ini membantu peserta membandingkan pilihan perjalanan dan pelaksanaan, tanpa menganggap kelas atau tempat praktik tersedia di setiap kecamatan."
+      - "Pelatihan Forklift Tangerang untuk peserta dari Kota dan Kabupaten Tangerang dapat diikuti melalui program Operator Forklift Kelas II Adyuta Academy. Lihat ruang lingkup program dan jadwalnya, lalu pastikan unit praktik sesuai dengan forklift yang akan dioperasikan."
+      - "Saat menghubungi tim, sebutkan apakah Anda berada di Kota Tangerang atau Kabupaten Tangerang, serta lokasi kerja dan jumlah peserta. Informasi itu membantu Anda membandingkan perjalanan ke tempat pelaksanaan dengan pilihan pelatihan bagi tim perusahaan."
   - type: cerry-article-section
     id: dua-wilayah-tangerang
     title: "Kota Tangerang dan Kabupaten Tangerang: apa bedanya bagi peserta?"
